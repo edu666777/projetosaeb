@@ -1,0 +1,1988 @@
+{
+  "versaoContrato": "1.0",
+  "itens": [
+    {
+      "codigoExterno": "SAEB-LP5-D5-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Bilhete escolar e cartaz de campanha",
+      "suporteMarkdown": "*Bilhete colado na agenda:*\n\n> Turma do 5º ano, nossa feira de livros acontece neste sábado! Antes de separar o que vocês vão trazer de casa, leiam com atenção as regras no cartaz do pátio.\n> — Professora Renata",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz da Feira de Troca de Livros com selo Entrada Gratuita, lista de materiais aceitos e recusados, data, horário e local.",
+        "selo": "ENTRADA GRATUITA",
+        "titulo": "FEIRA DE TROCA DE LIVROS",
+        "subtitulo": "Traga uma história que você já leu e leve outra para casa!",
+        "destaques": [
+          "Aceitamos livros infantis, gibis e contos em bom estado",
+          "Não aceitamos livros didáticos nem revistas rasgadas",
+          "Sábado, 14 de junho, das 9h às 13h",
+          "Local: Pátio coberto da Escola Municipal Aurora"
+        ],
+        "rodape": "Realização: Clube de Leitura do 5º Ano"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Combinando o bilhete da professora com as informações do cartaz, qual material um estudante **pode** levar para participar da troca?",
+      "resolucaoComentada": "O primeiro destaque do cartaz informa que são aceitos 'livros infantis, gibis e contos em bom estado', enquanto livros didáticos e revistas rasgadas não entram na troca e a entrada é gratuita.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 148,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Um gibi infantil bem conservado que já terminou de ler.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "Um livro didático usado nas provas do bimestre passado.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura que ignora restrição do cartaz",
+          "diagnosticoPedagogico": "Quase lá! Confira o segundo destaque do cartaz: ele avisa claramente que livros didáticos não são aceitos na troca.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "C",
+          "texto": "Uma revista antiga com folhas soltas e a capa rasgada.",
+          "ehGabarito": false,
+          "categoriaErro": "Desatenção às condições de participação",
+          "diagnosticoPedagogico": "Releia os dois primeiros destaques do cartaz: os exemplares precisam estar em bom estado, e revistas rasgadas não serão aceitas.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "D",
+          "texto": "Um ingresso pago na secretaria antes do sábado de manhã.",
+          "ehGabarito": false,
+          "categoriaErro": "Ignorou o selo gráfico do cartaz",
+          "diagnosticoPedagogico": "Olhe o selo no topo do cartaz: ele destaca 'ENTRADA GRATUITA', portanto não é preciso pagar ingresso para participar.",
+          "habilidadeRevisarCodigo": "D5"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D5-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Aviso comunitário e cartaz de campanha de saúde",
+      "suporteMarkdown": "A escola enviou um recado às famílias avisando que haverá campanha de vacinação contra a gripe no posto do bairro neste fim de semana. Veja o cartaz divulgado pela unidade de saúde:",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz do Dia D de Vacinação contra a gripe para crianças de 6 meses a 12 anos, gratuito no SUS, sábado das 8h às 16h, exigindo caderneta, documento e responsável.",
+        "selo": "SAÚDE PARA TODOS",
+        "titulo": "DIA D DE VACINAÇÃO CONTRA A GRIPE",
+        "subtitulo": "Proteja crianças de 6 meses a 12 anos • Gratuito no SUS",
+        "destaques": [
+          "Sábado, 24 de maio, das 8h às 16h",
+          "Posto de Saúde Vila Alegre (Rua das Acácias, 120)",
+          "Obrigatório levar caderneta de vacinação e documento",
+          "Crianças devem estar acompanhadas por um responsável"
+        ],
+        "rodape": "Secretaria Municipal de Saúde • Vacinar é cuidar"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "De acordo com o recado e os dados do cartaz, para vacinar um estudante de 10 anos no sábado, é necessário",
+      "resolucaoComentada": "O subtítulo inclui crianças de 6 meses a 12 anos, e os dois últimos destaques determinam a apresentação da caderneta de vacinação e de um documento, além da presença de um responsável.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 155,
+      "aParam": 1.14,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pagar uma pequena taxa na recepção antes das oito horas.",
+          "ehGabarito": false,
+          "categoriaErro": "Ignorou informação do subtítulo e horário",
+          "diagnosticoPedagogico": "Repare no subtítulo do cartaz: a vacina é gratuita no SUS e o atendimento começa às 8h, não antes disso.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "B",
+          "texto": "ir com um responsável levando a caderneta e um documento.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "chegar sozinho depois das quatro da tarde com o uniforme.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura incorreta de horário e exigência",
+          "diagnosticoPedagogico": "Fique atento aos destaques: o posto atende só até as 16h (quatro da tarde) e exige que a criança esteja com um responsável.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "D",
+          "texto": "fazer cadastro pela internet apenas para menores de seis anos.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de faixa etária e extrapolação",
+          "diagnosticoPedagogico": "O subtítulo indica crianças de 6 meses até 12 anos, e o cartaz não pede cadastro prévio pela internet.",
+          "habilidadeRevisarCodigo": "D5"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D5-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Notícia comunitária com gráfico pictórico",
+      "suporteMarkdown": "**Mutirão Verde premia bairros arborizados**\n\nNo último fim de semana, voluntários de quatro bairros plantaram árvores nativas em praças públicas. Segundo o regulamento da campanha, conquistaria o selo **Bairro Amigo da Floresta** toda região que plantasse **pelo menos 40 mudas**. Confira o resultado final:",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_PICTORICO",
+        "descricaoAlt": "Gráfico pictórico de mudas plantadas no Mutirão Verde, onde cada símbolo de árvore vale 10 mudas: Jardim Sol com 3 símbolos, Vila Nova com 5, Centro com 2 e Bela Vista com 4,5.",
+        "titulo": "Mudas plantadas no Mutirão Verde",
+        "icone": "ARVORE",
+        "valorPorIcone": 10,
+        "unidade": "mudas",
+        "linhas": [
+          { "rotulo": "Jardim Sol", "icones": 3 },
+          { "rotulo": "Vila Nova", "icones": 5 },
+          { "rotulo": "Centro", "icones": 2 },
+          { "rotulo": "Bela Vista", "icones": 4.5 }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Unindo a regra da notícia à legenda do gráfico pictórico, quais bairros conquistaram o selo **Bairro Amigo da Floresta**?",
+      "resolucaoComentada": "Pela legenda, cada árvore vale 10 mudas: Jardim Sol plantou 30, Vila Nova plantou 50, Centro plantou 20 e Bela Vista plantou 45. Apenas Vila Nova e Bela Vista atingiram pelo menos 40 mudas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 162,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Apenas o bairro Vila Nova.",
+          "ehGabarito": false,
+          "categoriaErro": "Ignorou o meio símbolo no gráfico pictórico",
+          "diagnosticoPedagogico": "Você identificou bem Vila Nova (50 mudas), mas observe Bela Vista: 4 símbolos e meio equivalem a 45 mudas, superando também a meta de 40.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "B",
+          "texto": "Os bairros Jardim Sol e Centro.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão do critério numérico do texto",
+          "diagnosticoPedagogico": "Atenção à regra do texto: era preciso plantar pelo menos 40 mudas. Jardim Sol (30) e Centro (20) ficaram abaixo dessa marca.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "C",
+          "texto": "Os bairros Vila Nova e Bela Vista.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "Todos os quatro bairros do gráfico.",
+          "ehGabarito": false,
+          "categoriaErro": "Ignorou a legenda e a meta do texto",
+          "diagnosticoPedagogico": "Participar do mutirão não bastava para ganhar o selo: era necessário chegar a 40 mudas (4 símbolos completos), o que nem todos alcançaram.",
+          "habilidadeRevisarCodigo": "D5"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D5-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Relato introdutório e cartaz educativo",
+      "suporteMarkdown": "Após registrar um aumento no consumo de água durante o mês de março, a equipe escolar produziu um cartaz para distribuir nos murais e nas reuniões de pais:",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz da campanha Cada Gota Conta com quatro dicas domésticas de economia de água e rodapé da EcoEscola.",
+        "selo": "DESAFIO DA ÁGUA",
+        "titulo": "CADA GOTA CONTA!",
+        "subtitulo": "Pequenas atitudes mudam o consumo da casa inteira",
+        "destaques": [
+          "Feche a torneira ao escovar os dentes e economize até 12 litros",
+          "Reduza o banho para 5 minutos e evite desperdícios diários",
+          "Use vassoura e balde na calçada em vez de lavar com mangueira",
+          "Reaproveite a água da máquina de lavar para limpar o quintal"
+        ],
+        "rodape": "Campanha EcoEscola • Preservar hoje para não faltar amanhã"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Relacionando o texto inicial aos destaques e ao rodapé do cartaz, entende-se que a campanha orienta as famílias a",
+      "resolucaoComentada": "Os quatro destaques trazem ações práticas do dia a dia (escovar dentes, banho, calçada e quintal) e o rodapé reforça a preservação para reduzir o desperdício de água em casa.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 178,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "suspender a limpeza das calçadas e dos quintais até o fim do mês.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação exagerada de um destaque",
+          "diagnosticoPedagogico": "O cartaz não manda deixar de limpar: ele sugere trocar a mangueira por vassoura e balde e reaproveitar a água da máquina.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "B",
+          "texto": "substituir a máquina de lavar roupas por modelos mais modernos.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação a partir de palavra isolada",
+          "diagnosticoPedagogico": "Veja o quarto destaque com calma: ele fala em reaproveitar a água da máquina que a família já tem, não em comprar outra.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "C",
+          "texto": "controlar o gasto de água somente nos banheiros da escola.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura presa apenas ao texto introdutório",
+          "diagnosticoPedagogico": "O subtítulo e os destaques mostram que a campanha se volta para o consumo da 'casa inteira', e não só para a escola.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "D",
+          "texto": "adotar hábitos simples no cotidiano para diminuir o desperdício.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D5-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Guia de visitante e mapa em malha",
+      "suporteMarkdown": "**Guia rápido da Feira Cultural**\n\nBem-vindo à nossa feira! O roteiro sugerido pelas setas começa no **Portão**, passa pela oficina de **Origami** e segue para a apresentação musical. Se sentir sede durante o passeio, procure o **Bebedouro**, instalado logo acima da barraca de livros.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Mapa da Feira Cultural em malha de colunas A a F e linhas 1 a 5. Portão em A1, Bebedouro em A3, área de Livros em A4-B5, Origami em C1-D2, Palco em E3-F4, e setas indo do Portão ao Origami e do Origami ao Palco.",
+        "colunas": 6,
+        "linhas": 5,
+        "rotulosColunas": ["A", "B", "C", "D", "E", "F"],
+        "rotulosLinhas": ["1", "2", "3", "4", "5"],
+        "escalaTexto": "Mapa do Pátio • Feira Cultural",
+        "poligonos": [
+          { "vertices": [[2, 0], [4, 0], [4, 2], [2, 2]], "cor": "secundaria", "rotulo": "Origami" },
+          { "vertices": [[4, 2], [6, 2], [6, 4], [4, 4]], "cor": "destaque", "rotulo": "Palco" },
+          { "vertices": [[0, 3], [2, 3], [2, 5], [0, 5]], "cor": "primaria", "rotulo": "Livros" }
+        ],
+        "pontos": [
+          { "x": 0.5, "y": 0.5, "rotulo": "Portão" },
+          { "x": 0.5, "y": 2.5, "rotulo": "Bebedouro" }
+        ],
+        "setas": [
+          { "de": [0.5, 0.5], "para": [2.2, 1.0] },
+          { "de": [3.8, 1.5], "para": [4.5, 2.3] }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Integrando as orientações do guia ao mapa do pátio, onde fica o **Bebedouro** e para qual espaço as setas conduzem depois da oficina de **Origami**?",
+      "resolucaoComentada": "Na malha, o ponto Bebedouro está na coluna A, linha 3 (A3), logo acima da área Livros. A segunda seta sai de Origami e aponta diretamente para o Palco.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 188,
+      "aParam": 1.22,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Na quadrícula A3; depois do Origami, as setas levam ao Palco.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "Na quadrícula A1; depois do Origami, as setas voltam ao Portão.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de pontos no mapa e sentido da seta",
+          "diagnosticoPedagogico": "A1 é a posição do Portão, não do Bebedouro. Além disso, acompanhe a ponta da segunda seta: ela avança de Origami para o Palco.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "C",
+          "texto": "Na quadrícula B4; depois do Origami, as setas levam aos Livros.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre área vizinha e ponto marcado",
+          "diagnosticoPedagogico": "B4 faz parte da barraca de Livros, e o guia avisa que o Bebedouro está logo acima dela (A3). As setas também não apontam para Livros.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "D",
+          "texto": "Na quadrícula C2; depois do Origami, as setas param no Bebedouro.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura incorreta de coordenadas da malha",
+          "diagnosticoPedagogico": "C2 fica dentro da área de Origami. Siga a coluna A até a linha 3 para achar o Bebedouro e observe que a seta final aponta para o Palco.",
+          "habilidadeRevisarCodigo": "D5"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D5-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de campanha comunitária",
+      "suporteMarkdown": "Observe o cartaz afixado nas padarias e escolas do bairro Parque das Flores:",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz da Feira de Adoção de Cães e Gatos com selo Adote um Amigo, dados de vacinação, entrevista gratuita, documentos necessários e rodapé Não compre, adote.",
+        "selo": "ADOTE UM AMIGO",
+        "titulo": "FEIRA DE ADOÇÃO DE CÃES E GATOS",
+        "subtitulo": "Todos os animais já estão vacinados e vermifugados",
+        "destaques": [
+          "Domingo, 18 de agosto, das 9h às 15h, na Praça da Árvore",
+          "Adoção gratuita mediante entrevista rápida no local",
+          "Leve documento com foto, comprovante de endereço e coleira ou caixa",
+          "Adotar é um compromisso de carinho e cuidado para a vida toda"
+        ],
+        "rodape": "Projeto Patinhas do Bem • Não compre, adote!"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Pela leitura conjunta do selo, dos destaques e do rodapé do cartaz, qual é o objetivo principal dessa campanha?",
+      "resolucaoComentada": "O selo ('ADOTE UM AMIGO'), os destaques sobre adoção gratuita com compromisso de cuidado e o rodapé ('Não compre, adote!') mostram que a campanha promove a adoção responsável de pets.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 162,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Vender coleiras e caixas de transporte na Praça da Árvore.",
+          "ehGabarito": false,
+          "categoriaErro": "Foco isolado em um item da lista",
+          "diagnosticoPedagogico": "A coleira ou caixa aparece apenas como item que o adotante deve levar para transportar o pet com segurança, não como produto à venda.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "B",
+          "texto": "Incentivar a adoção gratuita e responsável de cães e gatos.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "Divulgar uma clínica paga para vacinar animais de estimação.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação equivocada do subtítulo",
+          "diagnosticoPedagogico": "O subtítulo informa que os animais da feira já estão vacinados, mas o cartaz não anuncia serviço pago de vacinação.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "D",
+          "texto": "Convidar os moradores para um concurso de fotos de animais.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura fragmentada de expressão do cartaz",
+          "diagnosticoPedagogico": "A expressão 'com foto' refere-se ao documento pessoal do adotante, e não a um concurso de fotografias.",
+          "habilidadeRevisarCodigo": "D5"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D5-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Mensagem de texto e cartaz de evento escolar",
+      "suporteMarkdown": "*Mensagem enviada pela mãe de Tiago:*\n\n> Filho, na sexta-feira eu saio do trabalho às 18h30 e vou direto para a escola assistir à peça de vocês. Dá tempo de ver a segunda sessão? Preciso levar dinheiro para comprar o ingresso?",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz da peça O Mistério da Biblioteca Encantada, sexta-feira 10 de outubro no Auditório Central, com sessões às 15h e às 19h e ingresso solidário de 1 quilo de alimento não perecível.",
+        "selo": "TEATRO NA ESCOLA",
+        "titulo": "O MISTÉRIO DA BIBLIOTECA ENCANTADA",
+        "subtitulo": "Espetáculo apresentado pelos estudantes do 5º ano",
+        "destaques": [
+          "Sexta-feira, 10 de outubro • Auditório Central",
+          "1ª sessão: 15h00 | 2ª sessão: 19h00 (portas abrem às 18h40)",
+          "Ingresso solidário: 1 quilo de alimento não perecível",
+          "Classificação livre • Lugares por ordem de chegada"
+        ],
+        "rodape": "Escola Municipal Monteiro Lobato • Traga sua família!"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Cruzando a mensagem da mãe de Tiago com os dados do cartaz, qual resposta ela deve receber?",
+      "resolucaoComentada": "Saindo às 18h30, ela consegue chegar para a 2ª sessão, que começa às 19h (portas abrem às 18h40), e o ingresso não é em dinheiro, mas 1 quilo de alimento não perecível.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 185,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Não dará tempo, pois a única sessão acontece às três da tarde.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura parcial do destaque de horários",
+          "diagnosticoPedagogico": "Olhe a segunda parte da linha de horários: além da 1ª sessão às 15h, há uma 2ª sessão às 19h.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "B",
+          "texto": "Dá tempo de ver a peça, mas precisa comprar o ingresso em dinheiro.",
+          "ehGabarito": false,
+          "categoriaErro": "Ignorou o tipo de ingresso no cartaz",
+          "diagnosticoPedagogico": "Você acertou o horário, mas releia o terceiro destaque: o ingresso é solidário (1 quilo de alimento não perecível), não pago em dinheiro.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "C",
+          "texto": "Dá tempo para a sessão das 19h, levando 1 kg de alimento na entrada.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "Não precisa levar nada, mas deve reservar a cadeira por telefone.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com as regras de entrada",
+          "diagnosticoPedagogico": "Confira os dois últimos destaques: pede-se 1 kg de alimento como ingresso solidário e os lugares são ocupados por ordem de chegada.",
+          "habilidadeRevisarCodigo": "D5"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D5-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Texto informativo escolar com gráfico de colunas",
+      "suporteMarkdown": "No início do 2º bimestre, a escola organizou a **Semana dos Quadrinhos e da Poesia**, com rodas de leitura e mural de gibis no corredor. O gráfico compara quantos livros de cada gênero as turmas do 5º ano retiraram na biblioteca antes e depois da campanha:",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_COLUNAS",
+        "descricaoAlt": "Gráfico de colunas comparando empréstimos na biblioteca do 5º ano no 1º e no 2º bimestre: Aventura passou de 35 para 30, Gibis de 20 para 50, Poesia de 10 para 35 e Ciências manteve 25.",
+        "titulo": "Empréstimos na Biblioteca (5º Ano)",
+        "eixoY": "Livros",
+        "categorias": ["Aventura", "Gibis", "Poesia", "Ciências"],
+        "series": [
+          { "nome": "1º Bimestre", "valores": [35, 20, 10, 25] },
+          { "nome": "2º Bimestre", "valores": [30, 50, 35, 25] }
+        ],
+        "valorMax": 60
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Relacionando o texto informativo aos dados do gráfico, conclui-se que a campanha do 2º bimestre",
+      "resolucaoComentada": "O texto informa que a campanha promoveu quadrinhos (gibis) e poesia. No gráfico, exatamente Gibis (de 20 para 50) e Poesia (de 10 para 35) tiveram forte crescimento no 2º bimestre.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 192,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "fez aumentar os empréstimos em todos os quatro gêneros do gráfico.",
+          "ehGabarito": false,
+          "categoriaErro": "Generalização que contradiz parte do gráfico",
+          "diagnosticoPedagogico": "Compare todas as colunas: Aventura caiu de 35 para 30 e Ciências permaneceu igual (25); apenas Gibis e Poesia subiram.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "B",
+          "texto": "tornou os livros de ciências os mais procurados pelos estudantes.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura incorreta da maior coluna",
+          "diagnosticoPedagogico": "No 2º bimestre, Ciências teve 25 retiradas — o menor valor entre os quatro gêneros, atrás de Gibis (50), Poesia (35) e Aventura (30).",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "C",
+          "texto": "diminuiu o interesse dos alunos por gibis em relação ao 1º bimestre.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão da legenda das séries",
+          "diagnosticoPedagogico": "Confira as cores na legenda abaixo do gráfico: a barra do 2º bimestre em Gibis saltou de 20 para 50, um grande aumento.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "D",
+          "texto": "impulsionou fortemente a retirada de gibis e livros de poesia.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D5-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Nota informativa com gráfico de setores",
+      "suporteMarkdown": "A prefeitura planeja construir uma **ciclovia** e ampliar as **faixas de pedestres** ao redor da Escola Municipal Araucária. Para saber quantos estudantes seriam beneficiados diretamente por essas duas melhorias, o grêmio escolar entrevistou 100 alunos e montou o gráfico:",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_SETORES",
+        "descricaoAlt": "Gráfico de setores sobre como os alunos vão à escola: A pé 40%, Ônibus 25%, Bicicleta 20% e Carro 15%.",
+        "titulo": "Como os alunos vão à escola",
+        "fatias": [
+          { "rotulo": "A pé", "valor": 40, "exibirPct": true },
+          { "rotulo": "Ônibus", "valor": 25, "exibirPct": true },
+          { "rotulo": "Bicicleta", "valor": 20, "exibirPct": true },
+          { "rotulo": "Carro", "valor": 15, "exibirPct": true }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Combinando o texto da nota com os percentuais do gráfico, o que se conclui sobre os alunos diretamente beneficiados pelas duas obras?",
+      "resolucaoComentada": "As faixas de pedestres beneficiam quem vai a pé (40%) e a ciclovia beneficia quem vai de bicicleta (20%). Juntos, esses dois grupos somam 60%, ou seja, mais da metade dos entrevistados.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 196,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Quem vai a pé ou de bicicleta soma mais da metade dos entrevistados.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "Quem vai de bicicleta forma sozinho a maior fatia de todo o gráfico.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura equivocada da legenda do gráfico",
+          "diagnosticoPedagogico": "Olhe a legenda ao lado da pizza: Bicicleta tem 20%, enquanto a maior fatia individual é A pé, com 40%.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "C",
+          "texto": "Quem vai de ônibus ou carro ultrapassa metade do total pesquisado.",
+          "ehGabarito": false,
+          "categoriaErro": "Escolha dos grupos fora do foco e soma incorreta",
+          "diagnosticoPedagogico": "Ônibus (25%) e Carro (15%) somam 40%, menos da metade, além de não serem o público principal de ciclovias e faixas de pedestres.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "D",
+          "texto": "Quem chega de carro representa quarenta por cento dos estudantes.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de rótulos na legenda",
+          "diagnosticoPedagogico": "Confira as cores com atenção: 40% corresponde aos alunos que vão a pé; o grupo de carro representa 15%.",
+          "habilidadeRevisarCodigo": "D5"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D5-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Boletim de gincana com gráfico pictórico",
+      "suporteMarkdown": "**Gincana Recicla Escola**\n\nAs turmas reuniram papel usado para enviar a uma cooperativa de reciclagem. Segundo o boletim da cooperativa, cada **50 kg** de papel reciclado evita o corte de **1 árvore adulta**. Veja o quanto cada turma arrecadou:",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_PICTORICO",
+        "descricaoAlt": "Gráfico pictórico de papel reciclado na gincana, onde cada símbolo de livro equivale a 25 kg de papel: 4º Ano com 3 símbolos, 5º Ano A com 5, 5º Ano B com 6 e 5º Ano C com 2.",
+        "titulo": "Papel reciclado na Gincana",
+        "icone": "LIVRO",
+        "valorPorIcone": 25,
+        "unidade": "kg de papel",
+        "linhas": [
+          { "rotulo": "4º Ano", "icones": 3 },
+          { "rotulo": "5º Ano A", "icones": 5 },
+          { "rotulo": "5º Ano B", "icones": 6 },
+          { "rotulo": "5º Ano C", "icones": 2 }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Relacionando o boletim da cooperativa ao gráfico pictórico, o que se pode afirmar sobre o resultado do **5º Ano B**?",
+      "resolucaoComentada": "O 5º Ano B tem 6 símbolos; como cada símbolo vale 25 kg, a turma recolheu 150 kg de papel. Como 50 kg poupam 1 árvore adulta, 150 kg evitam o corte de 3 árvores.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 202,
+      "aParam": 1.28,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Juntou apenas 6 kg de papel, sem conseguir poupar uma árvore.",
+          "ehGabarito": false,
+          "categoriaErro": "Contagem direta de ícones ignorando a legenda",
+          "diagnosticoPedagogico": "Fique de olho na legenda abaixo do gráfico: cada símbolo vale 25 kg de papel, então 6 símbolos representam 150 kg, não 6 kg.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "B",
+          "texto": "Recolheu 150 kg de papel, o bastante para poupar três árvores.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "Arrecadou menos papel do que o 5º Ano A, poupando duas árvores.",
+          "ehGabarito": false,
+          "categoriaErro": "Comparação incorreta entre linhas do gráfico",
+          "diagnosticoPedagogico": "Conte os símbolos nas duas linhas: o 5º Ano B tem 6 símbolos (150 kg), mais do que os 5 símbolos (125 kg) do 5º Ano A.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "D",
+          "texto": "Coletou 150 kg de papel, mas evitou o corte de apenas uma árvore.",
+          "ehGabarito": false,
+          "categoriaErro": "Integração incompleta entre gráfico e regra do texto",
+          "diagnosticoPedagogico": "Você calculou certinho os 150 kg! Agora volte ao texto: cada 50 kg poupam 1 árvore, logo 150 kg poupam 3 árvores.",
+          "habilidadeRevisarCodigo": "D5"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D5-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação cotidiana e cartaz de coleta seletiva",
+      "suporteMarkdown": "Antes de descer o lixo na terça-feira cedo, Marcelo separou três itens no saco da coleta seletiva: **uma garrafa PET enxaguada**, **um guardanapo sujo de molho** e **uma caixa de papelão limpa e dobrada**. Confira o cartaz afixado no mural do prédio:",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz de coleta seletiva mostrando itens aceitos (papelão limpo, garrafas PET, latinhas e potes enxaguados), itens recusados (restos de comida, guardanapos engordurados e esponjas) e dias de coleta.",
+        "selo": "COLETA SELETIVA",
+        "titulo": "SEPARE DIREITO, RECICLE MELHOR!",
+        "subtitulo": "Ajude os catadores enviando apenas materiais reaproveitáveis",
+        "destaques": [
+          "SIM: papelão limpo, garrafas PET, latinhas e potes enxaguados",
+          "NÃO: restos de comida, guardanapos engordurados e esponjas",
+          "Enxágue rápido nas embalagens evita mau cheiro e insetos",
+          "Caminhão passa às terças e quintas, a partir das 8h"
+        ],
+        "rodape": "Cooperativa Cidade Limpa • Reciclar protege o planeta"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Comparando a separação feita por Marcelo com as orientações do cartaz, percebe-se que ele",
+      "resolucaoComentada": "O cartaz inclui papelão limpo e garrafas PET enxaguadas na lista 'SIM', mas coloca guardanapos engordurados/sujos na lista 'NÃO', logo Marcelo deve retirar o guardanapo do saco reciclável.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 205,
+      "aParam": 1.28,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "acertou em tudo, porque papel e plástico são sempre recicláveis.",
+          "ehGabarito": false,
+          "categoriaErro": "Senso comum ignorando exceção do cartaz",
+          "diagnosticoPedagogico": "Releia o segundo destaque ('NÃO'): guardanapos engordurados ou sujos de comida não podem ir para a coleta seletiva.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "B",
+          "texto": "errou ao enxaguar a garrafa, pois o cartaz proíbe lavar plásticos.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de orientação explícita",
+          "diagnosticoPedagogico": "Veja o terceiro destaque: o cartaz recomenda justamente fazer um enxágue rápido nas embalagens para evitar mau cheiro.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "C",
+          "texto": "acertou na garrafa e no papelão, mas deve retirar o guardanapo.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "deve tirar também o papelão, que não entra na coleta de terça.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura incorreta da lista de itens aceitos",
+          "diagnosticoPedagogico": "Confira o primeiro destaque ('SIM'): papelão limpo está liberado, e o caminhão passa às terças e quintas.",
+          "habilidadeRevisarCodigo": "D5"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D5-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Relato de campanha escolar com gráfico de colunas",
+      "suporteMarkdown": "Em setembro, a escola lançou o programa **Lanche Saudável**, reduzindo a oferta de salgadinhos industrializados na cantina e baixando o preço das frutas picadas. Em reunião de outubro, a diretora comentou:\n\n> *\"A campanha trouxe um ótimo resultado geral, mas ainda precisamos incentivar mais o consumo de suco natural.\"*\n\nCompare os pedidos semanais da cantina em agosto e outubro:",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_COLUNAS",
+        "descricaoAlt": "Gráfico de colunas de lanches escolhidos por semana em agosto e outubro: Frutas subiu de 20 para 65, Sanduíche subiu de 45 para 50, Suco caiu de 30 para 28 e Salgadinho caiu de 75 para 25.",
+        "titulo": "Lanches escolhidos por semana",
+        "eixoY": "Pedidos",
+        "categorias": ["Frutas", "Sanduíche", "Suco", "Salgadinho"],
+        "series": [
+          { "nome": "Agosto", "valores": [20, 45, 30, 75] },
+          { "nome": "Outubro", "valores": [65, 50, 28, 25] }
+        ],
+        "valorMax": 80
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quais dados do gráfico comprovam, **ao mesmo tempo**, as duas partes da fala da diretora?",
+      "resolucaoComentada": "O 'ótimo resultado geral' aparece na forte alta das frutas (20 para 65) e na queda dos salgadinhos (75 para 25); já a necessidade de incentivar o suco aparece na leve redução dos pedidos de suco (30 para 28).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 218,
+      "aParam": 1.32,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Sanduíche e salgadinho subiram juntos, superando as frutas em outubro.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura invertida das colunas de outubro",
+          "diagnosticoPedagogico": "Olhe as barras de outubro (segunda cor): Salgadinho despencou de 75 para 25, enquanto Frutas saltou para 65, liderando os pedidos.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "B",
+          "texto": "O suco teve a maior queda de todo o gráfico, quase zerando em outubro.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de categoria com maior queda",
+          "diagnosticoPedagogico": "Compare os valores: quem caiu drasticamente foi Salgadinho (75 para 25). O suco caiu só um pouco, de 30 para 28.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "C",
+          "texto": "Todos os lanches saudáveis cresceram sem nenhuma queda no suco.",
+          "ehGabarito": false,
+          "categoriaErro": "Ignorou a ressalva verbal e o valor do suco",
+          "diagnosticoPedagogico": "Repare na coluna Suco: ela caiu de 30 em agosto para 28 em outubro, exatamente o motivo da segunda parte da fala da diretora.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "D",
+          "texto": "As frutas subiram muito e os salgadinhos caíram, mas o suco diminuiu.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D5-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Relato escolar com gráfico de setores",
+      "suporteMarkdown": "Em uma roda de conversa sobre hábitos diários, a maioria dos alunos do 5º ano apostou que a turma gastava a maior parte do tempo livre praticando **esportes** ou **lendo**. Depois de responderem a uma enquete anônima, porém, o gráfico revelou uma surpresa para todos:",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_SETORES",
+        "descricaoAlt": "Gráfico de setores mostrando o tempo livre da turma do 5º ano: Telas e jogos 45%, Esportes 25%, Brincadeiras 20% e Leitura 10%.",
+        "titulo": "Tempo livre da turma do 5º ano",
+        "fatias": [
+          { "rotulo": "Telas e jogos", "valor": 45, "exibirPct": true },
+          { "rotulo": "Esportes", "valor": 25, "exibirPct": true },
+          { "rotulo": "Brincadeiras", "valor": 20, "exibirPct": true },
+          { "rotulo": "Leitura", "valor": 10, "exibirPct": true }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Cruzando a expectativa inicial da turma no texto com os dados do gráfico, qual foi a **surpresa** descoberta pelos estudantes?",
+      "resolucaoComentada": "Os alunos achavam que esportes (25%) e leitura (10%) lideravam, mas juntos eles somam 35%, menos do que telas e jogos (45%), que ocupam quase metade do tempo livre.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 226,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Telas e jogos ocupam quase metade do tempo, superando esportes e leitura juntos.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "Esportes e leitura somam mais da metade do gráfico, confirmando a aposta inicial.",
+          "ehGabarito": false,
+          "categoriaErro": "Soma incorreta ignorando o contraste verbal",
+          "diagnosticoPedagogico": "Some as fatias da legenda: Esportes (25%) + Leitura (10%) dá 35%, bem menos que metade e abaixo de Telas e jogos (45%).",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "C",
+          "texto": "Nenhum estudante da sala dedica tempo livre às brincadeiras nem à leitura.",
+          "ehGabarito": false,
+          "categoriaErro": "Exagero sem base nos percentuais",
+          "diagnosticoPedagogico": "Brincadeiras aparece com 20% e Leitura com 10% — embora menores que telas, essas atividades não estão zeradas no gráfico.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "D",
+          "texto": "A leitura empatou com os esportes como a segunda atividade mais escolhida.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura equivocada dos valores da legenda",
+          "diagnosticoPedagogico": "Confira os números da legenda: Esportes tem 25% e Leitura tem apenas 10%, sendo a menor fatia da pesquisa.",
+          "habilidadeRevisarCodigo": "D5"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D5-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Aviso de parque ecológico com mapa em malha",
+      "suporteMarkdown": "**Aviso aos visitantes — Parque das Nascentes**\n\nDevido à chuva de ontem, a trilha que contorna o **Lago** está interditada por segurança. Quem entra pela **Portaria** pode seguir normalmente até o **Mirante** pelo caminho indicado pelas setas, mas o acesso pelo lado sul do parque permanece fechado hoje.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Mapa do Parque das Nascentes com colunas A a F e linhas 1 a 5. Viveiro no norte (C1-D2), Lago no sul (C4-D5), Portaria em A3, Mirante em E3, e setas saindo da Portaria, contornando o Viveiro ao norte até o Mirante.",
+        "colunas": 6,
+        "linhas": 5,
+        "rotulosColunas": ["A", "B", "C", "D", "E", "F"],
+        "rotulosLinhas": ["1", "2", "3", "4", "5"],
+        "escalaTexto": "Norte (cima) • Sul (baixo) • 1 quad. = 50 m",
+        "poligonos": [
+          { "vertices": [[2, 0], [4, 0], [4, 2], [2, 2]], "cor": "primaria", "rotulo": "Viveiro" },
+          { "vertices": [[2, 3], [4, 3], [4, 5], [2, 5]], "cor": "destaque", "rotulo": "Lago" }
+        ],
+        "pontos": [
+          { "x": 0.5, "y": 2.5, "rotulo": "Portaria" },
+          { "x": 4.5, "y": 2.5, "rotulo": "Mirante" }
+        ],
+        "setas": [
+          { "de": [0.5, 2.5], "para": [2.0, 1.0] },
+          { "de": [4.0, 1.0], "para": [4.5, 2.5] }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Unindo o texto do aviso às informações do mapa (legenda, áreas e setas), conclui-se que o trajeto liberado até o **Mirante**",
+      "resolucaoComentada": "A legenda indica que o Norte fica em cima (onde está o Viveiro) e o Sul embaixo (onde está o Lago interditado). As setas confirmam que o caminho aberto parte da Portaria e contorna o Viveiro pelo lado norte até o Mirante.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 232,
+      "aParam": 1.38,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "segue pela parte sul do mapa, passando bem próximo ao Lago.",
+          "ehGabarito": false,
+          "categoriaErro": "Ignorou interdição verbal e legenda de direção",
+          "diagnosticoPedagogico": "Releia o aviso e olhe a legenda embaixo do mapa: o Sul (embaixo, onde está o Lago) está fechado por segurança.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "B",
+          "texto": "contorna o Viveiro pelo lado norte, evitando o Lago interditado.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "começa no Mirante e retorna à Portaria atravessando o Lago.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão do sentido das setas no croqui",
+          "diagnosticoPedagogico": "Observe a ponta das setas: o percurso sai da Portaria em direção ao Mirante, passando ao redor do Viveiro.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "D",
+          "texto": "foi totalmente fechado em todo o parque até o fim da semana.",
+          "ehGabarito": false,
+          "categoriaErro": "Generalização e extrapolação de prazo",
+          "diagnosticoPedagogico": "O aviso informa que apenas o trecho sul (Lago) está fechado hoje; o acesso pelo Viveiro segue aberto normalmente.",
+          "habilidadeRevisarCodigo": "D5"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D5-IMG-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "EM_REVISAO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Capa ilustrada de livro infantil (aguardando arte)",
+      "suporteMarkdown": null,
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": true,
+      "briefingImagem": "Capa ilustrada colorida de livro infantil brasileiro em estilo aquarela editorial. No topo, em letras grandes e arredondadas, o título 'O MENINO QUE COLECIONAVA SILÊNCIOS' e, logo abaixo, em fonte menor, 'Texto e ilustrações de Marina Tavares'. No centro da cena, um garoto de cerca de 10 anos com fones abafadores pendurados no pescoço segura cuidadosamente um grande pote de vidro transparente tampado; dentro do pote flutuam pequenas cenas silenciosas em miniatura: uma folha caindo devagar, um gato cochilando sobre um livro aberto, uma lua crescente e nuvens macias. Ao fundo, em uma rua movimentada de cidade, aparecem buzinas e ruídos desenhados como onomatopeias ('BI-BI!', 'VRUM!', 'TRIM!') que se afastam do garoto. Na parte inferior da capa, um selo discreto indica 'Editora Semente • 2ª edição'.",
+      "comando": "Observando juntos o título do livro e os elementos desenhados na capa, pode-se concluir que a história provavelmente apresenta um menino que",
+      "resolucaoComentada": "O título 'O menino que colecionava silêncios' dialoga diretamente com a cena visual: rodeado pelas onomatopeias barulhentas da cidade ('BI-BI!', 'VRUM!'), o garoto guarda em um pote imagens de calma e tranquilidade.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 200,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "reúne folhas secas em vidros para uma feira de ciências escolar.",
+          "ehGabarito": false,
+          "categoriaErro": "Foco isolado em detalhe sem integrar o título",
+          "diagnosticoPedagogico": "A folha é apenas um dos símbolos serenos no pote. Junte a cena toda ao título 'colecionava silêncios' para captar a ideia central.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "B",
+          "texto": "gosta de consertar carros e bicicletas barulhentas na rua de casa.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura equivocada do plano de fundo",
+          "diagnosticoPedagogico": "Os sons de trânsito ao fundo ('BI-BI!', 'VRUM!') servem para criar contraste com o silêncio que o menino procura guardar.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "C",
+          "texto": "procura momentos de calma e sossego em meio ao barulho urbano.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "tem medo de dormir à noite e evita chegar perto de gatos.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação oposta dos símbolos visuais",
+          "diagnosticoPedagogico": "O gato cochilando e a lua dentro do pote representam tranquilidade protegida com carinho, e não medo.",
+          "habilidadeRevisarCodigo": "D5"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D5-IMG-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "EM_REVISAO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tirinha em quadrinhos (aguardando arte)",
+      "suporteMarkdown": null,
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": true,
+      "briefingImagem": "Tirinha colorida em 3 quadrinhos estilo livro didático brasileiro, com traço expressivo e quase sem falas. Quadrinho 1 (sem texto): em um quintal ensolarado, um homem de boné lava a calçada com uma mangueira aberta jorrando muita água, enquanto um sabiá pousado no muro observa intrigado; ao fundo, um balde e uma vassoura encostados na parede ficam sem uso. Quadrinho 2 (sem texto): o homem entra em casa deixando a mangueira pingando; uma menina de cerca de 10 anos sai pela porta, fecha a torneira com firmeza, pega a vassoura e varre as folhas secas para uma pá com expressão concentrada. Quadrinho 3: o homem volta à calçada, vê o chão limpo sem desperdício, coça a cabeça sem graça com gotinha de suor na testa, enquanto a menina estende a vassoura para ele sorrindo de sobrancelha erguida e diz em um único balão: 'Viu? Limpou direitinho!'. No muro, o sabiá bate as asas satisfeito.",
+      "comando": "No último quadrinho, a combinação da fala da menina com a expressão sem graça do homem mostra que ela",
+      "resolucaoComentada": "A sequência dos dois primeiros quadrinhos sem texto mostra o desperdício com a mangueira e a limpeza feita com vassoura; assim, no 3º quadrinho, a fala 'Viu? Limpou direitinho!' e o rosto sem graça do homem revelam um ensinamento bem-humorado sobre economizar água.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 225,
+      "aParam": 1.32,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "elogiou o jeito como o homem lavou a calçada com a mangueira.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura verbal isolada dos quadrinhos anteriores",
+          "diagnosticoPedagogico": "Se lermos só a frase 'Limpou direitinho!', parece elogio ao homem; mas os quadrinhos 1 e 2 mostram que foi a menina quem fechou a torneira e varreu o chão.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "B",
+          "texto": "ficou brava porque o homem deixou folhas secas perto do muro.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação incorreta das expressões faciais",
+          "diagnosticoPedagogico": "Observe o rosto da menina no último quadrinho: ela sorri de forma leve e educativa, e o problema mostrado na história é o gasto de água.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "C",
+          "texto": "pediu ajuda ao homem por não conseguir varrer o quintal sozinha.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com a sequência visual",
+          "diagnosticoPedagogico": "No 3º quadrinho, a calçada já está limpa; a menina estende a vassoura para sugerir que o homem a use nas próximas vezes.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "D",
+          "texto": "deu uma lição bem-humorada de como limpar sem desperdiçar água.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D6-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Verbete de curiosidade científica",
+      "suporteMarkdown": "**Por que a Lua parece mudar de formato?**\n\nQuem observa o céu em noites diferentes logo percebe que a Lua nem sempre aparece redonda. Às vezes ela parece um fino sorriso iluminado; em outras noites, surge pela metade ou inteiramente brilhante.\n\nNa verdade, a Lua não cresce nem encolhe. Como não possui luz própria, ela apenas reflete a luz do Sol. Conforme gira ao redor da Terra ao longo de cerca de 29 dias, enxergamos partes diferentes da sua face iluminada, formando as fases nova, crescente, cheia e minguante.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o tema principal desse texto?",
+      "resolucaoComentada": "Tanto o título quanto os dois parágrafos explicam por que a Lua parece mudar de forma no céu (reflexo da luz solar combinado ao movimento ao redor da Terra, gerando suas fases).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 146,
+      "aParam": 1.08,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O motivo de enxergarmos a Lua com formatos diferentes no céu.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "A distância exata entre o planeta Terra e a luz do Sol.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação temática",
+          "diagnosticoPedagogico": "O Sol e a Terra aparecem no texto para explicar a iluminação da Lua, mas nenhuma distância entre eles é tratada.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "C",
+          "texto": "A contagem dos meses e das estações ao longo do ano.",
+          "ehGabarito": false,
+          "categoriaErro": "Generalização excessiva",
+          "diagnosticoPedagogico": "O texto cita 29 dias como o ciclo lunar, mas não fala sobre estações do ano nem sobre a organização de todo o calendário.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "D",
+          "texto": "O brilho próprio produzido pela Lua nas noites de lua cheia.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com a explicação central",
+          "diagnosticoPedagogico": "Releia o 2º parágrafo: o texto afirma justamente que a Lua não possui luz própria, apenas reflete a luz do Sol.",
+          "habilidadeRevisarCodigo": "D6"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D6-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz educativo escolar",
+      "suporteMarkdown": "Leia o cartaz exposto no refeitório da escola:",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz da Semana da Alimentação Escolar com título Casca Também é Alimento, listando formas de aproveitar cascas de banana, laranja, maçã e talos de brócolis e couve para evitar desperdício.",
+        "selo": "COZINHA CRIATIVA",
+        "titulo": "CASCA TAMBÉM É ALIMENTO!",
+        "subtitulo": "Descubra como evitar o desperdício de frutas e legumes",
+        "destaques": [
+          "Casca de banana bem lavada rende bolos macios e saborosos",
+          "Talos de brócolis e couve deixam sopas e arroz mais nutritivos",
+          "Cascas de maçã e laranja podem virar chás bem aromáticos",
+          "Higienize bem os alimentos antes de preparar qualquer receita"
+        ],
+        "rodape": "Semana da Alimentação Escolar • Menos lixo, mais sabor"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Esse cartaz trata principalmente sobre",
+      "resolucaoComentada": "O título, o subtítulo e todos os destaques giram em torno do aproveitamento integral de cascas e talos de frutas e legumes para combater o desperdício alimentar.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 154,
+      "aParam": 1.12,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o plantio de árvores frutíferas no pátio do refeitório escolar.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação temática",
+          "diagnosticoPedagogico": "O cartaz cita frutas e legumes, mas fala sobre aproveitá-los na cozinha, e não sobre plantá-los na escola.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "B",
+          "texto": "o aproveitamento de cascas e talos para evitar o desperdício.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "a receita detalhada para assar um bolo com casca de banana.",
+          "ehGabarito": false,
+          "categoriaErro": "Reducionismo (parte pelo todo)",
+          "diagnosticoPedagogico": "O bolo de casca de banana é só um exemplo no primeiro destaque; o cartaz abrange também talos, sopas e chás contra o desperdício.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "D",
+          "texto": "o aumento nos preços das frutas frescas nas feiras do bairro.",
+          "ehGabarito": false,
+          "categoriaErro": "Senso comum sem base no texto",
+          "diagnosticoPedagogico": "O cartaz não menciona preços nem feiras: o foco está no aproveitamento nutritivo e na redução do lixo alimentar.",
+          "habilidadeRevisarCodigo": "D6"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D6-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Notícia escolar",
+      "suporteMarkdown": "**Pátio da escola vira tabuleiro gigante de xadrez**\n\nO recreio ganhou uma novidade movimentada na Escola Municipal Jatobá. Em um mutirão no sábado, professores e alunos pintaram um tabuleiro gigante no chão do pátio e confeccionaram peças leves com garrafas plásticas reutilizadas e areia na base.\n\nDesde segunda-feira, turmas do 3º ao 5º ano formam duplas para disputar partidas durante o intervalo. Segundo a coordenação, o xadrez gigante estimula a concentração, ensina a planejar jogadas e incentiva o respeito entre colegas de diferentes idades.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o assunto principal dessa notícia?",
+      "resolucaoComentada": "O título e os dois parágrafos apresentam a criação do tabuleiro gigante de xadrez no pátio da escola e como a novidade tem movimentado o recreio dos estudantes.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 162,
+      "aParam": 1.14,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A reforma completa da pintura nas paredes das salas de aula.",
+          "ehGabarito": false,
+          "categoriaErro": "Distorção de detalhe do texto",
+          "diagnosticoPedagogico": "A pintura mencionada foi apenas a do tabuleiro gigante no chão do pátio, não uma reforma nas salas de aula.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "B",
+          "texto": "A venda de garrafas plásticas usadas para arrecadar fundos.",
+          "ehGabarito": false,
+          "categoriaErro": "Reducionismo com distorção",
+          "diagnosticoPedagogico": "As garrafas plásticas aparecem somente como material reutilizado para fazer as peças do xadrez, sem nenhuma venda.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "C",
+          "texto": "A criação de um xadrez gigante para animar o recreio escolar.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "A vitória de uma aluna do 5º ano em um torneio estadual.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação temática",
+          "diagnosticoPedagogico": "As partidas acontecem entre colegas no recreio da própria escola; não há referência a torneios estaduais.",
+          "habilidadeRevisarCodigo": "D6"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D6-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Texto informativo cultural",
+      "suporteMarkdown": "**Um risco no chão e vários nomes pelo Brasil**\n\nBasta um pedaço de giz e uma pedrinha chata para começar uma das brincadeiras mais antigas do mundo. Desenhar casas numeradas no chão e pular em um pé só até alcançar o \"céu\" diverte gerações há séculos e ajuda a treinar o equilíbrio.\n\nNo Brasil, essa brincadeira popular ganha apelidos diferentes conforme a região: é chamada de **amarelinha** em boa parte do Sudeste, **macaca** ou **academia** em cidades do Nordeste, **sapata** no Sul e **maré** em partes do Norte. Apesar das mudanças no nome, o objetivo continua o mesmo nas calçadas e escolas de todo o país.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "O tema desenvolvido nesse texto é",
+      "resolucaoComentada": "O texto apresenta a amarelinha como uma brincadeira tradicional que atravessa gerações e destaca os diferentes nomes que ela recebe nas regiões brasileiras.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 176,
+      "aParam": 1.18,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o cuidado necessário para manter limpas as calçadas escolares.",
+          "ehGabarito": false,
+          "categoriaErro": "Desvio de foco por palavra isolada",
+          "diagnosticoPedagogico": "As calçadas e escolas são citadas apenas como locais onde se brinca, sem relação com limpeza urbana.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "B",
+          "texto": "a lista de todas as brincadeiras antigas criadas no Nordeste.",
+          "ehGabarito": false,
+          "categoriaErro": "Generalização excessiva e recorte incorreto",
+          "diagnosticoPedagogico": "O texto trata de apenas uma brincadeira — a amarelinha — e cita nomes usados em várias regiões do Brasil, não só no Nordeste.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "C",
+          "texto": "um torneio nacional para escolher quem pula mais alto na escola.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação temática",
+          "diagnosticoPedagogico": "O texto não fala de competição ou salto em altura; ele descreve a tradição e os nomes regionais da amarelinha.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "D",
+          "texto": "a tradição e os diferentes nomes da amarelinha pelo Brasil.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D6-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Entrevista curta",
+      "suporteMarkdown": "**Música que reúne o bairro**\n\n*Jornalzinho da Escola:* Professora Lúcia, como funciona a Orquestra Jovem Sons da Vila?\n*Maestrina Lúcia:* Atendemos crianças e adolescentes de 9 a 15 anos no contraturno escolar, totalmente de graça. Ninguém precisa ter instrumento em casa, porque o projeto empresta violinos, flautas e tambores para os ensaios.\n\n*Jornalzinho da Escola:* O que mais muda na rotina de quem participa?\n*Maestrina Lúcia:* Além de aprender a ler partituras e tocar em apresentações para a comunidade, os alunos desenvolvem atenção, escuta e trabalho em equipe, pois numa orquestra cada som depende do outro.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o tema principal abordado nessa entrevista?",
+      "resolucaoComentada": "As duas perguntas e respostas explicam como opera a Orquestra Jovem Sons da Vila (acesso gratuito, empréstimo de instrumentos) e os aprendizados que ela traz para crianças e jovens.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 186,
+      "aParam": 1.22,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O funcionamento e os benefícios de um projeto musical gratuito.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "A dificuldade de aprender violino sem ajuda de professores.",
+          "ehGabarito": false,
+          "categoriaErro": "Reducionismo com distorção",
+          "diagnosticoPedagogico": "O violino é apenas um dos instrumentos citados, e no projeto os estudantes aprendem orientados pela maestrina.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "C",
+          "texto": "O valor cobrado para alugar flautas e tambores nas escolas.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com dado central do texto",
+          "diagnosticoPedagogico": "Releia a primeira resposta: o atendimento é gratuito e os instrumentos são emprestados sem cobrança.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "D",
+          "texto": "A história da infância da maestrina Lúcia antes de se formar.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação temática",
+          "diagnosticoPedagogico": "A entrevista não conta a biografia pessoal da maestrina; ela apresenta o projeto Sons da Vila.",
+          "habilidadeRevisarCodigo": "D6"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D6-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Curiosidade histórica sobre invenção",
+      "suporteMarkdown": "**A invenção que cabe no estojo**\n\nHá mais de quatrocentos anos, pastores na Inglaterra descobriram uma jazida de grafite escuro que marcava superfícies com facilidade. Logo perceberam que o mineral servia para escrever e desenhar, mas tinha dois problemas: sujava muito os dedos e quebrava à toa.\n\nPara resolver isso, as pessoas começaram enrolando barbante em volta dos bastões de grafite. Mais tarde, surgiu a ideia de encaixar o material dentro de um pequeno tubo de madeira. Assim nasceu o lápis que hoje acompanha estudantes, escritores e artistas no mundo inteiro.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Esse texto trata principalmente",
+      "resolucaoComentada": "O texto acompanha a trajetória desde a descoberta do grafite, passando pelos bastões com barbante, até o revestimento de madeira que deu origem ao lápis moderno.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 164,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "da fabricação de barbantes resistentes nas vilas inglesas.",
+          "ehGabarito": false,
+          "categoriaErro": "Reducionismo (parte pelo todo)",
+          "diagnosticoPedagogico": "O barbante aparece apenas como uma solução antiga e temporária antes de inventarem o lápis de madeira.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "B",
+          "texto": "da origem e da evolução do lápis de grafite ao longo do tempo.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "dos cuidados para manter o estojo escolar sempre organizado.",
+          "ehGabarito": false,
+          "categoriaErro": "Apego a palavra do título",
+          "diagnosticoPedagogico": "O título menciona o estojo apenas para apresentar o lápis de forma criativa; o texto não dá dicas de organização escolar.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "D",
+          "texto": "da rotina diária de pastores de ovelhas no campo inglês.",
+          "ehGabarito": false,
+          "categoriaErro": "Reducionismo centrado na frase inicial",
+          "diagnosticoPedagogico": "Os pastores são citados somente porque encontraram a jazida de grafite; o assunto global é a invenção do lápis.",
+          "habilidadeRevisarCodigo": "D6"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D6-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de campanha ambiental",
+      "suporteMarkdown": "Leia o cartaz da campanha promovida pela escola em parceria com a associação de moradores:",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz sobre descarte de lixo eletrônico com selo Ponto de Coleta, explicando os riscos de metais pesados ao solo e aos rios e indicando caixa coletora na escola para pilhas, carregadores e fones quebrados.",
+        "selo": "PONTO DE COLETA",
+        "titulo": "LIXO ELETRÔNICO NÃO VAI NO LIXO COMUM!",
+        "subtitulo": "Pilhas, baterias e aparelhos quebrados precisam de destino seguro",
+        "destaques": [
+          "Metais pesados podem contaminar o solo e a água dos rios",
+          "Recebemos pilhas usadas, carregadores velhos e fones quebrados",
+          "Caixa coletora perto da secretaria até 30 de novembro",
+          "Todo material será enviado para reciclagem especializada"
+        ],
+        "rodape": "Projeto Bairro Sustentável • Cuide do meio ambiente"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o assunto central desse cartaz?",
+      "resolucaoComentada": "O título, o subtítulo e os destaques concentram-se na coleta escolar e no descarte correto de resíduos eletrônicos para evitar a contaminação do meio ambiente.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 184,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O conserto gratuito de carregadores e fones perto da secretaria.",
+          "ehGabarito": false,
+          "categoriaErro": "Distorção da finalidade do ponto de coleta",
+          "diagnosticoPedagogico": "A caixa perto da secretaria serve para recolher aparelhos quebrados rumo à reciclagem, não para consertá-los.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "B",
+          "texto": "A proibição de levar aparelhos eletrônicos para a sala de aula.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação temática",
+          "diagnosticoPedagogico": "O cartaz não trata de regras de uso de eletrônicos em aula, mas do descarte seguro quando quebram ou ficam velhos.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "C",
+          "texto": "O descarte correto e a coleta de lixo eletrônico para proteger o ambiente.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "O desperdício de água tratada nas residências próximas aos rios.",
+          "ehGabarito": false,
+          "categoriaErro": "Generalização e desvio de assunto",
+          "diagnosticoPedagogico": "Os rios são citados pelo risco de contaminação por metais pesados das pilhas e baterias, e não por desperdício de água.",
+          "habilidadeRevisarCodigo": "D6"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D6-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Postagem digital educativa",
+      "suporteMarkdown": "**@DescubraOBrasil**\n\n**Você fala tupi todo dia e talvez nem perceba!**\n\nQuando você come **abacaxi**, **pipoca** ou **mandioca**, está usando palavras que vieram das línguas indígenas brasileiras! O mesmo acontece com nomes de lugares como **Tijuca**, **Ipanema**, **Curitiba** e **Ceará**, além de objetos como **peteca** e **rede**.\n\nEsses termos mostram como a cultura dos povos originários faz parte da nossa história e continua viva na fala cotidiana. Você conhece alguma palavra de origem indígena usada no seu bairro? Escreva nos comentários!\n\n`#LínguasIndígenas` `#HistóriaDoBrasil`",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "O tema central dessa postagem é",
+      "resolucaoComentada": "Toda a postagem — do título aos exemplos de alimentos, lugares e objetos, além das hashtags — gira em torno da presença de palavras indígenas no vocabulário do português brasileiro.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 190,
+      "aParam": 1.22,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o valor nutritivo do abacaxi e da mandioca na mesa brasileira.",
+          "ehGabarito": false,
+          "categoriaErro": "Reducionismo (parte pelo todo)",
+          "diagnosticoPedagogico": "Abacaxi, pipoca e mandioca são apenas exemplos de palavras herdadas; o texto não fala sobre nutrição.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "B",
+          "texto": "um roteiro de viagem pelas praias e capitais do Brasil.",
+          "ehGabarito": false,
+          "categoriaErro": "Reducionismo focado nos nomes de lugares",
+          "diagnosticoPedagogico": "Tijuca, Ipanema, Curitiba e Ceará aparecem como exemplos de nomes de origem indígena, não como guia turístico.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "C",
+          "texto": "o desaparecimento completo das línguas indígenas no país.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com a ideia global",
+          "diagnosticoPedagogico": "Releia o 2º parágrafo: a postagem destaca justamente que essa herança cultural continua viva na nossa fala diária.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "D",
+          "texto": "a presença de palavras indígenas no português falado no Brasil.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D6-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Crônica do cotidiano",
+      "suporteMarkdown": "**O caderno azul da vovó Nair**\n\nEm quase todo domingo de chuva, minha avó tira do armário um caderno antigo de capa azul, cheio de páginas amareladas e suaves manchas de canela. Nele não existem apenas medidas de broa de milho e pão de queijo.\n\nNas margens das folhas, vovó anotou quem mais gostava de cada prato, em qual aniversário certa receita estreou e até um bilhete engraçado do meu avô elogiando um bolo que murchou no forno. Quando ajudo a mexer a massa na cozinha, sinto que cada página guarda um pedaço vivo da história da nossa família.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o tema principal dessa crônica?",
+      "resolucaoComentada": "O texto mostra que o caderno da avó vai muito além de ingredientes: as anotações nas margens e o preparo em conjunto preservam memórias afetivas da família.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 195,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "As memórias afetivas da família preservadas no caderno da avó.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "O segredo culinário para impedir que um bolo murche no forno.",
+          "ehGabarito": false,
+          "categoriaErro": "Reducionismo (detalhe secundário)",
+          "diagnosticoPedagogico": "O bolo que murchou aparece apenas em um bilhete carinhoso do avô; a crônica não ensina técnicas de confeitaria.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "C",
+          "texto": "O desânimo da neta por ficar dentro de casa nos dias de chuva.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação emocional",
+          "diagnosticoPedagogico": "A narradora demonstra carinho e entusiasmo ao ajudar a avó nos domingos de chuva, sem nenhum sinal de desânimo.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "D",
+          "texto": "Os cuidados para remover manchas de canela em folhas antigas.",
+          "ehGabarito": false,
+          "categoriaErro": "Reducionismo descritivo",
+          "diagnosticoPedagogico": "As manchas de canela são apenas um detalhe que mostra quanto o caderno foi usado, não o assunto do texto.",
+          "habilidadeRevisarCodigo": "D6"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D6-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Relato pessoal",
+      "suporteMarkdown": "**Minha estreia na roda de leitura**\n\nSempre adorei ler livros de mistério no silêncio do meu quarto, mas ficava vermelho só de imaginar falar diante de várias pessoas. Por isso, passei semanas passando pela porta do clube de leitura da escola sem coragem de entrar.\n\nNa última terça-feira, respirei fundo e sentei na roda. Quando comentei que uma pista falsa tinha me enganado no capítulo cinco, três colegas começaram a rir porque tinham caído na mesma armadilha. Conversamos tanto que nem vi a hora passar — e já saí de lá escolhendo o próximo livro para o encontro da semana que vem.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "O assunto principal desse relato é",
+      "resolucaoComentada": "O narrador conta como venceu o receio de falar em público ao participar pela primeira vez do clube de leitura e descobriu o prazer de trocar ideias sobre livros com colegas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 200,
+      "aParam": 1.26,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o resumo das pistas falsas presentes em um livro de detetive.",
+          "ehGabarito": false,
+          "categoriaErro": "Reducionismo (parte pelo todo)",
+          "diagnosticoPedagogico": "A pista falsa do capítulo cinco é apenas o comentário que quebrou o gelo na conversa; o foco é a vivência do narrador no clube.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "B",
+          "texto": "a superação da timidez ao participar de um clube de leitura.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "as normas criadas pela biblioteca para emprestar livros novos.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação temática",
+          "diagnosticoPedagogico": "O texto não cita regras de empréstimo nem o funcionamento administrativo da biblioteca.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "D",
+          "texto": "a decisão do estudante de continuar lendo sozinho em casa.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com o desfecho",
+          "diagnosticoPedagogico": "Releia o final do relato: ele gostou tanto da conversa que já escolheu o livro para o próximo encontro do clube.",
+          "habilidadeRevisarCodigo": "D6"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D6-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Poema curto",
+      "suporteMarkdown": "**Caixa de papelão**\n\nQuem olha de longe vê só papelão,\nsobra de mudança largada no chão.\nMas basta um traço de giz no papel\npara virar nave cruzando o céu.\n\nCom dois botões velhos nasce o painel,\na sala pequena se faz carrossel,\num pano estendido já vira timão\nde um barco valente no meio do salão.\n\nSem pilha, sem fio, sem tela a piscar,\na caixa nos leva a qualquer lugar:\no motor mais forte dessa viagem\nmora na mente que inventa a paisagem.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o tema central desse poema?",
+      "resolucaoComentada": "Ao mostrar uma simples caixa virando nave, carrossel e barco e concluir que o motor da viagem 'mora na mente que inventa a paisagem', o poema celebra o poder da imaginação infantil.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 206,
+      "aParam": 1.28,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O reaproveitamento de caixas usadas depois de uma mudança.",
+          "ehGabarito": false,
+          "categoriaErro": "Apego literal à primeira estrofe",
+          "diagnosticoPedagogico": "A mudança aparece apenas como ponto de partida nos dois primeiros versos; o sentido global está na fantasia criada pela mente.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "B",
+          "texto": "A invenção de naves espaciais e barcos que funcionam sem fio.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação literal de metáforas",
+          "diagnosticoPedagogico": "A nave e o barco não são veículos reais: são transformações criadas pela brincadeira imaginativa dentro da sala.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "C",
+          "texto": "O poder da imaginação para transformar objetos simples em aventuras.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "O perigo de deixar botões soltos e panos espalhados pelo salão.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem apoio nos versos",
+          "diagnosticoPedagogico": "Botões e panos são apresentados de forma alegre como parte da brincadeira, sem nenhum alerta de perigo.",
+          "habilidadeRevisarCodigo": "D6"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D6-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Texto de divulgação científica",
+      "suporteMarkdown": "**Guarda-sóis vivos nas ruas**\n\nEm tardes quentes de verão, basta atravessar de uma calçada sem vegetação para outra arborizada para sentir a diferença na pele. O asfalto escuro e o concreto dos prédios absorvem o calor do sol e o devolvem para o ar, tornando certos bairros bem mais quentes do que regiões com parques.\n\nAs árvores combatem esse aquecimento de duas formas ao mesmo tempo: suas copas bloqueiam parte da luz solar direta e suas folhas liberam vapor de água no ambiente, processo chamado evapotranspiração. Assim, plantar e cuidar de árvores nas vias públicas vai muito além de enfeitar a paisagem: funciona como um sistema natural de resfriamento urbano.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Considerando o texto como um todo, qual é o tema principal abordado?",
+      "resolucaoComentada": "O título metafórico ('Guarda-sóis vivos') e os dois parágrafos explicam por que bairros sem vegetação esquentam mais e como as árvores atuam para reduzir o calor nas cidades.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 218,
+      "aParam": 1.32,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A diferença de cor entre o asfalto das ruas e o concreto dos prédios.",
+          "ehGabarito": false,
+          "categoriaErro": "Reducionismo (detalhe do 1º parágrafo)",
+          "diagnosticoPedagogico": "Asfalto e concreto entram apenas para explicar por que as cidades esquentam; o foco central está na ação das árvores contra esse calor.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "B",
+          "texto": "O funcionamento da evapotranspiração nas grandes florestas tropicais.",
+          "ehGabarito": false,
+          "categoriaErro": "Reducionismo com troca de contexto",
+          "diagnosticoPedagogico": "A evapotranspiração é citada como um dos mecanismos das árvores nas ruas e bairros urbanos, não em florestas tropicais.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "C",
+          "texto": "O uso de guarda-sóis coloridos para enfeitar parques no verão.",
+          "ehGabarito": false,
+          "categoriaErro": "Apego literal ao título metafórico",
+          "diagnosticoPedagogico": "A expressão 'Guarda-sóis vivos' no título é uma comparação poética para se referir às copas das árvores, não a guarda-sóis reais.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "D",
+          "texto": "O papel das árvores na redução do calor nas áreas urbanas.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D6-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Fábula curta",
+      "suporteMarkdown": "**A discussão na banda da praça**\n\nAntes do concerto de domingo, os instrumentos guardados no baú começaram a brigar para decidir qual deles era o verdadeiro dono da música. O tambor estufou o peito e afirmou que, sem seu ritmo firme, ninguém saberia a hora de marchar. A flauta retrucou que apenas suas notas agudas encantavam a plateia. O violão, ofendido, garantiu que seus acordes davam alma a qualquer canção.\n\nCansados de discutir, resolveram ensaiar separados. Sozinho, o tambor pareceu repetitivo; a flauta soou frágil e solitária; o violão sentiu falta de companhia. Somente quando voltaram a se escutar e tocar juntos é que a melodia encheu a praça de alegria.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o tema central dessa fábula?",
+      "resolucaoComentada": "Ao mostrar que cada instrumento soa incompleto sozinho e que a beleza surge apenas quando se escutam e tocam juntos, a fábula trata da importância da cooperação entre habilidades diferentes.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 225,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A escolha do instrumento musical mais difícil de aprender.",
+          "ehGabarito": false,
+          "categoriaErro": "Desvio temático",
+          "diagnosticoPedagogico": "A narrativa não avalia qual instrumento é mais difícil nem declara vencedor: mostra que todos precisam uns dos outros.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "B",
+          "texto": "O valor da cooperação para que talentos diferentes funcionem juntos.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "O incômodo causado pelo barulho dos ensaios nos domingos.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base na história",
+          "diagnosticoPedagogico": "Pelo contrário: o final destaca que, quando tocaram juntos, a melodia encheu a praça de alegria.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "D",
+          "texto": "A forma correta de guardar instrumentos delicados em um baú.",
+          "ehGabarito": false,
+          "categoriaErro": "Reducionismo centrado no cenário inicial",
+          "diagnosticoPedagogico": "O baú aparece só como cenário da primeira frase, sem nenhuma orientação sobre armazenamento de instrumentos.",
+          "habilidadeRevisarCodigo": "D6"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D6-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Reportagem esportiva",
+      "suporteMarkdown": "**Um jogo em que o silêncio vale ouro**\n\nQuem entra em uma quadra para assistir a uma partida de futebol de cegos logo percebe algo incomum: enquanto a bola está rolando, a torcida precisa permanecer em completo silêncio. Apenas quando sai um gol ou o árbitro interrompe o lance é que os gritos e aplausos são liberados.\n\nEssa regra existe porque os atletas se orientam principalmente pela audição. Dentro da bola há guizos que fazem barulho a cada toque, e atrás da trave adversária fica um chamador que orienta os atacantes. Além disso, os jogadores gritam \"voy\" ao avançar para evitar choques em quadra. Assim, o som guia cada jogada — e o silêncio das arquibancadas garante uma disputa justa.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Considerando todas as informações do texto, qual é o seu assunto principal?",
+      "resolucaoComentada": "O texto inteiro explica como os jogadores de futebol de cegos dependem dos sinais sonoros (guizos, chamador, grito 'voy') e por que o silêncio da torcida é indispensável durante os lances.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 234,
+      "aParam": 1.38,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A proibição de comemorar gols em partidas disputadas em quadras.",
+          "ehGabarito": false,
+          "categoriaErro": "Distorção de detalhe do 1º parágrafo",
+          "diagnosticoPedagogico": "Releia o 1º parágrafo com cuidado: o silêncio só vale enquanto a bola rola; na hora do gol, gritos e aplausos são liberados.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "B",
+          "texto": "O modo industrial como são fabricadas as bolas com guizos.",
+          "ehGabarito": false,
+          "categoriaErro": "Reducionismo com extrapolação",
+          "diagnosticoPedagogico": "A bola com guizos é citada como recurso sonoro do jogo, mas o texto não descreve como ela é fabricada.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "C",
+          "texto": "O papel da audição e do silêncio da torcida no futebol de cegos.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "A origem estrangeira da palavra gritada pelos atletas em quadra.",
+          "ehGabarito": false,
+          "categoriaErro": "Reducionismo (detalhe isolado)",
+          "diagnosticoPedagogico": "O grito 'voy' aparece apenas como um dos sinais sonoros usados para evitar choques, e o texto nem discute sua origem linguística.",
+          "habilidadeRevisarCodigo": "D6"
+        }
+      ]
+    }
+  ]
+}

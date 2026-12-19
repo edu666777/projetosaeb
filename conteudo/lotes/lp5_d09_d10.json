@@ -1,0 +1,1689 @@
+{
+  "versaoContrato": "1.0",
+  "itens": [
+    {
+      "codigoExterno": "SAEB-LP5-D9-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Convite de evento escolar (cartaz)",
+      "suporteMarkdown": "Observe o cartaz entregue aos estudantes e afixado na entrada da escola:",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Convite de festa junina da Escola Sol Nascente com data em 20 de junho, horário a partir das 15h, local no pátio central, atrações como quadrilha do 5º ano, pescaria e comidas típicas, e entrada gratuita.",
+        "selo": "CONVITE ESPECIAL",
+        "titulo": "ARRAIÁ DA ESCOLA SOL NASCENTE",
+        "subtitulo": "Venha festejar com a gente!",
+        "destaques": [
+          "Data: sábado, 20 de junho",
+          "Horário: a partir das 15h",
+          "Local: pátio central da escola",
+          "Atrações: quadrilha do 5º ano, pescaria e comidas típicas"
+        ],
+        "rodape": "Entrada gratuita • Traga toda a sua família!"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Esse texto tem a finalidade principal de",
+      "resolucaoComentada": "O selo 'Convite especial', o chamado 'Venha festejar com a gente!' e as informações de data, horário, local e atrações comprovam que a finalidade do texto é convidar estudantes e familiares para a festa junina da escola.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 148,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ensinar o passo a passo de receitas de comidas típicas juninas.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre tema e finalidade",
+          "diagnosticoPedagogico": "As comidas típicas aparecem apenas como uma das atrações da festa. Observe o selo 'Convite especial' e o chamado 'Venha festejar com a gente!', que mostram o objetivo de chamar o público para o evento.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "B",
+          "texto": "convidar estudantes e familiares para a festa junina da escola.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "vender ingressos antecipados para uma apresentação de dança.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre convite e anúncio comercial",
+          "diagnosticoPedagogico": "O rodapé informa que a entrada é gratuita, ou seja, não há venda de ingressos. Releia o subtítulo 'Venha festejar com a gente!' para perceber a intenção de convidar.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "D",
+          "texto": "noticiar como foi a quadrilha realizada pelos alunos no sábado.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre convite e notícia",
+          "diagnosticoPedagogico": "A festa ainda vai acontecer, por isso o cartaz informa data, hora e local. Uma notícia contaria algo que já ocorreu, enquanto um convite chama as pessoas para participar.",
+          "habilidadeRevisarCodigo": "D9"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D9-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Receita culinária",
+      "suporteMarkdown": "**Salada de frutas com creme de maracujá**\n\n**Ingredientes:**\n- 1 mamão pequeno picado em cubos;\n- 2 bananas-prata fatiadas;\n- 1 manga madura cortada em pedaços;\n- 1 pote de iogurte natural;\n- 3 colheres de sopa de polpa de maracujá.\n\n**Modo de preparo:**\n1. Lave bem as mãos e higienize todas as frutas antes de descascar.\n2. Coloque o mamão, a banana e a manga em uma tigela grande.\n3. Em outro recipiente, misture o iogurte com a polpa de maracujá.\n4. Despeje o creme sobre as frutas, mexa com cuidado e sirva gelado.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o objetivo principal desse texto?",
+      "resolucaoComentada": "A organização em 'Ingredientes' e 'Modo de preparo' com etapas numeradas e verbos de instrução ('Lave', 'Coloque', 'misture', 'Despeje') caracteriza uma receita culinária, cuja finalidade é ensinar a preparar uma sobremesa.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 154,
+      "aParam": 1.12,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Divulgar o preço das frutas da estação em uma feira livre.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre receita e anúncio",
+          "diagnosticoPedagogico": "O texto não cita valores nem tenta vender frutas. Repare nas partes 'Ingredientes' e 'Modo de preparo', que orientam o leitor a fazer um alimento.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "B",
+          "texto": "Explicar quais vitaminas existem na manga e no maracujá.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre tema e finalidade",
+          "diagnosticoPedagogico": "Apesar de citar frutas, o texto não apresenta informações nutricionais sobre vitaminas. As etapas numeradas servem para orientar como preparar o prato.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "C",
+          "texto": "Contar uma história divertida sobre um piquenique em família.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de gênero textual",
+          "diagnosticoPedagogico": "Não há personagens, lugar nem acontecimentos narrados. As ações em ordem numérica indicam instruções para cozinhar, e não uma história.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "D",
+          "texto": "Ensinar passo a passo como preparar uma sobremesa de frutas.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D9-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Bilhete familiar",
+      "suporteMarkdown": "Lucas,\n\nDeixei seu almoço pronto no pote azul da geladeira. Peça para a vovó esquentar no fogão quando você voltar da escola. Antes de sair para a aula de violão, não se esqueça de recolher seu uniforme do varal se o tempo fechar.\n\nChego em casa às 18h.\n\nBeijos,\nMamãe",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Esse texto foi escrito com a finalidade de",
+      "resolucaoComentada": "O formato curto, com destinatário ('Lucas'), despedida afetiva ('Beijos') e assinatura ('Mamãe'), caracteriza um bilhete usado para transmitir um recado rápido com avisos e lembretes do dia.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 160,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "deixar um recado com avisos e lembretes para a rotina do dia.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "convidar o filho para uma apresentação musical no fim de semana.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre bilhete e convite",
+          "diagnosticoPedagogico": "A mãe apenas menciona a aula de violão para lembrar Lucas de recolher o uniforme antes de sair. O objetivo do bilhete é passar recados práticos do dia.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "C",
+          "texto": "ensinar o menino a preparar o próprio almoço no fogão.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre bilhete e receita",
+          "diagnosticoPedagogico": "O texto diz que o almoço já está pronto e pede que a avó o esquente. Não há lista de ingredientes nem passos culinários, apenas um recado rápido.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "D",
+          "texto": "informar a previsão do tempo da cidade para a semana inteira.",
+          "ehGabarito": false,
+          "categoriaErro": "Foco isolado em detalhe secundário",
+          "diagnosticoPedagogico": "A frase 'se o tempo fechar' é apenas uma condição para guardar o uniforme do varal. O texto todo é um bilhete familiar com recados cotidianos.",
+          "habilidadeRevisarCodigo": "D9"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D9-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de campanha educativa",
+      "suporteMarkdown": "Leia o cartaz distribuído pela associação do bairro:",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz da campanha ambiental Separe o lixo, cuide do bairro, orientando os moradores a lavar embalagens, separar recicláveis do lixo orgânico e colocá-los na calçada às terças e quintas para evitar sujeira nos bueiros.",
+        "selo": "CAMPANHA AMBIENTAL",
+        "titulo": "SEPARE O LIXO, CUIDE DO BAIRRO",
+        "subtitulo": "Cada embalagem no lugar certo faz diferença!",
+        "destaques": [
+          "Lave potes, garrafas e latas antes de descartar",
+          "Separe papel, plástico, vidro e metal do lixo orgânico",
+          "Deixe os recicláveis na calçada às terças e quintas",
+          "Mais reciclagem significa menos sujeira nos bueiros"
+        ],
+        "rodape": "Associação de Moradores do Parque das Flores"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "O cartaz lido tem como finalidade principal",
+      "resolucaoComentada": "O selo 'Campanha ambiental', os verbos de orientação ('Separe', 'Cuide', 'Lave', 'Deixe') e o alerta sobre manter os bueiros limpos mostram que o cartaz visa conscientizar e orientar os moradores sobre a coleta seletiva.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 178,
+      "aParam": 1.18,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "vender sacos coloridos e lixeiras para as casas do bairro.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre campanha educativa e anúncio comercial",
+          "diagnosticoPedagogico": "O cartaz não anuncia produtos nem informa preços. Ele foi feito pela associação de moradores para estimular um hábito bom para toda a comunidade.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "B",
+          "texto": "noticiar um alagamento recente causado pelo lixo nas ruas.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre campanha e notícia",
+          "diagnosticoPedagogico": "Os bueiros são citados para explicar um benefício da reciclagem, e não para relatar um fato que já aconteceu. Note os verbos de orientação ao morador.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "C",
+          "texto": "conscientizar os moradores sobre a separação do lixo.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "convidar voluntários para limpar as calçadas no domingo.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre campanha contínua e convite de evento",
+          "diagnosticoPedagogico": "O cartaz menciona terças e quintas como os dias da coleta seletiva de rotina, e não convida para um mutirão no domingo. O objetivo é incentivar a separação do lixo.",
+          "habilidadeRevisarCodigo": "D9"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D9-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Verbete de curiosidade científica",
+      "suporteMarkdown": "**Como o tamanduá-bandeira se alimenta?**\n\nO tamanduá-bandeira é um mamífero brasileiro que pode comer mais de 30 mil formigas e cupins em um único dia. Como não possui dentes, ele usa as garras curvas e fortes das patas dianteiras para abrir cupinzeiros duros. Em seguida, estica sua língua comprida — que chega a medir 60 centímetros — coberta por uma saliva pegajosa que prende os insetos rapidamente.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Esse texto foi escrito principalmente para",
+      "resolucaoComentada": "O título em forma de pergunta científica e a apresentação de dados objetivos (30 mil insetos, língua de 60 centímetros, ausência de dentes) demonstram que a finalidade do texto é informar e explicar como o tamanduá-bandeira se alimenta.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 188,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "contar uma fábula em que um tamanduá conversa com formigas.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre verbete informativo e fábula",
+          "diagnosticoPedagogico": "No texto, o tamanduá não fala nem age como humano. São apresentados dados reais sobre a biologia do animal, o que é típico de um texto informativo.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "B",
+          "texto": "informar como o tamanduá-bandeira obtém seu alimento.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "convencer o leitor a adotar medidas para proteger os cupinzeiros.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre texto informativo e campanha",
+          "diagnosticoPedagogico": "O texto não faz pedidos nem orienta ações ao leitor. Ele explica, com dados objetivos, de que maneira o tamanduá consegue capturar seus alimentos.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "D",
+          "texto": "ensinar como cuidar de um tamanduá criado no quintal de casa.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre texto informativo e instrucional",
+          "diagnosticoPedagogico": "Não há instruções ou recomendações de manejo doméstico. O texto descreve curiosidades científicas sobre um animal silvestre em seu ambiente natural.",
+          "habilidadeRevisarCodigo": "D9"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D9-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Aviso de biblioteca (cartaz)",
+      "suporteMarkdown": "Observe o cartaz colocado na porta da biblioteca escolar:",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Aviso da Biblioteca Monteiro Lobato informando horário de segunda a sexta das 7h30 às 17h, empréstimo de até 2 livros por estudante, prazo de devolução de 10 dias corridos e necessidade de carteirinha escolar.",
+        "selo": "AVISO DA BIBLIOTECA",
+        "titulo": "EMPRÉSTIMO DE LIVROS",
+        "subtitulo": "Biblioteca Monteiro Lobato — Bloco B",
+        "destaques": [
+          "Atendimento: segunda a sexta, das 7h30 às 17h",
+          "Empréstimo de até 2 livros por estudante",
+          "Prazo de devolução: 10 dias corridos",
+          "Apresente sua carteirinha escolar na retirada"
+        ],
+        "rodape": "Cuide bem dos livros para que outros colegas também possam ler!"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "A finalidade principal desse cartaz é",
+      "resolucaoComentada": "Por trazer horários de atendimento, limite de livros, prazo de devolução e exigência da carteirinha, o cartaz cumpre a função de informar aos estudantes o funcionamento e as regras de empréstimo da biblioteca.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 162,
+      "aParam": 1.14,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "anunciar a venda de livros infantis no Bloco B da escola.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre aviso e anúncio comercial",
+          "diagnosticoPedagogico": "O cartaz trata de empréstimo e devolução em uma biblioteca escolar, não de venda. Veja o título 'Empréstimo de livros' e o prazo de 10 dias.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "B",
+          "texto": "contar a biografia do escritor brasileiro Monteiro Lobato.",
+          "ehGabarito": false,
+          "categoriaErro": "Foco isolado em nome próprio",
+          "diagnosticoPedagogico": "'Monteiro Lobato' é apenas o nome da biblioteca da escola. As informações listadas explicam horários e normas para pegar livros emprestados.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "C",
+          "texto": "informar os horários e as regras para o empréstimo de livros.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "convidar os alunos para um concurso de leitura no sábado.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre aviso de rotina e convite",
+          "diagnosticoPedagogico": "O atendimento acontece de segunda a sexta e não menciona nenhum concurso. O texto serve para orientar o uso diário da biblioteca.",
+          "habilidadeRevisarCodigo": "D9"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D9-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Notícia escolar",
+      "suporteMarkdown": "**Estudantes do 5º ano plantam 40 mudas de ipê em praça do bairro**\n\nNa manhã do último sábado, 28 alunos da Escola Municipal Rio Verde participaram de uma ação de plantio na Praça da Estação. Acompanhados por professores e jardineiros da cidade, eles plantaram 40 mudas de ipê-amarelo ao redor da pista de caminhada. Segundo a diretora Cláudia Ramos, a atividade ajudou a recuperar a sombra do espaço e aproximou as crianças dos cuidados com as árvores urbanas.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a finalidade principal desse texto?",
+      "resolucaoComentada": "O título informativo, a indicação de tempo passado ('Na manhã do último sábado'), os dados concretos (28 alunos, 40 mudas) e o depoimento da diretora configuram uma notícia cuja finalidade é relatar um acontecimento recente de interesse público.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 180,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Noticiar uma ação de plantio realizada recentemente por estudantes.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "Ensinar passo a passo como cultivar mudas de ipê-amarelo.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre notícia e texto instrucional",
+          "diagnosticoPedagogico": "O texto não traz instruções de como cavar, adubar ou regar. Ele relata um fato que aconteceu no último sábado com os alunos da escola.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "C",
+          "texto": "Convidar os moradores do bairro para um plantio no próximo sábado.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão temporal entre notícia e convite",
+          "diagnosticoPedagogico": "Repare na expressão 'Na manhã do último sábado' e nos verbos no passado ('participaram', 'plantaram'): a ação já aconteceu, por isso o texto é uma notícia.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "D",
+          "texto": "Anunciar a doação de mudas de árvores pela Escola Rio Verde.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base no texto",
+          "diagnosticoPedagogico": "Em nenhum momento o texto oferece mudas para o leitor retirar. Ele informa à comunidade o resultado de uma atividade já realizada na praça.",
+          "habilidadeRevisarCodigo": "D9"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D9-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Anúncio comercial (cartaz)",
+      "suporteMarkdown": "Observe o cartaz exposto na vitrine de uma loja do centro da cidade:",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz promocional do Feirão da Livraria Capivara oferecendo até 50% de desconto em livros infantis, quadrinhos a partir de 5 reais, livros de aventura por 12 reais e brinde na compra de 3 títulos, com pagamento em Pix e cartões.",
+        "selo": "PROMOÇÃO DE FÉRIAS",
+        "titulo": "FEIRÃO DA LIVRARIA CAPIVARA",
+        "subtitulo": "Livros infantis com até 50% de desconto!",
+        "destaques": [
+          "Quadrinhos e gibis a partir de R$ 5,00",
+          "Livros de aventura por apenas R$ 12,00",
+          "Na compra de 3 títulos, leve um marcador exclusivo",
+          "Somente até domingo na Rua das Palmeiras, 84"
+        ],
+        "rodape": "Livraria Capivara • Aceitamos Pix e cartões"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Esse cartaz tem o objetivo principal de",
+      "resolucaoComentada": "O selo 'Promoção de férias', os preços em reais, o desconto de até 50%, o brinde na compra e as formas de pagamento ('Pix e cartões') confirmam que se trata de um anúncio comercial voltado a atrair clientes para comprar livros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 186,
+      "aParam": 1.22,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "alertar as crianças sobre a importância de ler nas férias.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre anúncio comercial e campanha educativa",
+          "diagnosticoPedagogico": "Diferente de uma campanha educativa, este cartaz destaca descontos, preços em reais e formas de pagamento para incentivar a compra na livraria.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "B",
+          "texto": "informar as regras de empréstimo gratuito da livraria.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre loja e biblioteca",
+          "diagnosticoPedagogico": "Livrarias vendem livros; bibliotecas emprestam. Os preços (R$ 5,00 e R$ 12,00) e o aviso 'Aceitamos Pix e cartões' comprovam a finalidade de venda.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "C",
+          "texto": "ensinar o leitor a confeccionar marcadores de página.",
+          "ehGabarito": false,
+          "categoriaErro": "Foco isolado em detalhe promocional",
+          "diagnosticoPedagogico": "O marcador aparece apenas como brinde para quem comprar 3 livros. O objetivo principal do cartaz é divulgar ofertas e estimular vendas.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "D",
+          "texto": "atrair clientes e incentivar a compra de livros em promoção.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D9-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Regras de jogo",
+      "suporteMarkdown": "**Como jogar Pique-Bandeira**\n\n- **Participantes:** duas equipes com o mesmo número de jogadores.\n- **Espaço:** a quadra é dividida ao meio; no fundo de cada lado fica a bandeira da equipe.\n- **Objetivo:** atravessar o campo adversário, pegar a bandeira e trazê-la até o seu lado sem ser tocado.\n- **Colagem:** quem for tocado no campo adversário fica parado no lugar até ser salvo por um colega da própria equipe.\n- **Vitória:** vence a equipe que conseguir trazer primeiro a bandeira adversária para o seu território.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Esse texto serve principalmente para",
+      "resolucaoComentada": "Ao organizar tópicos como 'Participantes', 'Espaço', 'Objetivo', 'Colagem' e 'Vitória', o texto estabelece as regras que orientam os jogadores sobre como praticar a brincadeira Pique-Bandeira.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 192,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "relatar a disputa final de um campeonato de recreio.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre regras e notícia esportiva",
+          "diagnosticoPedagogico": "O texto não narra uma partida que já aconteceu nem cita um vencedor real. Ele define como qualquer grupo deve jogar Pique-Bandeira.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "B",
+          "texto": "explicar as regras de uma brincadeira coletiva.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "convencer os estudantes a abandonar jogos de computador.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação de finalidade persuasiva",
+          "diagnosticoPedagogico": "O texto não compara brincadeiras de quadra com jogos eletrônicos nem faz propaganda. Ele apenas apresenta as normas necessárias para jogar.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "D",
+          "texto": "informar a origem histórica do jogo Pique-Bandeira no Brasil.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre instrução e texto histórico",
+          "diagnosticoPedagogico": "Não há datas nem fatos históricos sobre quando o jogo surgiu. Os tópicos mostram o passo a passo e as condições para vencer a partida.",
+          "habilidadeRevisarCodigo": "D9"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D9-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de campanha de saúde pública",
+      "suporteMarkdown": "Leia o cartaz afixado em uma unidade de saúde da cidade:",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz da campanha Saúde em Dia com título Vacinar é proteger quem você ama, anunciando o Dia D de Atualização da Caderneta Infantil no sábado 16 de maio, das 8h às 16h, com vacinas gratuitas no SUS.",
+        "selo": "SAÚDE EM DIA",
+        "titulo": "VACINAR É PROTEGER QUEM VOCÊ AMA",
+        "subtitulo": "Dia D de Atualização da Caderneta Infantil",
+        "destaques": [
+          "Público: crianças e adolescentes de até 14 anos",
+          "Sábado, 16 de maio, das 8h às 16h",
+          "Procure a Unidade Básica de Saúde mais próxima",
+          "Leve a caderneta de vacinação e um documento"
+        ],
+        "rodape": "Secretaria Municipal de Saúde • Vacinas gratuitas no SUS"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "A finalidade principal desse texto é",
+      "resolucaoComentada": "O título 'Vacinar é proteger quem você ama', a orientação para procurar a Unidade Básica de Saúde e a assinatura da Secretaria Municipal de Saúde (com vacinas gratuitas no SUS) mostram que o cartaz é uma campanha de saúde voltada a incentivar a vacinação infantil.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 198,
+      "aParam": 1.26,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "divulgar os serviços pagos de uma clínica médica particular.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre campanha pública e anúncio comercial",
+          "diagnosticoPedagogico": "O rodapé deixa claro que a ação é da Secretaria Municipal de Saúde e oferece 'Vacinas gratuitas no SUS', ou seja, trata-se de uma campanha pública, não comercial.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "B",
+          "texto": "explicar como as vacinas são fabricadas nos laboratórios.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre campanha e texto científico",
+          "diagnosticoPedagogico": "O cartaz não descreve o processo científico de fabricação das vacinas; ele chama as famílias para atualizar a caderneta de vacinação no sábado.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "C",
+          "texto": "incentivar as famílias a manterem a vacinação das crianças em dia.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "noticiar quantas crianças já foram vacinadas durante o mês de maio.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre campanha e notícia",
+          "diagnosticoPedagogico": "Não há números de pessoas já atendidas. O cartaz orienta data, horário e documentos necessários para que a população compareça ao posto de saúde.",
+          "habilidadeRevisarCodigo": "D9"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D9-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Anedota (piada curta)",
+      "suporteMarkdown": "Na aula de Geografia, a professora aponta para o mapa-múndi no quadro e pergunta:\n\n— Pedro, o que separa o Brasil da África?\n\nPedro pega seu estojo, olha bem concentrado para o mapa do livro e responde:\n\n— Na minha régua, professora, são exatamente quatro centímetros!",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Esse texto tem a finalidade principal de",
+      "resolucaoComentada": "O diálogo curto conduz a um mal-entendido inesperado e engraçado: em vez de responder 'o oceano Atlântico', o menino mede a distância no papel com a régua. Essa quebra de expectativa caracteriza uma anedota, criada para divertir o leitor.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 204,
+      "aParam": 1.28,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "divertir o leitor com uma resposta inesperada e bem-humorada.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "ensinar os estudantes a medir continentes usando uma régua.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre humor e texto instrucional",
+          "diagnosticoPedagogico": "A medição de 'quatro centímetros' não é uma lição de Geografia, e sim a graça do texto! Repare no desfecho engraçado que provoca riso no leitor.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "C",
+          "texto": "informar a distância real entre o Brasil e o continente africano.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre tema e finalidade",
+          "diagnosticoPedagogico": "Embora mencione Brasil, África e mapa-múndi, o texto não apresenta dados geográficos verdadeiros. Trata-se de uma piada curta para entreter.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "D",
+          "texto": "criticar a falta de mapas atualizados nas salas de aula.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem pista textual",
+          "diagnosticoPedagogico": "O texto não faz nenhuma reclamação sobre a qualidade do mapa. O foco está na resposta literal e divertida dada por Pedro à pergunta da professora.",
+          "habilidadeRevisarCodigo": "D9"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D9-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Fábula curta",
+      "suporteMarkdown": "**O pavão e o sabiá**\n\nTodas as manhãs, o pavão abria sua cauda colorida no pomar e caçoava do sabiá:\n\n— Com essas penas cinzentas, ninguém nem percebe que você existe!\n\nO sabiá nada respondia; apenas cantava baixinho entre os galhos. Certa tarde, desabou um temporal súbito. O pavão tentou correr para o abrigo, mas sua longa cauda encharcada ficou presa nos espinheiros. Assustado, pediu socorro. Foi o pequeno sabiá, ágil entre os ramos, quem guiou outros pássaros até lá e ajudou a soltar as penas presas. Desde aquele dia, o pavão passou a admirar o amigo muito mais pelas atitudes do que pelas cores.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Considerando as características dessa narrativa, sua finalidade principal é",
+      "resolucaoComentada": "A narrativa breve protagonizada por animais que falam e agem como pessoas, culminando na mudança de atitude do pavão após ser ajudado pelo sabiá, caracteriza uma fábula, cuja finalidade é transmitir um ensinamento sobre humildade e valor das atitudes.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 215,
+      "aParam": 1.32,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apresentar dados científicos sobre a plumagem de aves brasileiras.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre fábula e verbete científico",
+          "diagnosticoPedagogico": "Aqui as aves conversam, zombam e aprendem uma lição de amizade. Isso mostra que não se trata de um texto científico, e sim de uma história com ensinamento.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "B",
+          "texto": "alertar os leitores sobre os perigos de temporais em pomares.",
+          "ehGabarito": false,
+          "categoriaErro": "Foco isolado em detalhe do enredo",
+          "diagnosticoPedagogico": "O temporal é apenas o momento que gera o conflito da história. Observe a frase final: ela destaca a mudança de comportamento do pavão em relação ao amigo.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "C",
+          "texto": "noticiar o resgate de uma ave silvestre feito por moradores.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre narrativa ficcional e notícia",
+          "diagnosticoPedagogico": "A cena é ficcional e envolve apenas pássaros que falam entre si. O texto não relata um fato jornalístico, mas constrói uma lição moral.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "D",
+          "texto": "transmitir uma lição moral por meio de uma narrativa.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D9-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Poema curto",
+      "suporteMarkdown": "**Tarde na varanda da avó**\n\nQuando a chuva tamborila\nno telhado do quintal,\na água canta pela calha\nnum compasso musical.\n\nDa cozinha vem o cheiro\ndo quentinho pão de mel,\nenquanto a avó desenha histórias\ncom seu novelo de crochê.\n\nAli o tempo anda devagar,\ne o frio não entra no lugar,\npois cada abraço na varanda\ntem jeito de sol a brilhar.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Esse texto foi escrito com a finalidade principal de",
+      "resolucaoComentada": "Organizado em versos e estrofes com ritmo, sonoridade e imagens poéticas ('a chuva tamborila', 'abraço [...] tem jeito de sol a brilhar'), o poema busca emocionar o leitor e despertar sensibilidade diante de lembranças afetivas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 222,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ensinar o modo de fazer pão de mel e peças de crochê.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre tema mencionado e instrução",
+          "diagnosticoPedagogico": "O pão de mel e o crochê aparecem para criar o clima acolhedor da casa da avó, não como instruções. Repare nos versos e nas imagens poéticas que expressam carinho.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "B",
+          "texto": "explicar como se formam as chuvas fortes no fim da tarde.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre linguagem poética e científica",
+          "diagnosticoPedagogico": "A expressão 'a chuva tamborila' usa sentido poético para o som das gotas, e não uma explicação científica do clima. O texto expressa emoções e lembranças.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "C",
+          "texto": "emocionar o leitor expressando lembranças afetivas em versos.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "convidar os leitores para visitar uma casa antiga no interior.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre poema e convite",
+          "diagnosticoPedagogico": "O poema não informa endereço, data nem chama o leitor para ir a algum lugar. Ele compartilha sentimentos de carinho vividos na varanda da avó.",
+          "habilidadeRevisarCodigo": "D9"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D9-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Entrevista em revista infantojuvenil",
+      "suporteMarkdown": "**Conversa com quem cuida do mar**\n\n*A bióloga marinha Marina Lemos trabalha há doze anos acompanhando ninhos de tartarugas no litoral brasileiro. Ela conversou com a Revista Curioso.*\n\n**Revista Curioso — Como começou o seu interesse pelas tartarugas marinhas?**\n**Marina Lemos —** Quando eu tinha dez anos, vi pela primeira vez filhotes correndo da areia para o mar. Fiquei tão encantada que decidi estudar Biologia para ajudar a proteger esses animais.\n\n**Revista Curioso — O que as crianças podem fazer para ajudar na proteção delas?**\n**Marina Lemos —** Nunca deixar plásticos na praia e respeitar as áreas sinalizadas com ninhos. Pequenas atitudes mantêm o oceano mais seguro para toda a vida marinha.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Considerando a organização do texto em perguntas e respostas, sua finalidade principal é",
+      "resolucaoComentada": "A apresentação inicial da entrevistada seguida de perguntas da revista e respostas em primeira pessoa da bióloga caracteriza uma entrevista, cujo propósito é apresentar ao público a experiência e os conhecimentos de uma especialista.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 228,
+      "aParam": 1.38,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "narrar uma história fictícia vivida por tartarugas no fundo do oceano.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre entrevista e ficção",
+          "diagnosticoPedagogico": "O texto traz um diálogo real entre uma revista e uma bióloga marinha, sem enredo inventado. Observe a estrutura de perguntas e respostas identificadas pelos nomes.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "B",
+          "texto": "apresentar ideias e experiências de uma especialista.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "anunciar vagas de trabalho para biólogos em projetos do litoral.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre entrevista e classificado",
+          "diagnosticoPedagogico": "Marina apenas conta como escolheu sua profissão quando era criança; não há oferta de emprego nem instruções para inscrição em vagas.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "D",
+          "texto": "listar todas as leis oficiais de preservação das praias brasileiras.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre depoimento e regulamento legal",
+          "diagnosticoPedagogico": "A bióloga dá exemplos simples de como crianças podem colaborar, mas o texto não é um documento jurídico com artigos de lei; trata-se de uma entrevista.",
+          "habilidadeRevisarCodigo": "D9"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D10-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Aviso formal de museu (cartaz)",
+      "suporteMarkdown": "Leia o cartaz afixado na entrada de um museu:",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Comunicado formal do Museu Histórico Municipal solicitando a gentileza de não tocar nas peças, informando que é vedado o uso de flash e pedindo tom de voz baixo para preservação do acervo.",
+        "selo": "COMUNICADO AOS VISITANTES",
+        "titulo": "NORMAS DE VISITAÇÃO DO MUSEU HISTÓRICO",
+        "subtitulo": "Agradecemos a sua colaboração",
+        "destaques": [
+          "Solicita-se a gentileza de não tocar nas peças expostas",
+          "É vedado o uso de flash ao fotografar os quadros",
+          "Mantenha o tom de voz baixo nas galerias",
+          "A preservação do acervo depende de todos os visitantes"
+        ],
+        "rodape": "Direção do Museu Histórico Municipal"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Expressões como **\"Solicita-se a gentileza\"** e **\"É vedado\"** mostram que esse aviso utiliza uma linguagem",
+      "resolucaoComentada": "As escolhas vocabulares cuidadas e impessoais ('Solicita-se a gentileza', 'É vedado', 'preservação do acervo') caracterizam a linguagem formal, adequada a um comunicado oficial de uma instituição pública.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 168,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "formal, adequada a um comunicado oficial destinado ao público.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "informal, semelhante a um bate-papo descontraído entre amigos.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de registro linguístico",
+          "diagnosticoPedagogico": "Em conversas entre amigos não costumamos dizer 'Solicita-se a gentileza' ou 'É vedado'. Essas expressões mais cuidadas marcam o registro formal.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "C",
+          "texto": "regional, usada apenas por moradores de uma cidade do interior.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre formalidade e regionalismo",
+          "diagnosticoPedagogico": "As palavras destacadas não pertencem a um falar típico de uma região específica; elas são empregadas em avisos institucionais de todo o país.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "D",
+          "texto": "infantil, criada especialmente para crianças em fase de alfabetização.",
+          "ehGabarito": false,
+          "categoriaErro": "Identificação incorreta do interlocutor",
+          "diagnosticoPedagogico": "Termos como 'vedado' e 'acervo' não são típicos de textos infantis. O aviso dirige-se de modo formal a todos os visitantes do museu.",
+          "habilidadeRevisarCodigo": "D10"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D10-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Comunicado escolar",
+      "suporteMarkdown": "Prezados pais e responsáveis,\n\nInformamos que, na próxima sexta-feira, dia 14, realizaremos a reunião bimestral para a entrega dos boletins e conversa sobre o desenvolvimento dos estudantes. Contamos com a presença de todos às 18h30, no auditório da escola.\n\nAtenciosamente,\nCoordenação Pedagógica",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "A saudação **\"Prezados pais e responsáveis\"** e a despedida **\"Atenciosamente\"** indicam que esse texto se dirige principalmente",
+      "resolucaoComentada": "O vocativo 'Prezados pais e responsáveis', o assunto (entrega de boletins dos estudantes) e o fechamento 'Atenciosamente' evidenciam que o interlocutor são os familiares adultos dos alunos, tratados com respeito e formalidade.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 174,
+      "aParam": 1.12,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aos coordenadores da escola, que assinam o comunicado.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre locutor e interlocutor",
+          "diagnosticoPedagogico": "A Coordenação Pedagógica é quem escreve o texto (locutor). Quem recebe o comunicado (interlocutor) aparece logo na saudação inicial: 'Prezados pais e responsáveis'.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "B",
+          "texto": "aos estudantes da turma, em tom bem-humorado e íntimo.",
+          "ehGabarito": false,
+          "categoriaErro": "Identificação incorreta do interlocutor e do registro",
+          "diagnosticoPedagogico": "O texto fala sobre 'o desenvolvimento dos estudantes' em terceira pessoa e usa 'Prezados' e 'Atenciosamente', mostrando que se dirige aos responsáveis, não aos alunos.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "C",
+          "texto": "aos familiares dos alunos, em tom respeitoso e formal.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "aos vizinhos da escola, para divulgar uma apresentação artística.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação de interlocutor e assunto",
+          "diagnosticoPedagogico": "O comunicado chama especificamente 'pais e responsáveis' para uma reunião de entrega de boletins, e não os vizinhos para um espetáculo.",
+          "habilidadeRevisarCodigo": "D10"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D10-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Diálogo cotidiano",
+      "suporteMarkdown": "Na cozinha da chácara em Minas Gerais, tia Marta chama o sobrinho que brincava no quintal:\n\n— Ô, menino, entra logo que o pão de queijo acabou de sair do forno! Peguei um cadinho de doce de leite também.\n\n— Opa, tia! Estou indo agorinha mesmo. Esse trem está cheirando longe, uai!",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse diálogo, o uso das expressões **\"cadinho\"**, **\"trem\"** e **\"uai\"** revela",
+      "resolucaoComentada": "Palavras como 'cadinho' (um pouquinho), 'trem' (coisa/alimento) e 'uai' são marcas características da variedade regional mineira, usadas com naturalidade e afeto em uma conversa familiar.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 180,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "erros de português que atrapalham a conversa entre tia e sobrinho.",
+          "ehGabarito": false,
+          "categoriaErro": "Preconceito linguístico",
+          "diagnosticoPedagogico": "Os falares regionais não são erros! Tia e sobrinho se entendem perfeitamente; essas expressões mostram a riqueza cultural da fala de Minas Gerais.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "B",
+          "texto": "termos técnicos utilizados em livros profissionais de culinária.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre regionalismo e linguagem técnica",
+          "diagnosticoPedagogico": "Embora falem de pão de queijo e doce de leite, palavras como 'cadinho', 'trem' e 'uai' são típicas da conversa regional cotidiana, não de manuais técnicos.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "C",
+          "texto": "palavras formais exigidas em comunicados oficiais de escolas.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de registro linguístico",
+          "diagnosticoPedagogico": "O diálogo acontece em família, de modo espontâneo e acolhedor, bem diferente da linguagem formal empregada em documentos escolares.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "D",
+          "texto": "marcas de um falar regional brasileiro usado em ambiente familiar.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D10-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Trecho de transmissão esportiva",
+      "suporteMarkdown": "\"Atenção, torcida! A camisa 10 avança pela ponta esquerda, dá um drible desconcertante na zagueira e cruza na medida para a área! A atacante sobe mais alto que a marcação, testa firme no cantinho e... é golaço! A arquibancada vem abaixo!\"",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Expressões como **\"ponta esquerda\"**, **\"zagueira\"** e **\"testa firme no cantinho\"** evidenciam que quem fala nesse trecho é",
+      "resolucaoComentada": "O chamamento 'Atenção, torcida!', o ritmo entusiasmado em tempo presente e o vocabulário próprio do futebol ('ponta esquerda', 'drible', 'zagueira', 'testa firme', 'golaço') identificam o locutor como um narrador esportivo.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 194,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "uma juíza lendo as regras oficiais antes do início do torneio.",
+          "ehGabarito": false,
+          "categoriaErro": "Identificação incorreta do locutor",
+          "diagnosticoPedagogico": "Quem fala não está explicando regras com calma, mas descrevendo um gol com emoção para o público ('Atenção, torcida!', 'é golaço!').",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "B",
+          "texto": "um narrador esportivo descrevendo um lance de partida de futebol.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "um professor de Ciências explicando movimentos do corpo humano.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de campo vocabular",
+          "diagnosticoPedagogico": "Expressões como 'drible', 'zagueira' e 'golaço' pertencem ao vocabulário das transmissões esportivas, e não a uma aula de Ciências.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "D",
+          "texto": "uma jogadora escrevendo uma carta sobre suas férias escolares.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre locutor e personagem citada",
+          "diagnosticoPedagogico": "As jogadoras são descritas em terceira pessoa ('A camisa 10 avança', 'A atacante sobe'), mostrando que outra pessoa está narrando o jogo ao vivo.",
+          "habilidadeRevisarCodigo": "D10"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D10-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de evento juvenil",
+      "suporteMarkdown": "Observe o cartaz divulgado nas redes sociais de um centro comunitário:",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz do Festival de Skate da Praça com o selo Cola com a galera, convidando para mandar manobras iradas, curtir som ao vivo e grafite liberado no sábado a partir das 14h no Parque Sul.",
+        "selo": "COLA COM A GALERA!",
+        "titulo": "FESTIVAL DE SKATE DA PRAÇA",
+        "subtitulo": "Vem mandar suas manobras mais iradas!",
+        "destaques": [
+          "Sábado, a partir das 14h, na pista do Parque Sul",
+          "Rola som ao vivo e espaço de grafite liberado",
+          "Chama a turma toda para curtir na boa",
+          "Inscrição na hora — só chegar com skate e capacete"
+        ],
+        "rodape": "Coletivo Juventude Ativa • Evento gratuito"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "O emprego de expressões como **\"Cola com a galera\"**, **\"manobras mais iradas\"** e **\"curtir na boa\"** mostra que o texto busca se comunicar principalmente com",
+      "resolucaoComentada": "As gírias juvenis e o tom descontraído ('Cola com a galera', 'manobras mais iradas', 'Rola som', 'curtir na boa') foram escolhidos para aproximar o cartaz do público jovem e infantojuvenil ligado a esportes urbanos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 202,
+      "aParam": 1.22,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "jovens e pré-adolescentes interessados em esportes urbanos.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "autoridades municipais responsáveis pela reforma de praças.",
+          "ehGabarito": false,
+          "categoriaErro": "Identificação incorreta do interlocutor",
+          "diagnosticoPedagogico": "Um texto voltado a autoridades usaria linguagem formal. Gírias como 'galera', 'iradas' e 'curtir na boa' buscam falar diretamente com o público jovem.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "C",
+          "texto": "engenheiros especializados na construção de pistas de concreto.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre evento e profissão técnica",
+          "diagnosticoPedagogico": "O cartaz não traz medidas nem linguagem técnica de engenharia; ele convida a garotada para andar de skate, ouvir música e ver grafite.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "D",
+          "texto": "médicos interessados em pesquisas sobre equipamentos de proteção.",
+          "ehGabarito": false,
+          "categoriaErro": "Foco isolado em detalhe secundário",
+          "diagnosticoPedagogico": "O capacete aparece apenas como item de segurança para participar do festival. Todo o vocabulário descontraído mira jovens skatistas e seus amigos.",
+          "habilidadeRevisarCodigo": "D10"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D10-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Fala de narrativa cotidiana",
+      "suporteMarkdown": "\"Olha, mamãe, o cachorrinho pequenininho está fazendo au-au lá no portão! Eu posso dar um petisquinho para ele? Prometo que não vou chegar pertinho demais, só vou dar tchauzinho com a mão!\"",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Palavras como **\"mamãe\"**, **\"cachorrinho\"**, **\"au-au\"** e **\"tchauzinho\"** indicam que quem fala nesse trecho é",
+      "resolucaoComentada": "O vocativo 'mamãe', a onomatopeia infantil 'au-au' e o uso repetido de diminutivos afetivos ('cachorrinho', 'pequenininho', 'petisquinho', 'tchauzinho') são marcas linguísticas que identificam o locutor como uma criança pequena falando com a mãe.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 182,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a mãe dando uma recomendação firme ao filho no portão.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre locutor e interlocutor",
+          "diagnosticoPedagogico": "A mãe é quem ouve a fala (interlocutora), pois é chamada de 'mamãe'. Quem pergunta se pode dar o petisco é a criança (locutor).",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "B",
+          "texto": "uma criança pequena conversando com a mãe de modo carinhoso.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "uma veterinária explicando cuidados básicos com filhotes.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de registro e locutor",
+          "diagnosticoPedagogico": "Uma veterinária em consulta usaria vocabulário técnico de cuidados animais, e não palavras infantis como 'mamãe', 'au-au' e 'tchauzinho'.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "D",
+          "texto": "um carteiro pedindo ajuda para entregar uma encomenda na casa.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base no texto",
+          "diagnosticoPedagogico": "Não há nenhuma menção a cartas ou entregas. As pistas 'mamãe' e 'Eu posso dar um petisquinho' mostram claramente a fala de uma criança.",
+          "habilidadeRevisarCodigo": "D10"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D10-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Crônica curta",
+      "suporteMarkdown": "Quando cheguei à casa do meu avô, no interior do Ceará, o sol já ia baixando. Ele sorriu na calçada e me chamou:\n\n— Ô, meu neto, que alegria ver você! Entra para merendar uma tapioca quentinha. Hoje o dia foi arretado de bom: caiu uma chuvinha abençoada no roçado e os meninos passaram a tarde brincando perto da cacimba.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Na fala do avô, palavras como **\"merendar\"**, **\"arretado\"** e **\"roçado\"** evidenciam",
+      "resolucaoComentada": "Termos como 'merendar' (fazer lanche), 'arretado' (muito bom/ótimo), 'roçado' (plantação) e 'cacimba' são marcas legítimas do falar nordestino, refletindo o modo de vida e a identidade cultural da região onde o avô vive.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 198,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dificuldade do avô para se fazer entender pelo neto da cidade.",
+          "ehGabarito": false,
+          "categoriaErro": "Preconceito linguístico",
+          "diagnosticoPedagogico": "O avô se comunica com muita clareza e carinho. Usar palavras próprias da sua região não indica dificuldade de fala, e sim diversidade cultural da língua.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "B",
+          "texto": "termos científicos empregados em previsões de chuva na televisão.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre regionalismo e linguagem técnica",
+          "diagnosticoPedagogico": "A menção à 'chuvinha abençoada' faz parte da fala afetiva do cotidiano, muito diferente do vocabulário técnico usado por meteorologistas.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "C",
+          "texto": "gírias recentes surgidas apenas em conversas de jogos digitais.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de variedade linguística",
+          "diagnosticoPedagogico": "Palavras como 'merendar', 'arretado' e 'roçado' fazem parte da tradição oral do Nordeste brasileiro, não do universo dos jogos eletrônicos.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "D",
+          "texto": "o falar típico de uma região brasileira, ligado à cultura local.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D10-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Mensagem digital entre amigos",
+      "suporteMarkdown": "Fala, Rafa! Acabei de zerar aquela fase secreta do jogo dos robôs! Na moral, o chefão final era muito apelão, mas quando peguei o escudo turbo foi GG demais. Amanhã levo o cartucho para a gente jogar em dupla depois da aula!",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "As expressões **\"zerar\"**, **\"chefão final\"**, **\"apelão\"** e **\"GG\"** mostram que esse texto representa uma conversa entre",
+      "resolucaoComentada": "A saudação 'Fala, Rafa!' e as gírias do universo gamer ('zerar' = concluir o jogo, 'chefão final', 'apelão', 'GG' = bom jogo) evidenciam uma conversa informal entre amigos que jogam videogame.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 206,
+      "aParam": 1.24,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "engenheiros escrevendo o manual técnico de um robô industrial.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre gíria de jogos e linguagem técnica",
+          "diagnosticoPedagogico": "Os robôs pertencem a uma fase de videogame, não a uma fábrica. Expressões como 'Na moral', 'apelão' e 'GG' são gírias informais de jogadores.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "B",
+          "texto": "professores organizando as atividades avaliativas da escola.",
+          "ehGabarito": false,
+          "categoriaErro": "Identificação incorreta de locutor e interlocutor",
+          "diagnosticoPedagogico": "A frase 'depois da aula' mostra que se trata de estudantes, e o vocabulário cheio de gírias de videogame é típico de amigos falando de jogos.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "C",
+          "texto": "amigos que compartilham o interesse por jogos eletrônicos.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "jornalistas apresentando uma reportagem oficial na televisão.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de registro linguístico",
+          "diagnosticoPedagogico": "Uma reportagem na TV usa linguagem mais formal e voltada ao público geral, diferente deste recado íntimo dirigido diretamente a um colega chamado Rafa.",
+          "habilidadeRevisarCodigo": "D10"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D10-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Trecho de divulgação científica",
+      "suporteMarkdown": "**Relatório de observação espacial**\n\nDurante a órbita de mapeamento, a sonda registrou variações térmicas intensas na superfície lunar. Os dados coletados pelos sensores infravermelhos confirmam a existência de reservas de gelo em crateras permanentemente sombreadas próximas ao polo sul do satélite.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Termos como **\"órbita de mapeamento\"**, **\"variações térmicas\"** e **\"sensores infravermelhos\"** revelam o uso de uma linguagem",
+      "resolucaoComentada": "O vocabulário especializado e preciso ('órbita de mapeamento', 'variações térmicas', 'sensores infravermelhos', 'satélite') caracteriza a linguagem científica e técnica própria da Astronomia.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 214,
+      "aParam": 1.26,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "científica e técnica, característica da área da Astronomia.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "informal e espontânea, comum em conversas do cotidiano.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de registro linguístico",
+          "diagnosticoPedagogico": "No dia a dia não usamos expressões como 'variações térmicas' e 'sensores infravermelhos'. Esse vocabulário exato pertence à linguagem científica.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "C",
+          "texto": "poética e rimada, feita para despertar lembranças sobre a Lua.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre linguagem científica e poética",
+          "diagnosticoPedagogico": "O texto não tem versos, rimas nem sentimentos pessoais; ele apresenta dados objetivos coletados por uma sonda espacial.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "D",
+          "texto": "regional, utilizada apenas por moradores do sul do Brasil.",
+          "ehGabarito": false,
+          "categoriaErro": "Foco literal em palavra isolada",
+          "diagnosticoPedagogico": "A expressão 'polo sul' refere-se a uma região da Lua, e não ao Sul do Brasil. As expressões destacadas são termos técnicos da Astronomia.",
+          "habilidadeRevisarCodigo": "D10"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D10-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Relato de viagem",
+      "suporteMarkdown": "No domingo de manhã, o tio Beto preparou o chimarrão e chamou a garotada antes de sair para caminhar no campo:\n\n— Bah, tchê, hoje amanheceu com vento minuano! Tragam os casacos bem quentinhos para a gurizada, senão vocês vão passar frio lá fora.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Na fala do tio Beto, as expressões **\"Bah, tchê\"**, **\"minuano\"** e **\"gurizada\"** indicam que o locutor",
+      "resolucaoComentada": "As interjeições e palavras 'Bah, tchê', 'minuano' (vento frio típico dos pampas), 'gurizada' (criançada) e o contexto do 'chimarrão' são marcas claras da variedade regional do Sul do Brasil.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 222,
+      "aParam": 1.28,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "adota um tom solene e distante ao conversar com os sobrinhos.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de registro linguístico",
+          "diagnosticoPedagogico": "O tio Beto fala de forma próxima e cuidadosa com as crianças ('casacos bem quentinhos'). Suas expressões mostram carinho e origem regional, não distância.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "B",
+          "texto": "usa expressões típicas do falar da Região Sul.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "utiliza palavras de outro idioma sem relação com o português.",
+          "ehGabarito": false,
+          "categoriaErro": "Desconhecimento da variedade regional",
+          "diagnosticoPedagogico": "'Bah', 'tchê', 'minuano' e 'gurizada' fazem parte do português falado no Sul do Brasil e representam a riqueza dos nossos falares regionais.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "D",
+          "texto": "usa termos científicos para explicar a formação dos ventos.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre regionalismo e linguagem técnica",
+          "diagnosticoPedagogico": "'Minuano' é o nome regional dado a um vento frio do Sul; o tio não faz uma explicação científica, apenas alerta a família para vestir casacos.",
+          "habilidadeRevisarCodigo": "D10"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D10-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Carta de solicitação",
+      "suporteMarkdown": "Prezada Senhora Secretária de Meio Ambiente,\n\nNós, estudantes do 5º ano B da Escola Municipal Ipê Dourado, vimos respeitosamente solicitar a instalação de lixeiras seletivas na praça em frente à nossa escola. Observamos que muitos moradores acabam deixando resíduos no chão por falta de recipientes adequados. Agradecemos desde já a sua atenção e aguardamos retorno.\n\nRespeitosamente,\nTurma do 5º ano B",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Pelas pistas presentes no texto, quem escreve (locutor) e a quem a carta se dirige (interlocutor) são, respectivamente,",
+      "resolucaoComentada": "O pronome de 1ª pessoa ('Nós, estudantes do 5º ano B') e a assinatura ('Turma do 5º ano B') identificam o locutor; já a saudação inicial ('Prezada Senhora Secretária de Meio Ambiente') mostra quem é o interlocutor da carta.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 234,
+      "aParam": 1.32,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a Secretária de Meio Ambiente e os estudantes do 5º ano B.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão entre locutor e interlocutor",
+          "diagnosticoPedagogico": "Cuidado com a ordem! A Secretária é quem recebe a carta ('Prezada Senhora Secretária...'), enquanto os estudantes do 5º ano B são quem a escreve e assina.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "B",
+          "texto": "os moradores do bairro e a diretora da Escola Ipê Dourado.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre pessoas citadas e participantes da carta",
+          "diagnosticoPedagogico": "Os moradores são apenas mencionados no corpo da carta, e a diretora nem é citada. Verifique a saudação do início e a assinatura no final do texto.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "C",
+          "texto": "os professores da escola e os moradores que frequentam a praça.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura imprecisa das marcas de pessoa",
+          "diagnosticoPedagogico": "Quem fala em primeira pessoa afirma 'Nós, estudantes do 5º ano B', e a carta é endereçada à Secretária de Meio Ambiente para pedir lixeiras.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "D",
+          "texto": "os estudantes do 5º ano B e a Secretária de Meio Ambiente.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D10-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Dois convites em registros diferentes",
+      "suporteMarkdown": "**Texto 1**\nE aí, Bia! Sábado vai ter a apresentação da nossa peça de teatro na escola, às 10h. Aparece lá para dar uma força para a gente, vai ser massa demais!\n\n---\n\n**Texto 2**\nPrezada Diretora Helena, temos a satisfação de convidá-la para a apresentação teatral da turma do 5º ano, no próximo sábado, às 10h, no pátio coberto. Sua presença muito nos honrará.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Embora convidem para o mesmo evento, os dois textos apresentam escolhas de palavras diferentes principalmente porque",
+      "resolucaoComentada": "O Texto 1 dirige-se a uma amiga ('E aí, Bia!', 'vai ser massa demais'), permitindo tom informal e próximo; o Texto 2 dirige-se à diretora ('Prezada Diretora Helena', 'Sua presença muito nos honrará'), exigindo maior formalidade. Ambos são adequados aos seus respectivos interlocutores.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 244,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o Texto 1 está errado e apenas o Texto 2 segue o português correto.",
+          "ehGabarito": false,
+          "categoriaErro": "Preconceito linguístico",
+          "diagnosticoPedagogico": "O Texto 1 não está errado! A linguagem informal é totalmente adequada para convidar uma amiga próxima; mudamos o jeito de falar conforme com quem conversamos.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "B",
+          "texto": "o Texto 1 fala de uma peça de teatro e o Texto 2 trata de uma reunião.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura equivocada do assunto",
+          "diagnosticoPedagogico": "Os dois textos convidam para a mesma apresentação teatral no sábado às 10h. O que muda entre eles é a quem o convite é dirigido e o grau de formalidade.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "C",
+          "texto": "dirigem-se a pessoas diferentes, exigindo tons distintos.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "o Texto 2 foi escrito em uma época antiga e não é mais usado hoje.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre formalidade e variação histórica",
+          "diagnosticoPedagogico": "Expressões como 'Prezada Diretora' e 'temos a satisfação de convidá-la' continuam atuais em convites formais escolares. A diferença está na relação com cada interlocutor.",
+          "habilidadeRevisarCodigo": "D10"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D10-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Narrativa curta com diálogo",
+      "suporteMarkdown": "Ao descer do barco em Belém, Sofia encontrou dona Raimunda sorrindo no trapiche:\n\n— Égua, minha filha, como tu cresceste! Vem cá dar um cheiro na tua avó. Hoje preparei tacacá e comprei açaí bem grossinho na feira do Ver-o-Peso. Está um calor pai d'égua, mas na sombra da mangueira a brisa refresca.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "As expressões **\"Égua\"**, **\"tu cresceste\"**, **\"dar um cheiro\"** e **\"pai d'égua\"** caracterizam a fala de dona Raimunda como",
+      "resolucaoComentada": "O emprego do pronome 'tu' com verbo na 2ª pessoa ('tu cresceste'), expressões típicas do Pará ('Égua', 'pai d'égua') e o carinho de 'minha filha' e 'dar um cheiro' marcam uma fala afetiva própria do Norte do Brasil.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 252,
+      "aParam": 1.38,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "afetiva e marcada por usos característicos do Norte do Brasil.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "inadequada para falar com a neta por misturar gírias incorretas.",
+          "ehGabarito": false,
+          "categoriaErro": "Preconceito linguístico",
+          "diagnosticoPedagogico": "Expressões como 'Égua', 'dar um cheiro' e 'pai d'égua' são legítimas e muito usadas no Pará. Elas expressam carinho e identidade cultural, não erro.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "C",
+          "texto": "técnica e impessoal, típica de guias turísticos que trabalham em portos.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre fala afetiva e linguagem profissional",
+          "diagnosticoPedagogico": "Dona Raimunda chama Sofia de 'minha filha' e fala em 'dar um cheiro na tua avó', demonstrando grande intimidade familiar, bem longe de um discurso impessoal.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "D",
+          "texto": "formal e distante, revelando pouca convivência entre avó e neta.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação equivocada do uso de 'tu cresceste'",
+          "diagnosticoPedagogico": "No Pará, usar 'tu cresceste' é comum mesmo em conversas muito carinhosas em família. Junto a 'minha filha' e 'dar um cheiro', a fala revela proximidade e afeto.",
+          "habilidadeRevisarCodigo": "D10"
+        }
+      ]
+    }
+  ]
+}

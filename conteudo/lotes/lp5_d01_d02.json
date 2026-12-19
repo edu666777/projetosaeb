@@ -1,0 +1,1684 @@
+{
+  "versaoContrato": "1.0",
+  "itens": [
+    {
+      "codigoExterno": "SAEB-LP5-D1-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Bilhete",
+      "suporteMarkdown": "**Bilhete para Caio**\n\nCaio,\n\nPrecisei sair mais cedo para levar o vovô ao dentista. Deixei um sanduíche de queijo e um suco de caju na prateleira de cima da geladeira para o seu lanche.\n\nAntes de ir para a aula de natação às 15h, lembre-se de colocar a touca azul e a toalha limpa dentro da mochila. Voltarei antes do jantar.\n\nUm beijo,\nTia Lúcia",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "De acordo com o bilhete, onde tia Lúcia deixou o lanche de Caio?",
+      "resolucaoComentada": "A informação está explícita na segunda frase do primeiro parágrafo: \"Deixei um sanduíche de queijo e um suco de caju na prateleira de cima da geladeira para o seu lanche.\"",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 128,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Na prateleira de cima da geladeira.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "Dentro da mochila da aula de natação.",
+          "ehGabarito": false,
+          "categoriaErro": "Mistura de informações de parágrafos diferentes",
+          "diagnosticoPedagogico": "No segundo parágrafo, tia Lúcia pede para colocar a touca e a toalha dentro da mochila, e não o lanche. Releia o primeiro parágrafo para localizar onde ficaram o sanduíche e o suco.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "C",
+          "texto": "Sobre a mesa da sala de jantar.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação fora do texto",
+          "diagnosticoPedagogico": "O bilhete apenas avisa que tia Lúcia voltará antes do jantar, sem mencionar nenhuma mesa. Volte ao primeiro parágrafo para encontrar o local exato do lanche.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "D",
+          "texto": "No consultório do dentista com o vovô.",
+          "ehGabarito": false,
+          "categoriaErro": "Associação apressada de palavras-chave",
+          "diagnosticoPedagogico": "Tia Lúcia levou o vovô ao dentista, mas o lanche de Caio ficou guardado em casa. Confira a segunda frase do primeiro parágrafo.",
+          "habilidadeRevisarCodigo": "D1"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D1-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de aviso escolar",
+      "suporteMarkdown": "Leia o cartaz afixado no mural da biblioteca da escola.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz de aviso da Biblioteca Escolar Monteiro Lobato divulgando a Semana da Troca de Gibis de 12 a 16 de maio, das 10h às 16h na sala de leitura, pedindo gibis limpos e sem páginas rasgadas e informando que cada estudante pode trocar até 3 gibis.",
+        "selo": "AVISO DA BIBLIOTECA",
+        "titulo": "SEMANA DA TROCA DE GIBIS",
+        "subtitulo": "Renove suas leituras sem gastar nada!",
+        "destaques": [
+          "Período: de 12 a 16 de maio",
+          "Horário: das 10h às 16h, na sala de leitura",
+          "Traga gibis limpos e sem páginas rasgadas",
+          "Cada estudante pode trocar até 3 gibis"
+        ],
+        "rodape": "Biblioteca Escolar Monteiro Lobato — Entrada livre"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Segundo as informações do cartaz, quantos gibis cada estudante pode trocar?",
+      "resolucaoComentada": "O último tópico da lista de destaques do cartaz informa literalmente: \"Cada estudante pode trocar até 3 gibis\".",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 135,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Até 10 gibis durante a semana.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de dado numérico do texto",
+          "diagnosticoPedagogico": "O número 10 aparece no cartaz para indicar o horário de início (10h), e não a quantidade de gibis. Releia a última linha da lista para conferir o limite de trocas.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "B",
+          "texto": "Até 12 gibis no primeiro dia.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de dado numérico do texto",
+          "diagnosticoPedagogico": "O número 12 corresponde ao dia em que o evento começa (12 de maio). Procure no cartaz o tópico que trata diretamente da quantidade permitida por estudante.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "C",
+          "texto": "Até 3 gibis durante o evento.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "Até 16 gibis na sala de leitura.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de dado numérico do texto",
+          "diagnosticoPedagogico": "O número 16 indica o último dia (16 de maio) e a hora de encerramento (16h). Volte ao quarto destaque do cartaz para localizar o limite de gibis.",
+          "habilidadeRevisarCodigo": "D1"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D1-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Fábula curta",
+      "suporteMarkdown": "**O tamanduá e o beija-flor**\n\nDepois de um longo período sem chuva, o pequeno riacho que atravessava a mata parou de correr porque um monte de pedras e galhos bloqueou a nascente. Os animais ficaram preocupados e se reuniram à beira do leito seco.\n\nO beija-flor voou rapidamente até o alto do morro, descobriu exatamente onde estava o entupimento e avisou a todos. Como tinha garras longas e fortes, o tamanduá subiu a trilha, cavou a terra endurecida e afastou os galhos pesados até a água voltar a brotar.\n\nAo ver o riacho cheio novamente, os moradores da floresta comemoraram e entenderam que cada talento faz diferença quando todos colaboram.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "De acordo com a fábula, o que o beija-flor fez para ajudar os animais?",
+      "resolucaoComentada": "Na primeira frase do segundo parágrafo, o texto afirma explicitamente que \"O beija-flor voou rapidamente até o alto do morro, descobriu exatamente onde estava o entupimento e avisou a todos\".",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 142,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Cavou a terra endurecida com suas garras fortes.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de personagem",
+          "diagnosticoPedagogico": "Quem cavou a terra endurecida com garras fortes foi o tamanduá. Releia a primeira frase do segundo parágrafo para verificar a ação do beija-flor.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "B",
+          "texto": "Encontrou onde a nascente estava bloqueada e avisou.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "Empurrou os galhos pesados para fora do riacho.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de personagem",
+          "diagnosticoPedagogico": "Afastar os galhos pesados foi o trabalho feito pelo tamanduá depois de subir a trilha. Volte ao início do segundo parágrafo para rever o que o beija-flor fez.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "D",
+          "texto": "Trouxe água de outro morro até o meio da floresta.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem apoio no texto",
+          "diagnosticoPedagogico": "O texto não diz que o beija-flor carregou água de outro lugar; ele voou até o alto do morro apenas para descobrir onde o riacho estava entupido.",
+          "habilidadeRevisarCodigo": "D1"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D1-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Receita culinária",
+      "suporteMarkdown": "**Vitamina cremosa de manga com aveia**\n\n**Ingredientes:**\n- 1 manga madura picada em cubos;\n- 1 copo de leite bem gelado;\n- 2 colheres de sopa de aveia em flocos;\n- 1 colher de chá de mel;\n- 4 pedras de gelo.\n\n**Modo de preparo:**\n1. Lave bem a manga, descasque-a e retire o caroço com a ajuda de um adulto.\n2. Coloque no liquidificador a manga picada, o leite gelado e a aveia em flocos.\n3. Bata tudo em velocidade média por cerca de dois minutos, até a mistura ficar bem lisa.\n4. Desligue o aparelho, junte o mel e as pedras de gelo e bata novamente por apenas vinte segundos antes de servir.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Segundo o modo de preparo, quais ingredientes devem ser acrescentados por último ao liquidificador?",
+      "resolucaoComentada": "No passo 4 do modo de preparo, a receita instrui explicitamente: \"Desligue o aparelho, junte o mel e as pedras de gelo e bata novamente por apenas vinte segundos antes de servir.\"",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 155,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A manga picada e o leite gelado.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão na sequência das instruções",
+          "diagnosticoPedagogico": "A manga picada e o leite gelado são colocados logo no passo 2, no início do preparo. Releia o passo 4 para localizar o que é adicionado no final.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "B",
+          "texto": "O leite gelado e a aveia em flocos.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão na sequência das instruções",
+          "diagnosticoPedagogico": "O leite gelado e a aveia já entram na primeira mistura do passo 2. Confira o último passo numerado para ver os ingredientes finais.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "C",
+          "texto": "A aveia em flocos e a manga madura.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura parcial das etapas",
+          "diagnosticoPedagogico": "Esses ingredientes são batidos juntos no passo 3 durante dois minutos. Volte ao passo 4 para identificar o que entra após desligar o aparelho.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "D",
+          "texto": "O mel e as pedras de gelo.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D1-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Verbete de curiosidade científica",
+      "suporteMarkdown": "**Como os polvos mudam de cor?**\n\nQuem observa um polvo no fundo do mar pode se surpreender ao vê-lo ficar quase invisível sobre uma rocha coberta de algas. Essa habilidade impressionante acontece em menos de um segundo e não serve apenas para se esconder de tubarões e outros predadores.\n\nSob a pele transparente do polvo existem milhões de pequenas bolsas cheias de pigmento, chamadas cromatóforos. Quando o cérebro do animal envia um sinal, músculos minúsculos esticam ou encolhem essas bolsas, revelando tons de marrom, vermelho, amarelo ou quase branco.\n\nAlém da camuflagem, os cientistas descobriram que o polvo também altera a cor do corpo para demonstrar alerta, espantar rivais ou atrair um parceiro.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "De acordo com o texto, o que faz as cores aparecerem ou mudarem na pele do polvo?",
+      "resolucaoComentada": "No segundo parágrafo, o texto explica que \"Quando o cérebro do animal envia um sinal, músculos minúsculos esticam ou encolhem essas bolsas [cheias de pigmento], revelando tons de marrom, vermelho, amarelo ou quase branco\".",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 164,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O movimento de músculos que esticam ou encolhem bolsas de pigmento.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "O contato direto da pele transparente com as algas sobre as rochas.",
+          "ehGabarito": false,
+          "categoriaErro": "Mistura de palavras de outro parágrafo",
+          "diagnosticoPedagogico": "As rochas cobertas de algas são citadas apenas como exemplo de onde o polvo se camufla. Releia o segundo parágrafo para ver como os cromatóforos funcionam.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "C",
+          "texto": "A mudança de temperatura da água quando um predador se aproxima.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação fora do texto",
+          "diagnosticoPedagogico": "O texto não fala em temperatura da água; ele explica no segundo parágrafo que a troca de cor ocorre por comando do cérebro sobre músculos e bolsas de pigmento.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "D",
+          "texto": "O reflexo da luz do sol atravessando o corpo do animal no fundo do mar.",
+          "ehGabarito": false,
+          "categoriaErro": "Resposta por senso comum sem voltar ao texto",
+          "diagnosticoPedagogico": "A explicação científica apresentada no segundo parágrafo não menciona luz solar, mas sim milhões de pequenas bolsas chamadas cromatóforos sob a pele.",
+          "habilidadeRevisarCodigo": "D1"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D1-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Notícia escolar",
+      "suporteMarkdown": "**Alunos do 5º ano inauguram jardim de borboletas no pátio da escola**\n\nNa manhã da última sexta-feira, os estudantes do 5º ano da Escola Estadual Araucária inauguraram um canteiro colorido ao lado da quadra de esportes. O espaço foi planejado durante as aulas de Ciências para atrair borboletas e abelhas sem ferrão.\n\nCom ajuda das famílias, a turma plantou mudas de margarida, lantana e lavanda, flores escolhidas por produzirem bastante néctar. Também foram colocadas placas de madeira feitas pelos próprios alunos para identificar cada planta.\n\nA partir da próxima semana, todas as turmas poderão visitar o jardim no intervalo para observar os insetos sem tocá-los.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Segundo a notícia, onde o jardim de borboletas foi instalado?",
+      "resolucaoComentada": "A localização aparece de forma literal na primeira frase do texto: \"os estudantes do 5º ano da Escola Estadual Araucária inauguraram um canteiro colorido ao lado da quadra de esportes\".",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 140,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Em frente à entrada principal da escola.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação fora do texto",
+          "diagnosticoPedagogico": "A notícia não cita a entrada principal da escola. Volte à primeira frase do texto para conferir exatamente onde o canteiro foi montado.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "B",
+          "texto": "Ao lado da quadra de esportes da escola.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "Dentro da sala usada nas aulas de Ciências.",
+          "ehGabarito": false,
+          "categoriaErro": "Mistura de informações do parágrafo",
+          "diagnosticoPedagogico": "O projeto foi planejado durante as aulas de Ciências, mas o jardim foi montado no pátio. Releia a primeira frase do primeiro parágrafo.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "D",
+          "texto": "Nos quintais das famílias dos estudantes.",
+          "ehGabarito": false,
+          "categoriaErro": "Distorção de informação do texto",
+          "diagnosticoPedagogico": "As famílias ajudaram a plantar as mudas na própria escola, não em seus quintais. Confira o título e o início do primeiro parágrafo.",
+          "habilidadeRevisarCodigo": "D1"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D1-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de convite",
+      "suporteMarkdown": "Observe o cartaz de divulgação da feira escolar.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz de convite para a 4ª Feira de Ciências e Robótica da Escola Municipal Parque das Águas no sábado 24 de agosto das 9h às 15h, com exposição de maquetes no pátio coberto, oficina de foguete de papel às 11h na sala 6, inscrições para a oficina na secretaria até quinta-feira e entrada gratuita.",
+        "selo": "CONVITE À COMUNIDADE",
+        "titulo": "4ª FEIRA DE CIÊNCIAS E ROBÓTICA",
+        "subtitulo": "Venha descobrir experimentos criados pelos estudantes!",
+        "destaques": [
+          "Data: sábado, 24 de agosto, das 9h às 15h",
+          "Exposição de maquetes e robôs no pátio coberto",
+          "Oficina de foguete de papel às 11h, na sala 6",
+          "Inscrições para a oficina na secretaria até quinta-feira",
+          "Entrada gratuita para familiares e moradores do bairro"
+        ],
+        "rodape": "Escola Municipal Parque das Águas — Traga sua família!"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "De acordo com o cartaz, o que precisa ser feito para participar da oficina de foguete de papel?",
+      "resolucaoComentada": "O quarto item da lista de destaques do cartaz informa explicitamente: \"Inscrições para a oficina na secretaria até quinta-feira\".",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 152,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Pagar uma taxa na entrada do pátio coberto.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com dado explícito",
+          "diagnosticoPedagogico": "O último destaque do cartaz garante que a entrada é gratuita. Volte ao quarto destaque para verificar o requisito para a oficina.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "B",
+          "texto": "Chegar às 9h na sala 6 com uma maquete pronta.",
+          "ehGabarito": false,
+          "categoriaErro": "Mistura de dados de tópicos diferentes",
+          "diagnosticoPedagogico": "Às 9h começa a feira e as maquetes ficam no pátio coberto; a oficina é às 11h e pede uma providência antes do sábado. Releia o quarto tópico.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "C",
+          "texto": "Entregar um foguete pronto no sábado até as 15h.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura fragmentada do suporte",
+          "diagnosticoPedagogico": "O horário das 15h marca o fim do evento, e o cartaz não pede entrega prévia de foguete. Confira o tópico sobre inscrições para a oficina.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "D",
+          "texto": "Fazer inscrição na secretaria até quinta-feira.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D1-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Poema curto",
+      "suporteMarkdown": "**Tarde de chuva na casa da avó**\n\nQuando a nuvem escura abraça o quintal,\ncomeça o batuque no zinco do teto.\nA água escorre pela calha de metal\ne espalha na terra seu cheiro predileto.\n\nDa cozinha vem o perfume quentinho\ndo bolo de fubá saindo do forno,\nenquanto dois sapos cantam baixinho\nperto do muro de tijolo morno.\n\nEu apoio o queixo na janela da sala\ncontando as bolhas na poça do chão,\ne guardo na mente, sem dizer uma fala,\no som descansado da chuva de verão.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No poema, o que o narrador observa enquanto apoia o queixo na janela da sala?",
+      "resolucaoComentada": "Na terceira estrofe, os dois primeiros versos afirmam literalmente: \"Eu apoio o queixo na janela da sala / contando as bolhas na poça do chão\".",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 160,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Os dois sapos cantando perto do muro de tijolo.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de estrofe na localização",
+          "diagnosticoPedagogico": "Os sapos perto do muro aparecem na segunda estrofe. Volte à terceira estrofe para ver o que o narrador faz na janela da sala.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "B",
+          "texto": "O bolo de fubá saindo quentinho do forno.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de estrofe na localização",
+          "diagnosticoPedagogico": "Na segunda estrofe, o narrador sente o perfume do bolo vindo da cozinha, não o observa da janela. Releia os dois primeiros versos da última estrofe.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "C",
+          "texto": "As bolhas formadas na poça de água no chão.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "A água escorrendo pela calha de metal.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de estrofe na localização",
+          "diagnosticoPedagogico": "A água escorrendo pela calha é descrita na primeira estrofe. Procure na terceira estrofe o verso que vem logo após \"apoio o queixo na janela da sala\".",
+          "habilidadeRevisarCodigo": "D1"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D1-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Crônica do cotidiano",
+      "suporteMarkdown": "**O mistério do caderno sumido**\n\nNa manhã de terça-feira, Henrique revirou a mochila duas vezes antes de sair para a aula de artes, mas seu caderno de desenhos não estava lá. Ele correu até o quarto, olhou debaixo da escrivaninha e verificou até a pilha de revistas ao lado da cama. Nada.\n\nJá quase atrasado, passou pela cozinha e perguntou à mãe se ela havia guardado o caderno na estante da sala. Ela garantiu que não tinha mexido no material escolar, mas lembrou que o menino estivera desenhando na sala na noite anterior.\n\nHenrique voltou ao sofá e afastou a almofada listrada onde a gata Pipoca dormia sossegada. Bem ali embaixo estava o caderno aberto na página de um dragão pela metade, protegido como se fosse um travesseiro secreto.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "De acordo com a crônica, onde Henrique finalmente encontrou o caderno de desenhos?",
+      "resolucaoComentada": "No terceiro parágrafo, o texto relata que \"Henrique voltou ao sofá e afastou a almofada listrada onde a gata Pipoca dormia sossegada. Bem ali embaixo estava o caderno\".",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 168,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Embaixo da almofada do sofá em que a gata dormia.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "No meio da pilha de revistas ao lado da cama.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão com tentativa de busca sem sucesso",
+          "diagnosticoPedagogico": "Henrique verificou a pilha de revistas no primeiro parágrafo, mas o texto termina aquele trecho dizendo \"Nada\". Releia o último parágrafo para ver o desfecho.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "C",
+          "texto": "Guardado pela mãe em uma prateleira da estante.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura de hipótese negada no texto",
+          "diagnosticoPedagogico": "Henrique perguntou se a mãe tinha guardado o caderno na estante, mas ela garantiu que não mexeu no material. Confira o terceiro parágrafo.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "D",
+          "texto": "Esquecido debaixo da escrivaninha do seu quarto.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão com tentativa de busca sem sucesso",
+          "diagnosticoPedagogico": "Olhar debaixo da escrivaninha foi uma das buscas feitas no quarto sem encontrar o caderno. Veja onde o menino o achou no último parágrafo.",
+          "habilidadeRevisarCodigo": "D1"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D1-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Entrevista escolar",
+      "suporteMarkdown": "**Conversa com Dona Nair, merendeira há 18 anos**\n\n*Jornal da Turma:* Dona Nair, como começou o seu trabalho na cozinha da nossa escola?\n\n*Dona Nair:* Eu morava na rua de trás e vim ajudar como voluntária em uma festa junina. A diretora daquela época provou o caldo de abóbora que eu fiz e, quando abriu uma vaga na cozinha no ano seguinte, me convidou para participar da seleção.\n\n*Jornal da Turma:* E qual é a refeição que os alunos mais comemoram quando está no cardápio?\n\n*Dona Nair:* Sem dúvida é o arroz com feijão tropeiro servido às quartas-feiras! Mas fico ainda mais feliz quando eles repetem a salada de frutas com melancia nas tardes de calor.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Na entrevista, o que aproximou Dona Nair da escola antes de ela ser contratada?",
+      "resolucaoComentada": "Na primeira resposta, Dona Nair conta explicitamente que veio \"ajudar como voluntária em uma festa junina\", onde a diretora provou seu caldo de abóbora e depois a convidou para a seleção.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 174,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O pedido dos alunos por feijão tropeiro às quartas.",
+          "ehGabarito": false,
+          "categoriaErro": "Mistura de resposta de outra pergunta",
+          "diagnosticoPedagogico": "O feijão tropeiro é citado apenas na segunda resposta, como o prato favorito dos estudantes. Volte à primeira resposta para ver como Dona Nair começou.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "B",
+          "texto": "Sua ajuda voluntária cozinhando em uma festa junina.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "Uma transferência vinda de outra escola do bairro.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação fora do texto",
+          "diagnosticoPedagogico": "A entrevista não menciona transferência de outra escola; Dona Nair diz que morava na rua de trás e começou ajudando em uma festa.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "D",
+          "texto": "O sucesso da salada de frutas com melancia no calor.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de prato citado na entrevista",
+          "diagnosticoPedagogico": "O prato provado pela diretora na festa junina foi o caldo de abóbora; a salada de frutas só aparece na resposta final da entrevista.",
+          "habilidadeRevisarCodigo": "D1"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D1-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Postagem digital (blog infantil de ciências)",
+      "suporteMarkdown": "**Diário do Céu — Postado por Clara, 11 anos**\n\nOntem à noite fui com meu pai até o mirante do parque para observar a Lua usando um binóculo comum. Muita gente acha que a Lua cheia é a melhor noite para enxergar as crateras, mas aprendi no clube de astronomia que isso não é verdade!\n\nQuando a Lua está na fase crescente ou minguante, a luz do Sol bate de lado em sua superfície e projeta sombras compridas dentro das crateras. São justamente essas sombras que deixam os relevos bem nítidos na lente do binóculo.\n\nJá na noite de Lua cheia, a iluminação chega de frente e quase elimina as sombras, deixando a superfície muito clara e com menos contraste. Vale a pena testar na próxima semana!",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Segundo a postagem de Clara, por que as crateras da Lua ficam mais fáceis de enxergar na fase crescente?",
+      "resolucaoComentada": "No segundo parágrafo, Clara explica que na fase crescente ou minguante \"a luz do Sol bate de lado em sua superfície e projeta sombras compridas dentro das crateras\", deixando os relevos bem nítidos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 178,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Porque a Lua fica mais próxima do parque nessa fase.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação fora do texto",
+          "diagnosticoPedagogico": "Clara não afirma que a Lua se aproxima do parque; releia o segundo parágrafo para observar como a luz do Sol ilumina as crateras.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "B",
+          "texto": "Porque o binóculo aumenta mais quando o céu escurece.",
+          "ehGabarito": false,
+          "categoriaErro": "Suposição sem apoio no texto",
+          "diagnosticoPedagogico": "O texto não diz que o binóculo muda sua capacidade de aumento. A explicação está na posição da luz solar descrita no segundo parágrafo.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "C",
+          "texto": "Porque a luz solar bate de lado e cria sombras longas.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "Porque a luz chega de frente e ilumina toda a superfície.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão entre informações de parágrafos distintos",
+          "diagnosticoPedagogico": "A iluminação de frente acontece na Lua cheia e diminui o contraste das crateras, como explica o terceiro parágrafo. Confira o segundo parágrafo.",
+          "habilidadeRevisarCodigo": "D1"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D1-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Texto informativo com tabela",
+      "suporteMarkdown": "**Gigantes e recordistas da fauna brasileira**\n\nO Brasil abriga animais com características impressionantes, adaptados a diferentes ambientes. Muitos deles cumprem papéis fundamentais no equilíbrio dos biomas, seja controlando populações de presas, seja espalhando sementes por longas distâncias.\n\nConfira alguns destaques pesquisados por biólogos:\n\n| Animal | Principal bioma | Alimentação | Característica marcante |\n| :--- | :--- | :--- | :--- |\n| Harpia | Amazônia | Carnívora (macacos e preguiças) | Garras mais longas que as de um urso-pardo |\n| Lobo-guará | Cerrado | Onívora (frutos como a lobeira e pequenos animais) | Pernas compridas para enxergar acima do capim alto |\n| Pirarucu | Amazônia | Carnívora (peixes e pequenos crustáceos) | Sobe à superfície para respirar ar atmosférico |\n| Onça-pintada | Pantanal e Amazônia | Carnívora (capivaras, jacarés e veados) | Mordida mais forte entre os felinos das Américas |\n\nEntre os quatro animais listados, apenas um consome frutos regularmente, ajudando a plantar novas árvores nativas enquanto percorre o território.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Com base no texto e na tabela, qual animal contribui diretamente para espalhar sementes de plantas nativas?",
+      "resolucaoComentada": "O último parágrafo afirma que apenas o animal que consome frutos ajuda a plantar novas árvores nativas. Consultando a coluna \"Alimentação\" na tabela, o único animal que come frutos (como a lobeira) é o lobo-guará.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 188,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A harpia, que percorre as copas das árvores da Amazônia.",
+          "ehGabarito": false,
+          "categoriaErro": "Cruzamento incorreto entre texto e tabela",
+          "diagnosticoPedagogico": "Na coluna de alimentação, a harpia aparece como carnívora (macacos e preguiças), sem consumo de frutos. Releia a linha de cada animal na tabela.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "B",
+          "texto": "A onça-pintada, que vive no Pantanal e na Amazônia.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura sem verificação da coluna correta",
+          "diagnosticoPedagogico": "A tabela mostra que a onça-pintada se alimenta apenas de animais (capivaras, jacarés e veados). Procure qual linha cita o consumo de frutos.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "C",
+          "texto": "O pirarucu, que sobe à superfície dos rios amazônicos.",
+          "ehGabarito": false,
+          "categoriaErro": "Mistura de característica com alimentação",
+          "diagnosticoPedagogico": "O pirarucu tem alimentação carnívora (peixes e crustáceos). Volte ao último parágrafo e confira na tabela qual animal consome frutos.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "D",
+          "texto": "O lobo-guará, que inclui frutos como a lobeira na dieta.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D1-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Conto breve",
+      "suporteMarkdown": "**A bússola do avô Vicente**\n\nTodo domingo, Sofia gostava de visitar a pequena oficina nos fundos da casa do avô Vicente, onde ele passava as tardes consertando relógios de parede antigos desde que se aposentara. Sobre a bancada cheia de engrenagens e chaves minúsculas, porém, havia um objeto que nunca era desmontado: uma bússola de latão com tampa arranhada.\n\nUm dia, Sofia perguntou se o avô tinha usado aquela bússola em viagens de navio. Vicente deu risada e explicou que nunca fora marinheiro. Antes da aposentadoria, ele trabalhara durante trinta anos como topógrafo, abrindo trilhas e medindo terrenos para traçar estradas rurais no interior de Minas Gerais.\n\n— Sem essa agulha firme apontando para o norte — disse ele, entregando a bússola à neta —, nossa equipe teria se perdido muitas vezes no meio das serras cobertas de neblina.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "De acordo com o conto, em qual atividade o avô Vicente utilizava a bússola antes de se aposentar?",
+      "resolucaoComentada": "No segundo parágrafo, o texto explica que, antes da aposentadoria, Vicente \"trabalhara durante trinta anos como topógrafo, abrindo trilhas e medindo terrenos para traçar estradas rurais no interior de Minas Gerais\".",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 196,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Na medição de terrenos para traçar estradas no interior.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "No conserto de relógios antigos na oficina dos fundos.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre momentos diferentes do texto",
+          "diagnosticoPedagogico": "Consertar relógios de parede passou a ser a atividade do avô depois que ele se aposentou, e a bússola nunca era desmontada. Releia o segundo parágrafo.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "C",
+          "texto": "Na orientação de navios durante longas viagens no mar.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão com hipótese negada pelo personagem",
+          "diagnosticoPedagogico": "Sofia imaginou que o avô tivesse usado a bússola em navios, mas ele riu e afirmou que nunca foi marinheiro. Confira a última frase do segundo parágrafo.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "D",
+          "texto": "Na venda de engrenagens e chaves nas serras mineiras.",
+          "ehGabarito": false,
+          "categoriaErro": "Mistura de elementos de parágrafos diferentes",
+          "diagnosticoPedagogico": "As engrenagens e chaves ficavam sobre a bancada da oficina de relógios, não eram vendidas nas serras. Volte ao segundo parágrafo para rever o trabalho de topógrafo.",
+          "habilidadeRevisarCodigo": "D1"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D1-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Reportagem científica infantil",
+      "suporteMarkdown": "**Pesquisadores descobrem nova espécie de perereca na Serra do Mar**\n\nUma equipe de biólogos de universidades do Sudeste anunciou, em outubro, a descoberta de uma perereca até então desconhecida pela ciência em uma área preservada da Serra do Mar. O anfíbio mede menos de dois centímetros de comprimento e tem a pele verde-musgo salpicada de pontinhos dourados.\n\nEmbora os pesquisadores já percorressem aquela trilha havia mais de oito anos, o pequeno animal passou despercebido por muito tempo. Isso ocorreu porque a perereca só sai para se alimentar durante noites de chuva intensa e vive escondida no interior de bromélias presas aos galhos mais altos das árvores.\n\nA identificação só aconteceu depois que uma bióloga gravou um canto agudo diferente de todas as espécies registradas na região e decidiu investigar as plantas do alto da copa com equipamentos de escalada.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Segundo a reportagem, por que a nova espécie de perereca demorou tantos anos para ser descoberta?",
+      "resolucaoComentada": "No segundo parágrafo, o texto justifica explicitamente a demora: \"Isso ocorreu porque a perereca só sai para se alimentar durante noites de chuva intensa e vive escondida no interior de bromélias presas aos galhos mais altos das árvores.\"",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 204,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Porque ela vive em uma área onde os cientistas nunca haviam entrado.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com informação explícita",
+          "diagnosticoPedagogico": "O início do segundo parágrafo diz exatamente o contrário: os pesquisadores já percorriam aquela trilha havia mais de oito anos. Releia a segunda frase desse parágrafo.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "B",
+          "texto": "Porque ela vive escondida em bromélias altas e só sai em noites chuvosas.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "Porque seu canto é tão baixo que não consegue ser gravado na floresta.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de informação do texto",
+          "diagnosticoPedagogico": "No terceiro parágrafo, foi justamente a gravação do canto agudo que permitiu à bióloga encontrar a nova espécie. Volte ao segundo parágrafo para ler a causa da demora.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "D",
+          "texto": "Porque a cor dourada da pele só aparece durante o mês de outubro.",
+          "ehGabarito": false,
+          "categoriaErro": "Mistura de dados de parágrafos diferentes",
+          "diagnosticoPedagogico": "Outubro foi apenas o mês em que os biólogos anunciaram a descoberta, não um período em que a pele muda de cor. Confira o segundo parágrafo.",
+          "habilidadeRevisarCodigo": "D1"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D2-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Conto breve",
+      "suporteMarkdown": "**O guardião do portão**\n\nToda tarde, às cinco horas, o cachorro Paçoca ia até o portão de ferro e apoiava o focinho entre as grades. O carteiro já o conhecia bem e sempre acenava da calçada, enquanto o vizinho Seu Artur regava as plantas do jardim.\n\nAssim que ouvia o barulho da bicicleta de Mateus dobrando a esquina, **ele** abanava o rabo sem parar e soltava três latidos curtos de alegria. Era o sinal combinado de que a hora do passeio havia chegado.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No trecho \"**ele** abanava o rabo sem parar\", a palavra destacada substitui",
+      "resolucaoComentada": "As ações de abanar o rabo e soltar latidos curtos de alegria referem-se ao cachorro Paçoca, apresentado na primeira frase do texto esperando no portão.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 162,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o carteiro da rua.",
+          "ehGabarito": false,
+          "categoriaErro": "Associação a personagem inadequado ao sentido",
+          "diagnosticoPedagogico": "O carteiro apenas acenava da calçada. Observe o verbo seguinte: quem abana o rabo e late de alegria é o animal citado na primeira frase.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "B",
+          "texto": "o vizinho Seu Artur.",
+          "ehGabarito": false,
+          "categoriaErro": "Associação a substantivo masculino próximo",
+          "diagnosticoPedagogico": "Seu Artur estava regando as plantas do jardim; ele não abana o rabo nem solta latidos. Volte ao início do texto para identificar quem esperava no portão.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "C",
+          "texto": "o cachorro Paçoca.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "o menino Mateus.",
+          "ehGabarito": false,
+          "categoriaErro": "Proximidade física ignorando o sentido",
+          "diagnosticoPedagogico": "Mateus é o nome mais próximo de **ele**, mas ele está chegando de bicicleta. Quem o reconhece pelo barulho e abana o rabo é o cachorro Paçoca.",
+          "habilidadeRevisarCodigo": "D2"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D2-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Curiosidade científica",
+      "suporteMarkdown": "**Uma árvore diferente no quintal**\n\nQuem vê uma jabuticabeira carregada pela primeira vez logo nota algo incomum: em vez de crescerem na ponta dos galhos, as jabuticabas nascem grudadas diretamente no tronco e nos ramos mais grossos.\n\nPrimeiro surgem pequenas flores brancas que cobrem toda a casca da árvore. Poucas semanas depois, **a fruta** amadurece, ganha casca roxa bem escura e polpa branca adocicada, atraindo passarinhos de toda a vizinhança.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No segundo parágrafo, a expressão **a fruta** foi usada para retomar",
+      "resolucaoComentada": "No primeiro parágrafo, o texto apresenta as jabuticabas nascendo no tronco; no segundo, substitui esse nome por \"a fruta\", que amadurece com casca roxa e polpa branca adocicada.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 170,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a casca da árvore.",
+          "ehGabarito": false,
+          "categoriaErro": "Proximidade física ignorando o sentido",
+          "diagnosticoPedagogico": "A casca da árvore é o termo feminino mais próximo, mas é o lugar onde nascem as flores, e não o alimento doce que amadurece. Releia o primeiro parágrafo.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "B",
+          "texto": "a flor branca.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre elementos do ciclo natural",
+          "diagnosticoPedagogico": "As flores brancas aparecem antes, e semanas depois forma-se o que tem casca roxa e polpa doce. Volte à primeira frase para ver o nome do alimento.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "C",
+          "texto": "a jabuticabeira.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre a árvore e seu fruto",
+          "diagnosticoPedagogico": "Jabuticabeira é o nome da árvore inteira; a expressão **a fruta** retoma apenas aquilo que amadurece no tronco e atrai os passarinhos.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "D",
+          "texto": "a jabuticaba.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D2-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Crônica do cotidiano",
+      "suporteMarkdown": "**Férias de julho na chácara**\n\nNo primeiro sábado das férias, minha família pegou a estrada bem cedo rumo à chácara da tia Marta, no interior do estado. Paramos rapidamente em uma padaria na beira da rodovia para comprar pão de queijo e seguimos viagem cantando no carro.\n\nAssim que chegamos **lá**, corri para o pomar cheio de pés de mexerica e cumprimentei os dois cachorros que dormiam na varanda. Nada se compara ao silêncio daquele lugar.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No trecho \"Assim que chegamos **lá**\", a palavra destacada refere-se",
+      "resolucaoComentada": "A família saiu rumo à chácara da tia Marta e, depois de uma rápida parada na padaria, seguiu viagem até chegar **lá** — isto é, à chácara, onde ficam o pomar e a varanda.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 178,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "à chácara da tia Marta.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "à padaria na beira da rodovia.",
+          "ehGabarito": false,
+          "categoriaErro": "Proximidade física ignorando a progressão",
+          "diagnosticoPedagogico": "A padaria é o lugar mencionado mais perto de **lá**, mas a família apenas parou lá rapidamente e depois seguiu viagem até o destino final.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "C",
+          "texto": "à estrada rumo ao interior.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre percurso e destino",
+          "diagnosticoPedagogico": "A estrada foi o caminho percorrido pelo carro; o verbo \"chegamos\" indica o destino final da viagem anunciado na primeira frase.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "D",
+          "texto": "à varanda dos cachorros.",
+          "ehGabarito": false,
+          "categoriaErro": "Associação a lugar citado depois do advérbio",
+          "diagnosticoPedagogico": "A varanda só aparece depois de \"chegamos lá\", como parte do lugar onde a família acabou de entrar. Releia o destino no primeiro parágrafo.",
+          "habilidadeRevisarCodigo": "D2"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D2-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Narrativa breve",
+      "suporteMarkdown": "**A carta dentro da garrafa**\n\nDurante um passeio pela praia de manhã cedo, Beatriz avistou uma garrafa de vidro transparente quase coberta pela areia úmida. Curiosa, tirou a rolha com cuidado e descobriu uma carta enrolada lá dentro, escrita com tinta azul por uma criança de outra cidade.\n\nDepois de ler a mensagem duas vezes em voz alta para o irmão, a menina dobrou a folha com capricho e decidiu guardá-**la** na caixa de lembranças do seu quarto.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No trecho \"decidiu guardá-**la** na caixa de lembranças\", a palavra destacada refere-se",
+      "resolucaoComentada": "No segundo parágrafo, Beatriz lê a mensagem, dobra a folha e decide guardá-**la**. O pronome **la** retoma a folha/carta encontrada dentro da garrafa.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 192,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "à garrafa de vidro.",
+          "ehGabarito": false,
+          "categoriaErro": "Associação ao primeiro objeto feminino do texto",
+          "diagnosticoPedagogico": "A garrafa foi onde Beatriz achou o papel, mas antes de \"guardá-la\" o texto diz que ela leu a mensagem e dobrou a folha. Volte ao segundo parágrafo.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "B",
+          "texto": "à carta encontrada.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "à areia úmida da praia.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura desconectada do sentido da frase",
+          "diagnosticoPedagogico": "A areia apenas cobria a garrafa no início do passeio; não faz sentido dobrar areia para guardar. Releia o que Beatriz dobrou com capricho.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "D",
+          "texto": "à rolha da garrafa.",
+          "ehGabarito": false,
+          "categoriaErro": "Associação a substantivo feminino do parágrafo anterior",
+          "diagnosticoPedagogico": "A rolha foi retirada apenas para abrir a garrafa. Observe na mesma frase qual objeto Beatriz dobrou antes de guardar na caixa.",
+          "habilidadeRevisarCodigo": "D2"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D2-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Biografia breve",
+      "suporteMarkdown": "**O brasileiro que ajudou a popularizar o relógio de pulso**\n\nNo início do século XX, quase todos os homens usavam relógios de bolso presos por uma corrente. Em Paris, o aviador brasileiro Alberto Santos Dumont reclamou ao amigo joalheiro Louis Cartier que não conseguia tirar as mãos dos comandos de seus balões e aviões para ver as horas no bolso.\n\nCartier aceitou o desafio e criou um modelo com pulseira de couro feito especialmente para ficar preso ao pulso. Satisfeito com a praticidade da peça durante os voos, **o inventor** passou a usá-la todos os dias, e logo o novo acessório virou moda no mundo inteiro.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No segundo parágrafo, a expressão **o inventor** substitui o nome de",
+      "resolucaoComentada": "O trecho informa que \"o inventor\" ficou satisfeito com a praticidade da peça \"durante os voos\", pista que remete ao aviador brasileiro Alberto Santos Dumont, que pilotava balões e aviões.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 202,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Louis Cartier, o amigo joalheiro.",
+          "ehGabarito": false,
+          "categoriaErro": "Proximidade física ignorando a pista semântica",
+          "diagnosticoPedagogico": "Cartier é o nome próprio mais próximo no parágrafo, mas ele fabricou o relógio para o amigo. A pista \"durante os voos\" indica quem pilotava balões e aviões.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "B",
+          "texto": "um morador anônimo da cidade de Paris.",
+          "ehGabarito": false,
+          "categoriaErro": "Generalização fora da referência textual",
+          "diagnosticoPedagogico": "O texto não fala de um morador anônimo, e sim de um personagem nomeado no primeiro parágrafo que precisava ver as horas enquanto voava.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "C",
+          "texto": "um piloto desconhecido do século XX.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura parcial do texto",
+          "diagnosticoPedagogico": "O piloto não é desconhecido: seu nome completo foi apresentado no primeiro parágrafo antes do pedido feito ao amigo joalheiro.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "D",
+          "texto": "Alberto Santos Dumont, o aviador brasileiro.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D2-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Notícia escolar",
+      "suporteMarkdown": "**Coral infantil conquista prêmio em festival de música**\n\nOs vinte e quatro estudantes do coral da Escola Municipal Primavera venceram, no último domingo, o Festival Regional de Canções Populares. O grupo se apresentou no teatro da cidade diante de uma plateia lotada de familiares e de cinco jurados atentos.\n\n**Eles** ensaiaram duas vezes por semana durante seis meses para apresentar três músicas brasileiras acompanhadas por violão e flauta doce. O troféu ficará exposto na biblioteca da escola.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No início do segundo parágrafo, a palavra **Eles** refere-se",
+      "resolucaoComentada": "O verbo \"ensaiaram\" para apresentar três músicas brasileiras retoma os vinte e quatro estudantes do coral da Escola Municipal Primavera, vencedores do festival.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 176,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aos cinco jurados do festival.",
+          "ehGabarito": false,
+          "categoriaErro": "Proximidade física ignorando o sentido",
+          "diagnosticoPedagogico": "Os cinco jurados aparecem logo antes de **Eles**, mas eles estavam avaliando o festival, e não ensaiando para cantar no palco. Releia a primeira frase.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "B",
+          "texto": "aos estudantes do coral da escola.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "aos familiares que estavam na plateia.",
+          "ehGabarito": false,
+          "categoriaErro": "Associação a substantivo plural próximo",
+          "diagnosticoPedagogico": "Os familiares assistiram à apresentação na plateia; quem ensaiou por seis meses para apresentar as músicas foram os participantes do coral.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "D",
+          "texto": "aos instrumentos tocados no palco.",
+          "ehGabarito": false,
+          "categoriaErro": "Incompatibilidade semântica com o verbo",
+          "diagnosticoPedagogico": "Violão e flauta doce são instrumentos citados depois e não praticam a ação de ensaiar. Volte ao início da notícia para conferir o sujeito.",
+          "habilidadeRevisarCodigo": "D2"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D2-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Verbete de curiosidade científica",
+      "suporteMarkdown": "**Uma grande nadadora da floresta**\n\nAo contrário dos gatos domésticos, que geralmente fogem de água, a onça-pintada adora nadar e atravessa rios largos sem dificuldade. Em dias muito quentes, ela mergulha nas margens sombreadas para se refrescar e também para caçar peixes e jacarés.\n\nAlém de excelente nadadora, **o felino** consegue escalar troncos altos para descansar longe do chão úmido ou observar o movimento da mata lá de cima.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No segundo parágrafo, a expressão **o felino** retoma qual animal mencionado no texto?",
+      "resolucaoComentada": "O texto gira em torno da onça-pintada, chamada de \"excelente nadadora\" logo antes da expressão **o felino**, que retoma esse animal sem repetir seu nome.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 184,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O jacaré.",
+          "ehGabarito": false,
+          "categoriaErro": "Proximidade física ignorando o sentido",
+          "diagnosticoPedagogico": "O jacaré aparece no final do primeiro parágrafo apenas como presa da caçada, e não é um felino nem sobe em troncos. Veja qual animal é o tema do texto.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "B",
+          "texto": "O peixe.",
+          "ehGabarito": false,
+          "categoriaErro": "Associação a animal citado próximo",
+          "diagnosticoPedagogico": "Os peixes são alimento da caçadora e não escalam árvores. Observe a pista \"Além de excelente nadadora\" ligada ao animal principal do texto.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "C",
+          "texto": "A onça-pintada.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "O gato doméstico.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão com termo citado por contraste",
+          "diagnosticoPedagogico": "Os gatos domésticos são citados no início justamente porque fogem de água, em contraste com a excelente nadadora retomada no segundo parágrafo.",
+          "habilidadeRevisarCodigo": "D2"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D2-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Crônica do cotidiano",
+      "suporteMarkdown": "**O violão do tio Bento**\n\nSempre que tio Bento vinha almoçar no domingo, trazia consigo um estojo preto arranhado, um caderno antigo de cifras e seu violão de madeira clara. Depois da sobremesa, ele puxava um banquinho para a varanda e convidava todos os primos a sentar em roda.\n\nAntes de começar a primeira música, tio Bento conferia a afinação de cada corda com calma. Bastava encostar os dedos no braço de madeira para **o instrumento** preencher a casa inteira com melodias alegres que faziam até a vovó bater palmas.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No trecho \"para **o instrumento** preencher a casa inteira\", a expressão destacada substitui",
+      "resolucaoComentada": "As pistas \"afinação de cada corda\", \"braço de madeira\" e \"melodias alegres\" comprovam que a expressão **o instrumento** retoma \"seu violão de madeira clara\", citado no primeiro parágrafo.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 196,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o violão de madeira clara.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "o estojo preto arranhado.",
+          "ehGabarito": false,
+          "categoriaErro": "Associação a outro objeto da enumeração",
+          "diagnosticoPedagogico": "O estojo serve apenas para carregar e proteger o objeto musical. Observe as pistas \"afinação de cada corda\" e \"braço de madeira\" no segundo parágrafo.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "C",
+          "texto": "o caderno antigo de cifras.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre suporte musical e instrumento",
+          "diagnosticoPedagogico": "O caderno guarda as cifras das canções, mas não tem cordas nem produz melodias ao ser tocado. Volte à lista de objetos no primeiro parágrafo.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "D",
+          "texto": "o banquinho da varanda.",
+          "ehGabarito": false,
+          "categoriaErro": "Proximidade física com objeto do parágrafo anterior",
+          "diagnosticoPedagogico": "O banquinho serve apenas para tio Bento se sentar na varanda; o objeto com cordas afinadas que enche a casa de melodias é o violão.",
+          "habilidadeRevisarCodigo": "D2"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D2-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Carta pessoal",
+      "suporteMarkdown": "Salvador, 14 de outubro.\n\nQuerida prima Clara,\n\nHoje minha turma fez um passeio inesquecível ao aquário da cidade! Logo depois da bilheteria, passamos pela sala dos cavalos-marinhos e paramos na lanchonete para beber água porque estava muito quente.\n\nA parte de que mais gostei foi o túnel transparente que atravessa o tanque dos tubarões e das raias. Fiquei quase vinte minutos **ali**, olhando os peixes passarem bem acima da minha cabeça como se estivessem voando no azul.\n\nNa saída, comprei um chaveiro de tartaruga na loja de lembranças para você.\n\nUm abraço,\nMarina",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No trecho \"Fiquei quase vinte minutos **ali**\", a palavra destacada refere-se",
+      "resolucaoComentada": "Na frase imediatamente anterior a \"ali\", Marina diz que a parte preferida foi \"o túnel transparente que atravessa o tanque dos tubarões e das raias\", lugar onde os peixes passam acima de sua cabeça.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 204,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "à loja de lembranças da saída.",
+          "ehGabarito": false,
+          "categoriaErro": "Associação a lugar citado depois do advérbio",
+          "diagnosticoPedagogico": "Marina só visitou a loja de lembranças na saída, no parágrafo seguinte. Observe na frase anterior a **ali** onde os peixes nadavam acima de sua cabeça.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "B",
+          "texto": "à lanchonete onde beberam água.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de espaço do parágrafo anterior",
+          "diagnosticoPedagogico": "Na lanchonete a turma apenas bebeu água por causa do calor. Releia o início do segundo parágrafo para identificar o espaço retomado por **ali**.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "C",
+          "texto": "à sala dos cavalos-marinhos.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de ambiente do roteiro",
+          "diagnosticoPedagogico": "A sala dos cavalos-marinhos foi visitada logo após a bilheteria, no primeiro parágrafo. Veja qual local Marina descreve imediatamente antes de **ali**.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "D",
+          "texto": "ao túnel transparente dos tubarões.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D2-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Curiosidade científica",
+      "suporteMarkdown": "**Como o pica-pau não sente dor de cabeça?**\n\nQuando procura larvas e besouros sob a casca das árvores, o pica-pau consegue bater o bico no tronco até vinte vezes por segundo. Esse impacto constante é tão forte que deixaria qualquer outro animal tonto em poucos instantes.\n\nPara suportar batidas tão rápidas sem sofrer ferimentos, **seu** crânio conta com ossos esponjosos e músculos especiais que absorvem grande parte do choque e protegem o cérebro durante o trabalho.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No trecho \"**seu** crânio conta com ossos esponjosos\", a palavra destacada indica que o crânio pertence",
+      "resolucaoComentada": "Todo o texto responde por que o pica-pau não sente dor de cabeça ao bater o bico no tronco; portanto, \"seu crânio\" refere-se ao crânio do pica-pau.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 212,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ao besouro.",
+          "ehGabarito": false,
+          "categoriaErro": "Associação a outro animal citado no texto",
+          "diagnosticoPedagogico": "Os besouros são apenas o alimento procurado sob a casca da árvore, e não quem bate o bico no tronco. Releia o título e a primeira frase.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "B",
+          "texto": "a outro animal.",
+          "ehGabarito": false,
+          "categoriaErro": "Proximidade física ignorando a negação",
+          "diagnosticoPedagogico": "A frase anterior diz que \"qualquer outro animal\" ficaria tonto justamente por não ter essa proteção; **seu** retoma o animal principal do texto.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "C",
+          "texto": "ao pica-pau.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "ao tronco.",
+          "ehGabarito": false,
+          "categoriaErro": "Incompatibilidade de sentido com o substantivo",
+          "diagnosticoPedagogico": "Um tronco de árvore não possui crânio nem cérebro. Volte ao título para confirmar qual ser vivo suporta batidas tão rápidas sem se ferir.",
+          "habilidadeRevisarCodigo": "D2"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D2-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Notícia escolar",
+      "suporteMarkdown": "**Escola recebe novas caixas de jogos e livros para o recreio**\n\nNa manhã de quarta-feira, a coordenação da Escola Municipal Ipê recebeu duas grandes encomendas enviadas pela secretaria de educação: uma caixa cheia de jogos de tabuleiro e outra repleta de romances de aventura para a biblioteca.\n\nAntes mesmo do intervalo, a turma do 5º ano ajudou os professores a abrir a primeira embalagem e conferiu as peças de xadrez, dama e dominó. A diretora explicou que **esses** materiais ficarão disponíveis no pátio coberto todas as sextas-feiras.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No segundo parágrafo, a expressão **esses** materiais refere-se",
+      "resolucaoComentada": "Na frase imediatamente anterior, os alunos abriram a primeira embalagem (a caixa de jogos de tabuleiro) e conferiram as peças de xadrez, dama e dominó; logo, \"esses materiais\" retoma os jogos de tabuleiro.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 220,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aos romances de aventura da biblioteca.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre os dois itens da lista",
+          "diagnosticoPedagogico": "Os romances de aventura estavam na segunda caixa e vão para a biblioteca. O segundo parágrafo trata da primeira embalagem, com xadrez, dama e dominó.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "B",
+          "texto": "aos jogos de tabuleiro da primeira caixa.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "aos professores que ajudaram a turma.",
+          "ehGabarito": false,
+          "categoriaErro": "Incompatibilidade de sentido com o termo",
+          "diagnosticoPedagogico": "Professores são pessoas, não materiais. Releia a frase anterior para ver quais objetos foram conferidos dentro da primeira embalagem.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "D",
+          "texto": "aos espaços livres do pátio coberto.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca do objeto pelo local citado depois",
+          "diagnosticoPedagogico": "O pátio coberto é o lugar onde os itens ficarão disponíveis às sextas-feiras, e não os materiais recebidos na caixa. Confira a frase anterior.",
+          "habilidadeRevisarCodigo": "D2"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D2-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Curiosidade científica",
+      "suporteMarkdown": "**A dança secreta das abelhas**\n\nQuando uma abelha operária descobre um jardim florido com muito néctar, ela não guarda o segredo apenas para si. Assim que volta à colmeia, a visitante caminha sobre o favo desenhando um trajeto em formato de oito e balança o abdômen rapidamente enquanto se desloca.\n\nAo fazer **isso**, ela transmite às companheiras um mapa preciso: a inclinação do percurso aponta a direção das flores em relação ao Sol, e o tempo que dura a vibração indica a distância até o alimento.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No trecho \"Ao fazer **isso**, ela transmite às companheiras um mapa preciso\", a palavra destacada substitui a ação de",
+      "resolucaoComentada": "O pronome \"isso\" encapsula toda a ação descrita na frase anterior do primeiro parágrafo: caminhar sobre o favo desenhando um trajeto em formato de oito enquanto balança o abdômen rapidamente.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 232,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "andar em formato de oito balançando o abdômen sobre o favo.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "descobrir sozinha um jardim florido cheio de néctar doce.",
+          "ehGabarito": false,
+          "categoriaErro": "Retomada de trecho anterior distante",
+          "diagnosticoPedagogico": "Encontrar o jardim acontece antes de a abelha retornar à colmeia; a palavra **isso** retoma a dança realizada na frase imediatamente anterior.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "C",
+          "texto": "guardar todo o néctar das flores no fundo da própria colmeia.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação fora da ação retomada",
+          "diagnosticoPedagogico": "O texto não menciona o armazenamento de néctar nesse trecho. Volte à segunda frase do primeiro parágrafo para rever os movimentos da abelha.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "D",
+          "texto": "voar em direção ao Sol acompanhada pelas outras operárias.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão com explicação posterior ao pronome",
+          "diagnosticoPedagogico": "O Sol é citado apenas depois de **isso**, como ponto de referência do mapa comunicado. Observe a ação descrita antes do segundo parágrafo.",
+          "habilidadeRevisarCodigo": "D2"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D2-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Conto breve",
+      "suporteMarkdown": "**O pincel emprestado**\n\nNo começo da aula de artes, o professor Rodrigo pediu que Daniel fosse até o armário do corredor buscar a caixa de tintas guache. Enquanto o garoto voltava segurando os potes empilhados, o colega Tiago ergueu a mão para lembrar que precisava de um pincel fino para terminar o desenho de um barco.\n\nPerto da segunda fileira, Daniel quase tropeçou na mochila do monitor Pedro, mas conseguiu equilibrar toda a caixa sem derrubar nada. Logo em seguida, aproximou-se da carteira do amigo e entregou-**lhe** o pincel pedido antes de levar as tintas até a mesa do professor.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No trecho \"entregou-**lhe** o pincel pedido\", a palavra destacada refere-se",
+      "resolucaoComentada": "No primeiro parágrafo, quem pediu o pincel fino foi o colega Tiago. Ao se aproximar da carteira do amigo e entregar-**lhe** o pincel pedido, Daniel entrega o objeto a Tiago.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 242,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ao professor Rodrigo.",
+          "ehGabarito": false,
+          "categoriaErro": "Associação ao primeiro personagem citado",
+          "diagnosticoPedagogico": "O final da frase mostra que Daniel só foi até a mesa do professor depois para levar as tintas. Releia o primeiro parágrafo para ver quem pediu o pincel.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "B",
+          "texto": "ao monitor Pedro.",
+          "ehGabarito": false,
+          "categoriaErro": "Proximidade física com nome próprio recente",
+          "diagnosticoPedagogico": "Pedro é o nome próprio mais próximo de **lhe**, mas ele só aparece por causa da mochila no caminho. Confira no primeiro parágrafo quem precisava do pincel fino.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "C",
+          "texto": "ao colega Tiago.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "ao estudante Daniel.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre quem pratica e quem recebe a ação",
+          "diagnosticoPedagogico": "Daniel é quem carrega a caixa e faz a entrega; o pronome **lhe** indica o amigo que recebeu o pincel para terminar o desenho do barco.",
+          "habilidadeRevisarCodigo": "D2"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D2-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Reportagem ambiental infantil",
+      "suporteMarkdown": "**Luzes apagadas para proteger o nascimento na areia**\n\nTodos os anos, entre novembro e março, biólogos de uma reserva no litoral da Bahia acompanham centenas de ninhos de tartarugas marinhas enterrados na areia fofa. Durante esse período, voluntários fincam estacas de madeira ao redor de cada ponto para evitar que banhistas pisem nos ovos.\n\nQuando chega a hora de nascer, dezenas de filhotes rompem as cascas durante a madrugada e correm juntos em busca do brilho natural da Lua refletido nas ondas. Luzes fortes de postes ou casas próximas, porém, confundem os pequenos répteis e fazem com que sigam para o lado errado.\n\nPor causa desse perigo, a associação de moradores organiza encontros educativos nos bairros vizinhos e pede que as varandas fiquem apagadas nos meses de nascimento. Segundo a coordenadora do projeto, essa atitude simples é essencial para guiá-**los** em segurança até o oceano.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No final do último parágrafo, em \"guiá-**los** em segurança até o oceano\", a palavra destacada refere-se",
+      "resolucaoComentada": "Embora o pronome esteja no terceiro parágrafo, o sentido da frase (ser guiado em segurança até o oceano ao apagar luzes artificiais) retoma \"os filhotes\" (ou \"os pequenos répteis\") das tartarugas marinhas descritos no segundo parágrafo.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 252,
+      "aParam": 1.4,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aos moradores dos bairros vizinhos.",
+          "ehGabarito": false,
+          "categoriaErro": "Proximidade física com termo plural do parágrafo",
+          "diagnosticoPedagogico": "Os moradores são quem apaga as varandas para ajudar, e não quem precisa ser guiado até o oceano. Volte ao segundo parágrafo para ver quem corre rumo às ondas.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "B",
+          "texto": "aos biólogos e voluntários da reserva.",
+          "ehGabarito": false,
+          "categoriaErro": "Associação a personagens do início do texto",
+          "diagnosticoPedagogico": "Biólogos e voluntários protegem os ninhos na areia; o trecho sobre apagar as luzes busca proteger quem nasce durante a madrugada e segue para o mar.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "C",
+          "texto": "aos ninhos enterrados na areia fofa.",
+          "ehGabarito": false,
+          "categoriaErro": "Associação sem considerar o sentido do verbo",
+          "diagnosticoPedagogico": "Os ninhos ficam enterrados na praia e não caminham até o mar. Releia o segundo parágrafo para identificar quem rompe as cascas e busca a água.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "D",
+          "texto": "aos filhotes de tartaruga marinha.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    }
+  ]
+}

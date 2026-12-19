@@ -1,0 +1,1683 @@
+{
+  "versaoContrato": "1.0",
+  "itens": [
+    {
+      "codigoExterno": "SAEB-LP5-D3-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Crônica do cotidiano",
+      "suporteMarkdown": "**O passeio de domingo**\n\nNo domingo bem cedo, Henrique saiu para pedalar com o pai até o parque da cidade. Nos primeiros quarteirões, o trajeto era plano e tranquilo, mas logo os dois chegaram a uma rua muito **íngreme**. Para subir aquele trecho inclinado, Henrique precisou levantar do banco da bicicleta, fazer bastante força nos pedais e parar no meio do morro para recuperar o fôlego.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse texto, a palavra **íngreme** significa que a rua era",
+      "resolucaoComentada": "As pistas do texto — o contraste com 'trajeto plano' e as expressões 'subir aquele trecho inclinado', 'fazer bastante força nos pedais' e 'no meio do morro' — mostram que 'íngreme' significa muito inclinada e difícil de subir.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 165,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "estreita demais para passarem duas bicicletas juntas.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base no texto",
+          "diagnosticoPedagogico": "Releia a frase seguinte à palavra destacada: o texto fala em 'trecho inclinado' e 'morro', e não na largura da rua.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "B",
+          "texto": "muito inclinada e difícil de subir pedalando.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "cheia de buracos e pedras soltas no asfalto.",
+          "ehGabarito": false,
+          "categoriaErro": "Senso comum fora do contexto",
+          "diagnosticoPedagogico": "Apesar de buracos dificultarem o passeio, a pista do texto explica que o esforço foi para 'subir aquele trecho inclinado'.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "D",
+          "texto": "comprida e sem nenhuma árvore para fazer sombra.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base no texto",
+          "diagnosticoPedagogico": "O texto não menciona sol nem árvores; observe o contraste entre 'trajeto plano' e 'subir aquele trecho inclinado'.",
+          "habilidadeRevisarCodigo": "D3"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D3-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Diálogo escolar",
+      "suporteMarkdown": "**Desafio na biblioteca**\n\nNa sexta-feira, a turma do 5º ano participou de uma gincana de cálculo mental na biblioteca. Vitória havia praticado bastante durante a semana e, quando chegou sua vez no quadro, respondeu a todas as perguntas rapidamente e sem errar nenhuma conta.\n\nNo recreio, seu colega Davi a cumprimentou sorrindo:\n— Nossa, Vitória, você **tirou de letra** o desafio de hoje!",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Na fala de Davi, a expressão **tirou de letra** significa que Vitória",
+      "resolucaoComentada": "O texto informa que Vitória 'respondeu a todas as perguntas rapidamente e sem errar nenhuma conta'. Por isso, a expressão popular 'tirou de letra' indica que ela cumpriu o desafio com grande facilidade.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 175,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "conseguiu fazer o desafio com muita facilidade.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "escreveu as respostas usando letras bem grandes.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação literal de expressão figurada",
+          "diagnosticoPedagogico": "Aqui a expressão não fala do tamanho da escrita: releia o primeiro parágrafo e veja que Vitória acertou todas as contas com rapidez.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "C",
+          "texto": "apagou algumas letras que estavam no quadro.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação literal de expressão figurada",
+          "diagnosticoPedagogico": "Evite ler 'tirar' e 'letra' ao pé da letra; o elogio de Davi refere-se ao ótimo desempenho da colega na gincana.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "D",
+          "texto": "decidiu sair da competição antes de terminar.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de sentido no contexto",
+          "diagnosticoPedagogico": "Pelo texto, Vitória participou até o fim e não errou nenhuma conta; o comentário de Davi é um elogio à facilidade com que ela resolveu tudo.",
+          "habilidadeRevisarCodigo": "D3"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D3-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Notícia escolar",
+      "suporteMarkdown": "**Corrida do 5º ano anima manhã esportiva na escola**\n\nOntem de manhã, cerca de sessenta estudantes participaram da corrida de revezamento na pista do ginásio municipal. O aluno Caio correu as duas voltas finais em ritmo acelerado para ajudar sua equipe a conquistar o segundo lugar. Ao cruzar a linha de chegada, ele se deitou no colchonete com a respiração ofegante, completamente **esgotado**, e só voltou a conversar com os amigos depois de beber água e descansar por dez minutos.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse texto, a palavra **esgotado** significa que Caio estava",
+      "resolucaoComentada": "As pistas 'correu as duas voltas finais em ritmo acelerado', 'deitou no colchonete com a respiração ofegante' e 'descansar por dez minutos' confirmam que 'esgotado' significa muito cansado e sem forças.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 180,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sem vagas disponíveis para correr outra prova.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre sentidos de palavra polissêmica",
+          "diagnosticoPedagogico": "Usamos 'esgotado' para ingressos ou vagas quando acabam, mas aqui a palavra descreve o estado físico de Caio após correr muito.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "B",
+          "texto": "chateado por terminar a corrida em segundo lugar.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação emocional sem pista textual",
+          "diagnosticoPedagogico": "O texto não fala em tristeza; observe as pistas físicas 'respiração ofegante' e a necessidade de 'descansar por dez minutos'.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "C",
+          "texto": "preocupado porque perdeu sua garrafa de água.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura fragmentada do texto",
+          "diagnosticoPedagogico": "Caio bebeu água depois da prova, mas o texto não diz que perdeu a garrafa; repare no esforço da corrida e na respiração ofegante.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "D",
+          "texto": "sem forças e muito cansado depois da corrida.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D3-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Fábula curta",
+      "suporteMarkdown": "**A ponte de bambu**\n\nDepois de uma noite chuvosa, o coelho e o jabuti chegaram a uma antiga ponte de bambu sobre o riacho. O coelho queria atravessar correndo, mas o jabuti parou na beirada e bateu devagar na primeira tábua com a pata. Por **precaução**, ele testou cada pedaço de madeira antes de avançar, verificando se não havia partes podres ou escorregadias. Assim, os dois cruzaram o riacho sem sofrer nenhum acidente.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No texto, a palavra **precaução** indica que o jabuti agiu com",
+      "resolucaoComentada": "O texto explica logo em seguida a atitude do jabuti: 'testou cada pedaço de madeira antes de avançar, verificando se não havia partes podres ou escorregadias', evitando acidentes. Logo, 'precaução' significa cuidado preventivo contra perigos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 195,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pressa para chegar antes do coelho.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão do sentido contextual",
+          "diagnosticoPedagogico": "Quem queria atravessar correndo era o coelho; o jabuti parou e verificou cada tábua devagar para evitar acidentes.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "B",
+          "texto": "vontade de molhar as patas na água.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base no texto",
+          "diagnosticoPedagogico": "O jabuti queria atravessar a ponte em segurança, não entrar no riacho; observe o trecho 'verificando se não havia partes podres'.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "C",
+          "texto": "cuidado para evitar um possível perigo.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "preguiça de caminhar rápido na ponte.",
+          "ehGabarito": false,
+          "categoriaErro": "Senso comum sobre personagem",
+          "diagnosticoPedagogico": "O texto mostra que o jabuti caminhou devagar por segurança, e não por preguiça: ele testou cada tábua para ninguém se machucar.",
+          "habilidadeRevisarCodigo": "D3"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D3-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Postagem digital escolar",
+      "suporteMarkdown": "**Mural Digital — Escola Municipal Ipê-Amarelo**\n*Postado hoje às 11h15*\n\nDepois da ventania de ontem à noite, o jardim da escola amanheceu coberto de galhos e folhas secas. Quando a professora perguntou quem poderia ajudar na limpeza antes do recreio, a aluna Letícia **arregaçou as mangas**: pegou uma vassoura, encheu três sacos grandes de folhas e ainda endireitou os vasos que tinham tombado perto do muro. Em menos de meia hora, com o exemplo dela e o apoio da turma, o jardim ficou limpinho de novo!",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nessa postagem, a expressão **arregaçou as mangas** quer dizer que Letícia",
+      "resolucaoComentada": "Logo após os dois-pontos, o texto detalha que Letícia pegou a vassoura, recolheu folhas e endireitou os vasos. Portanto, a expressão figurada 'arregaçou as mangas' significa que ela começou a trabalhar com muita disposição.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 205,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dobrou a blusa do uniforme porque sentiu calor.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação literal de expressão figurada",
+          "diagnosticoPedagogico": "A expressão é figurada e não fala sobre o clima; leia o que aparece depois dos dois-pontos para ver a atitude ativa de Letícia.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "B",
+          "texto": "começou a trabalhar com disposição e empenho.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "recolheu frutas caídas no chão perto do muro.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão lexical por homonímia",
+          "diagnosticoPedagogico": "Aqui a palavra 'mangas' não se refere à fruta; observe que o texto fala de galhos, folhas secas, vassoura e limpeza do jardim.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "D",
+          "texto": "pediu à turma que fizesse a limpeza sozinha.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com as pistas do texto",
+          "diagnosticoPedagogico": "Pelo contrário: Letícia foi a primeira a pegar a vassoura e deu o exemplo para os colegas participarem do mutirão.",
+          "habilidadeRevisarCodigo": "D3"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D3-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Carta pessoal",
+      "suporteMarkdown": "Curitiba, 18 de abril.\n\nQuerida prima Júlia,\n\nOntem fomos visitar o planetário da cidade com a minha turma da escola. Quando as luzes se apagaram e o teto redondo se transformou em um céu cheio de estrelas brilhantes e planetas gigantes girando bem perto de nós, todo mundo **ficou de queixo caído**! Eu nunca tinha visto nada tão bonito e incrível na minha vida.\n\nQuando você vier nas férias, precisamos ir juntas!\n\nUm abraço,\nAmanda",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nessa carta, a expressão **ficou de queixo caído** significa que a turma",
+      "resolucaoComentada": "A frase seguinte ('Eu nunca tinha visto nada tão bonito e incrível na minha vida') confirma que a expressão popular 'ficar de queixo caído' expressa grande admiração e surpresa positiva.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 180,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ficou muito impressionada e admirada.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "sentiu sono quando a sala escureceu.",
+          "ehGabarito": false,
+          "categoriaErro": "Associação fora do contexto",
+          "diagnosticoPedagogico": "As luzes se apagaram para projetar as estrelas, mas a frase seguinte mostra entusiasmo ('tão bonito e incrível'), e não sono.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "C",
+          "texto": "machucou o rosto olhando para o teto.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação literal de expressão figurada",
+          "diagnosticoPedagogico": "'Queixo caído' é uma expressão figurada para admiração, não um acidente físico; releia o elogio que Amanda faz logo depois.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "D",
+          "texto": "ficou com medo dos planetas gigantes.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de sentimento inferido",
+          "diagnosticoPedagogico": "Amanda descreve o passeio como 'bonito e incrível' e até convida a prima para voltar lá, o que mostra encanto, e não medo.",
+          "habilidadeRevisarCodigo": "D3"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D3-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Poema curto",
+      "suporteMarkdown": "**Lá no alto da serra**\n\nSubimos a trilha entre pedras e flores,\nSentindo no rosto o vento soprando,\nAté encontrar o antigo **mirante**\nDe onde a cidade se vê descansando.\n\nDali enxergamos telhados pequenos,\nO rio brilhando feito fita no chão,\nAs nuvens passando bem perto da gente\nE o verde das matas na imensidão.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse poema, a palavra **mirante** refere-se a um",
+      "resolucaoComentada": "O verso seguinte ('De onde a cidade se vê descansando') e a segunda estrofe ('Dali enxergamos telhados pequenos, o rio brilhando...') mostram que o mirante é um lugar alto destinado a observar a paisagem.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 185,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "rio estreito que brilha no meio da mata.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre elementos da cena",
+          "diagnosticoPedagogico": "O rio é uma das coisas enxergadas a partir do mirante ('Dali enxergamos... o rio'), e não o próprio mirante.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "B",
+          "texto": "caminho de terra cheio de pedras e flores.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre palavras próximas no texto",
+          "diagnosticoPedagogico": "Esse caminho cheio de pedras e flores é a 'trilha' mencionada no primeiro verso; o mirante fica no final da subida.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "C",
+          "texto": "lugar elevado de onde se vê a paisagem.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "vento forte que sopra perto das nuvens.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre elementos da cena",
+          "diagnosticoPedagogico": "O vento sopra durante a caminhada; observe o verso logo abaixo de 'mirante': 'De onde a cidade se vê descansando'.",
+          "habilidadeRevisarCodigo": "D3"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D3-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Receita culinária",
+      "suporteMarkdown": "**Brigadeiro de colher da tia Sônia**\n\n**Ingredientes:**\n- 1 lata de leite condensado;\n- 3 colheres de sopa de cacau em pó;\n- 1 colher de sopa de manteiga.\n\n**Modo de preparo:**\n1. Misture todos os ingredientes em uma panela antes de ligar o fogão.\n2. Peça ajuda a um adulto para cozinhar em fogo baixo, mexendo sempre com uma colher de pau.\n3. Quando o creme engrossar e começar a soltar do fundo da panela, o doce atingiu o **ponto** ideal.\n4. Desligue o fogo, espere esfriar e sirva em potinhos.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No passo 3 da receita, a palavra **ponto** foi usada com o sentido de",
+      "resolucaoComentada": "Na culinária, a pista 'Quando o creme engrossar e começar a soltar do fundo da panela' mostra que atingir o 'ponto' significa alcançar a consistência certa de cozimento para desligar o fogo.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 200,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sinal usado para encerrar uma frase escrita.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre sentidos de palavra polissêmica",
+          "diagnosticoPedagogico": "Na língua escrita, 'ponto' pode ser um sinal de pontuação, mas em uma receita culinária ele indica o estado certo do preparo no fogo.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "B",
+          "texto": "lugar onde os passageiros aguardam o ônibus.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre sentidos de palavra polissêmica",
+          "diagnosticoPedagogico": "'Ponto' tem vários significados diferentes; releia o passo 3 e veja que aqui ele se relaciona ao creme engrossando na panela.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "C",
+          "texto": "marcação feita no placar durante um jogo.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre sentidos de palavra polissêmica",
+          "diagnosticoPedagogico": "No esporte, 'ponto' indica pontuação no placar, mas nesse passo da receita ele sinaliza o momento certo de desligar o fogão.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "D",
+          "texto": "consistência certa de cozimento do doce.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D3-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Narrativa escolar",
+      "suporteMarkdown": "**Um novo amigo na turma**\n\nNo primeiro dia de aula, o aluno novo, Gabriel, sentou-se no fundo da sala e permaneceu quieto, olhando apenas para o caderno. Ninguém sabia muito bem como iniciar uma conversa com ele.\n\nNa hora do trabalho em grupo, Mariana mostrou seu estojo em formato de dinossauro e perguntou se ele também gostava de fósseis. A pergunta **quebrou o gelo**: Gabriel sorriu na mesma hora e passou o resto da manhã conversando animado sobre museus com os novos colegas.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse texto, a expressão **quebrou o gelo** significa que a pergunta de Mariana",
+      "resolucaoComentada": "Antes da pergunta, Gabriel estava quieto e ninguém sabia como falar com ele; depois dela, 'sorriu na mesma hora e passou o resto da manhã conversando animado'. Portanto, 'quebrou o gelo' significa que acabou com a timidez inicial.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 210,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "deixou a sala de aula menos fria naquela manhã.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação literal de expressão figurada",
+          "diagnosticoPedagogico": "A palavra 'gelo' aqui não fala da temperatura do ambiente, mas da distância e da timidez entre Gabriel e os colegas.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "B",
+          "texto": "acabou com a timidez e facilitou a conversa.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "fez o estojo cair e rachar no chão da sala.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação literal de expressão figurada",
+          "diagnosticoPedagogico": "Não houve nenhum objeto quebrado na história; observe o que mudou logo depois: Gabriel sorriu e começou a conversar animado.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "D",
+          "texto": "atrapalhou a atividade em grupo da turma.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com o desfecho do texto",
+          "diagnosticoPedagogico": "A pergunta teve um efeito positivo: aproximou o colega novo e deixou o trabalho em grupo mais agradável.",
+          "habilidadeRevisarCodigo": "D3"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D3-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Verbete de curiosidade científica",
+      "suporteMarkdown": "**Estradas invisíveis no oceano**\n\nQuem observa o mar da areia da praia nem imagina que, sob as ondas, existem verdadeiras estradas de água em movimento. As tartarugas-marinhas recém-nascidas aproveitam uma forte **corrente** oceânica para viajar centenas de quilômetros sem gastar tanta energia. Como se estivessem em uma esteira rolante natural, elas se deixam levar pelo fluxo da água até regiões mais quentes e ricas em alimento.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse texto, a palavra **corrente** foi empregada com o sentido de",
+      "resolucaoComentada": "As pistas 'estradas de água em movimento', 'esteira rolante natural' e 'fluxo da água' deixam claro que, nesse contexto científico, 'corrente' refere-se ao deslocamento contínuo das águas do oceano.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 215,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "deslocamento contínuo das águas do mar.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "peça de elos metálicos usada para prender.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre sentidos de palavra polissêmica",
+          "diagnosticoPedagogico": "Embora 'corrente' possa nomear um objeto de metal, observe o texto: ele compara a corrente oceânica a 'estradas de água em movimento'.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "C",
+          "texto": "energia elétrica que percorre os fios das casas.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre sentidos de palavra polissêmica",
+          "diagnosticoPedagogico": "Esse sentido é usado para eletricidade; no texto, a pista 'fluxo da água' mostra que se trata do movimento do próprio mar.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "D",
+          "texto": "costume muito comum entre visitantes da praia.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre sentidos de palavra polissêmica",
+          "diagnosticoPedagogico": "'Corrente' também pode significar 'habitual', mas aqui é um substantivo acompanhado de 'oceânica', indicando o movimento da água.",
+          "habilidadeRevisarCodigo": "D3"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D3-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Crônica escolar",
+      "suporteMarkdown": "**O caderno de despedida**\n\nNo último dia de aula antes de Rafael se mudar para outro estado, os colegas do 5º ano entregaram a ele um caderno cheio de desenhos e recados carinhosos. Quando Rafael abriu a primeira página e começou a ler as mensagens em voz alta, **deu um nó na garganta**: sua voz falhou, seus olhos se encheram de lágrimas e ele precisou parar alguns segundos antes de agradecer o presente com um sorriso emocionado.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse texto, a expressão **deu um nó na garganta** indica que Rafael",
+      "resolucaoComentada": "As pistas logo após os dois-pontos ('sua voz falhou, seus olhos se encheram de lágrimas' e 'sorriso emocionado') mostram que a expressão figurada descreve forte emoção e vontade de chorar.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 225,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "engasgou por ler depressa demais na frente da turma.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação física/literal de expressão figurada",
+          "diagnosticoPedagogico": "O texto não diz que Rafael leu rápido; repare nos olhos cheios de lágrimas e no 'sorriso emocionado' durante a despedida.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "B",
+          "texto": "ficou com dor de garganta ao falar em voz alta.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação literal de expressão figurada",
+          "diagnosticoPedagogico": "'Nó na garganta' não indica uma doença física aqui, e sim a sensação emocional causada pela despedida dos amigos.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "C",
+          "texto": "ficou muito emocionado e quase chorou ao ler.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "esqueceu as palavras que queria dizer aos colegas.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura incompleta das pistas textuais",
+          "diagnosticoPedagogico": "Rafael parou por alguns segundos por causa da forte emoção com os recados, e não por esquecimento.",
+          "habilidadeRevisarCodigo": "D3"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D3-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Conto curto",
+      "suporteMarkdown": "**O primeiro mergulho**\n\nNa primeira aula de natação no clube, Tiago ficou sentado na borda da piscina molhando apenas a ponta dos pés. O professor o chamou com calma e estendeu a mão, mas o menino continuou **relutante**: olhava para a água funda, dava um passinho para a frente e logo recuava, dizendo que preferia entrar só na semana seguinte. Apenas depois de segurar uma prancha colorida é que ele finalmente criou coragem para mergulhar.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse conto, a palavra **relutante** mostra que Tiago estava",
+      "resolucaoComentada": "O comportamento descrito após os dois-pontos ('dava um passinho para a frente e logo recuava, dizendo que preferia entrar só na semana seguinte') comprova que 'relutante' significa hesitante, resistindo em fazer algo.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 235,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "animado e com pressa para entrar na piscina.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão do sentido contextual",
+          "diagnosticoPedagogico": "Releia o trecho depois de 'relutante': Tiago recuava e queria deixar para a semana seguinte, o oposto de ter pressa.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "B",
+          "texto": "brilhando de suor por causa do calor no clube.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão por semelhança sonora",
+          "diagnosticoPedagogico": "Cuidado para não confundir 'relutante' com 'reluzente' (que brilha)! As pistas do texto mostram que o menino recuava sem coragem de entrar.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "C",
+          "texto": "chateado porque esqueceu sua prancha em casa.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base no texto",
+          "diagnosticoPedagogico": "A prancha aparece no final como apoio para ele criar coragem; antes disso, a dificuldade de Tiago era a insegurança diante da água funda.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "D",
+          "texto": "hesitante e resistindo a entrar na água funda.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D3-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Entrevista infantil",
+      "suporteMarkdown": "**Jornal da Turma entrevista a botânica Dra. Cecília**\n\n**Repórter mirim:** Por que a flor do cacto dama-da-noite desperta tanta curiosidade?\n**Dra. Cecília:** Porque sua floração é **efêmera**. Os botões demoram semanas para crescer, mas as pétalas brancas e perfumadas só se abrem depois do pôr do sol e, antes mesmo de a manhã seguinte esquentar o jardim, já começam a murchar. Quem perde aquela única madrugada precisa esperar o próximo ano para ver o espetáculo outra vez.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Na resposta da botânica, a palavra **efêmera** indica que a floração da planta é",
+      "resolucaoComentada": "O contraste entre 'demoram semanas para crescer' e 'se abrem depois do pôr do sol e, antes mesmo de a manhã seguinte esquentar, já começam a murchar' (durando apenas uma única madrugada) demonstra que 'efêmera' significa passageira, de curtíssima duração.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 245,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "muito cheirosa e fácil de perceber a distância.",
+          "ehGabarito": false,
+          "categoriaErro": "Associação a outro atributo citado no texto",
+          "diagnosticoPedagogico": "A flor realmente é perfumada, mas a explicação principal dada pela botânica destaca o tempo curtíssimo em que ela fica aberta.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "B",
+          "texto": "de curtíssima duração, acabando muito depressa.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "difícil de cuidar porque cresce apenas em cactos.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base no texto",
+          "diagnosticoPedagogico": "A entrevistada não fala de dificuldade de cultivo; releia o trecho 'aquela única madrugada' para perceber a ideia de pouca duração.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "D",
+          "texto": "muito colorida e cheia de pétalas bem grandes.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com detalhes do texto",
+          "diagnosticoPedagogico": "O texto informa que as pétalas são brancas, não coloridas, e explica 'efêmera' pelo fato de a flor abrir à noite e murchar ao amanhecer.",
+          "habilidadeRevisarCodigo": "D3"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D3-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Narrativa de aventura",
+      "suporteMarkdown": "**O atalho na gincana do parque**\n\nDurante uma gincana de orientação no parque ecológico, Renato insistiu que o caminho pela ponte de pedra era mais rápido do que a estrada de terra sugerida por Bianca. Mesmo quando sua equipe precisou subir degraus escorregadios e demorou bem mais do que o previsto, ele teimava em afirmar que chegariam na frente.\n\nSó quando avistaram o grupo de Bianca já descansando calmamente perto do lago é que Renato **deu o braço a torcer** e admitiu diante de todos que o plano da colega era mesmo melhor.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No último parágrafo, a expressão **deu o braço a torcer** significa que Renato",
+      "resolucaoComentada": "Renato teimou durante todo o percurso, mas ao ver a equipe de Bianca já no lago, 'admitiu diante de todos que o plano da colega era mesmo melhor'. Logo, 'dar o braço a torcer' significa deixar a teimosia de lado e reconhecer que estava errado.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 255,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "reconheceu que estava errado após resistir muito.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "machucou o braço ao subir os degraus molhados.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação literal de expressão figurada",
+          "diagnosticoPedagogico": "Apesar de os degraus serem escorregadios, a expressão não indica um machucado; observe a pista logo depois: 'admitiu... que o plano da colega era mesmo melhor'.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "C",
+          "texto": "segurou o braço da colega para correr até o lago.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação literal de expressão figurada",
+          "diagnosticoPedagogico": "As duas equipes foram por caminhos separados; a expressão figurada refere-se a ceder depois de tanta teimosia.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "D",
+          "texto": "disse que só perdeu por causa da ponte de pedra.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura que ignora a concessão final",
+          "diagnosticoPedagogico": "Em vez de dar desculpas, Renato reconheceu abertamente o acerto de Bianca; releia o trecho após a expressão em destaque.",
+          "habilidadeRevisarCodigo": "D3"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D4-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Narrativa breve",
+      "suporteMarkdown": "**Cheiro de manhã cedo**\n\nLogo que a porta se abriu, o sininho tocou e um perfume quentinho de massa assada invadiu o ar. Atrás do balcão de vidro repleto de sonhos, roscas e pães franceses recém-saídos do forno, Seu Osvaldo colocou a luva térmica, pegou um saco de papel e chamou a próxima pessoa da fila:\n— Quantos pãezinhos vai levar hoje, dona Carla?",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Pelas pistas do texto, pode-se concluir que essa cena acontece em uma",
+      "resolucaoComentada": "O texto não escreve a palavra 'padaria', mas pistas claras — cheiro de massa assada, balcão de vidro com sonhos, roscas e pães franceses saindo do forno, fila e saco de papel — permitem inferir com segurança que o lugar é uma padaria.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 165,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D4", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "feira livre de frutas e verduras.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem pistas no texto",
+          "diagnosticoPedagogico": "Na cena há porta com sininho, balcão de vidro e forno com pães franceses, elementos típicos de um comércio fechado de pães.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "B",
+          "texto": "cozinha da casa de dona Carla.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura fragmentada das pistas",
+          "diagnosticoPedagogico": "Embora exista forno, o texto cita fila de clientes, balcão de vidro e atendimento feito por Seu Osvaldo com saco de papel.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "C",
+          "texto": "padaria frequentada por moradores.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "lanchonete dentro de um cinema.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem pistas no texto",
+          "diagnosticoPedagogico": "Pães franceses, roscas, sonhos assados na hora e a pergunta sobre quantos pãezinhos levar são pistas claras de uma padaria.",
+          "habilidadeRevisarCodigo": "D4"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D4-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Bilhete",
+      "suporteMarkdown": "Oi, tio Marcos!\n\nLembre de chegar aqui em casa antes das seis da tarde e estacionar o carro na outra rua. A gente já pendurou as bexigas na sala, escondeu o bolo de chocolate na geladeira e combinou de apagar todas as luzes quando a vovó girar a chave na porta. Não conte nada para ela no telefone!\n\nBeijos,\nLívia",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Pela leitura do bilhete, pode-se concluir que a família está preparando",
+      "resolucaoComentada": "As pistas combinadas — bexigas na sala, bolo escondido, estacionar o carro em outra rua, apagar as luzes quando a avó chegar e o pedido 'Não conte nada para ela' — permitem inferir que se trata de uma festa surpresa para a avó.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 175,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D4", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "um conserto na rede elétrica da sala de casa.",
+          "ehGabarito": false,
+          "categoriaErro": "Apego literal a um detalhe isolado",
+          "diagnosticoPedagogico": "Apagar as luzes não indica problema elétrico aqui: junte essa pista às bexigas, ao bolo escondido e ao segredo combinado.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "B",
+          "texto": "uma festa surpresa para comemorar com a avó.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "uma viagem de carro com o tio no fim de semana.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem pistas no texto",
+          "diagnosticoPedagogico": "O tio precisa estacionar na outra rua apenas para a avó não ver o carro e desconfiar do encontro em casa.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "D",
+          "texto": "uma aula de culinária para decorar um bolo.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura fragmentada presa a uma palavra",
+          "diagnosticoPedagogico": "O bolo já está pronto e escondido na geladeira; observe todas as pistas juntas, inclusive o segredo no telefone.",
+          "habilidadeRevisarCodigo": "D4"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D4-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de campanha cultural",
+      "suporteMarkdown": "Observe o cartaz afixado na entrada da biblioteca municipal.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz da Biblioteca Municipal divulgando a Feira de Troca de Gibis e Livros no sábado, das 9h às 13h, na Praça da Leitura, informando que cada exemplar já lido, limpo e sem páginas faltando vale um cupom para escolher outro, sem nenhum custo.",
+        "selo": "BIBLIOTECA MUNICIPAL",
+        "titulo": "FEIRA DE TROCA DE GIBIS E LIVROS",
+        "subtitulo": "Sábado, das 9h às 13h • Praça da Leitura",
+        "destaques": [
+          "Traga até 3 livros ou gibis infantis que você já leu",
+          "Os exemplares precisam estar limpos e sem páginas faltando",
+          "Cada exemplar entregue vale um cupom para escolher outro",
+          "Não é necessário pagar nada para participar"
+        ],
+        "rodape": "Realização: Secretaria de Cultura • Entrada Livre"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Com base nas informações desse cartaz, pode-se concluir que, para levar um livro para casa, o visitante precisa",
+      "resolucaoComentada": "O cartaz explica que não se paga nada e que 'cada exemplar entregue vale um cupom para escolher outro', exigindo que estejam 'limpos e sem páginas faltando'. Assim, conclui-se que é preciso entregar um livro ou gibi em bom estado para realizar a troca.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 180,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D4", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "entregar um livro ou gibi em bom estado para fazer a troca.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "pagar uma taxa na entrada da biblioteca antes do evento.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com informação do cartaz",
+          "diagnosticoPedagogico": "Releia o último tópico e o rodapé do cartaz: a participação é gratuita ('Não é necessário pagar nada' e 'Entrada Livre').",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "C",
+          "texto": "comprar um cupom na praça antes das nove horas da manhã.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação incorreta das regras",
+          "diagnosticoPedagogico": "O cupom não é vendido; o cartaz esclarece que ele é recebido em troca de cada livro ou gibi entregue pelo participante.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "D",
+          "texto": "doar apenas livros novos que nunca tenham sido lidos antes.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com informação do cartaz",
+          "diagnosticoPedagogico": "O primeiro tópico pede livros ou gibis 'que você já leu', desde que estejam limpos e inteiros, sem páginas faltando.",
+          "habilidadeRevisarCodigo": "D4"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D4-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Crônica do cotidiano",
+      "suporteMarkdown": "**O vaso na janela**\n\nDurante dois meses inteiros, Murilo regou o pequeno vaso de girassol na janela da cozinha, mediu o caule com uma régua toda terça-feira e protegeu a muda quando ventava forte. Naquela manhã, ao ver a primeira pétala amarela se abrindo em direção ao sol, ele ficou parado diante do vidro com um sorriso largo, chamou o pai às pressas e tirou três fotos da planta antes mesmo de tomar café.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Pelas atitudes de Murilo no final do texto, pode-se concluir que ele ficou",
+      "resolucaoComentada": "Murilo cuidou da planta por dois meses e, ao vê-la florescer, abriu um sorriso largo, chamou o pai para mostrar e tirou três fotos na hora. Essas pistas revelam sua grande alegria e orgulho pelo resultado.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 195,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D4", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "preocupado porque a flor abriu antes da hora.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação contrária às pistas emocionais",
+          "diagnosticoPedagogico": "O 'sorriso largo' e o gesto de fotografar a planta mostram comemoração e entusiasmo, não preocupação.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "B",
+          "texto": "atrasado para a aula por esquecer o café da manhã.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base no texto",
+          "diagnosticoPedagogico": "O texto cita 'antes mesmo de tomar café' para mostrar a empolgação imediata de Murilo, e não um atraso escolar.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "C",
+          "texto": "surpreso por não saber que flor havia nascido.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com o início do texto",
+          "diagnosticoPedagogico": "Logo na primeira frase o texto já diz que Murilo cuidava de um 'pequeno vaso de girassol'; ele sabia qual era a planta.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "D",
+          "texto": "muito feliz e orgulhoso com o resultado do cuidado.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D4-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Poema curto",
+      "suporteMarkdown": "**Noite de bandeirinhas**\n\nO céu do quintal ficou colorido\nDe papel de seda balançando ao vento.\nTem chapéu de palha, camisa xadrez\nE uma sanfona tocando no centro.\n\nDa barraca sobe um cheiro gostoso\nDe milho cozido e pipoca estalando,\nEnquanto os pares formam grande roda\nE o marcador grita o passo da dança.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Reunindo as pistas do poema, pode-se concluir que o texto descreve",
+      "resolucaoComentada": "Bandeirinhas de papel de seda, chapéu de palha, camisa xadrez, sanfona, barraca de milho cozido e pipoca, pares em roda e marcador gritando passos são elementos característicos de uma festa junina com quadrilha.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 205,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D4", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "um desfile de carnaval nas ruas da cidade.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre manifestações culturais",
+          "diagnosticoPedagogico": "Observe os trajes e a música citados: chapéu de palha, camisa xadrez, sanfona e marcador de passos são típicos das festas de junho.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "B",
+          "texto": "uma colheita de milho na lavoura do sítio.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura fragmentada de um único elemento",
+          "diagnosticoPedagogico": "O milho aparece cozido em uma barraca junto com pipoca, bandeirinhas e dança em pares, indicando uma comemoração festiva.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "C",
+          "texto": "uma festa junina com dança de quadrilha.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "uma feira de artesanato na praça do bairro.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem pistas no texto",
+          "diagnosticoPedagogico": "O poema se passa à noite em um quintal com bandeirinhas, sanfona, trajes xadrez e pares dançando em roda.",
+          "habilidadeRevisarCodigo": "D4"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D4-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Narrativa breve",
+      "suporteMarkdown": "**O mistério da almofada**\n\nQuando Juliana chegou da escola e abriu a porta da sala, encontrou pedaços de espuma branca espalhados pelo tapete e uma capa de almofada rasgada ao lado do sofá. No cantinho da varanda, Totó estava deitado com as orelhas abaixadas, sem abanar o rabo e com um fiapo de tecido azul preso bem na ponta do focinho.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Pelas pistas apresentadas no texto, pode-se concluir que",
+      "resolucaoComentada": "A postura acuada do cachorro ('orelhas abaixadas, sem abanar o rabo') somada à pista material decisiva ('um fiapo de tecido azul preso bem na ponta do focinho') permite inferir que Totó rasgou a almofada.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 180,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D4", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o vento forte entrou pela janela e rasgou o sofá.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem pistas no texto",
+          "diagnosticoPedagogico": "Não há menção a vento ou janela aberta; releia a frase final e observe o fiapo de tecido no focinho de Totó.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "B",
+          "texto": "Totó foi o responsável por rasgar a almofada da sala.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "Totó passou a manhã dormindo na varanda sem se mexer.",
+          "ehGabarito": false,
+          "categoriaErro": "Ignorância das pistas implícitas",
+          "diagnosticoPedagogico": "Se Totó não tivesse mexido na almofada, não teria um fiapo de tecido no focinho nem ficaria com as orelhas abaixadas.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "D",
+          "texto": "Juliana esqueceu a espuma sobre o tapete antes de sair.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem pistas no texto",
+          "diagnosticoPedagogico": "O texto não sugere que Juliana rasgou a almofada; a expressão culpada do cachorro e o fiapo no focinho apontam o verdadeiro autor.",
+          "habilidadeRevisarCodigo": "D4"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D4-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Diálogo cotidiano",
+      "suporteMarkdown": "**Correria no quintal**\n\nDona Tereza olhou pela janela da área de serviço, viu o céu escurecer de repente e sentiu uma rajada de vento gelado balançar o varal. No mesmo instante, ela pegou o cesto vazio e chamou a filha às pressas:\n— Bia, corre aqui fora e me ajuda a recolher os lençóis! E aproveita para fechar as janelas dos quartos!",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Pelas pistas do ambiente e pela fala de Dona Tereza, pode-se concluir que",
+      "resolucaoComentada": "O céu escurecendo de repente, o vento gelado e a urgência em tirar as roupas do varal e fechar as janelas dos quartos indicam que uma chuva forte estava prestes a cair.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 185,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D4", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "já estava anoitecendo e era hora de ir dormir.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação inadequada de pista textual",
+          "diagnosticoPedagogico": "Repare que o céu escureceu 'de repente' junto com uma rajada de vento gelado — sinais de mudança brusca no tempo, não do cair da noite.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "B",
+          "texto": "os lençóis no varal ainda precisavam de mais sol.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com a ação da personagem",
+          "diagnosticoPedagogico": "Dona Tereza manda recolher os lençóis depressa e fechar as janelas para evitar que tudo se molhe com o temporal que se aproxima.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "C",
+          "texto": "o vento havia quebrado o vidro de uma das janelas.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem pistas no texto",
+          "diagnosticoPedagogico": "Nenhum vidro se quebrou; a mãe pediu para fechar as janelas justamente para proteger os quartos antes da chuva chegar.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "D",
+          "texto": "uma chuva forte estava prestes a começar.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D4-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de campanha escolar",
+      "suporteMarkdown": "Leia o cartaz afixado no refeitório da Escola Municipal Araucária.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz da campanha Prato Limpo, Zero Desperdício da Escola Municipal Araucária, orientando os alunos a servir porções menores no prato, repetir depois se ainda tiverem fome e avisar à merendeira quando não quiserem algum item do cardápio.",
+        "selo": "CAMPANHA DO REFEITÓRIO",
+        "titulo": "PRATO LIMPO, ZERO DESPERDÍCIO",
+        "subtitulo": "Sirva primeiro o que você realmente vai comer",
+        "destaques": [
+          "Coloque porções menores no prato ao passar pela fila",
+          "Se ainda sentir fome, volte para repetir à vontade",
+          "Avise à merendeira quando não quiser algum item do cardápio",
+          "Alimento jogado fora faz falta no planeta"
+        ],
+        "rodape": "Comissão Ambiental • Escola Municipal Araucária"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Pela leitura desse cartaz, pode-se inferir que um problema observado no refeitório da escola era",
+      "resolucaoComentada": "Todas as orientações do cartaz ('Prato limpo, zero desperdício', colocar porções menores, avisar quando não quiser algum alimento e 'Alimento jogado fora') indicam que muitos estudantes estavam deixando sobras de comida nos pratos para o lixo.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 200,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D4", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o excesso de comida deixada nos pratos e jogada no lixo.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "a falta de merenda suficiente para os estudantes repetirem.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com informação do cartaz",
+          "diagnosticoPedagogico": "O segundo tópico afirma exatamente o contrário: 'Se ainda sentir fome, volte para repetir à vontade'.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "C",
+          "texto": "a demora excessiva na fila na hora de servir o lanche.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura superficial de palavra isolada",
+          "diagnosticoPedagogico": "A palavra 'fila' aparece apenas para indicar o momento de montar o prato; o foco inteiro do cartaz é evitar jogar comida fora.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "D",
+          "texto": "a reclamação das turmas por falta de tempero no cardápio.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem pistas no cartaz",
+          "diagnosticoPedagogico": "O cartaz não comenta o sabor dos alimentos, mas orienta a servir apenas o que se vai comer para reduzir o desperdício.",
+          "habilidadeRevisarCodigo": "D4"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D4-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Diálogo familiar",
+      "suporteMarkdown": "**O plano de sábado**\n\nNa manhã de sábado, Felipe organizou todos os livros da estante sem ninguém pedir, dobrou as roupas da cama e ainda lavou as tigelas do cachorro. Depois, sentou-se ao lado da mãe na sala, folheou um panfleto colorido que havia recebido no portão e comentou como quem não quer nada:\n— Sabia que o parque aquático da cidade vizinha vai dar desconto para crianças amanhã, mãe?",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Pelas atitudes e pela fala final de Felipe, pode-se concluir que a verdadeira intenção dele era",
+      "resolucaoComentada": "O capricho repentino nas tarefas domésticas sem ninguém pedir, somado ao comentário indireto ('como quem não quer nada') sobre o desconto para crianças no parque aquático no dia seguinte, revela a intenção de convencer a mãe a levá-lo ao passeio.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 210,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D4", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "mostrar que já sabia cuidar sozinho das tarefas da casa.",
+          "ehGabarito": false,
+          "categoriaErro": "Apego literal às ações iniciais",
+          "diagnosticoPedagogico": "Arrumar a casa foi só o primeiro passo de Felipe; ligue esse gesto à pergunta final sobre o desconto no parque aquático.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "B",
+          "texto": "entregar à mãe um panfleto deixado no portão de casa.",
+          "ehGabarito": false,
+          "categoriaErro": "Redução da fala a recado literal",
+          "diagnosticoPedagogico": "Ele não apenas mostrou um papel: repare que fez tudo para agradar antes e comentou sobre o desconto 'como quem não quer nada'.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "C",
+          "texto": "convencer a mãe a levá-lo ao parque aquático no domingo.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "explicar por que o parque ficava na cidade vizinha.",
+          "ehGabarito": false,
+          "categoriaErro": "Desvio do foco da fala",
+          "diagnosticoPedagogico": "O destaque da frase de Felipe está no desconto para crianças amanhã, uma forma indireta de pedir para ir ao passeio.",
+          "habilidadeRevisarCodigo": "D4"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D4-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Fábula curta",
+      "suporteMarkdown": "**As duas jangadas no rio**\n\nDois castores decidiram construir jangadas para atravessar um rio largo antes do pôr do sol. O primeiro juntou os galhos depressa, amarrou os nós de qualquer jeito e partiu rindo na frente, gabando-se de ser o mais veloz. O segundo conferiu cada cipó, reforçou as pontas e só saiu alguns minutos depois.\n\nNo meio da travessia, a correnteza soltou os galhos da jangada apressada, obrigando o primeiro castor a nadar de volta à margem, enquanto o outro chegou tranquilamente ao lado oposto.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Embora não apareça escrita no final do texto, a lição transmitida por essa fábula é que",
+      "resolucaoComentada": "O castor que agiu com pressa e fez os nós de qualquer jeito fracassou na travessia, enquanto o que caprichou e reforçou cada cipó chegou seguro ao destino. A moral implícita é que fazer com cuidado vale mais do que fazer apressadamente.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 215,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D4", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "atravessar rios largos é perigoso demais para castores.",
+          "ehGabarito": false,
+          "categoriaErro": "Apego literal ao cenário da história",
+          "diagnosticoPedagogico": "O segundo castor atravessou o rio tranquilamente; o problema não era o rio em si, mas a forma descuidada como a primeira jangada foi feita.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "B",
+          "texto": "fazer um trabalho com capricho vale mais do que a pressa.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "chegar primeiro depende apenas da força da correnteza.",
+          "ehGabarito": false,
+          "categoriaErro": "Atribuição incorreta da causa do desfecho",
+          "diagnosticoPedagogico": "Os dois enfrentaram a mesma correnteza; o segundo venceu porque conferiu cada cipó e reforçou bem a jangada.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "D",
+          "texto": "ninguém deve tentar construir uma jangada sozinho.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem apoio no enredo",
+          "diagnosticoPedagogico": "O segundo castor também trabalhou sozinho e teve sucesso, o que mostra que a diferença esteve no cuidado, e não no trabalho em equipe.",
+          "habilidadeRevisarCodigo": "D4"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D4-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Notícia escolar",
+      "suporteMarkdown": "**Telhado da escola ganha placas para captar luz do sol**\n\nDurante as férias de julho, a Escola Municipal Cedro instalou vinte placas solares sobre o telhado das salas de aula. A diretora explicou à comunidade que, no segundo semestre, grande parte da eletricidade usada nos ventiladores, lâmpadas e computadores passou a ser produzida pela própria escola. Com essa mudança, sobrou dinheiro no orçamento mensal para reformar as tabelas de basquete da quadra.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Com base nas informações dessa notícia, pode-se concluir que a instalação das placas solares",
+      "resolucaoComentada": "O texto informa que a própria escola passou a produzir grande parte da eletricidade usada nos equipamentos e, 'com essa mudança, sobrou dinheiro no orçamento mensal'. Conclui-se implicitamente que os gastos com a conta de energia elétrica diminuíram.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 225,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D4", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "encerrou o uso de computadores nas salas de aula.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com o texto",
+          "diagnosticoPedagogico": "Os computadores continuam sendo usados; o texto explica que a energia para eles passou a vir das placas no telhado.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "B",
+          "texto": "aumentou o calor dentro da escola no segundo semestre.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem pistas no texto",
+          "diagnosticoPedagogico": "Não há nenhuma menção ao aumento de temperatura; ligue a produção própria de eletricidade ao dinheiro que sobrou no orçamento.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "C",
+          "texto": "obrigou a diretora a trocar todas as lâmpadas da quadra.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de informações do texto",
+          "diagnosticoPedagogico": "O texto diz que o dinheiro que sobrou reformou as tabelas de basquete, e não que houve obrigação de trocar lâmpadas.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "D",
+          "texto": "diminuiu o valor gasto com a conta de energia elétrica.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D4-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Conto curto",
+      "suporteMarkdown": "**Na arquibancada**\n\nDurante o torneio escolar de vôlei, Gustavo ria alto cada vez que um jogador da outra turma errava o saque. Quando chegou a vez do seu próprio time entrar em quadra, ele tropeçou ao tentar defender uma bola simples e deixou escapar o ponto decisivo. De cabeça baixa, saiu da quadra e sentou-se sozinho no degrau mais alto da arquibancada.\n\nNas partidas seguintes daquela tarde, Gustavo continuou acompanhando todos os jogos com atenção, mas passou a aplaudir o esforço tanto dos colegas quanto dos adversários.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "A mudança de comportamento de Gustavo no final do conto permite concluir que ele",
+      "resolucaoComentada": "Gustavo costumava rir dos erros alheios, mas, depois de passar pelo constrangimento de falhar na frente de todos ('de cabeça baixa, sentou-se sozinho'), mudou de postura e passou a aplaudir todos os jogadores — mostrando que desenvolveu empatia e respeito.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 235,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D4", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sentiu como é ruim errar em público e passou a respeitar mais os outros.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "parou de jogar porque se machucou ao tropeçar no chão da quadra.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem lastro textual",
+          "diagnosticoPedagogico": "O texto não fala em ferimento; o detalhe 'de cabeça baixa' e a mudança de atitude ao aplaudir mostram um aprendizado emocional.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "C",
+          "texto": "decidiu torcer apenas pelos adversários por brigar com sua turma.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura distorcida do desfecho",
+          "diagnosticoPedagogico": "Releia a última linha: Gustavo aplaudiu 'tanto os colegas quanto os adversários', demonstrando espírito esportivo com todos.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "D",
+          "texto": "perdeu o interesse pelo torneio e deixou de assistir às partidas.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com informação explícita",
+          "diagnosticoPedagogico": "O segundo parágrafo afirma claramente que ele 'continuou acompanhando todos os jogos com atenção'.",
+          "habilidadeRevisarCodigo": "D4"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D4-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Verbete de curiosidade científica",
+      "suporteMarkdown": "**O jantar curioso do tamanduá-bandeira**\n\nO tamanduá-bandeira é um mamífero brasileiro facilmente reconhecido pelo focinho comprido e pela cauda peluda. Uma característica surpreendente desse animal é que ele não possui um único dente na boca. Para se alimentar, usa as garras dianteiras muito fortes para abrir fendas em cupinzeiros e formigueiros duros e, em seguida, estica sua língua estreita — que pode alcançar sessenta centímetros — coberta por uma saliva bem pegajosa.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Integrando as informações desse verbete, pode-se concluir que o tamanduá-bandeira",
+      "resolucaoComentada": "Combinando três pistas do texto — não tem nenhum dente, abre cupinzeiros e formigueiros e usa a língua longa com saliva pegajosa —, conclui-se implicitamente que ele captura pequenos insetos com a língua e os engole sem mastigar.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 245,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D4", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "constrói cupinzeiros altos usando o focinho comprido.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão da relação no texto",
+          "diagnosticoPedagogico": "O tamanduá não constrói cupinzeiros: ele usa as garras fortes para abrir fendas neles e buscar seu alimento.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "B",
+          "texto": "mastiga formigas e folhas antes de engolir a comida.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com pista central",
+          "diagnosticoPedagogico": "Releia a segunda frase: o animal 'não possui um único dente na boca', portanto não consegue mastigar o que come.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "C",
+          "texto": "engole insetos capturados na língua sem mastigá-los.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "encontra alimento apenas em rios e lagoas profundas.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem pistas no texto",
+          "diagnosticoPedagogico": "As pistas citam cupinzeiros e formigueiros em terra firme, sem nenhuma menção a ambientes aquáticos.",
+          "habilidadeRevisarCodigo": "D4"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D4-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Página de diário",
+      "suporteMarkdown": "*14 de maio*\n\nHoje, enquanto ajudava minha mãe a organizar o armário da despensa, encontramos um caderno azul com a capa gasta e muitas páginas manchadas de farinha e cacau. Em quase todas as folhas havia anotações feitas a lápis pela minha avó ao lado dos ingredientes: *\"colocar menos açúcar para o avô\"*, *\"o bolo preferido da Marina no inverno\"* e *\"dobrar a medida quando os netos vierem\"*.\n\nMinha mãe passou a mão devagar pela capa, sorriu com os olhos marejados e pediu para colocarmos o caderno na estante da sala, bem à vista.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Pelas marcas encontradas no caderno e pela reação da mãe, pode-se concluir que esse objeto",
+      "resolucaoComentada": "A capa gasta, as manchas de farinha e cacau e as anotações pessoais mostram que o caderno foi usado muitas vezes pela avó; já o gesto carinhoso da mãe ('passou a mão devagar', 'sorriu com os olhos marejados', 'bem à vista na sala') revela o forte valor afetivo e as boas lembranças que ele despertou.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 255,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D4", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "estava estragado demais para ser guardado dentro de casa.",
+          "ehGabarito": false,
+          "categoriaErro": "Apego literal a detalhes negativos isolados",
+          "diagnosticoPedagogico": "Apesar da capa gasta e das manchas de farinha, a mãe quis deixá-lo 'bem à vista' na sala por causa do carinho que sente por ele.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "B",
+          "texto": "foi muito usado pela avó e despertou lembranças afetuosas na mãe.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "ficou esquecido na despensa porque a mãe não gostava de cozinhar.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem pistas no texto",
+          "diagnosticoPedagogico": "O diário não diz que a mãe não gosta de cozinhar; observe o sorriso emocionado e o cuidado ao tocar a capa do caderno.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "D",
+          "texto": "pertencia a Marina e foi emprestado à família apenas no inverno.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura fragmentada de trecho citado",
+          "diagnosticoPedagogico": "Marina aparece apenas em uma anotação da avó sobre seu bolo preferido; o caderno era da própria avó.",
+          "habilidadeRevisarCodigo": "D4"
+        }
+      ]
+    }
+  ]
+}

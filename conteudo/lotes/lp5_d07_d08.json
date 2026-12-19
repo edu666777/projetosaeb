@@ -1,0 +1,1685 @@
+{
+  "versaoContrato": "1.0",
+  "itens": [
+    {
+      "codigoExterno": "SAEB-LP5-D7-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Conto cotidiano infantil",
+      "suporteMarkdown": "**O chaveiro de tartaruga**\n\nLogo depois de descer do elevador, Bento viu um chaveiro de tartaruga verde caído perto dos vasos de samambaia do térreo. Como sabia que alguém do prédio sentiria falta das chaves, decidiu encontrar o dono antes do anoitecer.\n\nPrimeiro, Bento perguntou ao porteiro Seu Ivo, que verificou o caderno de visitas e não reconheceu o objeto. Depois, subiu até o terceiro andar para conversar com a vizinha Dona Sônia, que se lembrou de ter visto a menina Lívia brincar com uma tartaruguinha parecida no corredor. Bento tocou a campainha do apartamento 304, entregou as chaves à família aliviada e voltou para casa sorrindo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quem é o personagem principal dessa história?",
+      "resolucaoComentada": "Bento é o personagem principal (protagonista), pois encontra o chaveiro, decide procurar o dono e conduz todas as ações da narrativa até a devolução das chaves.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 162,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Bento, o menino que encontra o chaveiro e procura o dono pelo prédio.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "Seu Ivo, o porteiro que consulta o caderno de visitas lá na entrada.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre protagonista e personagem secundário",
+          "diagnosticoPedagogico": "Seu Ivo aparece apenas em uma etapa da busca; o personagem que age do início ao fim da narrativa é Bento.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "C",
+          "texto": "Dona Sônia, a vizinha do terceiro andar que lembra de quem era a peça.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre protagonista e personagem secundário",
+          "diagnosticoPedagogico": "Dona Sônia ajuda dando uma pista importante, mas quem organiza e realiza toda a busca é Bento.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "D",
+          "texto": "Lívia, a menina do apartamento 304 que havia deixado o objeto cair.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre protagonista e personagem citado",
+          "diagnosticoPedagogico": "Lívia é a dona do chaveiro, porém quase não aparece na ação; o enredo acompanha os passos de Bento.",
+          "habilidadeRevisarCodigo": "D7"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D7-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Fábula curta",
+      "suporteMarkdown": "**O tatu-bola e a garça observadora**\n\nÀs margens de um açude tranquilo no sertão, um tatu-bola cavava a terra fresca procurando raízes macias. Pouco adiante, uma garça branca ficava parada na água rasa, esperando pacientemente algum peixinho passar.\n\nDe repente, uma ventania vinda da serra distante balançou os arbustos e soltou um galho seco que rolou rumo à água. A garça bateu as asas e avisou o amigo em voz alta. Rápido, o tatu-bola se enrolou como uma bola firme até o galho parar sem machucar ninguém. Depois do susto, os dois continuaram a manhã dividindo a sombra do juazeiro.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Onde acontecem os fatos narrados nessa fábula?",
+      "resolucaoComentada": "O primeiro parágrafo apresenta explicitamente o espaço da narrativa: 'Às margens de um açude tranquilo no sertão', cenário onde os dois animais estão durante toda a cena.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 168,
+      "aParam": 1.12,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "No alto de uma serra distante cheia de rochas.",
+          "ehGabarito": false,
+          "categoriaErro": "Foco em espaço apenas citado de passagem",
+          "diagnosticoPedagogico": "A serra distante é mencionada apenas como o lugar de onde veio a ventania; os animais estavam perto do açude.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "B",
+          "texto": "No fundo de uma caverna escura sob a terra.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem apoio no texto",
+          "diagnosticoPedagogico": "O texto diz que o tatu-bola cavava a terra à beira da água, mas não menciona nenhuma caverna.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "C",
+          "texto": "Às margens de um açude tranquilo no sertão.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "Em uma floresta fechada perto do litoral.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem apoio no texto",
+          "diagnosticoPedagogico": "Releia a primeira frase do texto: o cenário é um açude no sertão, com arbustos e um juazeiro, não uma floresta litorânea.",
+          "habilidadeRevisarCodigo": "D7"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D7-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Página de diário ficcional",
+      "suporteMarkdown": "**Querido diário, 14 de julho**\n\nHoje era o dia que eu mais esperava nas férias: montar a barraca no quintal com meu pai e meu irmão Caio para olhar as estrelas. Passamos a tarde esticando a lona azul, ajeitando os colchonetes e preparando sanduíches de queijo.\n\nMal escureceu, porém, nuvens pesadas cobriram o céu e uma chuva grossa começou a pingar bem em cima da entrada da barraca. Achei que a noite tinha acabado. Então meu pai teve uma ideia: desmontamos tudo correndo, levamos os colchonetes para a sala, estendemos lençóis entre as cadeiras e acendemos duas lanternas. Acabamos fazendo o melhor acampamento dentro de casa, contando histórias até pegar no sono.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Como essa história termina (qual é o desfecho)?",
+      "resolucaoComentada": "O desfecho aparece no final do segundo parágrafo: a família transfere o acampamento para a sala com lençóis e lanternas, resolvendo o problema da chuva de forma divertida.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 174,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Os três passam a tarde esticando a lona e fazendo sanduíches.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre desfecho e situação inicial",
+          "diagnosticoPedagogico": "A montagem da barraca e os sanduíches fazem parte dos preparativos iniciais, antes mesmo de a chuva começar.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "B",
+          "texto": "Uma chuva grossa cobre o céu e molha a entrada da barraca.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre desfecho e conflito gerador",
+          "diagnosticoPedagogico": "A chegada da chuva é o problema que interrompe os planos, e não a forma como a história se resolve no final.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "C",
+          "texto": "O pai decide adiar o acampamento para o fim de semana seguinte.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem apoio no texto",
+          "diagnosticoPedagogico": "No texto, o acampamento não é adiado para outro dia; ele é adaptado imediatamente dentro da sala.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "D",
+          "texto": "A família monta um acampamento na sala e conta histórias até dormir.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D7-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Crônica infantil",
+      "suporteMarkdown": "**O guarda-chuva trocado**\n\nToda terça-feira à tarde, eu tinha aula de flauta no centro cultural do bairro. Sempre deixava meu guarda-chuva azul no suporte da entrada, fazia os exercícios com a turma e voltava caminhando calmamente para casa.\n\nNa terça passada, caía um temporal na hora da saída. Peguei rápido o primeiro guarda-chuva que vi no canto, abri na calçada e só no meio do quarteirão percebi que ele era amarelo e tinha uma etiqueta com o nome \"Raul\". Voltei correndo ao centro cultural antes que o prédio fechasse, encontrei Raul me esperando na portaria com o meu guarda-chuva azul e ainda descobri que ele morava na mesma rua que eu.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "O acontecimento que quebra a rotina e dá início ao problema narrado é",
+      "resolucaoComentada": "O conflito gerador ocorre quando a narradora percebe, já no meio do quarteirão, que pegou por engano o guarda-chuva amarelo pertencente a Raul, o que a faz voltar correndo ao centro cultural.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 190,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a frequência semanal da narradora às aulas de flauta no centro cultural.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre conflito gerador e situação inicial",
+          "diagnosticoPedagogico": "Ir às aulas de flauta toda terça é a situação inicial (rotina). O conflito começa quando algo fora do comum muda essa rotina.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "B",
+          "texto": "a descoberta de que a narradora havia pegado o guarda-chuva errado.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "o costume de deixar o guarda-chuva azul no suporte logo na entrada.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre conflito gerador e situação inicial",
+          "diagnosticoPedagogico": "Guardar o guarda-chuva no suporte faz parte do hábito normal contado no 1º parágrafo, antes de surgir o problema.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "D",
+          "texto": "a surpresa de saber que Raul morava na mesma rua da narradora.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre conflito gerador e desfecho",
+          "diagnosticoPedagogico": "Essa descoberta acontece somente no final, quando os guarda-chuvas já foram trocados de volta (desfecho).",
+          "habilidadeRevisarCodigo": "D7"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D7-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Conto curto de mistério",
+      "suporteMarkdown": "**O sumiço do apito de bronze**\n\nAntes do treino de futsal começar, o professor Henrique procurou seu antigo apito de bronze dentro da mochila e não o encontrou. A turma inteira parou no meio da quadra para ajudar na busca.\n\nLuísa olhou embaixo das arquibancadas, enquanto Tiago conferiu o cesto de bolas perto do gol. Foi então que o pequeno cãozinho da zeladora passou trotando com um cordão vermelho preso na coleira.\n\n— Olhem ali, o apito está pendurado! — gritou Luísa, rindo.\n\nO professor agradeceu aos alunos, limpou o apito e deu início ao aquecimento.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Sobre quem conta essa história (o narrador), é correto afirmar que ele",
+      "resolucaoComentada": "O texto é narrado em 3ª pessoa ('procurou', 'parou', 'olhou', 'agradeceu'), indicando um narrador observador que relata os acontecimentos de fora, sem participar da cena.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 202,
+      "aParam": 1.22,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "é o professor Henrique, que perdeu o apito antes do treino.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre personagem e narrador",
+          "diagnosticoPedagogico": "Se o professor estivesse contando a história, o texto usaria 'eu procurei' em vez de 'o professor Henrique procurou'.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "B",
+          "texto": "é Luísa, a aluna que avistou o objeto pendurado na coleira.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre fala de personagem e narrador",
+          "diagnosticoPedagogico": "Luísa tem uma fala marcada pelo travessão, mas quem narra o restante do texto se refere a ela em 3ª pessoa ('Luísa olhou', 'gritou Luísa').",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "C",
+          "texto": "observa os acontecimentos de fora, sem participar da narrativa.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "é Tiago, que procurava o apito junto ao cesto de bolas no gol.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre personagem e narrador",
+          "diagnosticoPedagogico": "Tiago também é descrito em 3ª pessoa ('Tiago conferiu'), o que mostra que ele é personagem, não narrador.",
+          "habilidadeRevisarCodigo": "D7"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D7-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Fábula curta",
+      "suporteMarkdown": "**A capivara e o bem-te-vi apressado**\n\nLogo cedo, um bem-te-vi juntava gravetos finos para terminar seu ninho antes da chegada do outono. Empolgado, quis carregar um ramo grande demais no bico e acabou deixando tudo escorregar direto na correnteza do riacho.\n\nDesanimado, o pássaro pousou em uma pedra reclamando da própria pressa. Uma capivara que descansava ali perto levantou-se devagar e apontou com o focinho para uma curva rasa da margem, onde o rio havia depositado dezenas de raminhos secos e leves. O bem-te-vi agradeceu e, levando poucos galhos por vez, concluiu o ninho ainda antes do meio-dia.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual fato marca o desfecho dessa fábula?",
+      "resolucaoComentada": "O desfecho é o encerramento que resolve o conflito: com a ajuda da capivara e agindo com mais calma, o bem-te-vi consegue concluir o ninho antes do meio-dia.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 178,
+      "aParam": 1.14,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O bem-te-vi deixa seus gravetos caírem na correnteza do riacho.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre desfecho e conflito gerador",
+          "diagnosticoPedagogico": "A queda dos gravetos na água é o problema inicial da história, e não o momento final em que ele se resolve.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "B",
+          "texto": "O pássaro leva poucos galhos por vez e conclui o ninho cedo.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "O pássaro pousa desanimado em uma pedra reclamando da própria pressa.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre desfecho e desenvolvimento",
+          "diagnosticoPedagogico": "Pousar na pedra acontece no meio da história, antes de a capivara ajudar e o ninho ficar pronto.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "D",
+          "texto": "A capivara decide construir uma toca nova na curva rasa da margem.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem apoio no texto",
+          "diagnosticoPedagogico": "A capivara apenas mostra onde há raminhos secos para o pássaro; o texto não diz que ela construiu uma toca.",
+          "habilidadeRevisarCodigo": "D7"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D7-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Carta narrativa",
+      "suporteMarkdown": "Recife, 18 de outubro.\n\nQuerida prima Luana,\n\nVocê não vai acreditar no que aconteceu ontem na oficina de pipas do parque! Eu passei a semana inteira planejando uma arraia colorida com papel de seda verde e amarelo. Quando chegamos ao gramado, o monitor ensinou como equilibrar a rabiola.\n\nNa primeira tentativa, minha pipa rodopiou e caiu perto do banco. Fiquei meio chateada, mas o monitor ajustou o nó da linha e me deu outra chance. Na segunda vez, corri contra a brisa e consegui vê-la subir bem alto, dançando lá no céu. Guardei papel extra para fazermos uma juntas nas férias!\n\nUm abraço,\nMarina",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse texto, percebe-se que o narrador participa dos acontecimentos porque",
+      "resolucaoComentada": "Marina é narradora-personagem (1ª pessoa), pois relata uma experiência vivida por ela mesma usando pronomes e verbos em 1ª pessoa como 'Eu passei', 'Fiquei', 'corri' e 'consegui'.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 182,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o monitor explica como fazer o nó da linha e ajustar a rabiola.",
+          "ehGabarito": false,
+          "categoriaErro": "Foco em ação de personagem secundário",
+          "diagnosticoPedagogico": "A ação do monitor é relatada em 3ª pessoa ('o monitor ensinou'); o que marca o narrador-personagem é quem conta dizendo 'eu'.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "B",
+          "texto": "a prima Luana esteve no parque ajudando a empinar a arraia.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura equivocada dos participantes",
+          "diagnosticoPedagogico": "Luana é apenas quem recebe a carta; Marina conta a ela o que aconteceu porque a prima não estava lá.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "C",
+          "texto": "a data e o nome da cidade aparecem escritos logo na primeira linha.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre elemento do gênero carta e foco narrativo",
+          "diagnosticoPedagogico": "Local e data identificam o gênero carta, mas não provam por si sós que o narrador participou da cena.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "D",
+          "texto": "Marina conta o que viveu em 1ª pessoa, com verbos como 'corri'.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D7-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Conto de aventura escolar",
+      "suporteMarkdown": "**A lata esquecida no jardim**\n\nDurante toda a manhã de sexta-feira, os alunos do 5º ano B organizaram cartas, desenhos e fotos da turma para guardar em uma cápsula do tempo. O combinado com a professora Cláudia era enterrar a caixa perto da mangueira antiga do pátio.\n\nNo entanto, quando Murilo e Rafaela começaram a cavar com as pás pequenas, o ferro bateu em algo duro e metálico. Curiosos, retiraram a terra em volta e descobriram uma lata quadrada toda enferrujada com a inscrição \"Turma de 1998\". A aula mudou completamente de rumo: a turma levou o achado para a mesa do pátio, abriu a tampa com cuidado e leu bilhetes escritos pelos estudantes de quase trinta anos atrás antes de enterrar a nova cápsula ao lado da antiga.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "O fato que desencadeia a mudança nos planos e movimenta essa narrativa é",
+      "resolucaoComentada": "O conflito gerador está marcado pelo conectivo 'No entanto': ao cavar o buraco, Murilo e Rafaela encontram uma lata metálica antiga da turma de 1998, alterando o rumo da atividade.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 196,
+      "aParam": 1.22,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o encontro de uma lata antiga enterrada enquanto cavavam perto da mangueira.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "a preparação de cartas, desenhos e fotografias durante a manhã de sexta-feira.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre conflito gerador e situação inicial",
+          "diagnosticoPedagogico": "Organizar cartas e desenhos era o plano inicial combinado com a professora, antes de surgir o acontecimento inesperado.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "C",
+          "texto": "o pedido da professora Cláudia para escolherem uma árvore grande no pátio.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre conflito gerador e situação inicial",
+          "diagnosticoPedagogico": "O combinado sobre o local faz parte da situação inicial; procure o trecho iniciado por 'No entanto' para ver o que mudou tudo.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "D",
+          "texto": "o enterro da nova cápsula do tempo ao lado dos bilhetes antigos no final.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre conflito gerador e desfecho",
+          "diagnosticoPedagogico": "Enterrar as duas cápsulas juntas é o encerramento da história (desfecho), e não o evento que iniciou a descoberta.",
+          "habilidadeRevisarCodigo": "D7"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D7-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Narrativa esportiva",
+      "suporteMarkdown": "**O chute do fim da tarde**\n\nDurante o mês inteiro, as equipes da Vila Nova treinaram passes e cobranças de falta para o torneio comunitário. Mas a partida decisiva ficou marcada para um domingo abafado de fevereiro, no campinho de areia perto da estação.\n\nO jogo começou às quatro horas e permaneceu empatado até os minutos finais. Quando o sol já tingia o céu de laranja e a torcida se preparava para os pênaltis, Davi aproveitou um cruzamento alto e mandou a bola no ângulo. O apito final soou segundos depois, e a turma já combinou a comemoração com sorvete para a sexta-feira seguinte.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "De acordo com as pistas temporais do texto, em que momento acontece a partida decisiva?",
+      "resolucaoComentada": "O texto informa que a partida decisiva ocorreu 'em um domingo abafado de fevereiro', começando 'às quatro horas' e terminando quando 'o sol já tingia o céu de laranja' (fim da tarde).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 204,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Ao longo de todas as manhãs do mês anterior ao torneio.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre tempo da ação principal e tempo anterior",
+          "diagnosticoPedagogico": "Durante o mês anterior ocorreram os treinos; o texto indica um dia e horário exatos para a partida decisiva.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "B",
+          "texto": "Em uma sexta-feira à noite, logo depois de tomarem sorvete.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre tempo da ação principal e evento futuro",
+          "diagnosticoPedagogico": "A sexta-feira seguinte foi marcada apenas para a comemoração com sorvete, depois que o jogo já havia terminado.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "C",
+          "texto": "Na tarde de um domingo de fevereiro, terminando ao pôr do sol.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "Na madrugada de um sábado frio, antes de o sol nascer.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura contrária às pistas do texto",
+          "diagnosticoPedagogico": "Releia o 1º e o 2º parágrafos: o dia era um domingo abafado, o jogo começou às quatro horas e terminou com o céu alaranjado.",
+          "habilidadeRevisarCodigo": "D7"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D7-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Conto regional",
+      "suporteMarkdown": "**A flauta de bambu na neblina**\n\nNos fins de tarde na serra, Jonas costumava tocar sua flauta de bambu na varanda enquanto ajudava o avô a recolher o gado para o curral. Certo dia, porém, um bezerro recém-nascido escapou por uma cerca aberta e desapareceu trilha acima.\n\nJonas saiu à procura do animal com uma lanterna e a flauta pendurada no pescoço. De repente, uma neblina branca fechou toda a encosta perto do barranco. O menino não enxergava dois passos à frente e o sino do bezerro parou de soar. Com o coração acelerado, Jonas lembrou-se da melodia que o avô tocava na hora do leite e soprou a flauta bem alto. Segundos depois, um mugido baixinho respondeu atrás dos arbustos. Jonas alcançou o bezerro, guiou-o de volta pela trilha e fechou a porteira com alívio.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual momento representa o clímax (ponto de maior tensão) dessa narrativa?",
+      "resolucaoComentada": "O clímax ocorre quando a neblina encobre a encosta perto do barranco, o sino do bezerro deixa de tocar e Jonas, com o coração acelerado, recorre à melodia da flauta sem saber se o animal vai responder.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 212,
+      "aParam": 1.28,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Quando a neblina fecha no barranco, o sino cala e Jonas toca tenso.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "Quando Jonas toca flauta na varanda nos fins de tarde ajudando o avô no curral.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre clímax e situação inicial",
+          "diagnosticoPedagogico": "Esse trecho descreve apenas a rotina tranquila do início da história, sem nenhum perigo ou tensão.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "C",
+          "texto": "Quando o bezerro escapa pela cerca aberta e sobe pela trilha da serra.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre clímax e conflito gerador",
+          "diagnosticoPedagogico": "A fuga do bezerro é o conflito gerador que inicia a busca; o clímax é o instante mais tenso, perto do barranco na neblina.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "D",
+          "texto": "Quando o menino traz o bezerro de volta pela trilha e fecha a porteira aliviado.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre clímax e desfecho",
+          "diagnosticoPedagogico": "O retorno seguro ao curral é o desfecho, momento em que a tensão já acabou e o problema foi resolvido.",
+          "habilidadeRevisarCodigo": "D7"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D7-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Crônica de viagem",
+      "suporteMarkdown": "**Parada na estação das flores**\n\nO trem de passageiros já tinha dado o primeiro apito quando o pequeno Enzo começou a chorar no vagão: ele havia esquecido seu cachorro de pano azul no banco da plataforma. A avó Dona Ruth segurou as malas preocupada, pois faltavam apenas cinco minutos para a partida.\n\nSem perder tempo, Lia, a irmã mais velha de Enzo, olhou pela janela, avistou o chefe da estação perto do relógio e pediu licença ao cobrador do vagão. Ela descreveu o brinquedo com precisão e indicou o banco ao lado da banca de jornais. O chefe correu até lá, pegou o cachorrinho e entregou-o pela janela a Lia justamente quando o trem começou a deslizar pelos trilhos.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nessa história, quem assume a iniciativa para solucionar o problema enfrentado pela família?",
+      "resolucaoComentada": "Embora o brinquedo pertença a Enzo e o chefe da estação ajude a buscá-lo, é Lia quem toma a iniciativa, observa pela janela, aciona o cobrador e indica exatamente onde está o cachorrinho de pano.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 220,
+      "aParam": 1.28,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Enzo, que corre de volta à plataforma antes de o trem partir.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura equivocada das ações do personagem",
+          "diagnosticoPedagogico": "Enzo fica chorando no vagão; quem age para recuperar o brinquedo é sua irmã mais velha.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "B",
+          "texto": "Dona Ruth, que desce com as malas para procurar o banco.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura equivocada das ações do personagem",
+          "diagnosticoPedagogico": "O texto diz que Dona Ruth ficou segurando as malas preocupada; releia o 2º parágrafo para ver quem agiu.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "C",
+          "texto": "O cobrador do vagão, que percebe sozinho o brinquedo esquecido.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de papéis entre personagens",
+          "diagnosticoPedagogico": "O cobrador só participa porque Lia pede licença e explica a situação; a iniciativa parte dela.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "D",
+          "texto": "Lia, que aciona os funcionários e indica onde o brinquedo ficou.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D7-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Conto de cotidiano com diálogos",
+      "suporteMarkdown": "**A vitrine da padaria do Seu Antenor**\n\nTodas as manhãs de sábado, Artur encostava o nariz na vitrine morna da padaria da esquina para admirar os pães de milho recém-saídos do forno. Naquele dia, porém, a bandeja estava vazia quando ele chegou.\n\n— Eu trouxe as moedas contadinhas para levar dois para a minha avó! — suspirou Artur, olhando o balcão.\n\nO padeiro sorriu atrás do avental enfarinhado e abriu a porta da cozinha.\n\n— Eu sempre guardo uma fornada especial para quem acorda cedo — respondeu Seu Antenor, trazendo um tabuleiro fumegante.\n\nArtur pagou animado e seguiu pela calçada sentindo o cheiro doce do pão quente dentro do saco de papel.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Sobre o narrador desse texto, é correto afirmar que ele",
+      "resolucaoComentada": "Apesar de a palavra 'Eu' aparecer nos diálogos de Artur e de Seu Antenor, toda a narração está em 3ª pessoa ('encostava', 'suspirou', 'sorriu', 'pagou'), o que caracteriza um narrador observador que não participa da história.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 234,
+      "aParam": 1.34,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "é o menino Artur, pois a história apresenta falas iniciadas com a palavra 'Eu'.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre fala de personagem e narrador em 1ª pessoa",
+          "diagnosticoPedagogico": "Atenção: o 'Eu' aparece somente dentro das falas com travessão. Fora dos diálogos, quem conta o texto fala de Artur em 3ª pessoa ('Artur encostava', 'ele chegou').",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "B",
+          "texto": "conta a história em 3ª pessoa sem participar dela, separando sua voz das falas.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "é o padeiro Seu Antenor, porque revela o segredo da fornada especial na cozinha.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre fala de personagem e narrador em 1ª pessoa",
+          "diagnosticoPedagogico": "Seu Antenor também é mencionado em 3ª pessoa pelo narrador ('O padeiro sorriu', 'respondeu Seu Antenor'). Ele é personagem, não narrador.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "D",
+          "texto": "é a avó de Artur, que relata a ida do neto até a padaria da esquina no sábado.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem apoio no texto",
+          "diagnosticoPedagogico": "A avó apenas é citada na fala de Artur e não há nenhuma marca no texto indicando que ela seja quem narra a cena.",
+          "habilidadeRevisarCodigo": "D7"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D7-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Conto de ficção científica escolar",
+      "suporteMarkdown": "**O robô jardineiro da estufa**\n\nNa estufa da escola, o pequeno robô Rega-3 cuidava das mudas de alface e tomate sem errar um único dia. Ele media a terra pela manhã, soltava a quantidade exata de água e voltava à base para recarregar.\n\nNa véspera da visita das famílias, um parafuso do sensor de umidade afrouxou e o robô passou a interpretar o solo como seco o tempo todo. Em minutos, começou a jorrar água sem parar sobre os canteiros. Helena e Diego notaram a poça perto da porta, correram para desligar o botão de emergência e passaram a tarde ajustando o sensor e secando as bandejas. Na manhã seguinte, a diretora elogiou o brilho das folhas verdinhas sem imaginar o susto do dia anterior.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual acontecimento dá origem ao conflito enfrentado por Helena e Diego?",
+      "resolucaoComentada": "O conflito gerador surge no início do 2º parágrafo: o parafuso do sensor de umidade se afrouxa, fazendo o robô achar que a terra está sempre seca e alagar os canteiros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 244,
+      "aParam": 1.36,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O hábito do robô de medir a terra pela manhã e voltar para recarregar.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre conflito gerador e situação inicial",
+          "diagnosticoPedagogico": "O funcionamento certinho do robô mostra a situação inicial antes de o problema acontecer.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "B",
+          "texto": "A decisão da diretora de elogiar as mudas durante a visita das famílias.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre conflito gerador e desfecho",
+          "diagnosticoPedagogico": "O elogio da diretora acontece no encerramento da história, depois que os alunos já consertaram tudo.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "C",
+          "texto": "A folga no parafuso do sensor, que fez o robô jogar água sem parar.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "A corrida dos alunos para apertar o botão de emergência e secar as bandejas.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre conflito gerador e reação ao conflito",
+          "diagnosticoPedagogico": "Desligar o robô e secar as bandejas foram as ações feitas para resolver o problema, não o evento que o iniciou.",
+          "habilidadeRevisarCodigo": "D7"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D7-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Conto breve",
+      "suporteMarkdown": "**O relojoeiro que sempre chegava depois**\n\nNa vila de Pedra Clara, o relojoeiro Seu Teodoro ajustava todos os ponteiros da cidade, mas tinha um defeito curioso: distraía-se tanto com as engrenagens que sempre chegava atrasado às festas da praça.\n\nNo sábado do concerto anual de sua neta Amanda, o grande relógio da torre travou faltando dez minutos para as sete horas. Chamado às pressas, Teodoro subiu a escada em espiral carregando a maleta de pinças. Enquanto os músicos já afinavam os violinos no coreto lá embaixo, suas mãos suavam tentando encaixar a mola minúscula que insistia em escapar. De repente, um estalo firme ecoou na engrenagem. Os ponteiros voltaram a girar, o sino bateu sete badaladas exatas e, pela primeira vez em muitos anos, Teodoro sentou-se na primeira fila antes de a primeira nota começar.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "O desfecho dessa narrativa é importante porque resolve",
+      "resolucaoComentada": "No final, tanto o problema imediato (o relógio da torre travado volta a bater às sete horas) quanto a dificuldade inicial do personagem (Seu Teodoro consegue assistir ao concerto da neta sem se atrasar) são solucionados.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 252,
+      "aParam": 1.38,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o defeito no relógio da torre e também o costume de Teodoro se atrasar.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "a dificuldade de Amanda em afinar o violino antes de subir ao coreto.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem apoio no texto",
+          "diagnosticoPedagogico": "O texto não aponta nenhum problema com o violino de Amanda; o suspense estava no conserto do relógio e no horário de Teodoro.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "C",
+          "texto": "o medo de Seu Teodoro de subir a escada em espiral com a maleta pesada.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação sem base no conflito do enredo",
+          "diagnosticoPedagogico": "Teodoro fica tenso ao encaixar a mola pequena com o tempo acabando, não por medo de subir a escada.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "D",
+          "texto": "a falta de lugares livres na primeira fila das festas da vila de Pedra Clara.",
+          "ehGabarito": false,
+          "categoriaErro": "Foco em detalhe secundário",
+          "diagnosticoPedagogico": "Sentar-se na primeira fila antes do início comprova que ele finalmente chegou na hora, superando os atrasos citados no 1º parágrafo.",
+          "habilidadeRevisarCodigo": "D7"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D8-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Verbete de curiosidade científica",
+      "suporteMarkdown": "**Por que os flamingos são cor-de-rosa?**\n\nMuita gente se surpreende ao descobrir que os filhotes de flamingo não nascem rosados. Quando saem do ovo, eles têm penas cinzentas ou esbranquiçadas.\n\nCom o passar dos meses, a plumagem muda de cor porque essas aves se alimentam de algas e pequenos crustáceos ricos em pigmentos naturais alaranjados e avermelhados. Quanto mais desse alimento o flamingo consome, mais viva fica a cor de suas penas.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "De acordo com o texto, os flamingos ficam com as penas cor-de-rosa porque",
+      "resolucaoComentada": "A causa aparece explicitamente no 2º parágrafo com o conectivo 'porque': 'essas aves se alimentam de algas e pequenos crustáceos ricos em pigmentos naturais'.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 160,
+      "aParam": 1.08,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "já nascem com a plumagem avermelhada assim que saem do ovo.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura contrária à informação explícita",
+          "diagnosticoPedagogico": "Releia o 1º parágrafo: ao sair do ovo, os filhotes têm penas cinzentas ou esbranquiçadas, não rosadas.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "B",
+          "texto": "comem algas e pequenos crustáceos que contêm pigmentos naturais.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "passam muitas horas expostos ao sol forte em lagos salgados.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação baseada em senso comum",
+          "diagnosticoPedagogico": "O texto não fala de sol nem de lagos salgados; procure a frase que usa a palavra 'porque' no 2º parágrafo.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "D",
+          "texto": "trocam todas as penas cinzentas durante a estação mais fria do ano.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem apoio no texto",
+          "diagnosticoPedagogico": "A mudança de cor não é atribuída ao frio, mas sim ao tipo de alimento que os flamingos consomem.",
+          "habilidadeRevisarCodigo": "D8"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D8-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Bilhete doméstico",
+      "suporteMarkdown": "Rafael,\n\nHoje o forno do fogão parou de acender bem na hora em que eu ia preparar a torta de legumes. Por isso, deixei pão integral, queijo fresco e bananas picadas sobre a mesa para o seu lanche da tarde.\n\nNão esqueça de guardar o prato na pia depois que comer. Chego da farmácia às seis horas!\n\nBeijos,\nMamãe",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Segundo o bilhete, qual foi a consequência de o forno ter parado de acender?",
+      "resolucaoComentada": "O conectivo 'Por isso' introduz diretamente a consequência: sem poder assar a torta de legumes, a mãe deixou pão integral, queijo fresco e bananas picadas para o lanche de Rafael.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 166,
+      "aParam": 1.12,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A mãe precisou ir até a farmácia comprar peças novas para o fogão.",
+          "ehGabarito": false,
+          "categoriaErro": "Associação indevida entre informações do texto",
+          "diagnosticoPedagogico": "O bilhete avisa que a mãe volta da farmácia às seis horas, mas não diz que ela foi lá por causa do forno.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "B",
+          "texto": "Rafael teve de preparar sozinho a torta de legumes no fim da tarde.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura equivocada da consequência",
+          "diagnosticoPedagogico": "Se o forno parou de acender, não seria possível assar a torta; veja o que vem logo depois da expressão 'Por isso'.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "C",
+          "texto": "A mãe pediu que Rafael lavasse todas as panelas antes de sair de casa.",
+          "ehGabarito": false,
+          "categoriaErro": "Distorção de detalhe do texto",
+          "diagnosticoPedagogico": "Ela pediu apenas para guardar o prato na pia após o lanche, e esse pedido não foi consequência do defeito no forno.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "D",
+          "texto": "A mãe substituiu a torta por pão, queijo e bananas para o lanche.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D8-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Fábula curta",
+      "suporteMarkdown": "**O esquilo apressado**\n\nNo fim do outono, um esquilo jovem colheu dezenas de castanhas caídas no bosque depois de uma chuva fina. Com pressa para voltar a brincar nos galhos, ele empilhou todas as castanhas ainda molhadas no fundo da toca sem deixá-las secar ao sol.\n\nDuas semanas depois, quando o frio chegou e o esquilo abriu sua despensa, percebeu que quase todas as castanhas haviam mofado. Com a ajuda de uma esquila mais velha, ele aprendeu que um pouco de cuidado antes de guardar o alimento evita perder o trabalho inteiro.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse texto, por que as castanhas do esquilo mofaram?",
+      "resolucaoComentada": "A causa está no 1º parágrafo: com pressa para brincar, o esquilo guardou as castanhas ainda molhadas no fundo da toca, sem deixá-las secar ao sol.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 172,
+      "aParam": 1.14,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Porque foram guardadas ainda molhadas na toca, sem secar ao sol.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "Porque o esquilo esqueceu em qual árvore ficava sua despensa.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem apoio no texto",
+          "diagnosticoPedagogico": "O esquilo abriu sua despensa normalmente duas semanas depois; o problema foi o jeito como armazenou as castanhas.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "C",
+          "texto": "Porque outros animais do bosque entraram na toca durante a noite.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem apoio no texto",
+          "diagnosticoPedagogico": "Nenhum animal invadiu a toca; releia o 1º parágrafo para ver o erro que o próprio esquilo cometeu ao guardá-las.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "D",
+          "texto": "Porque o frio do inverno congelou todas as sementes do bosque.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre circunstância temporal e causa",
+          "diagnosticoPedagogico": "A chegada do frio foi apenas o momento em que ele abriu a despensa e descobriu o mofo causado pela umidade.",
+          "habilidadeRevisarCodigo": "D8"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D8-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Texto instrucional",
+      "suporteMarkdown": "**Como montar um miniterrário em pote de vidro**\n\n1. Escolha um pote de vidro transparente, limpo e bem seco.\n2. Cubra o fundo com dois dedos de pedrinhas pequenas. Essa camada serve de drenagem e impede que o excesso de água encharque as raízes das plantas, evitando que elas apodreçam.\n3. Sobre as pedrinhas, coloque uma fina camada de areia e complete com terra vegetal.\n4. Plante mudinhas de musgo ou suculentas pequenas e borrife apenas algumas gotas de água.\n5. Deixe o pote perto de uma janela iluminada, mas fora do sol direto.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "De acordo com o passo 2, qual é o resultado de colocar pedrinhas no fundo do pote?",
+      "resolucaoComentada": "O passo 2 explica que a camada de pedrinhas drena o excesso de água e impede que as raízes fiquem encharcadas e apodreçam.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 188,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Garantir que o vidro receba mais luz solar perto da janela.",
+          "ehGabarito": false,
+          "categoriaErro": "Mistura entre passos distintos do texto",
+          "diagnosticoPedagogico": "A posição perto da janela aparece no passo 5, não tem relação com a função das pedrinhas no fundo do pote.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "B",
+          "texto": "Substituir totalmente a camada de areia e de terra vegetal.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura contrária à instrução",
+          "diagnosticoPedagogico": "O passo 3 mostra que a areia e a terra continuam sendo colocadas sobre as pedrinhas.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "C",
+          "texto": "Evitar que a água acumulada encharque e apodreça as raízes.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "Fazer com que as suculentas cresçam fora do pote transparente.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem apoio no texto",
+          "diagnosticoPedagogico": "Releia a segunda frase do passo 2: as pedrinhas servem para drenar a água e proteger as raízes contra o apodrecimento.",
+          "habilidadeRevisarCodigo": "D8"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D8-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Notícia comunitária",
+      "suporteMarkdown": "**Mutirão transforma calçada quente em corredor verde**\n\nHá dois anos, moradores e estudantes do bairro Boa Vista organizaram um mutirão para plantar cento e vinte mudas de ipê-amarelo e sibipiruna ao longo da avenida principal. Antes disso, a via quase não tinha vegetação e era difícil caminhar por ali nos horários de sol forte.\n\nHoje, com as copas das árvores já formadas, a sombra aumentou nas calçadas e a temperatura nas tardes de verão ficou mais agradável. Além disso, moradores passaram a observar sabiás e sanhaços voltando a construir ninhos nos galhos.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Segundo a notícia, o crescimento das árvores plantadas no mutirão trouxe como consequência",
+      "resolucaoComentada": "O 2º parágrafo mostra os efeitos do plantio e crescimento das árvores: mais sombra nas calçadas, temperatura mais agradável nas tardes de verão e o retorno de aves como sabiás e sanhaços.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 200,
+      "aParam": 1.24,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a organização de um mutirão de moradores e estudantes no bairro.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de causa e consequência",
+          "diagnosticoPedagogico": "Cuidado para não inverter: o mutirão aconteceu antes e foi a causa do plantio, não uma consequência do crescimento das árvores.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "B",
+          "texto": "o aumento da sombra e o retorno de pássaros que fazem ninhos ali.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "a dificuldade de caminhar pela avenida nos horários de sol forte.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre situação anterior e consequência",
+          "diagnosticoPedagogico": "A dificuldade de caminhar no sol forte existia 'Antes disso', quando a avenida ainda não tinha árvores.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "D",
+          "texto": "o fechamento das calçadas da avenida principal para os pedestres.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem apoio no texto",
+          "diagnosticoPedagogico": "O texto mostra o contrário: a calçada ficou mais agradável para os moradores graças à sombra das copas.",
+          "habilidadeRevisarCodigo": "D8"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D8-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Poema narrativo curto",
+      "suporteMarkdown": "**Voo livre no morro**\n\nSubiu a pipa colorida\nno vento claro da manhã,\nlevando rabo de retalhos\nfeito de fita e lã.\n\nMas veio uma rajada forte\nque esticou demais o cordão.\nA linha fina arrebentou\ne escapou da minha mão.\n\nSem fio para segurá-la,\na pipa saiu a girar,\npassou por cima dos telhados\ne foi na paineira pousar.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "De acordo com o poema, a pipa saiu girando sobre os telhados porque",
+      "resolucaoComentada": "Na 2ª e na 3ª estrofes, fica claro que uma rajada forte arrebentou a linha fina; ficando 'sem fio para segurá-la', a pipa saiu girando até pousar na paineira.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 176,
+      "aParam": 1.14,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a rabiola feita de fita e lã era pesada demais para subir.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação equivocada de detalhe inicial",
+          "diagnosticoPedagogico": "A pipa subiu bem com a rabiola de fita e lã na 1ª estrofe; o problema aparece na 2ª estrofe.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "B",
+          "texto": "a paineira atraiu o brinquedo com o balanço dos galhos.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de causa e consequência",
+          "diagnosticoPedagogico": "Pousar na paineira foi o lugar onde a pipa parou no fim (consequência), e não o motivo de ela ter se soltado.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "C",
+          "texto": "o menino resolveu soltar o brinquedo de propósito no morro.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura contrária ao sentido do texto",
+          "diagnosticoPedagogico": "Releia a 2ª estrofe: o cordão não foi solto de propósito, ele se rompeu com a força do vento.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "D",
+          "texto": "a rajada de vento esticou o cordão e arrebentou a linha fina.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D8-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Postagem de blog escolar",
+      "suporteMarkdown": "**Blog da Escola Municipal Araucária — Aviso importante**\n\nOlá, leitores! Nesta sexta-feira, o encontro semanal do Clube de Leitura não será realizado na biblioteca, mas sim na sala de música, no mesmo horário das 14h.\n\nA mudança temporária acontece devido ao cheiro forte de tinta, já que as estantes de madeira da biblioteca estão passando por pintura e verniz nesta semana. Tragam seus marcadores de página e o livro escolhido para a roda de conversa!",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "O encontro do Clube de Leitura foi transferido para a sala de música porque",
+      "resolucaoComentada": "O 2º parágrafo explica o motivo com o conectivo 'devido ao': as estantes da biblioteca estão sendo pintadas e envernizadas, deixando o ambiente com cheiro forte de tinta.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 184,
+      "aParam": 1.16,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a pintura das estantes deixou cheiro forte de tinta na biblioteca.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "os alunos vão aprender a tocar instrumentos durante a roda de conversa.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação baseada no nome do espaço",
+          "diagnosticoPedagogico": "A sala de música será usada apenas como local provisório; o encontro continua sendo uma roda de leitura.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "C",
+          "texto": "o horário semanal do clube precisou mudar para as catorze horas.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura contrária à informação do texto",
+          "diagnosticoPedagogico": "O aviso diz claramente que o encontro será 'no mesmo horário das 14h'; o que mudou foi apenas o local.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "D",
+          "texto": "os leitores precisavam buscar novos marcadores de página na outra sala.",
+          "ehGabarito": false,
+          "categoriaErro": "Associação incorreta de detalhe final",
+          "diagnosticoPedagogico": "Os alunos devem levar seus próprios marcadores; procure no 2º parágrafo a expressão 'devido ao' para encontrar o motivo real.",
+          "habilidadeRevisarCodigo": "D8"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D8-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Entrevista escolar",
+      "suporteMarkdown": "**Entrevista com a bióloga Tainá Mendes, especialista em abelhas nativas**\n\n**Jornal da Escola:** As abelhas sem ferrão vivem apenas nas florestas?\n**Tainá Mendes:** Não! Várias espécies brasileiras, como a jataí e a mandaçaia, conseguem viver muito bem em parques e quintais urbanos.\n\n**Jornal da Escola:** O que mais prejudica essas abelhas nas cidades?\n**Tainá Mendes:** A diminuição de flores nativas. Quando os jardins são substituídos por concreto, as abelhas precisam voar distâncias muito maiores para achar néctar e pólen. Com esse esforço extra, elas gastam mais energia e a colmeia acaba produzindo menos mel.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Segundo a entrevistada, o que acontece como consequência da redução de flores nativas nos jardins?",
+      "resolucaoComentada": "Na segunda resposta, Tainá explica a cadeia de consequências: com menos flores nativas, as abelhas voam distâncias maiores, gastam mais energia e produzem menos mel na colmeia.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 196,
+      "aParam": 1.22,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Os quintais e parques da cidade passam a ser cobertos por concreto.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de causa e consequência",
+          "diagnosticoPedagogico": "Atenção à ordem: trocar jardins por concreto é a causa da falta de flores, não o efeito dela.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "B",
+          "texto": "As espécies jataí e mandaçaia perdem o ferrão ao chegar às cidades.",
+          "ehGabarito": false,
+          "categoriaErro": "Mistura de informações sem vínculo causal",
+          "diagnosticoPedagogico": "Essas espécies já são naturalmente abelhas sem ferrão; isso não é causado pela falta de flores.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "C",
+          "texto": "As abelhas voam mais longe, gastam energia extra e produzem menos mel.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "As abelhas deixam de buscar pólen e passam a viver apenas em florestas.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem apoio no texto",
+          "diagnosticoPedagogico": "Releia a última fala da bióloga: elas continuam buscando néctar e pólen, porém voam distâncias maiores e produzem menos mel.",
+          "habilidadeRevisarCodigo": "D8"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D8-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Relato de viagem",
+      "suporteMarkdown": "**Subida pela serra**\n\nSaímos de casa às sete da manhã no sábado e fizemos uma parada rápida na padaria da esquina para comprar pão de queijo e suco de laranja. Em seguida, pegamos a estrada bem animados, cantando no carro enquanto o sol ainda brilhava.\n\nNo meio da subida da serra, porém, uma neblina espessa cobriu toda a pista e reduziu muito a visibilidade nas curvas. Por segurança, meu tio diminuiu bastante a velocidade durante vários quilômetros. Assim, chegamos à pousada quase uma hora depois do horário combinado com os meus avós.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse relato, a família chegou à pousada quase uma hora depois do combinado porque",
+      "resolucaoComentada": "O atraso resultou da neblina espessa que cobriu a pista e obrigou o tio a diminuir a velocidade por segurança (2º parágrafo), e não da parada rápida na padaria no início da viagem.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 204,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "parou na padaria da esquina para comprar pão de queijo e suco.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre ordem cronológica e relação de causa",
+          "diagnosticoPedagogico": "A parada na padaria aconteceu antes, mas o texto indica que foi rápida; o motivo do atraso aparece no 2º parágrafo.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "B",
+          "texto": "a neblina reduziu a visibilidade e fez o motorista andar bem devagar.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "os avós tinham marcado o encontro cedo demais no sábado de manhã.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem apoio no texto",
+          "diagnosticoPedagogico": "O texto não diz que o horário dos avós era cedo demais; o atraso foi provocado pela neblina durante a subida.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "D",
+          "texto": "os passageiros ficaram distraídos cantando no carro enquanto havia sol.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre circunstância anterior e causa",
+          "diagnosticoPedagogico": "Cantar no carro aconteceu no início da estrada e não provocou atraso; verifique o que ocorreu no meio da subida da serra.",
+          "habilidadeRevisarCodigo": "D8"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D8-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Texto de divulgação científica",
+      "suporteMarkdown": "**O mestre dos disfarces no fundo do mar**\n\nO polvo é um dos animais mais habilidosos dos oceanos quando o assunto é camuflagem. Em menos de um segundo, ele altera a cor e até a textura da própria pele graças a milhares de pequenas células pigmentadas controladas pelo cérebro.\n\nCom esse disfarce impressionante, o polvo se mistura perfeitamente às rochas, às algas e à areia do fundo marinho. Dessa maneira, consegue passar despercebido e escapar do ataque de predadores velozes, como tubarões e enguias.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "De acordo com o texto, qual é a consequência de o polvo conseguir misturar-se às rochas e à areia?",
+      "resolucaoComentada": "No final do 2º parágrafo, a expressão 'Dessa maneira' liga a camuflagem à sua consequência: o polvo passa despercebido e escapa do ataque de predadores como tubarões e enguias.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 212,
+      "aParam": 1.28,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Ele desenvolve milhares de células pigmentadas na própria pele.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de causa e consequência",
+          "diagnosticoPedagogico": "As células pigmentadas são o que permite (causa) a mudança de cor, e não uma consequência do disfarce.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "B",
+          "texto": "Ele passa a nadar com mais velocidade do que tubarões e enguias.",
+          "ehGabarito": false,
+          "categoriaErro": "Distorção de informação do texto",
+          "diagnosticoPedagogico": "O texto diz que tubarões e enguias são velozes, mas o polvo foge deles ficando escondido, não nadando mais rápido.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "C",
+          "texto": "Ele altera a cor das algas e das pedras que existem ao seu redor.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura equivocada da ação",
+          "diagnosticoPedagogico": "O polvo modifica a cor da própria pele para parecer com o ambiente, não muda a cor das rochas nem das algas.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "D",
+          "texto": "Ele passa despercebido e escapa do ataque de seus predadores.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D8-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Crônica curta do cotidiano",
+      "suporteMarkdown": "**O relógio de Vó Nair**\n\nNa cozinha de Vó Nair, o relógio redondo acima da geladeira vivia sempre dez minutos adiantado. Toda vez que eu perguntava se ela queria que eu acertasse os ponteiros, minha avó sorria e balançava a cabeça.\n\nDe segunda a sexta, ela tomava o café com calma, olhava para o relógio marcando seis e meia e saía apressada rumo à esquina. Chegava ao ponto com fôlego de sobra e entrava no ônibus ainda antes de o motorista fechar as portas. Nos vinte anos em que trabalhou na escola do bairro, nunca perdeu a primeira viagem da manhã.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Pela leitura do texto, conclui-se que Vó Nair nunca perdia o primeiro ônibus da manhã porque",
+      "resolucaoComentada": "A relação causal é implícita (sem conectivo 'porque'): como o relógio da cozinha ficava dez minutos adiantado, ela saía de casa mais cedo do que imaginava e sempre chegava ao ponto a tempo.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 222,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "mantinha o relógio adiantado, o que a fazia sair de casa mais cedo.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "o motorista do ônibus costumava esperar por ela perto da esquina.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem apoio no texto",
+          "diagnosticoPedagogico": "O texto informa que ela entrava antes de o motorista fechar as portas, não que ele ficasse esperando por ela.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "C",
+          "texto": "ela morava exatamente ao lado da escola onde trabalhou vinte anos.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação contrária ao texto",
+          "diagnosticoPedagogico": "Se morasse ao lado da escola, não precisaria pegar ônibus; observe o truque do relógio contado no 1º parágrafo.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "D",
+          "texto": "seu neto acertava os ponteiros acima da geladeira antes do café.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura contrária à informação do texto",
+          "diagnosticoPedagogico": "No 1º parágrafo, a avó balançava a cabeça recusando que o neto acertasse o relógio — justamente para mantê-lo adiantado.",
+          "habilidadeRevisarCodigo": "D8"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D8-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Reportagem infantil de meio ambiente",
+      "suporteMarkdown": "**Jardineiros noturnos da floresta**\n\nMuita gente sente medo de morcegos por causa de filmes antigos, mas a maioria das espécies brasileiras nem sequer se aproxima de pessoas. Grande parte deles se alimenta de frutas maduras, néctar ou insetos.\n\nDurante os voos noturnos, os morcegos que comem frutas engolem pequenas sementes e as deixam cair pelo caminho enquanto cruzam áreas desmatadas. Em poucos anos, mudas de árvores nativas brotam nesses terrenos antes vazios e passam a oferecer alimento e abrigo para dezenas de aves e pequenos mamíferos.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Segundo o texto, o surgimento de novas árvores em áreas desmatadas ocorre como consequência de os morcegos",
+      "resolucaoComentada": "No 2º parágrafo, a relação causa/consequência aparece por justaposição de frases: ao comer frutas e deixar cair sementes durante os voos sobre áreas desmatadas, os morcegos fazem brotar novas árvores nativas nesses terrenos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 234,
+      "aParam": 1.34,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "causarem medo nas pessoas que assistem a filmes antigos.",
+          "ehGabarito": false,
+          "categoriaErro": "Foco em informação sem relação causal",
+          "diagnosticoPedagogico": "O medo causado por filmes é apenas um comentário introdutório e não tem relação com o crescimento das árvores.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "B",
+          "texto": "oferecerem abrigo para aves e mamíferos nas áreas vazias.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de causa e consequência na cadeia causal",
+          "diagnosticoPedagogico": "Cuidado na cadeia de fatos: oferecer abrigo às aves é consequência de as árvores já terem crescido, não o que faz as mudas brotarem.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "C",
+          "texto": "evitarem qualquer voo sobre terrenos sem vegetação à noite.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura contrária ao sentido do texto",
+          "diagnosticoPedagogico": "Releia o 2º parágrafo: eles justamente cruzam áreas desmatadas voando à noite e deixam sementes pelo caminho.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "D",
+          "texto": "espalharem sementes de frutas nos voos por esses locais.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D8-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Conto breve do cotidiano",
+      "suporteMarkdown": "**O fio de água no quintal**\n\nLogo depois do almoço, Gabriel lavou sua bicicleta nos fundos do quintal e guardou a esponja dentro do balde azul. Minutos depois, ouviu o amigo Bruno chamar no portão para jogar queimada na rua e saiu correndo sem olhar para trás.\n\nO registro da mangueira ficou meio aberto, soltando um fio constante de água pela grama. Ao entardecer, quando a mãe voltou do trabalho, encontrou uma poça extensa alagando o canteiro de hortelã. No fim do mês, a família levou um susto ao abrir a conta de água, que veio bem mais alta do que o habitual.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual acontecimento do texto foi a causa direta do aumento na conta de água no fim do mês?",
+      "resolucaoComentada": "Sem usar conectivo explícito, o 2º parágrafo liga o desperdício ao resultado: o registro da mangueira deixado meio aberto durante toda a tarde soltou água continuamente, elevando o valor da conta.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 244,
+      "aParam": 1.36,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Gabriel ter lavado a bicicleta no quintal logo depois do almoço.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre ordem cronológica e causa direta",
+          "diagnosticoPedagogico": "Lavar a bicicleta ocorreu antes, mas o desperdício que elevou a conta aconteceu porque o registro não foi fechado depois.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "B",
+          "texto": "O canteiro de hortelã ter ficado coberto por uma poça extensa.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre duas consequências do mesmo fato",
+          "diagnosticoPedagogico": "A poça no canteiro foi outra consequência do vazamento, e não a causa que aumentou o consumo de água.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "C",
+          "texto": "O registro da mangueira ter ficado meio aberto toda a tarde.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "A mãe de Gabriel ter voltado do trabalho somente ao entardecer.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre circunstância temporal e causa direta",
+          "diagnosticoPedagogico": "O horário de volta da mãe apenas marca quando ela descobriu o problema; a causa direta do gasto foi a mangueira aberta.",
+          "habilidadeRevisarCodigo": "D8"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D8-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Texto de divulgação científica",
+      "suporteMarkdown": "**Por que existem frestas no piso das pontes?**\n\nQuem atravessa uma ponte grande a pé ou de ônibus costuma notar pequenas frestas metálicas dividindo o piso de concreto em trechos. Embora pareçam um detalhe sem importância, elas protegem toda a construção.\n\nNos dias muito quentes de verão, o concreto e o aço se expandem e ocupam um espaço um pouco maior; no inverno frio, eles encolhem ligeiramente. Sem essas folgas entre as partes, as placas de concreto se empurrariam umas contra as outras e acabariam rachando a estrutura da ponte.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "De acordo com o texto, qual seria a consequência de construir uma ponte grande sem essas frestas metálicas?",
+      "resolucaoComentada": "Na última frase do 2º parágrafo, o texto apresenta a consequência condicional: sem os espaços de folga para a expansão nos dias quentes, as placas se empurrariam umas contra as outras e rachariam a estrutura.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 254,
+      "aParam": 1.38,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O concreto e o aço deixariam de encolher nos dias frios de inverno.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de causa e consequência física",
+          "diagnosticoPedagogico": "As frestas não impedem o material de encolher ou expandir; elas apenas dão espaço para que isso aconteça com segurança.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "B",
+          "texto": "As placas se empurrariam ao expandir e poderiam rachar a estrutura.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "Os ônibus e os pedestres não conseguiriam atravessar a ponte no verão.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem apoio no texto",
+          "diagnosticoPedagogico": "Releia a última frase do 2º parágrafo: o texto aponta um dano direto às placas e à estrutura da construção.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "D",
+          "texto": "O piso de concreto ficaria muito mais quente durante toda a tarde.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de causa e consequência",
+          "diagnosticoPedagogico": "O calor do verão é a causa da expansão do concreto, e não uma consequência da falta de frestas metálicas.",
+          "habilidadeRevisarCodigo": "D8"
+        }
+      ]
+    }
+  ]
+}

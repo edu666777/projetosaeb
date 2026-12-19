@@ -229,7 +229,7 @@ function renderPlanoCartesiano(spec: Extract<IlustracaoSpec, { tipo: "PLANO_CART
 
       <line x1={eixoY} y1={pad + plotH + 8} x2={eixoY} y2={pad - 12} stroke="#0f172a" strokeWidth="2" />
       <polygon points={`${eixoY},${pad - 16} ${eixoY - 4.5},${pad - 8} ${eixoY + 4.5},${pad - 8}`} fill="#0f172a" />
-      <text x={eixoY - 12} y={pad - 10} fontSize="12" fontWeight="800" fill="#0f172a">y</text>
+      <text x={eixoY + 10} y={pad - 10} fontSize="12" fontWeight="800" fill="#0f172a">y</text>
 
       {xs.map((x) =>
         x === 0 && xMin < 0 ? null : (

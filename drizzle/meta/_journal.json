@@ -29,6 +29,13 @@
       "when": 1797695000000,
       "tag": "0003_producao_seguranca_escala",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1797710000000,
+      "tag": "0004_fixacao_propostos_ilustracoes",
+      "breakpoints": true
     }
   ]
 }

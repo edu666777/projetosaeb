@@ -1,4 +1,5 @@
 import { notFound, redirect } from "next/navigation";
+import { IlustracaoQuestao } from "@/components/IlustracaoQuestao";
 import { Markdown } from "@/components/Markdown";
 import { cx, ROTULO_DISCIPLINA } from "@/components/ui";
 import { exigirAluno } from "@/lib/aluno";
@@ -65,7 +66,7 @@ export default async function PaginaAtividade({ params }: { params: Promise<{ id
           erroTitulo={textos.erroTitulo}
           suporte={
             <>
-              {(item.suporteMarkdown || imgUrl) && (
+              {(item.suporteMarkdown || imgUrl || item.ilustracaoSpec) && (
                 <div className="rounded-xl border-2 border-slate-200 bg-slate-50/90 p-4 sm:p-5">
                   {item.tipoSuporte && (
                     <div className="mb-1.5 text-[10px] font-extrabold uppercase tracking-wider text-slate-500">
@@ -73,6 +74,7 @@ export default async function PaginaAtividade({ params }: { params: Promise<{ id
                     </div>
                   )}
                   {item.suporteMarkdown && <Markdown>{item.suporteMarkdown}</Markdown>}
+                  {item.ilustracaoSpec && <IlustracaoQuestao spec={item.ilustracaoSpec} />}
                   {imgUrl && (
                     // eslint-disable-next-line @next/next/no-img-element
                     <img src={imgUrl} alt="Imagem de apoio da questão" loading="lazy" className="my-3 max-w-full rounded-xl" />

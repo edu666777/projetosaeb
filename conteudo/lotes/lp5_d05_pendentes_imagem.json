@@ -1,0 +1,69 @@
+{
+  "versaoContrato": "1.0",
+  "itens": [
+    {
+      "codigoExterno": "SAEB-LP5-D5-IMG-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "EM_REVISAO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tirinha em quadrinhos (aguardando arte)",
+      "suporteMarkdown": null,
+      "suporteImagemUrl": null,
+      "suporteFonte": "Material original Rumo ao SAEB (arte pendente)",
+      "ilustracaoSpec": null,
+      "imagemPendente": true,
+      "briefingImagem": "Tirinha colorida em 3 quadrinhos estilo livro didático infantil brasileiro. Quadrinho 1: menino de 10 anos com mochila pesada diz em balão de fala 'Prometo que hoje vou arrumar meu quarto assim que chegar!'. Quadrinho 2: o menino chega ao quarto bagunçado, vê o videogame ligado e olha de canto de olho com expressão animada e gotinha de suor, sem falar nada. Quadrinho 3: a mãe abre a porta à noite com cara de surpresa; o quarto continua bagunçado com roupas no chão, e o menino segurando o controle diz 'Estou organizando as fases do jogo primeiro, mãe!'.",
+      "comando": "No terceiro quadrinho, o humor da tirinha acontece porque o menino:",
+      "resolucaoComentada": "A expressão facial no 2º quadrinho e o cenário ainda bagunçado no 3º quadrinho mostram que o menino não cumpriu a promessa e usou a palavra 'organizar' com outro sentido (jogar videogame) para se desculpar.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 205,
+      "aParam": 1.25,
+      "cParam": 0.24,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_2001", "codigo": "D13", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        { "letra": "A", "texto": "arrumou todo o quarto antes de começar a jogar videogame.", "ehGabarito": false, "categoriaErro": "Leitura que ignora o elemento visual", "diagnosticoPedagogico": "O desenho do 3º quadrinho mostra claramente o quarto ainda bagunçado.", "habilidadeRevisarCodigo": "D5" },
+        { "letra": "B", "texto": "usou a ideia de 'organizar' para justificar que passou a tarde jogando em vez de arrumar o quarto.", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null },
+        { "letra": "C", "texto": "esqueceu onde tinha guardado a mochila escolar.", "ehGabarito": false, "categoriaErro": "Extrapolação sem base na imagem", "diagnosticoPedagogico": "A mochila não é o foco do desfecho; a graça está na desculpa sobre o videogame.", "habilidadeRevisarCodigo": "D5" },
+        { "letra": "D", "texto": "ficou bravo porque a mãe entrou no quarto sem bater.", "ehGabarito": false, "categoriaErro": "Interpretação incorreta da expressão facial", "diagnosticoPedagogico": "Quem demonstra surpresa é a mãe; o menino tenta dar uma desculpa bem-humorada.", "habilidadeRevisarCodigo": "D5" }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D5-IMG-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "EM_REVISAO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz ilustrado de campanha (aguardando arte)",
+      "suporteMarkdown": null,
+      "suporteImagemUrl": null,
+      "suporteFonte": "Material original Rumo ao SAEB (arte pendente)",
+      "ilustracaoSpec": null,
+      "imagemPendente": true,
+      "briefingImagem": "Cartaz ilustrado infantil estilo campanha de saúde pública. No centro, um mosquito Aedes aegypti desenhado em estilo cartum tentando pousar em um pratinho de vaso de planta cheio de areia, com cara de frustrado e uma placa vermelha de proibido sobre água parada. No topo: 'ÁGUA PARADA NÃO!'. Embaixo: 'Coloque areia nos pratos de plantas e tampe a caixa-d'água. Sua casa protegida contra a dengue.'",
+      "comando": "A combinação do desenho do mosquito frustrado com o texto do cartaz tem o objetivo principal de:",
+      "resolucaoComentada": "O cartaz une a ilustração do vaso com areia (impedindo a água parada) e a orientação escrita para convencer o leitor a adotar medidas de prevenção contra a dengue em casa.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 175,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        { "letra": "A", "texto": "ensinar como plantar flores em vasos de barro.", "ehGabarito": false, "categoriaErro": "Foco isolado em detalhe da imagem", "diagnosticoPedagogico": "O vaso com areia aparece como medida contra o mosquito, não como tutorial de jardinagem.", "habilidadeRevisarCodigo": "D5" },
+        { "letra": "B", "texto": "contar uma história fictícia sobre um inseto viajante.", "ehGabarito": false, "categoriaErro": "Confusão de gênero textual", "diagnosticoPedagogico": "O gênero é um cartaz de campanha educativa, não uma narrativa.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "C", "texto": "orientar as pessoas a evitar água parada para prevenir a dengue.", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null },
+        { "letra": "D", "texto": "anunciar a venda de tampas para caixas-d'água.", "ehGabarito": false, "categoriaErro": "Confusão entre campanha educativa e anúncio comercial", "diagnosticoPedagogico": "O cartaz não vende produtos; ele orienta cuidados de saúde pública.", "habilidadeRevisarCodigo": "D9" }
+      ]
+    }
+  ]
+}

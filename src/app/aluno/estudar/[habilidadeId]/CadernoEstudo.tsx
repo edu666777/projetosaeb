@@ -7,6 +7,7 @@ import {
   Brain,
   Check,
   CheckCircle2,
+  ClipboardCheck,
   NotebookPen,
   RotateCcw,
   Search,
@@ -68,7 +69,8 @@ export type QuestaoEstudo = {
   respostaInicial: RespostaSalva | null;
 };
 
-type ModoTela = "teoria" | "pratica" | "resultado";
+type AbaPratica = "fixacao" | "propostos";
+type ModoTela = "teoria" | "fixacao" | "propostos" | "resultado_fixacao" | "resultado_propostos";
 
 const ROTULO_NIVEL: Record<QuestaoEstudo["nivelDificuldade"], { texto: string; estilo: string }> = {
   FACIL: { texto: "Fácil", estilo: "bg-[#D1FAE5] text-[#065F46]" },
@@ -80,9 +82,23 @@ function normalizar(t: string) {
   return t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 }
 
+function mapaInicial(lista: QuestaoEstudo[]) {
+  const mapa: Record<string, RespostaSalva> = {};
+  for (const q of lista) {
+    if (q.respostaInicial) mapa[q.itemId] = q.respostaInicial;
+  }
+  return mapa;
+}
+
+function indiceInicial(lista: QuestaoEstudo[]) {
+  const idx = lista.findIndex((q) => !q.respostaInicial);
+  return idx >= 0 ? idx : 0;
+}
+
 export function CadernoEstudo({
   habilidadeId,
-  atividadeId,
+  fixacaoAtividadeId,
+  propostosAtividadeId,
   disciplina,
   disciplinaRotulo,
   etapaRotulo,
@@ -94,10 +110,12 @@ export function CadernoEstudo({
   teoriaLidaInicial,
   concluidaInicial,
   secoes,
-  questoes,
+  questoesFixacao,
+  questoesPropostos,
 }: {
   habilidadeId: string;
-  atividadeId: string | null;
+  fixacaoAtividadeId: string | null;
+  propostosAtividadeId: string | null;
   disciplina: Disciplina;
   disciplinaRotulo: string;
   etapaRotulo: string;
@@ -105,28 +123,27 @@ export function CadernoEstudo({
   tituloCurto: string;
   eixo: string;
   voltarHref: string;
-  modoForcado: "pratica" | null;
+  modoForcado: AbaPratica | null;
   teoriaLidaInicial: boolean;
   concluidaInicial: boolean;
   secoes: SecaoTeoriaRender[];
-  questoes: QuestaoEstudo[];
+  questoesFixacao: QuestaoEstudo[];
+  questoesPropostos: QuestaoEstudo[];
 }) {
-  const [respostas, setRespostas] = useState<Record<string, RespostaSalva>>(() => {
-    const mapa: Record<string, RespostaSalva> = {};
-    for (const q of questoes) {
-      if (q.respostaInicial) mapa[q.itemId] = q.respostaInicial;
-    }
-    return mapa;
-  });
+  const [respostasFix, setRespostasFix] = useState<Record<string, RespostaSalva>>(() => mapaInicial(questoesFixacao));
+  const [respostasPro, setRespostasPro] = useState<Record<string, RespostaSalva>>(() => mapaInicial(questoesPropostos));
+
+  const [indiceFix, setIndiceFix] = useState(() => indiceInicial(questoesFixacao));
+  const [indicePro, setIndicePro] = useState(() => indiceInicial(questoesPropostos));
 
   const [modo, setModo] = useState<ModoTela>(() => {
-    if (modoForcado === "pratica") return "pratica";
-    return questoes.some((q) => q.respostaInicial) ? "pratica" : "teoria";
-  });
-
-  const [indiceAtual, setIndiceAtual] = useState(() => {
-    const idx = questoes.findIndex((q) => !q.respostaInicial);
-    return idx >= 0 ? idx : 0;
+    if (modoForcado === "fixacao") return "fixacao";
+    if (modoForcado === "propostos") {
+      return questoesPropostos.length > 0 ? "propostos" : questoesFixacao.length > 0 ? "fixacao" : "propostos";
+    }
+    if (questoesFixacao.some((q) => q.respostaInicial)) return "fixacao";
+    if (questoesPropostos.some((q) => q.respostaInicial)) return "propostos";
+    return "teoria";
   });
 
   const [buscaTeoria, setBuscaTeoria] = useState("");
@@ -142,6 +159,18 @@ export function CadernoEstudo({
   const inicioQuestaoRef = useRef<number>(Date.now());
   const feedbackRef = useRef<HTMLDivElement | null>(null);
   const mapaRef = useRef<HTMLDivElement | null>(null);
+
+  const abaPraticaAtiva: AbaPratica =
+    modo === "fixacao" || modo === "resultado_fixacao" ? "fixacao" : "propostos";
+  const emPratica = modo === "fixacao" || modo === "propostos";
+  const emResultado = modo === "resultado_fixacao" || modo === "resultado_propostos";
+
+  const questoes = abaPraticaAtiva === "fixacao" ? questoesFixacao : questoesPropostos;
+  const atividadeId = abaPraticaAtiva === "fixacao" ? fixacaoAtividadeId : propostosAtividadeId;
+  const respostas = abaPraticaAtiva === "fixacao" ? respostasFix : respostasPro;
+  const setRespostas = abaPraticaAtiva === "fixacao" ? setRespostasFix : setRespostasPro;
+  const indiceAtual = abaPraticaAtiva === "fixacao" ? indiceFix : indicePro;
+  const setIndiceAtual = abaPraticaAtiva === "fixacao" ? setIndiceFix : setIndicePro;
 
   const questaoAtual = questoes[indiceAtual] ?? null;
   const respostaAtual = questaoAtual ? respostas[questaoAtual.itemId] ?? null : null;
@@ -161,11 +190,10 @@ export function CadernoEstudo({
   useEffect(() => {
     inicioQuestaoRef.current = Date.now();
     setErroEnvio(null);
-  }, [indiceAtual]);
+  }, [indiceAtual, modo]);
 
-  // Centraliza o dot ativo no mapa horizontal de questões (como no Promover 5.0)
   useEffect(() => {
-    if (modo !== "pratica" || !mapaRef.current) return;
+    if (!emPratica || !mapaRef.current) return;
     const dotAtivo = mapaRef.current.querySelector<HTMLElement>("[data-ativo='true']");
     if (dotAtivo) {
       const box = mapaRef.current.getBoundingClientRect();
@@ -175,14 +203,14 @@ export function CadernoEstudo({
         behavior: "smooth",
       });
     }
-  }, [indiceAtual, modo]);
+  }, [indiceAtual, emPratica]);
 
-  function abrirPratica() {
+  function abrirAbaPratica(destino: AbaPratica) {
     if (!teoriaLida) {
       setTeoriaLida(true);
       void acaoMarcarTeoriaLida(habilidadeId).catch(() => {});
     }
-    setModo("pratica");
+    setModo(destino);
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
@@ -262,7 +290,12 @@ export function CadernoEstudo({
           }, 60);
         }
       } catch (e) {
-        if (e && typeof e === "object" && "digest" in e && String((e as { digest?: unknown }).digest).startsWith("NEXT_REDIRECT")) {
+        if (
+          e &&
+          typeof e === "object" &&
+          "digest" in e &&
+          String((e as { digest?: unknown }).digest).startsWith("NEXT_REDIRECT")
+        ) {
           throw e;
         }
         setErroEnvio("Não foi possível salvar sua resposta agora. Verifique sua conexão e tente novamente.");
@@ -278,19 +311,21 @@ export function CadernoEstudo({
   }
 
   function finalizarPratica() {
+    const destinoResultado: ModoTela =
+      abaPraticaAtiva === "fixacao" ? "resultado_fixacao" : "resultado_propostos";
     if (atividadeId && totalRespondidas > 0) {
       startResp(async () => {
         try {
           await acaoFinalizarEstudo(atividadeId);
         } catch {
-          // Mantém acesso ao relatório local mesmo em oscilação de rede
+          // Mantém relatório local acessível mesmo em oscilação de rede
         }
-        setModo("resultado");
+        setModo(destinoResultado);
         window.scrollTo({ top: 0, behavior: "smooth" });
       });
       return;
     }
-    setModo("resultado");
+    setModo(destinoResultado);
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
@@ -303,7 +338,7 @@ export function CadernoEstudo({
         "promover-canvas -mx-3.5 -mt-5 min-h-[calc(100dvh-56px)] px-3.5 pb-28 pt-5 sm:mx-0 sm:mt-0 sm:rounded-3xl sm:border-2 sm:border-slate-900 sm:px-6 sm:pb-28 sm:pt-6",
       )}
     >
-      <div className="mx-auto max-w-[640px] space-y-5">
+      <div className="mx-auto max-w-[660px] space-y-5">
         {/* Barra superior de retorno + Confere (✓) */}
         <div className="flex flex-wrap items-center justify-between gap-2">
           <Link
@@ -354,11 +389,11 @@ export function CadernoEstudo({
           </p>
         </header>
 
-        {/* Seletor 2 abas estilo Promover 5.0: Teoria | Prática (N) */}
+        {/* Seletor 3 abas Promover 5.0: Teoria | Fixação (5) | Propostos (10) */}
         <div
-          className="flex rounded-full border-2 border-slate-900 bg-white p-1 shadow-[3px_3px_0px_#0f172a]"
+          className="grid grid-cols-3 rounded-2xl border-2 border-slate-900 bg-white p-1 shadow-[3px_3px_0px_#0f172a] sm:rounded-full"
           role="tablist"
-          aria-label="Alternar entre Teoria e Prática"
+          aria-label="Alternar entre Teoria, Fixação e Exercícios Propostos"
         >
           <button
             type="button"
@@ -366,31 +401,51 @@ export function CadernoEstudo({
             aria-selected={modo === "teoria"}
             onClick={() => setModo("teoria")}
             className={cx(
-              "flex min-h-[42px] flex-1 items-center justify-center gap-2 rounded-full text-sm font-extrabold transition",
+              "flex min-h-[42px] items-center justify-center gap-1.5 rounded-xl px-2 text-xs font-extrabold transition sm:rounded-full sm:text-sm",
               modo === "teoria" ? "text-white shadow-xs" : "hover:bg-slate-50",
             )}
             style={modo === "teoria" ? { backgroundColor: "var(--p-dark)" } : { color: "var(--p-dark)" }}
           >
-            <BookOpen className="h-4 w-4" />
-            Teoria
+            <BookOpen className="h-4 w-4 shrink-0" />
+            <span>Teoria</span>
           </button>
+
           <button
             type="button"
             role="tab"
-            aria-selected={modo === "pratica" || modo === "resultado"}
-            onClick={abrirPratica}
+            aria-selected={modo === "fixacao" || modo === "resultado_fixacao"}
+            onClick={() => abrirAbaPratica("fixacao")}
             className={cx(
-              "flex min-h-[42px] flex-1 items-center justify-center gap-2 rounded-full text-sm font-extrabold transition",
-              modo === "pratica" || modo === "resultado" ? "text-white shadow-xs" : "hover:bg-slate-50",
+              "flex min-h-[42px] items-center justify-center gap-1.5 rounded-xl px-2 text-xs font-extrabold transition sm:rounded-full sm:text-sm",
+              modo === "fixacao" || modo === "resultado_fixacao" ? "text-white shadow-xs" : "hover:bg-slate-50",
             )}
             style={
-              modo === "pratica" || modo === "resultado"
+              modo === "fixacao" || modo === "resultado_fixacao"
                 ? { backgroundColor: "var(--p-dark)" }
                 : { color: "var(--p-dark)" }
             }
           >
-            <Brain className="h-4 w-4" />
-            Prática ({totalQuestoes})
+            <ClipboardCheck className="h-4 w-4 shrink-0" />
+            <span>Fixação ({questoesFixacao.length})</span>
+          </button>
+
+          <button
+            type="button"
+            role="tab"
+            aria-selected={modo === "propostos" || modo === "resultado_propostos"}
+            onClick={() => abrirAbaPratica("propostos")}
+            className={cx(
+              "flex min-h-[42px] items-center justify-center gap-1.5 rounded-xl px-2 text-xs font-extrabold transition sm:rounded-full sm:text-sm",
+              modo === "propostos" || modo === "resultado_propostos" ? "text-white shadow-xs" : "hover:bg-slate-50",
+            )}
+            style={
+              modo === "propostos" || modo === "resultado_propostos"
+                ? { backgroundColor: "var(--p-dark)" }
+                : { color: "var(--p-dark)" }
+            }
+          >
+            <Brain className="h-4 w-4 shrink-0" />
+            <span>Propostos ({questoesPropostos.length})</span>
           </button>
         </div>
 
@@ -399,7 +454,6 @@ export function CadernoEstudo({
         {/* ============================================================ */}
         {modo === "teoria" && (
           <div className="animar-entrada space-y-5">
-            {/* Busca interna nos conceitos */}
             <div className="relative">
               <Search className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-500" />
               <input
@@ -439,7 +493,6 @@ export function CadernoEstudo({
                       </ul>
                     )}
 
-                    {/* Fórmulas escritas com palavras (regra de ouro Promover 5.0) */}
                     {sec.formulaPalavras && sec.formulaPalavras.length > 0 && (
                       <div className="promover-visual space-y-1.5 text-sm sm:text-base">
                         {sec.formulaPalavras.map((f, idx) => (
@@ -448,12 +501,10 @@ export function CadernoEstudo({
                       </div>
                     )}
 
-                    {/* Desenho SVG didático */}
                     {sec.desenhoNode && (
                       <div className="rounded-xl border border-slate-200 bg-white p-2">{sec.desenhoNode}</div>
                     )}
 
-                    {/* Tabela didática (estilo .tabela do Promover 5.0) */}
                     {sec.tabela && (
                       <div className="overflow-x-auto rounded-xl border border-slate-900">
                         <table className="w-full border-collapse text-left text-xs font-semibold sm:text-sm">
@@ -487,10 +538,8 @@ export function CadernoEstudo({
                       </div>
                     )}
 
-                    {/* Exemplo resolvido passo a passo */}
                     {sec.exemploNode && <div className="text-sm leading-relaxed text-slate-800">{sec.exemploNode}</div>}
 
-                    {/* Cuidados / pegadinhas */}
                     {sec.cuidados && sec.cuidados.length > 0 && (
                       <div className="space-y-2">
                         {sec.cuidados.map((c, idx) => (
@@ -501,7 +550,6 @@ export function CadernoEstudo({
                       </div>
                     )}
 
-                    {/* Dica destacada */}
                     {sec.dica && (
                       <div className="promover-highlight">
                         <strong>Dica:</strong> {sec.dica}
@@ -512,38 +560,63 @@ export function CadernoEstudo({
               ))
             )}
 
-            {totalQuestoes > 0 && (
+            {questoesFixacao.length > 0 ? (
               <button
                 type="button"
-                onClick={abrirPratica}
+                onClick={() => abrirAbaPratica("fixacao")}
                 className="promover-btn-acao flex min-h-[54px] w-full items-center justify-center gap-2 px-5 py-3 text-base uppercase"
               >
-                Iniciar Prática ({totalQuestoes} {totalQuestoes === 1 ? "questão" : "questões"})
+                Iniciar Fixação ({questoesFixacao.length}{" "}
+                {questoesFixacao.length === 1 ? "questão" : "questões"})
                 <ArrowRight className="h-5 w-5" />
               </button>
-            )}
+            ) : questoesPropostos.length > 0 ? (
+              <button
+                type="button"
+                onClick={() => abrirAbaPratica("propostos")}
+                className="promover-btn-acao flex min-h-[54px] w-full items-center justify-center gap-2 px-5 py-3 text-base uppercase"
+              >
+                Iniciar Exercícios Propostos ({questoesPropostos.length}{" "}
+                {questoesPropostos.length === 1 ? "questão" : "questões"})
+                <ArrowRight className="h-5 w-5" />
+              </button>
+            ) : null}
           </div>
         )}
 
         {/* ============================================================ */}
-        {/* ABA 2 — PRÁTICA INTERATIVA (PROMOVER 5.0)                    */}
+        {/* ABAS 2 E 3 — FIXAÇÃO (5) E EXERCÍCIOS PROPOSTOS (10)         */}
         {/* ============================================================ */}
-        {modo === "pratica" && !questaoAtual && (
+        {emPratica && !questaoAtual && (
           <div className="promover-card-borda animar-entrada space-y-4 p-6 text-center">
-            <h2 className="text-lg font-black uppercase text-slate-900">Questões em preparação</h2>
+            <h2 className="text-lg font-black uppercase text-slate-900">
+              {abaPraticaAtiva === "fixacao" ? "Questões de Fixação em preparação" : "Exercícios Propostos em preparação"}
+            </h2>
             <p className="text-sm font-medium text-slate-600">
-              Esta habilidade já possui o resumo teórico completo, mas ainda não tem questões vinculadas no banco.
-              Você pode estudar a teoria e marcar o <strong>Confere (✓)</strong> no topo quando se sentir seguro!
+              {abaPraticaAtiva === "fixacao" && questoesPropostos.length > 0
+                ? "As 5 questões de Fixação desta habilidade estão sendo adicionadas no próximo lote. Enquanto isso, você já pode praticar nos Exercícios Propostos!"
+                : "Esta habilidade já possui o resumo teórico completo e receberá suas questões nos próximos lotes do banco SAEB."}
             </p>
             <div className="flex flex-wrap justify-center gap-2.5 pt-1">
-              <button
-                type="button"
-                onClick={() => setModo("teoria")}
-                className="promover-btn-acao inline-flex min-h-[44px] items-center gap-2 px-5 py-2 text-xs uppercase"
-              >
-                <BookOpen className="h-4 w-4" />
-                Voltar para a Teoria
-              </button>
+              {abaPraticaAtiva === "fixacao" && questoesPropostos.length > 0 ? (
+                <button
+                  type="button"
+                  onClick={() => abrirAbaPratica("propostos")}
+                  className="promover-btn-acao inline-flex min-h-[44px] items-center gap-2 px-5 py-2 text-xs uppercase"
+                >
+                  Ir para Propostos ({questoesPropostos.length})
+                  <ArrowRight className="h-4 w-4" />
+                </button>
+              ) : (
+                <button
+                  type="button"
+                  onClick={() => setModo("teoria")}
+                  className="promover-btn-acao inline-flex min-h-[44px] items-center gap-2 px-5 py-2 text-xs uppercase"
+                >
+                  <BookOpen className="h-4 w-4" />
+                  Voltar para a Teoria
+                </button>
+              )}
               <Link
                 href={voltarHref}
                 className="promover-btn-sec inline-flex min-h-[44px] items-center gap-2 px-4 py-2 text-xs uppercase"
@@ -554,17 +627,26 @@ export function CadernoEstudo({
           </div>
         )}
 
-        {modo === "pratica" && questaoAtual && (
+        {emPratica && questaoAtual && (
           <div className="animar-entrada space-y-4">
-            {/* Banner de orientação */}
             <div className="promover-card-borda p-4">
               <div className="text-base font-black" style={{ color: "var(--p-dark)" }}>
-                Hora de praticar
+                {abaPraticaAtiva === "fixacao"
+                  ? "Etapa 1 · Questões de Fixação"
+                  : "Etapa 2 · Exercícios Propostos (Estilo SAEB)"}
               </div>
               <p className="mt-0.5 text-xs font-semibold leading-relaxed text-slate-700 sm:text-sm">
-                {totalQuestoes} {totalQuestoes === 1 ? "questão" : "questões"} sobre <strong>{tituloCurto}</strong>.
-                Acerte <strong>70%</strong> para conquistar o <strong>Confere (✓)</strong> e leia o diagnóstico de cada
-                alternativa!
+                {abaPraticaAtiva === "fixacao" ? (
+                  <>
+                    {totalQuestoes} {totalQuestoes === 1 ? "questão direta" : "questões diretas"} para fixar{" "}
+                    <strong>{tituloCurto}</strong> logo após a teoria. Ao terminar, avance para os Exercícios Propostos!
+                  </>
+                ) : (
+                  <>
+                    {totalQuestoes} {totalQuestoes === 1 ? "questão" : "questões"} calibradas no nível da prova do SAEB
+                    (Fácil, Médio e Difícil). Acerte <strong>70%</strong> para conquistar o <strong>Confere (✓)</strong>!
+                  </>
+                )}
               </p>
             </div>
 
@@ -627,7 +709,6 @@ export function CadernoEstudo({
                 </span>
               </div>
 
-              {/* Texto de apoio (quando existir) */}
               {questaoAtual.temSuporte && (
                 <div className="rounded-xl border-2 border-slate-200 bg-slate-50/90 p-3.5 text-sm sm:p-4">
                   {questaoAtual.tipoSuporte && (
@@ -639,10 +720,8 @@ export function CadernoEstudo({
                 </div>
               )}
 
-              {/* Enunciado */}
               <div className="text-base font-extrabold leading-relaxed text-slate-900">{questaoAtual.comandoNode}</div>
 
-              {/* Alternativas (clique direto com avaliação imediata, estilo Promover 5.0) */}
               <div className="space-y-2.5" role="group" aria-label="Alternativas da questão">
                 {questaoAtual.alternativas.map((alt) => {
                   const ehEscolhida = respostaAtual?.alternativaMarcadaId === alt.id;
@@ -702,7 +781,6 @@ export function CadernoEstudo({
                 </div>
               )}
 
-              {/* Feedback detalhado com Diagnóstico de TODAS as alternativas (Promover 5.0!) */}
               {respostaAtual && (
                 <div
                   ref={feedbackRef}
@@ -727,7 +805,6 @@ export function CadernoEstudo({
                     )}
                   </div>
 
-                  {/* A Verdade Direta e Certa */}
                   <div className="rounded-r-lg border-l-4 border-[#059669] bg-[#D1FAE5] px-3 py-2.5 text-sm font-bold text-[#065F46]">
                     <strong>A Verdade Direta e Certa:</strong> {respostaAtual.alternativaCorretaTexto}
                   </div>
@@ -736,7 +813,6 @@ export function CadernoEstudo({
                     <p className="text-sm font-semibold leading-relaxed text-slate-900">{respostaAtual.resolucao}</p>
                   )}
 
-                  {/* Diagnóstico das Rasteiras e Distratores (todas as alternativas erradas!) */}
                   {respostaAtual.explicacoesAlternativas.some((x) => !x.ehGabarito && x.diagnostico) && (
                     <div className="space-y-2 border-t border-dashed pt-3" style={{ borderColor: "var(--p-light)" }}>
                       <div className="text-xs font-extrabold uppercase tracking-wide" style={{ color: "var(--p-dark)" }}>
@@ -769,12 +845,14 @@ export function CadernoEstudo({
         )}
 
         {/* ============================================================ */}
-        {/* ABA 3 — RELATÓRIO FINAL (PROMOVER 5.0 + CONFERE ✓)           */}
+        {/* RELATÓRIO FINAL (FIXAÇÃO OU EXERCÍCIOS PROPOSTOS)            */}
         {/* ============================================================ */}
-        {modo === "resultado" && (
+        {emResultado && (
           <div className="animar-entrada space-y-5">
             <div className="promover-card-borda space-y-4 p-6 text-center sm:p-7">
-              <h2 className="text-lg font-black uppercase tracking-wide text-slate-900">Relatório Final</h2>
+              <h2 className="text-lg font-black uppercase tracking-wide text-slate-900">
+                {modo === "resultado_fixacao" ? "Relatório · Fixação" : "Relatório · Exercícios Propostos"}
+              </h2>
               <div className="text-4xl tracking-widest" aria-label={`${pctFinal >= 80 ? 5 : pctFinal >= 70 ? 3 : 1} estrelas`}>
                 {pctFinal >= 80 ? "⭐⭐⭐⭐⭐" : pctFinal >= 70 ? "⭐⭐⭐" : "⭐"}
               </div>
@@ -790,8 +868,17 @@ export function CadernoEstudo({
 
               {pctFinal >= 70 ? (
                 <div className="rounded-xl border-2 border-[#059669] bg-[#D1FAE5] p-4 text-left text-sm font-semibold text-[#065F46]">
-                  <strong>Excelente desempenho!</strong> Este conteúdo ganhou o <strong>Confere (✓)</strong> na sua
-                  Biblioteca e entrou no calendário do seu Mini Simulado Diário de Retenção.
+                  {modo === "resultado_fixacao" && questoesPropostos.length > 0 ? (
+                    <>
+                      <strong>Fixação concluída!</strong> Agora avance para os{" "}
+                      <strong>Exercícios Propostos ({questoesPropostos.length} questões)</strong> no nível da prova do SAEB.
+                    </>
+                  ) : (
+                    <>
+                      <strong>Excelente desempenho!</strong> Este conteúdo ganhou o <strong>Confere (✓)</strong> na sua
+                      Biblioteca e entrou no calendário do seu Mini Simulado Diário de Retenção.
+                    </>
+                  )}
                 </div>
               ) : (
                 <div className="rounded-xl border-2 border-[#BE123C] bg-[#FFE4E6] p-4 text-left text-sm font-semibold text-[#881337]">
@@ -800,7 +887,6 @@ export function CadernoEstudo({
                 </div>
               )}
 
-              {/* Relatório de falhas e correções */}
               {totalAcertos < totalQuestoes && (
                 <div className="space-y-2.5 pt-2 text-left">
                   <h3 className="text-sm font-black uppercase text-slate-900">Relatório de Falhas e Correções:</h3>
@@ -841,24 +927,36 @@ export function CadernoEstudo({
             </div>
 
             <div className="space-y-2.5">
-              <Link
-                href="/aluno"
-                className="promover-btn-acao flex min-h-[50px] w-full items-center justify-center gap-2 px-5 py-3 text-sm uppercase"
-              >
-                Voltar para Hoje
-                <ArrowRight className="h-4 w-4" />
-              </Link>
+              {modo === "resultado_fixacao" && questoesPropostos.length > 0 ? (
+                <button
+                  type="button"
+                  onClick={() => abrirAbaPratica("propostos")}
+                  className="promover-btn-acao flex min-h-[50px] w-full items-center justify-center gap-2 px-5 py-3 text-sm uppercase"
+                >
+                  Ir para Exercícios Propostos ({questoesPropostos.length} questões)
+                  <ArrowRight className="h-4 w-4" />
+                </button>
+              ) : (
+                <Link
+                  href="/aluno"
+                  className="promover-btn-acao flex min-h-[50px] w-full items-center justify-center gap-2 px-5 py-3 text-sm uppercase"
+                >
+                  Voltar para Hoje
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
+              )}
 
               <div className="grid gap-2.5 sm:grid-cols-2">
                 <form action={acaoReiniciarEstudo}>
                   <input type="hidden" name="habilidadeId" value={habilidadeId} />
+                  <input type="hidden" name="papel" value={abaPraticaAtiva === "fixacao" ? "FIXACAO" : "PROPOSTO"} />
                   <BotaoSubmit
                     variante="secundario"
                     carregando="Reiniciando..."
                     className="min-h-[46px] w-full border-2 border-slate-900 font-extrabold text-slate-900 shadow-[3px_3px_0px_#0f172a]"
                   >
                     <RotateCcw className="h-4 w-4" />
-                    Refazer Prática
+                    {abaPraticaAtiva === "fixacao" ? "Refazer Fixação" : "Refazer Propostos"}
                   </BotaoSubmit>
                 </form>
 
@@ -879,7 +977,7 @@ export function CadernoEstudo({
       </div>
 
       {/* Rodapé fixo da Prática (estilo quiz-footer do Promover 5.0) */}
-      {modo === "pratica" && totalQuestoes > 0 && (
+      {emPratica && totalQuestoes > 0 && (
         <footer
           className="fixed inset-x-0 bottom-0 z-30 border-t-2 border-slate-900 px-4 py-3"
           style={{
@@ -887,7 +985,7 @@ export function CadernoEstudo({
             paddingBottom: "max(0.75rem, env(safe-area-inset-bottom))",
           }}
         >
-          <div className="mx-auto flex max-w-[640px] items-center justify-between gap-3">
+          <div className="mx-auto flex max-w-[660px] items-center justify-between gap-3">
             <button
               type="button"
               disabled={indiceAtual === 0}
@@ -908,7 +1006,7 @@ export function CadernoEstudo({
                 className="min-h-[44px] rounded-xl border-2 border-slate-900 px-5 py-2 text-xs font-extrabold uppercase text-white shadow-[2px_2px_0px_#0f172a] transition hover:brightness-110"
                 style={{ backgroundColor: "var(--p-dark)" }}
               >
-                Finalizar Prática
+                {abaPraticaAtiva === "fixacao" ? "Concluir Fixação" : "Finalizar Propostos"}
               </button>
             ) : (
               <button

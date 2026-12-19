@@ -13,6 +13,7 @@ import {
   uniqueIndex,
   uuid,
 } from "drizzle-orm/pg-core";
+import type { IlustracaoSpec } from "@/conteudo/ilustracao";
 
 /* ------------------------------------------------------------------ */
 /* Enums                                                              */
@@ -24,6 +25,7 @@ export const tipoMatrizEnum = pgEnum("tipo_matriz", ["SAEB_2001", "SAEB_BNCC"]);
 export const padraoEnum = pgEnum("padrao_desempenho", ["INSUFICIENTE", "BASICO", "PROFICIENTE", "AVANCADO"]);
 export const dificuldadeEnum = pgEnum("nivel_dificuldade", ["FACIL", "MEDIO", "DIFICIL"]);
 export const statusItemEnum = pgEnum("status_item", ["RASCUNHO", "EM_REVISAO", "APROVADO", "ARQUIVADO"]);
+export const papelPedagogicoEnum = pgEnum("papel_pedagogico", ["FIXACAO", "PROPOSTO"]);
 export const papelEnum = pgEnum("papel", ["ADMIN", "GESTOR", "PROFESSOR", "ALUNO"]);
 export const tipoAtividadeEnum = pgEnum("tipo_atividade", [
   "TREINO",
@@ -35,6 +37,7 @@ export const tipoAtividadeEnum = pgEnum("tipo_atividade", [
 export const statusAtividadeEnum = pgEnum("status_atividade", ["EM_ANDAMENTO", "FINALIZADA"]);
 
 export type TipoAtividade = (typeof tipoAtividadeEnum.enumValues)[number];
+export type PapelPedagogico = (typeof papelPedagogicoEnum.enumValues)[number];
 
 export type Etapa = (typeof etapaEnum.enumValues)[number];
 export type Disciplina = (typeof disciplinaEnum.enumValues)[number];
@@ -104,12 +107,16 @@ export const itens = pgTable(
     codigoExterno: text("codigo_externo").notNull().unique(),
     etapa: etapaEnum("etapa").notNull(),
     disciplina: disciplinaEnum("disciplina").notNull(),
+    papelPedagogico: papelPedagogicoEnum("papel_pedagogico").notNull().default("PROPOSTO"),
     status: statusItemEnum("status").notNull().default("RASCUNHO"),
     faixaEtariaSuporte: text("faixa_etaria_suporte"),
     tipoSuporte: text("tipo_suporte"),
     suporteMarkdown: text("suporte_markdown"),
     suporteImagemUrl: text("suporte_imagem_url"),
     suporteFonte: text("suporte_fonte"),
+    ilustracaoSpec: jsonb("ilustracao_spec").$type<IlustracaoSpec | null>(),
+    imagemPendente: boolean("imagem_pendente").notNull().default(false),
+    briefingImagem: text("briefing_imagem"),
     comando: text("comando").notNull(),
     resolucaoComentada: text("resolucao_comentada"),
     ehItemAncora: boolean("eh_item_ancora").notNull().default(false),
@@ -124,6 +131,7 @@ export const itens = pgTable(
   (t) => [
     index("itens_escopo_idx").on(t.etapa, t.disciplina, t.status),
     index("itens_hab_idx").on(t.habilidadePrincipalId),
+    index("itens_hab_papel_idx").on(t.habilidadePrincipalId, t.papelPedagogico, t.status),
   ],
 );
 
@@ -249,6 +257,7 @@ export const atividades = pgTable(
     etapa: etapaEnum("etapa").notNull(),
     disciplina: disciplinaEnum("disciplina").notNull(),
     habilidadeId: uuid("habilidade_id").references(() => habilidades.id),
+    papelEstudo: papelPedagogicoEnum("papel_estudo"),
     status: statusAtividadeEnum("status").notNull().default("EM_ANDAMENTO"),
     tempoLimiteMin: integer("tempo_limite_min"),
     totalItens: integer("total_itens").notNull().default(0),
@@ -262,7 +271,7 @@ export const atividades = pgTable(
     index("atividades_aluno_status_idx").on(t.alunoId, t.status, t.iniciadaEm),
     index("atividades_aluno_tipo_status_idx").on(t.alunoId, t.tipo, t.status, t.iniciadaEm),
     uniqueIndex("atividades_estudo_aberto_uq")
-      .on(t.alunoId, t.habilidadeId)
+      .on(t.alunoId, t.habilidadeId, t.papelEstudo)
       .where(sql`${t.tipo} = 'ESTUDO' and ${t.status} = 'EM_ANDAMENTO' and ${t.habilidadeId} is not null`),
   ],
 );

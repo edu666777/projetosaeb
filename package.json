@@ -16,6 +16,7 @@
     "db:setup": "npm run db:migrate && npm run db:seed",
     "db:setup:demo": "npm run db:migrate && npm run db:seed && npm run db:demo",
     "conteudo:validar": "tsx scripts/validar-conteudo.ts",
+    "conteudo:imagens-pendentes": "tsx scripts/listar-imagens-pendentes.ts",
     "rede:criar": "tsx scripts/criar-rede.ts"
   },
   "dependencies": {

@@ -1,5 +1,6 @@
 import "server-only";
 import { and, asc, count, desc, eq, exists, inArray, max, sql } from "drizzle-orm";
+import type { IlustracaoSpec } from "@/conteudo/ilustracao";
 import { db } from "@/db";
 import {
   alternativas,
@@ -135,6 +136,7 @@ export type ItemPublico = {
   suporteMarkdown: string | null;
   suporteImagemUrl: string | null;
   suporteFonte: string | null;
+  ilustracaoSpec: IlustracaoSpec | null;
   comando: string;
   alternativas: { id: string; letra: string; texto: string }[];
 };
@@ -150,6 +152,7 @@ export async function itemPublico(itemId: string): Promise<ItemPublico> {
         suporteMarkdown: itens.suporteMarkdown,
         suporteImagemUrl: itens.suporteImagemUrl,
         suporteFonte: itens.suporteFonte,
+        ilustracaoSpec: itens.ilustracaoSpec,
         comando: itens.comando,
       })
       .from(itens)

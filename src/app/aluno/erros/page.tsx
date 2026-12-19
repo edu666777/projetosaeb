@@ -1,5 +1,6 @@
 import { ArrowRight, CheckCircle2, Clock, NotebookPen, RotateCcw } from "lucide-react";
 import { BotaoSubmit } from "@/components/BotaoSubmit";
+import { IlustracaoQuestao } from "@/components/IlustracaoQuestao";
 import { Markdown } from "@/components/Markdown";
 import { Aviso } from "@/components/ui";
 import { exigirAluno } from "@/lib/aluno";
@@ -35,7 +36,7 @@ export default async function PaginaCadernoErros({
 
   const listaRender: ErroRenderizavel[] = itens.map((e) => {
     const imgUrl = imagemSegura(e.suporteImagemUrl);
-    const temSuporte = Boolean(e.suporteMarkdown || imgUrl);
+    const temSuporte = Boolean(e.suporteMarkdown || imgUrl || e.ilustracaoSpec);
     return {
       itemId: e.itemId,
       habilidadeId: e.habilidadeId,
@@ -55,6 +56,7 @@ export default async function PaginaCadernoErros({
       suporteNode: temSuporte ? (
         <div className="space-y-2.5">
           {e.suporteMarkdown && <Markdown>{e.suporteMarkdown}</Markdown>}
+          {e.ilustracaoSpec && <IlustracaoQuestao spec={e.ilustracaoSpec} />}
           {imgUrl && (
             // eslint-disable-next-line @next/next/no-img-element
             <img

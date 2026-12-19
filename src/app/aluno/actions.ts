@@ -123,12 +123,14 @@ export async function acaoFinalizarEstudo(atividadeId: string): Promise<{ erro?:
   return {};
 }
 
-/** Encerra eventual sessão ESTUDO pendente (apagando se 0 respostas para não gerar falso "Feito hoje ✓") e inicia nova prática. */
+/** Encerra eventual sessão ESTUDO pendente (por papel FIXACAO ou PROPOSTO) e inicia nova prática. */
 export async function acaoReiniciarEstudo(form: FormData) {
   const { usuario } = await exigirAluno();
   const parsed = z.string().uuid().safeParse(form.get("habilidadeId"));
   if (!parsed.success) redirect("/aluno/biblioteca?erro=habilidade_invalida");
   const habId = parsed.data;
+  const papelRaw = form.get("papel");
+  const papel: "FIXACAO" | "PROPOSTO" = papelRaw === "FIXACAO" ? "FIXACAO" : "PROPOSTO";
 
   const abertas = await db
     .select({ id: atividades.id })
@@ -138,6 +140,7 @@ export async function acaoReiniciarEstudo(form: FormData) {
         eq(atividades.alunoId, usuario.id),
         eq(atividades.tipo, "ESTUDO"),
         eq(atividades.habilidadeId, habId),
+        eq(atividades.papelEstudo, papel),
         eq(atividades.status, "EM_ANDAMENTO"),
       ),
     );
@@ -152,7 +155,7 @@ export async function acaoReiniciarEstudo(form: FormData) {
   }
 
   revalidatePath(`/aluno/estudar/${habId}`);
-  redirect(`/aluno/estudar/${habId}?modo=pratica`);
+  redirect(`/aluno/estudar/${habId}?modo=${papel === "FIXACAO" ? "fixacao" : "propostos"}`);
 }
 
 /** Encerra (entrega) a atividade — por decisão do aluno ou porque o tempo acabou. */

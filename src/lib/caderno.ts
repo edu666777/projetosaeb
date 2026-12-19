@@ -4,6 +4,7 @@
  */
 import "server-only";
 import { and, asc, desc, eq, gte, inArray, isNotNull, isNull, lte, gt, sql } from "drizzle-orm";
+import type { IlustracaoSpec } from "@/conteudo/ilustracao";
 import { db } from "@/db";
 import type { Db } from "@/db/client";
 import {
@@ -17,6 +18,7 @@ import {
   habilidades,
   itemHabilidades,
   itens,
+  type PapelPedagogico,
   respostas,
 } from "@/db/schema";
 import { desempenhoPorHabilidade, habilidadesComItens, pct } from "./consultas";
@@ -351,6 +353,7 @@ export type ItemCadernoErro = {
   suporteMarkdown: string | null;
   suporteImagemUrl: string | null;
   suporteFonte: string | null;
+  ilustracaoSpec: IlustracaoSpec | null;
   resolucao: string | null;
   letraMarcada: string | null;
   textoMarcado: string | null;
@@ -436,6 +439,7 @@ export async function carregarCadernoErrosPaginado(
       suporteMarkdown: itens.suporteMarkdown,
       suporteImagemUrl: itens.suporteImagemUrl,
       suporteFonte: itens.suporteFonte,
+      ilustracaoSpec: itens.ilustracaoSpec,
       resolucao: itens.resolucaoComentada,
     })
     .from(cadernoErros)
@@ -476,6 +480,7 @@ export async function carregarCadernoErrosPaginado(
       suporteMarkdown: l.suporteMarkdown,
       suporteImagemUrl: l.suporteImagemUrl,
       suporteFonte: l.suporteFonte,
+      ilustracaoSpec: l.ilustracaoSpec ?? null,
       resolucao: l.resolucao,
       letraMarcada: marcada?.letra ?? null,
       textoMarcado: marcada?.texto ?? null,
@@ -687,45 +692,41 @@ export async function iniciarRevisaoCadernoErros(alunoId: string, etapa: Etapa, 
 
 /* ---------------- Estudo Guiado (Aula + Prática em 1 tela) ---------------- */
 
-export async function carregarOuCriarAtividadeEstudo(alunoId: string, etapa: Etapa, habilidadeId: string) {
-  const [hab] = await db
-    .select()
-    .from(habilidades)
-    .where(and(eq(habilidades.id, habilidadeId), eq(habilidades.etapa, etapa)))
-    .limit(1);
-  if (!hab) return null;
+type ItemSessaoDb = {
+  id: string;
+  nivelDificuldade: "FACIL" | "MEDIO" | "DIFICIL";
+  tipoSuporte: string | null;
+  suporteMarkdown: string | null;
+  suporteImagemUrl: string | null;
+  suporteFonte: string | null;
+  ilustracaoSpec: IlustracaoSpec | null;
+  comando: string;
+  resolucao: string | null;
+};
 
-  // Verifica se já existe uma atividade ESTUDO em andamento para essa habilidade
-  let [atv] = await db
-    .select()
-    .from(atividades)
-    .where(
-      and(
-        eq(atividades.alunoId, alunoId),
-        eq(atividades.tipo, "ESTUDO"),
-        eq(atividades.habilidadeId, habilidadeId),
-        eq(atividades.status, "EM_ANDAMENTO"),
-      ),
-    )
-    .orderBy(desc(atividades.iniciadaEm))
-    .limit(1);
-
-  type ItemSessao = {
-    id: string;
-    nivelDificuldade: "FACIL" | "MEDIO" | "DIFICIL";
-    tipoSuporte: string | null;
-    suporteMarkdown: string | null;
-    suporteImagemUrl: string | null;
-    suporteFonte: string | null;
-    comando: string;
-    resolucao: string | null;
-  };
-
-  let itensSessao: ItemSessao[] = [];
-
-  if (atv) {
-    // Retoma EXATAMENTE os itens congelados em `atividade_itens` (elimina dessincronização)
-    itensSessao = await db
+async function carregarSessaoPorPapel(
+  alunoId: string,
+  etapa: Etapa,
+  hab: typeof habilidades.$inferSelect,
+  papel: PapelPedagogico,
+  limite: number,
+) {
+  const [abertas, poolAtual] = await Promise.all([
+    db
+      .select()
+      .from(atividades)
+      .where(
+        and(
+          eq(atividades.alunoId, alunoId),
+          eq(atividades.tipo, "ESTUDO"),
+          eq(atividades.habilidadeId, hab.id),
+          eq(atividades.papelEstudo, papel),
+          eq(atividades.status, "EM_ANDAMENTO"),
+        ),
+      )
+      .orderBy(desc(atividades.iniciadaEm))
+      .limit(1),
+    db
       .select({
         id: itens.id,
         nivelDificuldade: itens.nivelDificuldade,
@@ -733,86 +734,106 @@ export async function carregarOuCriarAtividadeEstudo(alunoId: string, etapa: Eta
         suporteMarkdown: itens.suporteMarkdown,
         suporteImagemUrl: itens.suporteImagemUrl,
         suporteFonte: itens.suporteFonte,
-        comando: itens.comando,
-        resolucao: itens.resolucaoComentada,
-      })
-      .from(atividadeItens)
-      .innerJoin(itens, eq(itens.id, atividadeItens.itemId))
-      .where(eq(atividadeItens.atividadeId, atv.id))
-      .orderBy(asc(atividadeItens.ordem));
-  }
-
-  if (!atv || !itensSessao.length) {
-    const poolItens = await db
-      .select({
-        id: itens.id,
-        nivelDificuldade: itens.nivelDificuldade,
-        tipoSuporte: itens.tipoSuporte,
-        suporteMarkdown: itens.suporteMarkdown,
-        suporteImagemUrl: itens.suporteImagemUrl,
-        suporteFonte: itens.suporteFonte,
+        ilustracaoSpec: itens.ilustracaoSpec,
         comando: itens.comando,
         resolucao: itens.resolucaoComentada,
         bSaeb: itens.bSaeb,
       })
       .from(itens)
       .innerJoin(itemHabilidades, eq(itemHabilidades.itemId, itens.id))
-      .where(and(eq(itemHabilidades.habilidadeId, habilidadeId), eq(itens.etapa, etapa), eq(itens.status, "APROVADO")))
+      .where(
+        and(
+          eq(itemHabilidades.habilidadeId, hab.id),
+          eq(itens.etapa, etapa),
+          eq(itens.papelPedagogico, papel),
+          eq(itens.status, "APROVADO"),
+        ),
+      )
       .orderBy(desc(itemHabilidades.ehPrincipal), asc(itens.bSaeb))
-      .limit(10);
+      .limit(limite),
+  ]);
 
-    itensSessao = poolItens;
+  let atv = abertas[0] ?? null;
+  let itensSessao: ItemSessaoDb[] = [];
+  let respsExistentes: (typeof respostas.$inferSelect)[] = [];
 
-    if (!atv && poolItens.length) {
-      try {
-        atv = await db.transaction(async (tx) => {
-          const [criada] = await tx
-            .insert(atividades)
-            .values({
-              alunoId,
-              tipo: "ESTUDO",
-              etapa,
-              disciplina: hab.disciplina,
-              habilidadeId: hab.id,
-              totalItens: poolItens.length,
-            })
-            .returning();
-          await tx
-            .insert(atividadeItens)
-            .values(poolItens.map((it, idx) => ({ atividadeId: criada.id, itemId: it.id, ordem: idx + 1 })));
-          return criada;
-        });
-      } catch {
-        // Duas abas simultâneas bateram no índice único `atividades_estudo_aberto_uq`: recupera a existente
-        const [existente] = await db
-          .select()
-          .from(atividades)
-          .where(
-            and(
-              eq(atividades.alunoId, alunoId),
-              eq(atividades.tipo, "ESTUDO"),
-              eq(atividades.habilidadeId, habilidadeId),
-              eq(atividades.status, "EM_ANDAMENTO"),
-            ),
-          )
-          .limit(1);
-        atv = existente;
-      }
+  if (atv) {
+    [itensSessao, respsExistentes] = await Promise.all([
+      db
+        .select({
+          id: itens.id,
+          nivelDificuldade: itens.nivelDificuldade,
+          tipoSuporte: itens.tipoSuporte,
+          suporteMarkdown: itens.suporteMarkdown,
+          suporteImagemUrl: itens.suporteImagemUrl,
+          suporteFonte: itens.suporteFonte,
+          ilustracaoSpec: itens.ilustracaoSpec,
+          comando: itens.comando,
+          resolucao: itens.resolucaoComentada,
+        })
+        .from(atividadeItens)
+        .innerJoin(itens, eq(itens.id, atividadeItens.itemId))
+        .where(eq(atividadeItens.atividadeId, atv.id))
+        .orderBy(asc(atividadeItens.ordem)),
+      db.select().from(respostas).where(eq(respostas.atividadeId, atv.id)),
+    ]);
+
+    // Se a sessão ainda não tem respostas e o banco ganhou novas questões, atualiza os itens da sessão
+    if (respsExistentes.length === 0 && poolAtual.length > itensSessao.length) {
+      await db.transaction(async (tx) => {
+        await tx.delete(atividadeItens).where(eq(atividadeItens.atividadeId, atv!.id));
+        await tx
+          .insert(atividadeItens)
+          .values(poolAtual.map((it, idx) => ({ atividadeId: atv!.id, itemId: it.id, ordem: idx + 1 })));
+        await tx.update(atividades).set({ totalItens: poolAtual.length }).where(eq(atividades.id, atv!.id));
+      });
+      itensSessao = poolAtual;
+    }
+  }
+
+  if (!atv && poolAtual.length) {
+    itensSessao = poolAtual;
+    try {
+      atv = await db.transaction(async (tx) => {
+        const [criada] = await tx
+          .insert(atividades)
+          .values({
+            alunoId,
+            tipo: "ESTUDO",
+            etapa,
+            disciplina: hab.disciplina,
+            habilidadeId: hab.id,
+            papelEstudo: papel,
+            totalItens: poolAtual.length,
+          })
+          .returning();
+        await tx
+          .insert(atividadeItens)
+          .values(poolAtual.map((it, idx) => ({ atividadeId: criada.id, itemId: it.id, ordem: idx + 1 })));
+        return criada;
+      });
+    } catch {
+      const [existente] = await db
+        .select()
+        .from(atividades)
+        .where(
+          and(
+            eq(atividades.alunoId, alunoId),
+            eq(atividades.tipo, "ESTUDO"),
+            eq(atividades.habilidadeId, hab.id),
+            eq(atividades.papelEstudo, papel),
+            eq(atividades.status, "EM_ANDAMENTO"),
+          ),
+        )
+        .limit(1);
+      atv = existente ?? null;
     }
   }
 
   const itemIds = itensSessao.map((i) => i.id);
-  const [alts, respsExistentes, [estudo]] = await Promise.all([
-    itemIds.length
-      ? db.select().from(alternativas).where(inArray(alternativas.itemId, itemIds)).orderBy(asc(alternativas.letra))
-      : Promise.resolve([]),
-    atv ? db.select().from(respostas).where(eq(respostas.atividadeId, atv.id)) : Promise.resolve([]),
-    db
-      .select()
-      .from(estudoHabilidades)
-      .where(and(eq(estudoHabilidades.alunoId, alunoId), eq(estudoHabilidades.habilidadeId, habilidadeId)))
-      .limit(1),
-  ]);
+  const alts = itemIds.length
+    ? await db.select().from(alternativas).where(inArray(alternativas.itemId, itemIds)).orderBy(asc(alternativas.letra))
+    : [];
 
   const respPorItem = new Map(respsExistentes.map((r) => [r.itemId, r]));
 
@@ -830,6 +851,7 @@ export async function carregarOuCriarAtividadeEstudo(alunoId: string, etapa: Eta
       suporteMarkdown: it.suporteMarkdown,
       suporteImagemUrl: it.suporteImagemUrl,
       suporteFonte: it.suporteFonte,
+      ilustracaoSpec: it.ilustracaoSpec ?? null,
       comando: it.comando,
       alternativas: listaAlts.map((a) => ({ id: a.id, letra: a.letra, texto: a.texto })),
       respostaInicial: resp
@@ -852,11 +874,32 @@ export async function carregarOuCriarAtividadeEstudo(alunoId: string, etapa: Eta
     };
   });
 
+  return { atividadeId: atv?.id ?? null, questoes };
+}
+
+export async function carregarOuCriarAtividadeEstudo(alunoId: string, etapa: Etapa, habilidadeId: string) {
+  const [hab] = await db
+    .select()
+    .from(habilidades)
+    .where(and(eq(habilidades.id, habilidadeId), eq(habilidades.etapa, etapa)))
+    .limit(1);
+  if (!hab) return null;
+
+  const [fixacao, propostos, [estudo]] = await Promise.all([
+    carregarSessaoPorPapel(alunoId, etapa, hab, "FIXACAO", 5),
+    carregarSessaoPorPapel(alunoId, etapa, hab, "PROPOSTO", 10),
+    db
+      .select()
+      .from(estudoHabilidades)
+      .where(and(eq(estudoHabilidades.alunoId, alunoId), eq(estudoHabilidades.habilidadeId, habilidadeId)))
+      .limit(1),
+  ]);
+
   return {
     habilidade: hab,
-    atividadeId: atv?.id ?? null,
     estudo: estudo ?? null,
-    questoes,
+    fixacao,
+    propostos,
   };
 }
 

@@ -4,10 +4,12 @@
  * Qualquer novo lote de itens produzido pela equipe pedagógica deve passar por aqui.
  */
 import { z } from "zod";
+import { ilustracaoSpecSchema } from "./ilustracao";
 
 const etapa = z.enum(["EF_5_ANO", "EF_9_ANO"]);
 const disciplina = z.enum(["LINGUA_PORTUGUESA", "MATEMATICA"]);
 const tipoMatriz = z.enum(["SAEB_2001", "SAEB_BNCC"]);
+const papelPedagogico = z.enum(["FIXACAO", "PROPOSTO"]);
 
 export const arquivoEtapasSchema = z.object({
   versaoContrato: z.literal("1.0"),
@@ -70,6 +72,7 @@ export const arquivoItensSchema = z.object({
       codigoExterno: z.string().min(1),
       etapa,
       disciplina,
+      papelPedagogico: papelPedagogico.optional().default("PROPOSTO"),
       status: z.enum(["RASCUNHO", "EM_REVISAO", "APROVADO", "ARQUIVADO"]),
       faixaEtariaSuporte: z.string().nullable(),
       tipoSuporte: z.string().nullable(),
@@ -79,6 +82,9 @@ export const arquivoItensSchema = z.object({
         .refine((u) => u.startsWith("/") || u.startsWith("https://"), "URL de imagem deve começar com '/' ou 'https://'")
         .nullable(),
       suporteFonte: z.string().nullable(),
+      ilustracaoSpec: ilustracaoSpecSchema.nullable().optional().default(null),
+      imagemPendente: z.boolean().optional().default(false),
+      briefingImagem: z.string().nullable().optional().default(null),
       comando: z.string().min(1),
       resolucaoComentada: z.string().nullable(),
       ehItemAncora: z.boolean(),
@@ -128,12 +134,25 @@ export function validarConsistencia(
 
   const numAlt = new Map(etapas.etapas.map((e) => [e.codigo, e.numAlternativas]));
   const codigos = new Set<string>();
-  const cobertura = new Map<string, number>();
+  const cobertura = new Map<string, { fixacao: number; proposto: number }>();
+  let totalImagensPendentes = 0;
+
   for (const lote of lotes)
     for (const it of lote.itens) {
       const id = it.codigoExterno;
       if (codigos.has(id)) erros.push(`Item duplicado: ${id}`);
       codigos.add(id);
+
+      if (it.imagemPendente) {
+        totalImagensPendentes++;
+        if (!it.briefingImagem?.trim()) {
+          erros.push(`${id}: imagemPendente=true exige briefingImagem detalhado`);
+        }
+        if (it.status === "APROVADO" && !it.suporteImagemUrl) {
+          erros.push(`${id}: item com imagemPendente=true não pode ter status APROVADO antes da imagem existir (use EM_REVISAO)`);
+        }
+      }
+
       const gab = it.alternativas.filter((a) => a.ehGabarito);
       if (gab.length !== 1) erros.push(`${id}: deve ter exatamente 1 gabarito (tem ${gab.length})`);
       if (it.alternativas.length !== numAlt.get(it.etapa))
@@ -144,7 +163,12 @@ export function validarConsistencia(
       for (const h of it.habilidades) {
         const k = chaveHabilidade({ ...h, etapa: it.etapa, disciplina: it.disciplina });
         if (!chaves.has(k)) erros.push(`${id}: habilidade inexistente ${k}`);
-        if (h.ehPrincipal) cobertura.set(k, (cobertura.get(k) ?? 0) + 1);
+        if (h.ehPrincipal && it.status === "APROVADO") {
+          const prev = cobertura.get(k) ?? { fixacao: 0, proposto: 0 };
+          if (it.papelPedagogico === "FIXACAO") prev.fixacao++;
+          else prev.proposto++;
+          cobertura.set(k, prev);
+        }
       }
       for (const a of it.alternativas) {
         if (a.habilidadeRevisarCodigo) {
@@ -158,12 +182,24 @@ export function validarConsistencia(
       if (it.suporteImagemUrl) avisos.push(`${id}: usa imagem (${it.suporteImagemUrl}) — garantir que o arquivo existe`);
     }
 
-  const semItem = habs.habilidades.filter((h) => h.tipoMatriz === "SAEB_2001" && !cobertura.has(chaveHabilidade(h)));
-  if (semItem.length) avisos.push(`${semItem.length} descritores SAEB_2001 sem nenhum item principal`);
-  const poucos = habs.habilidades.filter((h) => h.tipoMatriz === "SAEB_2001" && (cobertura.get(chaveHabilidade(h)) ?? 0) < 5);
-  if (poucos.length)
+  const ativas = habs.habilidades.filter((h) => h.tipoMatriz === "SAEB_2001" || h.ineditaBncc);
+  const semItem = ativas.filter((h) => {
+    const c = cobertura.get(chaveHabilidade(h));
+    return !c || c.fixacao + c.proposto === 0;
+  });
+  if (semItem.length) avisos.push(`${semItem.length} habilidades ativas sem nenhum item aprovado`);
+
+  const completas = ativas.filter((h) => {
+    const c = cobertura.get(chaveHabilidade(h));
+    return c && c.fixacao >= 5 && c.proposto >= 10;
+  });
+  if (completas.length < ativas.length) {
     avisos.push(
-      `${poucos.length} de ${habs.habilidades.filter((h) => h.tipoMatriz === "SAEB_2001").length} descritores têm menos de 5 itens (meta recomendada para produção: 10+)`,
+      `Meta 5 Fixação + 10 Propostos: ${completas.length} de ${ativas.length} habilidades ativas completas`,
     );
+  }
+  if (totalImagensPendentes > 0) {
+    avisos.push(`${totalImagensPendentes} item(ns) na fila de imagem real futura (rode npm run conteudo:imagens-pendentes)`);
+  }
   return { erros, avisos };
 }

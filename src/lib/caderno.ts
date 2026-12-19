@@ -214,8 +214,8 @@ export async function marcarTeoriaLida(alunoId: string, etapa: Etapa, habilidade
     .onConflictDoUpdate({
       target: [estudoHabilidades.alunoId, estudoHabilidades.habilidadeId],
       set: {
-        teoriaLidaEm: sql`COALESCE(${estudoHabilidades.teoriaLidaEm}, ${agora})`,
-        proximaRevisaoEm: sql`COALESCE(${estudoHabilidades.proximaRevisaoEm}, ${proxDefault})`,
+        teoriaLidaEm: sql`COALESCE(${estudoHabilidades.teoriaLidaEm}, excluded.teoria_lida_em)`,
+        proximaRevisaoEm: sql`COALESCE(${estudoHabilidades.proximaRevisaoEm}, excluded.proxima_revisao_em)`,
         atualizadoEm: agora,
       },
     });
@@ -266,9 +266,9 @@ export async function alternarConfereHabilidade(
     .onConflictDoUpdate({
       target: [estudoHabilidades.alunoId, estudoHabilidades.habilidadeId],
       set: {
-        concluidaEm: sql`COALESCE(${estudoHabilidades.concluidaEm}, ${agora})`,
+        concluidaEm: sql`COALESCE(${estudoHabilidades.concluidaEm}, excluded.concluida_em)`,
         concluidaManual: true,
-        proximaRevisaoEm: sql`COALESCE(${estudoHabilidades.proximaRevisaoEm}, ${proxDefault})`,
+        proximaRevisaoEm: sql`COALESCE(${estudoHabilidades.proximaRevisaoEm}, excluded.proxima_revisao_em)`,
         atualizadoEm: agora,
       },
     });
@@ -371,11 +371,11 @@ export type AbaCadernoErros = "hoje" | "agendados" | "superados";
 
 /** Contagem ultraleve (3 inteiros em 1 query SQL) usada na Home e nos cards do Caderno de Erros. */
 export async function contarCadernoErros(alunoId: string, etapa: Etapa) {
-  const limiteHoje = fimDoDiaBrasil();
+  const limiteHojeIso = fimDoDiaBrasil().toISOString();
   const [row] = await db
     .select({
-      paraHoje: sql<number>`count(*) filter (where ${cadernoErros.superadoEm} is null and ${cadernoErros.proximaRevisaoEm} <= ${limiteHoje})::int`,
-      agendados: sql<number>`count(*) filter (where ${cadernoErros.superadoEm} is null and ${cadernoErros.proximaRevisaoEm} > ${limiteHoje})::int`,
+      paraHoje: sql<number>`count(*) filter (where ${cadernoErros.superadoEm} is null and ${cadernoErros.proximaRevisaoEm} <= ${limiteHojeIso}::timestamptz)::int`,
+      agendados: sql<number>`count(*) filter (where ${cadernoErros.superadoEm} is null and ${cadernoErros.proximaRevisaoEm} > ${limiteHojeIso}::timestamptz)::int`,
       superados: sql<number>`count(*) filter (where ${cadernoErros.superadoEm} is not null)::int`,
     })
     .from(cadernoErros)

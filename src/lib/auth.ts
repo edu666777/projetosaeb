@@ -166,6 +166,7 @@ export async function estaBloqueadoRateLimit(regras: { chave: string; limite: nu
 /** Incrementa atomicamente o contador de falhas para uma chave (somente em falha de autenticação). */
 export async function registrarFalhaRateLimit(chave: string, janelaMs = JANELA_PADRAO_MS): Promise<number> {
   const agora = new Date();
+  const agoraIso = agora.toISOString();
   const novaJanela = new Date(agora.getTime() + janelaMs);
   const [row] = await db
     .insert(rateLimits)
@@ -173,8 +174,8 @@ export async function registrarFalhaRateLimit(chave: string, janelaMs = JANELA_P
     .onConflictDoUpdate({
       target: rateLimits.chave,
       set: {
-        contagem: sql`CASE WHEN ${rateLimits.janelaAte} <= ${agora} THEN 1 ELSE ${rateLimits.contagem} + 1 END`,
-        janelaAte: sql`CASE WHEN ${rateLimits.janelaAte} <= ${agora} THEN ${novaJanela} ELSE ${rateLimits.janelaAte} END`,
+        contagem: sql`CASE WHEN ${rateLimits.janelaAte} <= ${agoraIso}::timestamptz THEN 1 ELSE ${rateLimits.contagem} + 1 END`,
+        janelaAte: sql`CASE WHEN ${rateLimits.janelaAte} <= ${agoraIso}::timestamptz THEN excluded.janela_ate ELSE ${rateLimits.janelaAte} END`,
       },
     })
     .returning({ contagem: rateLimits.contagem });

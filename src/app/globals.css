@@ -1,0 +1,380 @@
+@import "tailwindcss";
+
+@theme {
+  --color-marca-50: #ecfeff;
+  --color-marca-100: #cffafe;
+  --color-marca-500: #0891b2;
+  --color-marca-600: #0e7490;
+  --color-marca-700: #155e75;
+  --font-sans: var(--font-sans), "Poppins", ui-sans-serif, system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Paleta fixa e limpa (referência Promover 5.0):                             */
+/* - Verde exclusivamente para acerto / Confere (✓)                           */
+/* - Vermelho/Rosa exclusivamente para erro / alerta                          */
+/* - Matemática: Ciano/Petróleo (#0891B2 / #155E75)                           */
+/* - Língua Portuguesa: Violeta (#7C3AED / #4C1D95)                           */
+/* -------------------------------------------------------------------------- */
+:root {
+  color-scheme: light;
+  --bg-pagina: #f8fafc;
+  --bg-cartao: #ffffff;
+  --bg-suave: #f1f5f9;
+  --bg-header: rgba(255, 255, 255, 0.96);
+  --borda: #e2e8f0;
+  --texto: #1e293b;
+  --texto-forte: #0f172a;
+  --texto-suave: #64748b;
+
+  --correct-bg: #d1fae5;
+  --correct-border: #059669;
+  --wrong-bg: #ffe4e6;
+  --wrong-border: #be123c;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  overscroll-behavior-y: contain;
+}
+
+body {
+  background-color: var(--bg-pagina);
+  color: var(--texto);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+button,
+a,
+[role="radio"],
+[role="tab"] {
+  touch-action: manipulation;
+}
+
+:focus-visible {
+  @apply outline-2 outline-offset-2 outline-marca-500;
+}
+
+/* Native <dialog> modal scroll containment (Modern Web Guidance) */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background-color: rgba(15, 23, 42, 0.48);
+  backdrop-filter: blur(2px);
+}
+
+/* Scrollbar discreta para listas horizontais de abas em telas pequenas */
+.sem-barra-rolagem {
+  scrollbar-width: none;
+}
+.sem-barra-rolagem::-webkit-scrollbar {
+  display: none;
+}
+
+/* Superfícies semânticas base */
+.superficie {
+  background-color: var(--bg-cartao);
+  border-color: var(--borda);
+  color: var(--texto);
+}
+.header-suave {
+  background-color: var(--bg-header);
+  border-color: var(--borda);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Temas de estudo por disciplina (Promover 5.0)                              */
+/* -------------------------------------------------------------------------- */
+.promover-mat {
+  --p-bg: #ecfeff;
+  --p-text: #0f172a;
+  --p-light: #cffafe;
+  --p-medium: #22d3ee;
+  --p-dark: #155e75;
+  --p-contrast: #c2410c;
+  --p-accent: #0891b2;
+}
+
+.promover-lp {
+  --p-bg: #f5f3ff;
+  --p-text: #1e1b2e;
+  --p-light: #ede9fe;
+  --p-medium: #a78bfa;
+  --p-dark: #4c1d95;
+  --p-contrast: #b45309;
+  --p-accent: #7c3aed;
+}
+
+.promover-misto {
+  --p-bg: #f8fafc;
+  --p-text: #0f172a;
+  --p-light: #e2e8f0;
+  --p-medium: #94a3b8;
+  --p-dark: #155e75;
+  --p-contrast: #c2410c;
+  --p-accent: #0891b2;
+}
+
+.promover-btn-sec {
+  background-color: #ffffff;
+  color: #0f172a;
+  border: 2px solid #0f172a;
+  border-radius: 12px;
+  box-shadow: 3px 3px 0px #0f172a;
+  font-weight: 800;
+  transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.15s ease;
+}
+.promover-btn-sec:hover:not(:disabled) {
+  background-color: #f8fafc;
+}
+.promover-btn-sec:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px #0f172a;
+}
+.promover-btn-sec:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Fundo quadriculado suave estilo caderno técnico Promover 5.0 */
+.promover-canvas {
+  background-color: var(--p-bg);
+  color: var(--p-text);
+  background-image:
+    linear-gradient(var(--p-light) 1px, transparent 1px),
+    linear-gradient(90deg, var(--p-light) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* Cartão de teoria com faixa lateral contrastante e sombra tátil */
+.promover-theory-box {
+  position: relative;
+  overflow: hidden;
+  background-color: #ffffff;
+  border: 2px solid #0f172a;
+  border-radius: 16px;
+  box-shadow: 4px 4px 0px #0f172a;
+  padding: 20px 20px 20px 26px;
+}
+.promover-theory-box::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 9px;
+  background-color: var(--p-contrast);
+  border-right: 2px solid #0f172a;
+}
+
+.promover-section-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  background-color: var(--p-dark);
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 800;
+  border-radius: 8px;
+  border: 2px solid #0f172a;
+  box-shadow: 3px 3px 0px rgba(15, 23, 42, 0.22);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.promover-visual {
+  background: #fafafa;
+  border: 2px dashed var(--p-dark);
+  border-radius: 10px;
+  padding: 14px 16px;
+  color: var(--p-contrast);
+  font-weight: 700;
+  text-align: center;
+}
+
+.promover-highlight {
+  background-color: #e0f2fe;
+  border-left: 4px solid var(--p-contrast);
+  padding: 13px 15px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: #075985;
+}
+
+.promover-highlight-warning {
+  background-color: #fef2f2;
+  border-left: 4px solid #be123c;
+  padding: 13px 15px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: #881337;
+}
+
+.promover-card-borda {
+  background-color: #ffffff;
+  border: 2px solid #0f172a;
+  border-radius: 16px;
+  box-shadow: 4px 4px 0px #0f172a;
+}
+
+.promover-btn-acao {
+  background-color: var(--p-dark);
+  color: #ffffff;
+  border: 2px solid #0f172a;
+  border-radius: 12px;
+  box-shadow: 4px 4px 0px var(--p-contrast);
+  font-weight: 800;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+.promover-btn-acao:hover:not(:disabled) {
+  filter: brightness(1.06);
+}
+.promover-btn-acao:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px var(--p-contrast);
+}
+.promover-btn-acao:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Desenhos SVG didáticos (mesmas classes do Promover 5.0) */
+.desenho {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  display: block;
+  margin: 8px auto;
+}
+.d-cor1 {
+  fill: var(--p-dark, #155e75);
+}
+.d-cor2 {
+  fill: var(--p-contrast, #c2410c);
+}
+.d-cor3 {
+  fill: var(--p-medium, #22d3ee);
+}
+.d-fundo {
+  fill: var(--p-light, #cffafe);
+  stroke: var(--p-text, #0f172a);
+  stroke-width: 2;
+}
+.d-linha {
+  fill: none;
+  stroke: var(--p-text, #0f172a);
+  stroke-width: 2;
+}
+.d-texto {
+  fill: var(--p-text, #0f172a);
+  font-family: var(--font-sans), "Poppins", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* Animações suaves (respeitando prefers-reduced-motion) */
+@keyframes entradaSuave {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  50% { transform: translateX(6px); }
+  75% { transform: translateX(-6px); }
+  100% { transform: translateX(0); }
+}
+
+.animar-entrada {
+  animation: entradaSuave 0.24s ease-out both;
+}
+.shake-effect {
+  animation: shake 0.4s ease-in-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animar-entrada,
+  .shake-effect {
+    animation: none !important;
+  }
+  * {
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Conteúdo dos itens (Markdown + KaTeX) */
+.conteudo-item {
+  @apply break-words leading-[1.72];
+  color: var(--texto);
+}
+.conteudo-item p {
+  @apply my-2 first:mt-0 last:mb-0;
+}
+.conteudo-item strong {
+  @apply font-bold;
+  color: var(--texto-forte);
+}
+.conteudo-item table {
+  @apply my-3 block w-full overflow-x-auto rounded-lg border-collapse text-sm;
+}
+.conteudo-item th,
+.conteudo-item td {
+  border: 1px solid #0f172a;
+  @apply px-3 py-2 text-left;
+}
+.conteudo-item th {
+  background-color: var(--p-light, #f1f5f9);
+  color: var(--texto-forte);
+  @apply font-bold;
+}
+.conteudo-item ul {
+  @apply my-2 list-disc space-y-1 pl-6;
+}
+.conteudo-item ol {
+  @apply my-2 list-decimal space-y-1 pl-6;
+}
+.conteudo-item blockquote {
+  @apply my-3 rounded-r-lg border-l-4 border-marca-500/70 bg-slate-50 py-2 pl-4 pr-3 italic text-slate-600;
+}
+.conteudo-item pre {
+  @apply my-3 max-w-full overflow-x-auto rounded-xl border border-slate-200 bg-slate-50 p-3.5 font-mono text-sm leading-relaxed text-slate-900;
+}
+.conteudo-item code {
+  @apply rounded-md bg-slate-100 px-1.5 py-0.5 font-mono text-[0.9em] text-slate-900;
+}
+.conteudo-item pre code {
+  @apply bg-transparent p-0 text-inherit;
+}
+.conteudo-item .katex-display {
+  @apply my-3 overflow-x-auto overflow-y-hidden py-1;
+}
+.conteudo-item .katex {
+  font-size: 1.02em;
+}
+
+@media print {
+  .nao-imprimir {
+    display: none !important;
+  }
+  .cartao-impressao {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  body {
+    background: white !important;
+    color: black !important;
+  }
+}

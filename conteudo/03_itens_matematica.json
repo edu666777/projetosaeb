@@ -1,0 +1,4759 @@
+{
+  "versaoContrato": "1.0",
+  "referencia": "Parte 4 (04A, 04B, 04E, 04F, 04I, 04J, 04K) e Parte 6 - Guia Completo SAEB",
+  "resumo": {
+    "totalItens": 74,
+    "itens5Ano": 32,
+    "itens9Ano": 42,
+    "totalAlternativas": 296,
+    "totalDistratoresDiagnosticos": 222
+  },
+  "itens": [
+    {
+      "codigoExterno": "MAT-5-D13-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Em uma campanha municipal de doação de livros escolares, a biblioteca registrou o total de **34.782** livros arrecadados no primeiro semestre.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Nesse número, qual é o valor posicional do algarismo **4**?",
+      "resolucaoComentada": "Decompondo 34.782 em suas ordens, temos 30.000 + 4.000 + 700 + 80 + 2. O algarismo 4 ocupa a 4ª ordem (unidades de milhar), valendo 4.000.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 175.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D13",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico",
+          "diagnosticoPedagogico": "Respondeu o valor absoluto do algarismo, ignorando a posição que ele ocupa no número.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "B",
+          "texto": "40",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de unidade/escala",
+          "diagnosticoPedagogico": "Confundiu a ordem das unidades de milhar com a ordem das dezenas.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "C",
+          "texto": "400",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico",
+          "diagnosticoPedagogico": "Contou uma ordem a menos, atribuindo ao algarismo 4 o valor de centenas em vez de unidades de milhar.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "D",
+          "texto": "4.000",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D17-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Uma gráfica escolar recebeu um lote com **3.005** cadernos e entregou **1.468** cadernos para as escolas da zona rural.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Quantos cadernos restaram no estoque da gráfica?",
+      "resolucaoComentada": "Calculando 3.005 - 1.468 com reagrupamento sobre os zeros: 15 - 8 = 7; 9 - 6 = 3; 9 - 4 = 5; 2 - 1 = 1. Restaram 1.537 cadernos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 185.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D17",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1.537",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "1.647",
+          "ehGabarito": false,
+          "categoriaErro": "Erro algorítmico recorrente",
+          "diagnosticoPedagogico": "Pediu emprestado para a unidade, mas manteve 10 em vez de 9 nos zeros intermediários.",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "C",
+          "texto": "2.463",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico",
+          "diagnosticoPedagogico": "Subtraiu sempre o algarismo maior pelo menor em cada coluna, ignorando qual número é o minuendo.",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "D",
+          "texto": "2.537",
+          "ehGabarito": false,
+          "categoriaErro": "Erro algorítmico recorrente",
+          "diagnosticoPedagogico": "Reagrupou até as centenas, mas esqueceu de reduzir a unidade de milhar de 3 para 2.",
+          "habilidadeRevisarCodigo": "D17"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D19-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "INFANTIL_5_ANO",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Durante uma gincana na escola, a turma do 5º ano A arrecadou **142** garrafas plásticas para reciclagem. Essa quantidade é **58** garrafas **a mais** do que a turma do 5º ano B arrecadou.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Quantas garrafas plásticas a turma do 5º ano B arrecadou?",
+      "resolucaoComentada": "Se o 5º ano A arrecadou 58 garrafas a mais do que o 5º ano B, então o 5º ano B arrecadou 58 garrafas a menos: 142 - 58 = 84 garrafas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 210.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D19",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "84",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "94",
+          "ehGabarito": false,
+          "categoriaErro": "Erro algorítmico recorrente",
+          "diagnosticoPedagogico": "Identificou corretamente a subtração 142 - 58, mas esqueceu de diminuir a dezena após o empréstimo.",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "C",
+          "texto": "116",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico",
+          "diagnosticoPedagogico": "Subtraiu o maior algarismo pelo menor em cada coluna sem reagrupar.",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "D",
+          "texto": "200",
+          "ehGabarito": false,
+          "categoriaErro": "Operação inversa / armadilha da palavra-chave",
+          "diagnosticoPedagogico": "Leu a expressão 'a mais' e somou automaticamente 142 + 58 = 200 sem perceber quem tem mais.",
+          "habilidadeRevisarCodigo": "D19"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D18-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Uma fábrica de biscoitos distribuiu **4.212** pacotes igualmente em **4** caixas grandes de entrega.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Quantos pacotes de biscoito foram colocados em cada caixa?",
+      "resolucaoComentada": "Dividindo 4.212 ÷ 4: 4 ÷ 4 = 1; abaixa-se o 2 (como 2 < 4, coloca-se 0 no quociente e abaixa-se o 1); 21 ÷ 4 = 5 (sobra 1); 12 ÷ 4 = 3. Resultado: 1.053 pacotes.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 215.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D18",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "153",
+          "ehGabarito": false,
+          "categoriaErro": "Erro algorítmico recorrente",
+          "diagnosticoPedagogico": "Esqueceu de colocar o zero no quociente quando o algarismo 2 não deu para dividir por 4.",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "B",
+          "texto": "1.053",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "1.530",
+          "ehGabarito": false,
+          "categoriaErro": "Erro algorítmico recorrente",
+          "diagnosticoPedagogico": "Omitiu o zero na casa das centenas e acrescentou um zero no final para tentar manter a ordem dos milhares.",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "D",
+          "texto": "2.106",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico",
+          "diagnosticoPedagogico": "Dividiu por 2 (calculou a metade) em vez de dividir por 4.",
+          "habilidadeRevisarCodigo": "D18"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D9-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Uma oficina de leitura em uma escola começou às **8h45** e terminou às **10h15** do mesmo dia.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual foi a duração total dessa oficina de leitura?",
+      "resolucaoComentada": "Das 8h45 até as 9h00 passam-se 15 minutos; das 9h00 até as 10h15 passam-se 1 hora e 15 minutos. Somando: 1h15min + 15min = 1h30min.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 190.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D9",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_M_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1h15min",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "Contou apenas o trecho das 9h00 às 10h15, esquecendo os 15 minutos entre 8h45 e 9h00.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "B",
+          "texto": "1h30min",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "2h10min",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de unidade/escala (base 100)",
+          "diagnosticoPedagogico": "Tentou subtrair 10h15 - 8h45 emprestando 100 minutos em vez de 60 (1h70min = 2h10min).",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "D",
+          "texto": "2h30min",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico",
+          "diagnosticoPedagogico": "Subtraiu as horas (10 - 8 = 2) e fez o maior minuto menos o menor (45 - 15 = 30).",
+          "habilidadeRevisarCodigo": "D9"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D7-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Para o lanche de uma turma, a merendeira preparou **3 litros** de suco de caju e vai distribuir todo esse suco em copos descartáveis de **200 mL**, enchendo cada copo completamente.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Quantos copos de suco ela conseguirá encher ao todo?",
+      "resolucaoComentada": "Convertendo litros para mililitros: 3 litros = 3.000 mL. Dividindo pela capacidade de cada copo: 3.000 ÷ 200 = 15 copos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 230.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D7",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_M_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "Calculou quantos copos de 200 mL cabem em apenas 1 litro (1.000 ÷ 200 = 5), esquecendo os 3 litros.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "B",
+          "texto": "15",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "150",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de unidade/escala",
+          "diagnosticoPedagogico": "Converteu para 3.000 mL, mas cortou apenas um zero na divisão (3.000 ÷ 20 = 150).",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "D",
+          "texto": "600",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de unidade e operação",
+          "diagnosticoPedagogico": "Multiplicou 3 × 200 = 600 operando números em unidades diferentes sem converter antes.",
+          "habilidadeRevisarCodigo": "D7"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D11-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Descrição de figura em malha quadriculada",
+      "suporteMarkdown": "Um jardim retangular foi desenhado em uma malha quadriculada ocupando exatamente **6 quadradinhos de comprimento** por **4 quadradinhos de largura**. A legenda do desenho informa que o lado de cada quadradinho corresponde a **2 metros** na medida real. O proprietário vai cercar todo o contorno desse jardim com uma tela.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Quantos metros de tela serão necessários para cercar todo o contorno do jardim?",
+      "resolucaoComentada": "O contorno do retângulo tem 6 + 4 + 6 + 4 = 20 lados de quadradinhos. Como cada lado vale 2 metros, o perímetro real é 20 × 2 = 40 metros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 235.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D11",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_M_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "20 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de escala",
+          "diagnosticoPedagogico": "Calculou corretamente o contorno em lados de quadradinhos (20), mas ignorou que cada lado equivale a 2 metros.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "B",
+          "texto": "24 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico",
+          "diagnosticoPedagogico": "Multiplicou 6 × 4 = 24, calculando a área em quadradinhos em vez do perímetro.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "C",
+          "texto": "40 metros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "48 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual + escala",
+          "diagnosticoPedagogico": "Calculou a área em quadradinhos (24) e multiplicou pela escala 2, misturando área e perímetro.",
+          "habilidadeRevisarCodigo": "D11"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D5-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Descrição de figura em malha quadriculada",
+      "suporteMarkdown": "Mariana desenhou um retângulo em uma malha quadriculada com **3 quadradinhos de largura** e **2 quadradinhos de altura**, totalizando **6 quadradinhos de área**. Em seguida, ela ampliou esse retângulo dobrando tanto a largura quanto a altura.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual é a área, em quadradinhos, do novo retângulo ampliado por Mariana?",
+      "resolucaoComentada": "Ao dobrar as dimensões, a nova largura é 3 × 2 = 6 e a nova altura é 2 × 2 = 4. A nova área é 6 × 4 = 24 quadradinhos (ao dobrar os lados, a área quadruplica).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 265.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D5",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_G_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10 quadradinhos",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico",
+          "diagnosticoPedagogico": "Calculou o perímetro do retângulo original (3 + 2 + 3 + 2 = 10) sem ampliar nem calcular a área.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "B",
+          "texto": "12 quadradinhos",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico nº 1 do D5",
+          "diagnosticoPedagogico": "Assumiu que dobrar os lados apenas dobra a área (6 × 2 = 12), ignorando que o fator atua nas duas dimensões.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "C",
+          "texto": "20 quadradinhos",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico",
+          "diagnosticoPedagogico": "Ampliou corretamente os lados para 6 e 4, mas calculou o perímetro (6 + 4 + 6 + 4 = 20) em vez da área.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "D",
+          "texto": "24 quadradinhos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D24-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "INFANTIL_5_ANO",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Em uma caixa há **12** lápis de cor, sendo **5** azuis e os restantes verdes.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual fração representa a quantidade de lápis **azuis** em relação ao total de lápis da caixa?",
+      "resolucaoComentada": "Na fração parte-todo, o numerador indica a parte solicitada (5 lápis azuis) e o denominador indica o total de elementos do conjunto (12 lápis ao todo): 5/12.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 225.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D24",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5/12",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "7/12",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura parcial / troca de parte",
+          "diagnosticoPedagogico": "Calculou os lápis verdes (12 - 5 = 7) e escreveu a fração referente aos verdes em vez dos azuis.",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "C",
+          "texto": "5/7",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico nº 1 do D24",
+          "diagnosticoPedagogico": "Colocou no denominador apenas a quantidade restante (7 lápis verdes) em vez do total (12).",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "D",
+          "texto": "12/5",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico",
+          "diagnosticoPedagogico": "Inverteu numerador e denominador, escrevendo o todo em cima e a parte embaixo.",
+          "habilidadeRevisarCodigo": "D24"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D26-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Uma mochila custava **R$ 120,00** em uma papelaria. Durante uma liquidação, a loja ofereceu **25% de desconto** para pagamento à vista.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Quanto uma pessoa pagará por essa mochila no pagamento à vista?",
+      "resolucaoComentada": "25% corresponde a um quarto (÷ 4). Logo, o desconto é 120 ÷ 4 = R$ 30,00. Subtraindo do preço original: 120,00 - 30,00 = R$ 90,00.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 260.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D26",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 30,00",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "Calculou corretamente o valor do desconto (25% de 120 = 30), mas marcou o desconto em vez do valor final.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 60,00",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico",
+          "diagnosticoPedagogico": "Confundiu 25% com metade (50%), calculando 120 ÷ 2 = 60.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 90,00",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 95,00",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico nº 1 do D26",
+          "diagnosticoPedagogico": "Subtraiu o número da porcentagem diretamente do preço (120 - 25 = 95), tratando 25% como R$ 25,00.",
+          "habilidadeRevisarCodigo": "D26"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D27-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Tabela de dupla entrada",
+      "suporteMarkdown": "A tabela mostra a quantidade de estudantes do 5º ano inscritos em duas oficinas esportivas de uma escola, separados por turno:\n\n| Oficina | Manhã | Tarde |\n| :--- | :---: | :---: |\n| Futsal | 24 | 15 |\n| Vôlei | 11 | 19 |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Quantos estudantes se inscreveram na oficina de **Futsal** ao todo?",
+      "resolucaoComentada": "Somando os inscritos na linha da oficina de Futsal nos dois turnos (Manhã e Tarde): 24 + 15 = 39 estudantes.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 180.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D27",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_E_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "24",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária / leitura parcial",
+          "diagnosticoPedagogico": "Considerou apenas os alunos de Futsal do turno da manhã, esquecendo os da tarde.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "B",
+          "texto": "30",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de leitura na tabela",
+          "diagnosticoPedagogico": "Somou a linha errada (Vôlei: 11 + 19 = 30) em vez da linha de Futsal.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "C",
+          "texto": "35",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de leitura na tabela",
+          "diagnosticoPedagogico": "Somou a coluna da Manhã (24 + 11 = 35) em vez de somar a linha da oficina de Futsal.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "D",
+          "texto": "39",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-BNCC-A-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Uma professora dividiu **48** livros de histórias entre duas turmas, o 5º ano A e o 5º ano B, de modo que o 5º ano A recebeu o **triplo** da quantidade de livros recebida pelo 5º ano B.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Quantos livros a turma do **5º ano A** recebeu?",
+      "resolucaoComentada": "Se o 5º ano B recebe 1 parte e o 5º ano A recebe o triplo (3 partes), o total de 48 livros foi dividido em 1 + 3 = 4 partes iguais. Cada parte vale 48 ÷ 4 = 12 livros (5º B), e o 5º A recebeu 3 × 12 = 36 livros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 275.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "BNCC-MT5-A",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_A_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "12 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "Descobriu corretamente o valor de 1 parte (48 ÷ 4 = 12), mas marcou a quantidade do 5º ano B em vez do 5º ano A.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "B",
+          "texto": "16 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico da partilha proporcional",
+          "diagnosticoPedagogico": "Dividiu 48 ÷ 3 = 16 por causa da palavra 'triplo', esquecendo que o total corresponde a 4 partes (3 + 1).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "C",
+          "texto": "36 livros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "144 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Operação inversa / armadilha da palavra-chave",
+          "diagnosticoPedagogico": "Leu 'triplo' e multiplicou 48 × 3 = 144, sem notar que o resultado supera o total de livros existentes.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D10-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Para trocar suas economias por uma única cédula de mesmo valor, Gabriel reuniu **8 moedas de R$ 0,50**, **8 moedas de R$ 0,25** e **4 moedas de R$ 1,00**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Por qual cédula do sistema monetário brasileiro Gabriel pode trocar exatamente todas essas moedas?",
+      "resolucaoComentada": "8 moedas de R$ 0,50 = R$ 4,00; 8 moedas de R$ 0,25 = R$ 2,00; 4 moedas de R$ 1,00 = R$ 4,00. Somando tudo: 4,00 + 2,00 + 4,00 = R$ 10,00.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 170.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D10",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_M_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 5,00",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual na equivalência de centavos",
+          "diagnosticoPedagogico": "Somou as 4 moedas de R$ 1,00 e agrupou todas as moedas de centavos como se valessem apenas R$ 1,00.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 10,00",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 20,00",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 do D10",
+          "diagnosticoPedagogico": "Contou a quantidade total de moedas (8 + 8 + 4 = 20) tratando cada moeda como se valesse R$ 1,00.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 50,00",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de leitura / valor facial",
+          "diagnosticoPedagogico": "Associou o valor 50 das moedas de cinquenta centavos diretamente à cédula de R$ 50,00.",
+          "habilidadeRevisarCodigo": "D10"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D8-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Um filme infantil exibido em uma sessão escolar tem duração total de **2 horas e 15 minutos**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual é a duração total desse filme, em minutos?",
+      "resolucaoComentada": "Como 1 hora = 60 minutos, 2 horas = 2 × 60 = 120 minutos. Somando os 15 minutos restantes: 120 + 15 = 135 minutos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 180.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D8",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_M_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "75 minutos",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de leitura / multiplicação",
+          "diagnosticoPedagogico": "Converteu apenas 1 hora (60 + 15 = 75), ignorando que o filme dura 2 horas.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "B",
+          "texto": "120 minutos",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "Converteu corretamente 2 horas = 120 minutos, mas esqueceu de somar os 15 minutos finais.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "C",
+          "texto": "135 minutos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "215 minutos",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 do D8 (base 100)",
+          "diagnosticoPedagogico": "Tratou a hora como se tivesse 100 minutos (2 × 100 + 15 = 215).",
+          "habilidadeRevisarCodigo": "D8"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D2-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Descrição geométrica de planificação",
+      "suporteMarkdown": "Ao desmontar completamente uma embalagem de presente fechada e estendê-la sobre uma mesa, Paula observou que sua planificação é formada por **2 círculos iguais** e **1 retângulo**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual figura geométrica espacial corresponde a essa embalagem montada?",
+      "resolucaoComentada": "O cilindro possui duas bases circulares congruentes (os 2 círculos) e uma superfície lateral curva que, ao ser aberta no plano, forma 1 retângulo.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 185.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D2",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_G_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Cilindro",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "Cone",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico",
+          "diagnosticoPedagogico": "Confundiu os corpos redondos; o cone possui apenas 1 círculo na base e um setor circular na lateral.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "C",
+          "texto": "Esfera",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico",
+          "diagnosticoPedagogico": "Identificou corpo redondo, mas a esfera não possui bases planas circulares nem superfície retangular.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "D",
+          "texto": "Prisma de base quadrada",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre poliedro e corpo redondo",
+          "diagnosticoPedagogico": "Escolheu um poliedro formado apenas por faces poligonais, sem círculos.",
+          "habilidadeRevisarCodigo": "D2"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D14-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Reta numérica com escala não unitária",
+      "suporteMarkdown": "Na reta numérica abaixo, todos os intervalos consecutivos têm a mesma medida. Entre os números **120** e **200** há exatamente **4 intervalos iguais**, e o ponto **P** está marcado **3 intervalos** à direita de **120**:\n\n```text\n120 ------ | ------ | ------ P ------ 200\n```",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual número natural corresponde ao ponto **P** nessa reta numérica?",
+      "resolucaoComentada": "A distância de 120 até 200 é 80. Dividindo pelos 4 intervalos iguais, cada salto vale 20. Avançando 3 saltos a partir de 120: 120 + 60 = 180.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 185.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D14",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "123",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 do D14",
+          "diagnosticoPedagogico": "Assumiu automaticamente escala de 1 em 1 e somou 120 + 3 = 123, ignorando a marcação de 200.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "B",
+          "texto": "150",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de estimativa de escala",
+          "diagnosticoPedagogico": "Assumiu escala de 10 em 10 (120 + 30 = 150) sem conferir se o 4º salto chegaria a 200.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "C",
+          "texto": "160",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de contagem de intervalos",
+          "diagnosticoPedagogico": "Descobriu o salto de 20, mas parou no 2º intervalo (120 + 40 = 160) em vez do 3º.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "D",
+          "texto": "180",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D16-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Expressão de decomposição polinomial",
+      "suporteMarkdown": "Durante uma aula de Matemática, a professora escreveu no quadro a seguinte decomposição de um número natural:\n\n**5 × 1.000 + 3 × 10 + 7 × 1**",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual número natural corresponde a essa decomposição?",
+      "resolucaoComentada": "Resolvendo cada produto separadamente: 5 × 1.000 = 5.000, 3 × 10 = 30 e 7 × 1 = 7. Como não há centenas, essa ordem recebe zero: 5.000 + 0 + 30 + 7 = 5.037.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 215.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D16",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "537",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico de ordem vazia",
+          "diagnosticoPedagogico": "Omitiu o zero na casa das centenas, apenas juntando os algarismos 5, 3 e 7.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "B",
+          "texto": "1.026",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico do D16",
+          "diagnosticoPedagogico": "Somou todos os números da expressão em vez de multiplicar (5 + 1.000 + 3 + 10 + 7 + 1 = 1.026).",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "C",
+          "texto": "5.037",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "5.307",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de ordens",
+          "diagnosticoPedagogico": "Posicionou o algarismo 3 na ordem das centenas (300) em vez da ordem das dezenas (30).",
+          "habilidadeRevisarCodigo": "D13"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D4-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Descrição geométrica de quadrilátero",
+      "suporteMarkdown": "Um marceneiro recortou uma placa de madeira no formato de um quadrilátero que possui **apenas um par de lados paralelos**, enquanto os outros dois lados são inclinados e se cruzariam caso fossem prolongados.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual é o nome desse quadrilátero recortado pelo marceneiro?",
+      "resolucaoComentada": "Entre os quadriláteros notáveis, o trapézio é definido por possuir exatamente um par de lados paralelos (suas bases).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 220.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D4",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_G_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Losango",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico",
+          "diagnosticoPedagogico": "O losango é um paralelogramo com 2 pares de lados paralelos e 4 lados de mesma medida.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "B",
+          "texto": "Paralelogramo",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 do D4",
+          "diagnosticoPedagogico": "Confundiu 1 par de lados paralelos (trapézio) com 2 pares de lados paralelos (paralelogramo).",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "C",
+          "texto": "Retângulo",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico",
+          "diagnosticoPedagogico": "O retângulo possui 2 pares de lados paralelos e 4 ângulos retos.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "D",
+          "texto": "Trapézio",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D25-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Para confeccionar uma bandeira da escola, uma costureira tinha um rolo com **5,4 metros** de tecido azul e utilizou **1,28 metro** na primeira etapa do trabalho.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Quantos metros de tecido azul ainda restaram nesse rolo?",
+      "resolucaoComentada": "Alinhando vírgula sob vírgula e igualando as casas decimais com zero (5,40 - 1,28), obtemos 4,12 metros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 230.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D25",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4,12 metros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "4,22 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro algorítmico no reagrupamento",
+          "diagnosticoPedagogico": "Completou o zero e fez 10 - 8 = 2, mas esqueceu de diminuir o 4 para 3, calculando 4 - 2 = 2.",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "C",
+          "texto": "4,28 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 do D25",
+          "diagnosticoPedagogico": "Não completou 5,4 com zero na casa dos centésimos e apenas 'desceu' o algarismo 8 na subtração.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "D",
+          "texto": "6,68 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Operação inversa",
+          "diagnosticoPedagogico": "Somou as duas medidas (5,40 + 1,28 = 6,68) em vez de subtrair o tecido utilizado.",
+          "habilidadeRevisarCodigo": "D19"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D20-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Para montar o uniforme de uma equipe de vôlei escolar, os estudantes podem escolher entre **4 cores de camiseta** e **3 cores de calção**, combinando sempre uma camiseta com um calção.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "De quantas maneiras diferentes esse uniforme pode ser montado?",
+      "resolucaoComentada": "Para cada uma das 4 cores de camiseta existem 3 opções de calção. Pelo princípio multiplicativo da combinatória: 4 × 3 = 12 maneiras diferentes.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 235.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D20",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura parcial",
+          "diagnosticoPedagogico": "Considerou apenas a quantidade de opções de camisetas, ignorando as combinações com os calções.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "B",
+          "texto": "7",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 de combinatória no D20",
+          "diagnosticoPedagogico": "Somou as quantidades (4 + 3 = 7) em vez de multiplicá-las.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "C",
+          "texto": "12",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "16",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de multiplicação de fatores",
+          "diagnosticoPedagogico": "Multiplicou 4 × 4 = 16, repetindo o primeiro número em vez de usar 3.",
+          "habilidadeRevisarCodigo": "D20"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D22-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Reta numérica decimal",
+      "suporteMarkdown": "Em uma reta numérica, o trecho entre os números inteiros **2** e **3** foi dividido em **10 partes iguais**. Um ponto **M** foi marcado exatamente a **7 partes** à direita do número **2**:\n\n```text\n2 - | - | - | - | - | - | - M - | - | - 3\n```",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual número decimal está representado pelo ponto **M**?",
+      "resolucaoComentada": "Como o intervalo de 1 inteiro (2 até 3) foi dividido em 10 partes iguais, cada parte equivale a 1 décimo (0,1). Avançando 7 décimos após o 2, obtemos 2,7.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 240.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D22",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2,07",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual de ordem decimal",
+          "diagnosticoPedagogico": "Confundiu 7 décimos (0,7) com 7 centésimos (0,07).",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "B",
+          "texto": "2,7",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "3,7",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de ponto de referência",
+          "diagnosticoPedagogico": "Partiu do extremo direito (3) em vez do 2, marcando um número fora do intervalo.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "D",
+          "texto": "7,2",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de parte inteira e decimal",
+          "diagnosticoPedagogico": "Trocou a ordem dos algarismos, escrevendo 7 como inteiro e 2 como décimo.",
+          "habilidadeRevisarCodigo": "D22"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D12-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Descrição de figura em malha quadriculada com escala",
+      "suporteMarkdown": "A planta de uma sala de leitura retangular foi desenhada em uma malha quadriculada ocupando **4 quadradinhos de comprimento** por **3 quadradinhos de largura**. A legenda da planta informa que o **lado** de cada quadradinho mede **2 metros** na medida real.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual é a área real, em metros quadrados, dessa sala de leitura?",
+      "resolucaoComentada": "Cada lado de quadradinho vale 2 metros: comprimento real = 8 metros e largura real = 6 metros. Área real = 8 × 6 = 48 m² (ou 12 quadradinhos × 4 m² = 48 m²).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 260.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D12",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_M_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "12 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de escala",
+          "diagnosticoPedagogico": "Contou os 12 quadradinhos internos (4 × 3 = 12) e ignorou que o lado de cada quadradinho mede 2 metros.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "B",
+          "texto": "14 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual (perímetro no lugar da área)",
+          "diagnosticoPedagogico": "Calculou o contorno em quadradinhos (4 + 3 + 4 + 3 = 14) em vez do preenchimento interno.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "C",
+          "texto": "24 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 de escala em área",
+          "diagnosticoPedagogico": "Multiplicou a quantidade de quadradinhos (12) pelo lado (2), sem perceber que cada quadradinho 2 m × 2 m tem área de 4 m².",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "D",
+          "texto": "48 m²",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-BNCC-E-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Situação-problema de experimento aleatório",
+      "suporteMarkdown": "Em uma gincana escolar, uma urna opaca contém **3 bolinhas vermelhas**, **2 bolinhas amarelas** e **5 bolinhas azuis**, todas de mesmo tamanho e massa. Uma bolinha será sorteada sem olhar.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual fração representa a probabilidade de a bolinha sorteada ser **vermelha**?",
+      "resolucaoComentada": "O total de resultados possíveis é 3 + 2 + 5 = 10 bolinhas. Como há 3 casos favoráveis (vermelhas), a probabilidade é 3/10.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 265.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "BNCC-MT5-E",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_E_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1/10",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual",
+          "diagnosticoPedagogico": "Colocou 1 no numerador por imaginar a retirada de uma bolinha, ignorando que há 3 bolinhas vermelhas.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "B",
+          "texto": "3/10",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "3/7",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 de probabilidade",
+          "diagnosticoPedagogico": "Colocou no denominador apenas as bolinhas não vermelhas (2 + 5 = 7) em vez do total (10).",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "D",
+          "texto": "7/10",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de evento (complementar)",
+          "diagnosticoPedagogico": "Calculou a probabilidade de sortear uma bolinha que não seja vermelha (7 sobre 10).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D21-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Em um levantamento feito em uma escola, descobriu-se que **1/4** dos estudantes do 5º ano vão de bicicleta para a aula.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual número decimal representa exatamente essa mesma fração?",
+      "resolucaoComentada": "Dividindo o numerador pelo denominador (1 ÷ 4), ou dividindo R$ 1,00 igualmente em 4 partes (R$ 0,25), obtém-se 0,25.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 270.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D21",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,25",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "0,4",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico do D21",
+          "diagnosticoPedagogico": "Aproveitou apenas o denominador 4 e escreveu 0,4 (que equivale a 4/10, e não a 1/4).",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "C",
+          "texto": "1,4",
+          "ehGabarito": false,
+          "categoriaErro": "Erro campeão do D21",
+          "diagnosticoPedagogico": "Transformou a fração em decimal apenas trocando o traço da fração pela vírgula (1/4 → 1,4).",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "D",
+          "texto": "4,1",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão e erro de representação",
+          "diagnosticoPedagogico": "Inverteu os termos da fração e substituiu o traço por vírgula.",
+          "habilidadeRevisarCodigo": "D21"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D6-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Situação-problema de estimativa",
+      "suporteMarkdown": "Durante uma aula prática de medidas, os estudantes do 5º ano precisaram estimar a **altura da porta da sala de aula** utilizando a unidade de medida mais adequada do sistema métrico.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual medida representa uma estimativa realista para a altura da porta da sala de aula?",
+      "resolucaoComentada": "Uma porta escolar comum mede aproximadamente 2 metros (cerca de 200 cm), altura adequada para a passagem confortável de adultos e crianças.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 165.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D6",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_M_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2 centímetros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de unidade/ordem de grandeza",
+          "diagnosticoPedagogico": "Confundiu metros com centímetros (2 cm equivale à largura de dois dedos).",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "B",
+          "texto": "20 centímetros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de ordem de grandeza",
+          "diagnosticoPedagogico": "Escolheu uma medida equivalente a uma régua pequena, muito abaixo da altura de uma porta.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "C",
+          "texto": "2 metros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "2 quilômetros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de unidade/ordem de grandeza",
+          "diagnosticoPedagogico": "Confundiu metros com quilômetros (2 km = 2.000 metros, usado para distâncias entre bairros ou cidades).",
+          "habilidadeRevisarCodigo": "D6"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D1-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Mapa em malha alfanumérica",
+      "suporteMarkdown": "O esquema abaixo representa o mapa das mesas de uma biblioteca escolar, organizado em colunas (A, B, C, D) e linhas (1, 2, 3, 4). A estante de Ciências fica na posição **B2**:\n\n| | A | B | C | D |\n| :---: | :---: | :---: | :---: | :---: |\n| **1** | | | | |\n| **2** | | Ciências | | |\n| **3** | | | | |\n| **4** | | | | |\n\nPartindo da estante de Ciências (**B2**), Júlia caminha **2 casas para a direita** e, em seguida, **1 casa para baixo**, chegando à mesa de informática.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Em qual posição desse mapa está localizada a mesa de informática?",
+      "resolucaoComentada": "Saindo de B2 e avançando 2 colunas para a direita (B → C → D), Júlia chega a D2. Descendo 1 linha (2 → 3), chega à posição D3.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 175.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D1",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_G_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "B3",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária / leitura parcial",
+          "diagnosticoPedagogico": "Realizou apenas o deslocamento vertical (1 casa para baixo), esquecendo de mover 2 casas para a direita.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "B",
+          "texto": "C3",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico de contagem na malha",
+          "diagnosticoPedagogico": "Contou a própria célula de partida (B2) como o primeiro passo à direita, avançando apenas 1 coluna até C.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "C",
+          "texto": "D1",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de sentido vertical",
+          "diagnosticoPedagogico": "Deslocou 2 colunas para a direita até D2, mas subiu 1 linha (D1) em vez de descer (D3).",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "D",
+          "texto": "D3",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D15-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Situação-problema de composição numérica",
+      "suporteMarkdown": "Em um jogo de tabuleiro matemático, Clara sorteou uma carta que descrevia a pontuação de sua equipe da seguinte maneira:\n\n**4 unidades de milhar + 6 dezenas + 9 unidades**",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual número natural corresponde exatamente à pontuação sorteada por Clara?",
+      "resolucaoComentada": "Posicionando cada ordem no QVL: 4 unidades de milhar (4.000), 0 centenas (ordem ausente preenchida com zero), 6 dezenas (60) e 9 unidades (9). Total: 4.069.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 180.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D15",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "469",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 do D15",
+          "diagnosticoPedagogico": "Ignorou a ordem vazia das centenas e apenas juntou os algarismos 4, 6 e 9.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "B",
+          "texto": "4.069",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "4.609",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de ordens",
+          "diagnosticoPedagogico": "Colocou o algarismo 6 na casa das centenas (600) em vez de na casa das dezenas (60).",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "D",
+          "texto": "4.690",
+          "ehGabarito": false,
+          "categoriaErro": "Deslocamento indevido de ordens",
+          "diagnosticoPedagogico": "Colocou o zero na casa das unidades no final do número em vez de preencher a casa vazia das centenas.",
+          "habilidadeRevisarCodigo": "D15"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D28-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Gráfico pictórico com legenda de escala",
+      "suporteMarkdown": "O gráfico pictórico abaixo mostra a quantidade de mudas de árvores nativas plantadas por quatro escolas municipais durante a Semana do Meio Ambiente:\n\n```text\nEscola A | 🌳 🌳 🌳\nEscola B | 🌳 🌳 🌳 🌳 🌳\nEscola C | 🌳 🌳\nEscola D | 🌳 🌳 🌳 🌳\n\nLegenda: Cada 🌳 representa 15 mudas plantadas.\n```",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Quantas mudas a **Escola B** plantou **a mais** do que a **Escola C**?",
+      "resolucaoComentada": "Pela legenda (1 ícone = 15 mudas): Escola B = 5 × 15 = 75 mudas; Escola C = 2 × 15 = 30 mudas. A diferença é 75 - 30 = 45 mudas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 205.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D28",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_E_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3 mudas",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 do D28 em gráficos pictóricos",
+          "diagnosticoPedagogico": "Subtraiu os desenhos (5 - 2 = 3), mas ignorou a legenda de escala (1 desenho = 15 mudas).",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "B",
+          "texto": "30 mudas",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "Calculou apenas a quantidade da Escola C (2 × 15 = 30), sem encontrar a diferença em relação à Escola B.",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "C",
+          "texto": "45 mudas",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "105 mudas",
+          "ehGabarito": false,
+          "categoriaErro": "Armadilha da palavra-chave ('a mais')",
+          "diagnosticoPedagogico": "Calculou corretamente 75 e 30, mas somou os valores (75 + 30 = 105) em vez de subtrair.",
+          "habilidadeRevisarCodigo": "D19"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D3-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Situação-problema geométrica",
+      "suporteMarkdown": "Ao abrir levemente uma tesoura escolar sobre a mesa, a abertura formada entre as duas lâminas ficou **menor do que um ângulo reto (90°)**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Como é classificado esse tipo de ângulo?",
+      "resolucaoComentada": "Todo ângulo com abertura maior que 0° e menor que 90° (ângulo reto) é classificado como ângulo agudo.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 210.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D3",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_G_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Agudo",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "Obtuso",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão conceitual clássica",
+          "diagnosticoPedagogico": "Confundiu ângulo agudo (< 90°) com ângulo obtuso (entre 90° e 180°).",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "C",
+          "texto": "Raso",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual",
+          "diagnosticoPedagogico": "Associou o nome a um ângulo de meia volta (180°), quando a abertura descrita é menor que 90°.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "D",
+          "texto": "Reto",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura desatenta",
+          "diagnosticoPedagogico": "Marcou o próprio ângulo de referência (90°) mencionado no enunciado, ignorando a palavra 'menor'.",
+          "habilidadeRevisarCodigo": "D3"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-D23-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Situação-problema de compras e troco",
+      "suporteMarkdown": "Em uma papelaria, Helena comprou **2 cadernos de R$ 14,50 cada** e **1 estojo de R$ 18,75**. Para pagar toda a compra, ela entregou ao caixa uma cédula de **R$ 50,00**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Quanto Helena recebeu de troco?",
+      "resolucaoComentada": "2 cadernos = 2 × 14,50 = R$ 29,00. Somando o estojo: 29,00 + 18,75 = R$ 47,75. Troco: 50,00 - 47,75 = R$ 2,25.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 215.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D23",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_2",
+          "ehPrincipal": false
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_M_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 2,25",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 3,25",
+          "ehGabarito": false,
+          "categoriaErro": "Erro algorítmico no reagrupamento com zeros",
+          "diagnosticoPedagogico": "Na subtração 50,00 - 47,75, esqueceu de reduzir 50 para 49 ao emprestar para os centavos.",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 16,75",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura parcial de quantidade",
+          "diagnosticoPedagogico": "Considerou apenas 1 caderno em vez de 2 (14,50 + 18,75 = 33,25; 50,00 - 33,25 = 16,75).",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 47,75",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "Calculou corretamente o total da compra (R$ 47,75), mas esqueceu de subtrair dos R$ 50,00 para achar o troco.",
+          "habilidadeRevisarCodigo": "D23"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-BNCC-GM-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Descrição estruturada de empilhamento por camadas",
+      "suporteMarkdown": "Para montar uma pequena escada de madeira em uma atividade da aula, um estudante empilhou cubos iguais de **1 cm³** em **3 camadas** (andares), sem deixar nenhum espaço vazio por baixo:\n\n- **1ª camada (base, apoiada na mesa):** 3 fileiras de 4 cubos;\n- **2ª camada (meio):** 2 fileiras de 4 cubos;\n- **3ª camada (topo):** 1 fileira de 4 cubos.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual é o volume total, em centímetros cúbicos (cm³), dessa escada de cubos?",
+      "resolucaoComentada": "1ª camada: 3 × 4 = 12 cubos; 2ª camada: 2 × 4 = 8 cubos; 3ª camada: 1 × 4 = 4 cubos. Total: 12 + 8 + 4 = 24 cm³.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 255.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "BNCC-MT5-GM",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_M_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10 cm³",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual (soma no lugar da multiplicação)",
+          "diagnosticoPedagogico": "Somou os números citados (3 + 2 + 1 + 4 = 10) em vez de multiplicar fileiras por cubos em cada camada.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "B",
+          "texto": "12 cm³",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "Calculou apenas a quantidade de cubos da 1ª camada (3 × 4 = 12), desconsiderando os andares superiores.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "C",
+          "texto": "20 cm³",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "Somou a 1ª e a 2ª camadas (12 + 8 = 20), mas esqueceu de incluir os 4 cubos da 3ª camada.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "D",
+          "texto": "24 cm³",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-5-BNCC-N-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Quatro amigos foram a uma lanchonete depois do jogo e dividiram igualmente o valor total da conta, que foi de **R$ 30,00**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Quanto cada amigo pagou nessa divisão?",
+      "resolucaoComentada": "Dividindo R$ 30,00 por 4: 28 ÷ 4 = R$ 7,00 para cada um, sobrando R$ 2,00 (200 centavos ÷ 4 = 50 centavos). Logo, cada amigo pagou R$ 7,50.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 265.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "BNCC-MT5-N",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 7,20",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 de quociente decimal",
+          "diagnosticoPedagogico": "Fez 30 ÷ 4 = 7 com resto 2 e colocou o resto 2 direto após a vírgula (R$ 7,20), sem converter R$ 2,00 em centavos.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 7,50",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 15,00",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de divisor",
+          "diagnosticoPedagogico": "Dividiu o total por 2 (calculou a metade) em vez de dividir entre os 4 amigos.",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 26,00",
+          "ehGabarito": false,
+          "categoriaErro": "Operação inadequada",
+          "diagnosticoPedagogico": "Subtraiu o número de amigos do valor da conta (30 - 4 = 26) em vez de realizar repartição equitativa.",
+          "habilidadeRevisarCodigo": "D20"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D20-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "A conta bancária de Rafael apresentava um saldo de **-R$ 180,00** na segunda-feira. Na terça-feira, ele depositou **R$ 450,00** nessa conta e, na quarta-feira, pagou um boleto de **R$ 320,00**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual passou a ser o saldo da conta bancária de Rafael após o pagamento na quarta-feira?",
+      "resolucaoComentada": "Partindo de -180, somamos o depósito de 450: -180 + 450 = +270. Em seguida descontamos o boleto de 320: +270 - 320 = -R$ 50,00.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 235.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D20",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "-R$ 50,00",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "+R$ 130,00",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura parcial",
+          "diagnosticoPedagogico": "Calculou apenas 450 - 320 = +130, ignorando o saldo negativo inicial de -R$ 180,00.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "C",
+          "texto": "+R$ 270,00",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "Calculou corretamente o saldo da terça-feira (-180 + 450 = +270), mas esqueceu o pagamento de quarta-feira.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "D",
+          "texto": "+R$ 310,00",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico",
+          "diagnosticoPedagogico": "Tratou o saldo inicial negativo como positivo, fazendo 180 + 450 - 320 = +310.",
+          "habilidadeRevisarCodigo": "D18"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D25-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Para cumprir sua meta de caminhada, Pedro percorreu **1/2** do trajeto planejado pela manhã e **2/5** do mesmo trajeto à tarde.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Que fração do trajeto planejado Pedro percorreu ao todo?",
+      "resolucaoComentada": "Igualando os denominadores por frações equivalentes (MMC = 10): 1/2 = 5/10 e 2/5 = 4/10. Somando os numeradores: 5/10 + 4/10 = 9/10.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 265.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D25",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1/5",
+          "ehGabarito": false,
+          "categoriaErro": "Operação inadequada",
+          "diagnosticoPedagogico": "Multiplicou as frações (1/2 × 2/5 = 2/10 = 1/5) em vez de somá-las.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "B",
+          "texto": "3/10",
+          "ehGabarito": false,
+          "categoriaErro": "Erro algorítmico recorrente",
+          "diagnosticoPedagogico": "Encontrou corretamente o denominador comum 10, mas somou os numeradores originais (1 + 2 = 3) sem converter as frações.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "C",
+          "texto": "3/7",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico nº 1 do D25",
+          "diagnosticoPedagogico": "Somou numerador com numerador (1 + 2 = 3) e denominador com denominador (2 + 5 = 7).",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "D",
+          "texto": "9/10",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D28-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Um fone de ouvido custava **R$ 200,00** em uma loja de eletrônicos. No início do mês, o preço sofreu um **aumento de 10%**. Na semana seguinte, em uma promoção, a loja aplicou um **desconto de 10%** sobre o novo valor.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual foi o preço final desse fone de ouvido após a promoção?",
+      "resolucaoComentada": "Após aumento de 10%: 200 × 1,10 = R$ 220,00. Aplicando desconto de 10% sobre 220: 220 × 0,90 = R$ 198,00.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 325.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D28",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 180,00",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura parcial",
+          "diagnosticoPedagogico": "Aplicou apenas o desconto de 10% sobre o valor inicial (200 - 20 = 180), ignorando o aumento anterior.",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 198,00",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 200,00",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico nº 1 de porcentagens sucessivas",
+          "diagnosticoPedagogico": "Acreditou que subir 10% e baixar 10% volta ao valor original, sem notar que o desconto incide sobre base maior (R$ 220,00).",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 220,00",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "Calculou corretamente o preço após o aumento, mas esqueceu de aplicar o desconto da semana seguinte.",
+          "habilidadeRevisarCodigo": "D28"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D29-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Uma equipe de **6** operários consegue reformar a quadra de uma escola em **12** dias, trabalhando no mesmo ritmo. A prefeitura decidiu acelerar a obra e colocou **9** operários com a mesma produtividade para realizar o mesmo serviço.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Em quantos dias essa nova equipe concluirá a reforma da quadra?",
+      "resolucaoComentada": "Mais operários concluem a obra em menos dias — grandezas inversamente proporcionais. Logo: 9 × d = 6 × 12 → 9d = 72 → d = 8 dias.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 295.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D29",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_A_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "8 dias",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "9 dias",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual aditivo",
+          "diagnosticoPedagogico": "Notou 3 operários a mais e simplesmente subtraiu 3 dias de 12, sem aplicar proporcionalidade.",
+          "habilidadeRevisarCodigo": "D29"
+        },
+        {
+          "letra": "C",
+          "texto": "15 dias",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual aditivo + sentido invertido",
+          "diagnosticoPedagogico": "Somou os 3 operários extras diretamente aos 12 dias, ignorando que mais pessoas reduzem o tempo.",
+          "habilidadeRevisarCodigo": "D29"
+        },
+        {
+          "letra": "D",
+          "texto": "18 dias",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 do D29",
+          "diagnosticoPedagogico": "Multiplicou cruzado como se fosse proporcionalidade direta: (12 × 9) ÷ 6 = 18.",
+          "habilidadeRevisarCodigo": "D29"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D30-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Expressão algébrica contextualizada",
+      "suporteMarkdown": "Em um experimento de laboratório, o índice de estabilidade `E` de uma reação é calculado pela expressão `E = x² - 3x + 5`, em que `x` representa o fator de controle.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual é o valor numérico de `E` quando `x = -2`?",
+      "resolucaoComentada": "Substituindo x por (-2) com parênteses: E = (-2)² - 3 × (-2) + 5 = 4 + 6 + 5 = 15.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 285.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D30",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_A_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "-5",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual duplo",
+          "diagnosticoPedagogico": "Calculou -2² = -4 sem parênteses e errou a regra de sinais em -3 × (-2) = -6, chegando a -4 - 6 + 5 = -5.",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "B",
+          "texto": "3",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de sinais na multiplicação",
+          "diagnosticoPedagogico": "Calculou (-2)² = 4, mas fez -3 × (-2) = -6, obtendo 4 - 6 + 5 = 3.",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "C",
+          "texto": "7",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico de parênteses na potenciação",
+          "diagnosticoPedagogico": "Calculou -2² = -4 em vez de (-2)² = +4, obtendo -4 + 6 + 5 = 7.",
+          "habilidadeRevisarCodigo": "D30"
+        },
+        {
+          "letra": "D",
+          "texto": "15",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D34-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Em um estacionamento havia **20 veículos**, entre carros e motos, totalizando **54 rodas** (desconsiderando estepes). Considere que cada carro tem 4 rodas e cada moto tem 2 rodas.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Quantas **motos** estavam estacionadas nesse local?",
+      "resolucaoComentada": "Sendo c carros e m motos: c + m = 20 e 4c + 2m = 54. Substituindo m = 20 - c: 4c + 2(20 - c) = 54 → 2c = 14 → c = 7 carros. Logo, m = 20 - 7 = 13 motos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 320.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D34",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_A_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "7",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de incógnita",
+          "diagnosticoPedagogico": "Resolveu corretamente o sistema, mas marcou o número de carros (7) em vez do número de motos pedido.",
+          "habilidadeRevisarCodigo": "D34"
+        },
+        {
+          "letra": "B",
+          "texto": "10",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual",
+          "diagnosticoPedagogico": "Dividiu igualmente os 20 veículos entre carros e motos (20 ÷ 2 = 10), ignorando a condição das 54 rodas.",
+          "habilidadeRevisarCodigo": "D34"
+        },
+        {
+          "letra": "C",
+          "texto": "13",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "14",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária / erro algorítmico",
+          "diagnosticoPedagogico": "Chegou a 2c = 14 e marcou 14 sem concluir a divisão por 2 e a substituição para achar m.",
+          "habilidadeRevisarCodigo": "D33"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D31-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema geométrica",
+      "suporteMarkdown": "Um terreno retangular tem comprimento **2 metros maior** do que a sua largura, e sua área total é igual a **48 m²**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual é a medida da **largura** desse terreno?",
+      "resolucaoComentada": "Chamando a largura de x, o comprimento é x + 2. Logo x(x + 2) = 48 → x² + 2x - 48 = 0. Δ = 4 + 192 = 196 (√Δ = 14). Raízes: 6 e -8. Descartando a raiz negativa, a largura é 6 metros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 340.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D31",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_A_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "6 metros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "8 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de medida / sinal da raiz",
+          "diagnosticoPedagogico": "Encontrou as dimensões 6 m e 8 m, mas respondeu o comprimento em vez da largura (ou tomou o módulo de -8).",
+          "habilidadeRevisarCodigo": "D31"
+        },
+        {
+          "letra": "C",
+          "texto": "11 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico",
+          "diagnosticoPedagogico": "Confundiu área com perímetro e montou 2x + 2(x + 2) = 48 → 4x = 44 → x = 11.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "D",
+          "texto": "12 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro algorítmico na fórmula resolutiva",
+          "diagnosticoPedagogico": "Calculou -b + √Δ = -2 + 14 = 12, mas esqueceu de dividir pelo denominador 2a = 2.",
+          "habilidadeRevisarCodigo": "D31"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D10-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema geométrica",
+      "suporteMarkdown": "Uma escada de **10 metros** de comprimento está apoiada em uma parede vertical, formando com o chão plano um triângulo retângulo. A base da escada está afastada **6 metros** da parede.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "A que altura do chão a ponta superior da escada toca a parede?",
+      "resolucaoComentada": "A escada é a hipotenusa (10 m) e o afastamento é um cateto (6 m). Pelo Teorema de Pitágoras: 10² = 6² + h² → 100 = 36 + h² → h² = 64 → h = 8 metros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 305.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D10",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_G_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico",
+          "diagnosticoPedagogico": "Subtraiu diretamente os comprimentos (10 - 6 = 4) sem elevar ao quadrado.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "B",
+          "texto": "8 metros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "16 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Operação inadequada",
+          "diagnosticoPedagogico": "Somou diretamente 10 + 6 = 16, sem notar que o cateto não pode ser maior do que a hipotenusa.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "D",
+          "texto": "64 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária clássica do D10",
+          "diagnosticoPedagogico": "Calculou corretamente h² = 100 - 36 = 64, mas esqueceu de extrair a raiz quadrada ao final.",
+          "habilidadeRevisarCodigo": "D10"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D13-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema geométrica",
+      "suporteMarkdown": "Um terreno retangular mede **20 metros de comprimento** por **12 metros de largura**. Dentro desse terreno, foi construída uma piscina retangular de **8 metros de comprimento** por **5 metros de largura**, e todo o restante do terreno foi coberto com grama.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual é a área, em metros quadrados, da parte do terreno coberta com grama?",
+      "resolucaoComentada": "Área total = 20 × 12 = 240 m². Área da piscina = 8 × 5 = 40 m². Área com grama = 240 - 40 = 200 m².",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 290.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D13",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_M_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "40 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "Calculou apenas a área da piscina (8 × 5 = 40), sem subtraí-la do terreno total.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "B",
+          "texto": "84 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico em áreas compostas",
+          "diagnosticoPedagogico": "Subtraiu as dimensões separadamente e multiplicou: (20 - 8) × (12 - 5) = 12 × 7 = 84.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "C",
+          "texto": "200 m²",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "280 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Operação inversa",
+          "diagnosticoPedagogico": "Somou as duas áreas (240 + 40 = 280) em vez de subtrair a área da piscina.",
+          "habilidadeRevisarCodigo": "D13"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D14-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema geométrica",
+      "suporteMarkdown": "Um reservatório de água tem o formato de um bloco retangular com medidas internas de **2 metros de comprimento**, **1,5 metro de largura** e **1 metro de altura**. Sabe-se que **1 m³ corresponde a 1.000 litros**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual é a capacidade máxima desse reservatório, em litros?",
+      "resolucaoComentada": "Volume = 2 × 1,5 × 1 = 3 m³. Convertendo para litros (× 1.000): 3 × 1.000 = 3.000 litros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 295.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D14",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_M_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "300 litros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de unidade/escala",
+          "diagnosticoPedagogico": "Calculou 3 m³, mas multiplicou por 100 em vez de 1.000 na conversão para litros.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "B",
+          "texto": "3.000 litros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "4.500 litros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico do D14",
+          "diagnosticoPedagogico": "Somou as três dimensões (2 + 1,5 + 1 = 4,5) em vez de multiplicá-las e depois multiplicou por 1.000.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "D",
+          "texto": "30.000 litros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro algorítmico com decimal",
+          "diagnosticoPedagogico": "Ignorou a vírgula em 1,5, calculando 2 × 15 × 1 = 30 m³ e convertendo para 30.000 L.",
+          "habilidadeRevisarCodigo": "D25"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-BNCC-A-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema algébrica",
+      "suporteMarkdown": "Um serviço de aluguel de bicicletas cobra uma **taxa fixa de R$ 12,00** para desbloquear a bicicleta, mais **R$ 3,50 por hora** de uso.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual expressão representa o valor total `P`, em reais, a ser pago por um cliente que utilizar a bicicleta por `h` horas?",
+      "resolucaoComentada": "Em uma função afim P(h) = ah + b, o valor variável por hora (3,50) multiplica h, enquanto a taxa fixa (12) aparece somada uma única vez: P = 3,50h + 12.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 330.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "BNCC-MT9-A",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_A_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "P = 12h + 3,50",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico de função afim",
+          "diagnosticoPedagogico": "Trocou o papel da taxa fixa e da taxa variável, multiplicando o valor fixo pelas horas.",
+          "habilidadeRevisarCodigo": "BNCC-MT9-A"
+        },
+        {
+          "letra": "B",
+          "texto": "P = 15,50h",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico",
+          "diagnosticoPedagogico": "Somou a taxa fixa com a taxa por hora (15,50) e multiplicou tudo por h, cobrando a taxa fixa repetidamente.",
+          "habilidadeRevisarCodigo": "BNCC-MT9-A"
+        },
+        {
+          "letra": "C",
+          "texto": "P = 3,50h + 12",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "P = 15,50 + h",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de modelagem algébrica",
+          "diagnosticoPedagogico": "Somou os valores monetários e apenas adicionou h sem multiplicar pela taxa horária.",
+          "habilidadeRevisarCodigo": "D33"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-BNCC-E-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Lista de dados estatísticos",
+      "suporteMarkdown": "A biblioteca de uma escola registrou a quantidade de livros emprestados durante **7 dias** consecutivos, na ordem em que ocorreram:\n\n**20 — 12 — 25 — 10 — 18 — 12 — 22**",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual é a **mediana** da quantidade diária de livros emprestados nesse período?",
+      "resolucaoComentada": "Ordenando em ordem crescente: 10, 12, 12, 18, 20, 22, 25. Como há 7 valores (ímpar), a mediana é o termo central (4ª posição): 18 livros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 275.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "BNCC-MT9-E",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_E_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 da mediana",
+          "diagnosticoPedagogico": "Escolheu diretamente o 4º número da lista original (10) sem ordenar os dados antes.",
+          "habilidadeRevisarCodigo": "BNCC-MT9-E"
+        },
+        {
+          "letra": "B",
+          "texto": "12 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico",
+          "diagnosticoPedagogico": "Identificou a moda (o valor 12, que aparece duas vezes) em vez da mediana.",
+          "habilidadeRevisarCodigo": "BNCC-MT9-E"
+        },
+        {
+          "letra": "C",
+          "texto": "17 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico",
+          "diagnosticoPedagogico": "Calculou a média aritmética (119 ÷ 7 = 17) em vez da mediana.",
+          "habilidadeRevisarCodigo": "BNCC-MT9-E"
+        },
+        {
+          "letra": "D",
+          "texto": "18 livros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D16-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Reta numérica com números inteiros",
+      "suporteMarkdown": "Na reta numérica abaixo, todos os intervalos consecutivos têm a mesma medida. O ponto **A** representa o número **-10** e o ponto **B**, situado **5 intervalos** à direita de A, representa o número **+5**. O ponto **P** está marcado exatamente **2 intervalos** à direita de **A**:\n\n```text\nA(-10) ---- | ---- P ---- | ---- | ---- B(+5)\n```",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual número inteiro corresponde ao ponto **P** nessa reta numérica?",
+      "resolucaoComentada": "A distância entre -10 e +5 é 15 unidades. Dividindo pelos 5 intervalos, cada salto vale 3. Avançando 2 saltos à direita de -10: -10 + 6 = -4.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 225.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D16",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "-8",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de escala unitária",
+          "diagnosticoPedagogico": "Assumiu que cada intervalo vale 1 unidade e calculou -10 + 2 = -8, ignorando que B vale +5.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "B",
+          "texto": "-4",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "-2",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de referência e escala",
+          "diagnosticoPedagogico": "Contou 2 unidades para a esquerda a partir de um zero imaginário, sem calcular a escala da reta.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "D",
+          "texto": "+4",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de sinal",
+          "diagnosticoPedagogico": "Encontrou o valor absoluto correto (4), mas ignorou que o ponto P ainda está à esquerda do zero.",
+          "habilidadeRevisarCodigo": "D16"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D9-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema no plano cartesiano",
+      "suporteMarkdown": "No mapa de um bairro representado sobre o plano cartesiano, a praça central localiza-se na origem `(0, 0)`. Partindo da praça, um ciclista pedalou **3 unidades para a esquerda** (no sentido negativo do eixo horizontal `x`) e, em seguida, **4 unidades para cima** (no sentido positivo do eixo vertical `y`), chegando à entrada da biblioteca.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Quais são as coordenadas cartesianas `(x, y)` da biblioteca nesse mapa?",
+      "resolucaoComentada": "A primeira coordenada indica o deslocamento horizontal (3 para a esquerda = -3) e a segunda indica o deslocamento vertical (4 para cima = +4): (-3, 4).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 230.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D9",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_G_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "(-3, 4)",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "(-3, -4)",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de sinal no eixo vertical",
+          "diagnosticoPedagogico": "Atribuiu sinal negativo ao deslocamento para cima, posicionando o ponto no 3º quadrante.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "C",
+          "texto": "(-4, 3)",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de eixos com sinal mantido",
+          "diagnosticoPedagogico": "Trocou os valores de x e y, mantendo o sinal negativo na primeira posição.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "D",
+          "texto": "(4, -3)",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 do D9",
+          "diagnosticoPedagogico": "Inverteu completamente a ordem do par ordenado para (y, x) em vez de (x, y).",
+          "habilidadeRevisarCodigo": "D9"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D18-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Expressão numérica com números inteiros",
+      "suporteMarkdown": "Em uma revisão de cálculos numéricos, a professora propôs à turma a seguinte expressão com números inteiros:\n\n**(-3)² - 2 × (-4) + (-5)**",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual é o valor dessa expressão numérica?",
+      "resolucaoComentada": "Prioridade (potência → multiplicação → soma): (-3)² = +9; -2 × (-4) = +8; + (-5) = -5. Somando: 9 + 8 - 5 = 12.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 265.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D18",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "-22",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual duplo",
+          "diagnosticoPedagogico": "Calculou -3² = -9 sem parênteses e errou o produto de sinais (-2 × (-4) = -8), obtendo -9 - 8 - 5 = -22.",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "B",
+          "texto": "-6",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico de parênteses na potenciação",
+          "diagnosticoPedagogico": "Calculou -3² = -9 em vez de (-3)² = +9, chegando a -9 + 8 - 5 = -6.",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "C",
+          "texto": "-4",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de regra de sinais na multiplicação",
+          "diagnosticoPedagogico": "Acertou (-3)² = +9, mas fez -2 × (-4) = -8, chegando a 9 - 8 - 5 = -4.",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "D",
+          "texto": "12",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D3-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema geométrica",
+      "suporteMarkdown": "A fachada de um chalé tem o formato de um **triângulo isósceles**, no qual os dois lados inclinados do telhado têm a mesma medida. O ângulo interno formado no topo, entre esses dois lados iguais, mede **100°**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual é a medida de cada um dos dois ângulos internos da base desse triângulo?",
+      "resolucaoComentada": "A soma dos ângulos internos de qualquer triângulo é 180°. Subtraindo o ângulo do topo: 180° - 100° = 80°. Dividindo igualmente entre os dois ângulos da base: 80° ÷ 2 = 40°.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 270.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D3",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_G_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "40°",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "50°",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual",
+          "diagnosticoPedagogico": "Dividiu o ângulo informado por 2 (100° ÷ 2 = 50°) sem usar a soma interna de 180°.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "C",
+          "texto": "80°",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "Calculou o que faltava para 180° (80°), mas esqueceu de dividir igualmente entre os dois ângulos da base.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "D",
+          "texto": "100°",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico",
+          "diagnosticoPedagogico": "Supôs que os ângulos da base seriam iguais ao ângulo do topo, gerando uma soma impossível de 300°.",
+          "habilidadeRevisarCodigo": "D3"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D15-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Um aplicativo de transporte informou que uma viagem de ônibus entre duas cidades terá duração estimada de **2,4 horas**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Essa duração corresponde exatamente a quantas horas e minutos?",
+      "resolucaoComentada": "A parte inteira corresponde a 2 horas. Multiplicando a parte decimal por 60: 0,4 × 60 = 24 minutos. Portanto, 2,4 horas = 2h24min.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 280.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D15",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_M_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2h04min",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de leitura decimal",
+          "diagnosticoPedagogico": "Interpretou o algarismo 4 após a vírgula literalmente como 4 minutos.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "B",
+          "texto": "2h24min",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "2h30min",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de aproximação",
+          "diagnosticoPedagogico": "Arredondou 0,4 como se fosse meia hora (0,5 h = 30 min).",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "D",
+          "texto": "2h40min",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 do D15",
+          "diagnosticoPedagogico": "Tratou o tempo em base 100 (0,4 × 100 = 40 min), ignorando que 1 hora = 60 minutos.",
+          "habilidadeRevisarCodigo": "D15"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D12-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema geométrica",
+      "suporteMarkdown": "Uma pista circular de caminhada em um parque tem **raio igual a 50 metros**. Em seu treino matinal, um corredor deu exatamente **2 voltas completas** nessa pista. (Considere `π = 3,14`.)",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Quantos metros esse corredor percorreu ao todo?",
+      "resolucaoComentada": "1 volta completa: C = 2 × 3,14 × 50 = 314 metros. Em 2 voltas completas: 2 × 314 = 628 metros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 285.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D12",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_M_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "157 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de fórmula",
+          "diagnosticoPedagogico": "Esqueceu o fator 2 no comprimento da circunferência e não multiplicou pelas voltas (3,14 × 50 = 157).",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "B",
+          "texto": "314 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária clássica do D12",
+          "diagnosticoPedagogico": "Calculou corretamente o comprimento de 1 volta (314 m), mas esqueceu de multiplicar pelas 2 voltas.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "C",
+          "texto": "628 metros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "7.850 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico",
+          "diagnosticoPedagogico": "Confundiu comprimento da circunferência com área do círculo, calculando 3,14 × 50² = 7.850.",
+          "habilidadeRevisarCodigo": "D13"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D27-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema geométrica",
+      "suporteMarkdown": "Um terreno de formato quadrado tem área igual a **75 m²**, de modo que a medida de cada lado desse terreno é igual a **√75 metros**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual valor decimal melhor aproxima a medida do lado desse terreno?",
+      "resolucaoComentada": "Pelos quadrados perfeitos vizinhos, 8² = 64 e 9² = 81. Como 75 está mais próximo de 81, √75 aproxima-se de 8,7 (8,7² = 75,69).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 295.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D27",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "7,5 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual",
+          "diagnosticoPedagogico": "Dividiu 75 por 10, confundindo raiz quadrada com divisão decimal (7,5² = 56,25).",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "B",
+          "texto": "8,7 metros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "18,8 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão área vs. perímetro",
+          "diagnosticoPedagogico": "Dividiu a área pelos 4 lados do quadrado (75 ÷ 4 = 18,75 ≈ 18,8).",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "D",
+          "texto": "37,5 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 do D27",
+          "diagnosticoPedagogico": "Dividiu o radicando por 2 (75 ÷ 2 = 37,5) em vez de extrair a raiz quadrada.",
+          "habilidadeRevisarCodigo": "D27"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-BNCC-N-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema científica",
+      "suporteMarkdown": "Em uma atividade no laboratório de ciências, a espessura média de um fio de fibra sintética foi registrada como **0,00045 metro**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Como essa medida é representada corretamente em **notação científica**?",
+      "resolucaoComentada": "Deslocando a vírgula 4 casas para a direita até ficar após o primeiro algarismo não nulo (4,5, com 1 <= 4,5 < 10) em um número menor que 1, o expoente é -4: 4,5 × 10^-4 m.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 300.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "BNCC-MT9-N",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4,5 × 10^-5 m",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de contagem de casas",
+          "diagnosticoPedagogico": "Contou todos os zeros (inclusive o zero antes da vírgula), obtendo 0,000045 em vez de 0,00045.",
+          "habilidadeRevisarCodigo": "BNCC-MT9-N"
+        },
+        {
+          "letra": "B",
+          "texto": "45 × 10^-5 m",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 de notação científica",
+          "diagnosticoPedagogico": "Violou a regra obrigatória de que a mantissa deve ficar entre 1 e 10 (45 >= 10).",
+          "habilidadeRevisarCodigo": "BNCC-MT9-N"
+        },
+        {
+          "letra": "C",
+          "texto": "4,5 × 10^-4 m",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "4,5 × 10^4 m",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de sinal do expoente",
+          "diagnosticoPedagogico": "Usou expoente positivo (45.000 m) para representar um número menor que 1.",
+          "habilidadeRevisarCodigo": "BNCC-MT9-N"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D26-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Camila recebeu **R$ 300,00** por um trabalho de revisão de textos. Ela utilizou **1/5** desse valor para comprar materiais e, em seguida, gastou **1/4 do valor que restou** para pagar sua conta de internet.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Quantos reais ainda sobraram para Camila após esses dois gastos?",
+      "resolucaoComentada": "1º gasto: 1/5 de 300 = R$ 60,00 (restam R$ 240,00). 2º gasto: 1/4 de 240 = R$ 60,00. Sobrou: 240 - 60 = R$ 180,00.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 320.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D26",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 120,00",
+          "ehGabarito": false,
+          "categoriaErro": "Troca da pergunta final",
+          "diagnosticoPedagogico": "Calculou corretamente os dois gastos (60 + 60 = 120), mas marcou o total gasto em vez de quanto sobrou.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 165,00",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 de fração do restante",
+          "diagnosticoPedagogico": "Calculou 1/4 sobre o valor inicial (75) em vez de sobre o restante (240), fazendo 300 - 60 - 75 = 165.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 180,00",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 240,00",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "Descontou apenas o 1º gasto (300 - 60 = 240) e esqueceu de descontar a conta de internet.",
+          "habilidadeRevisarCodigo": "D26"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D8-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema geométrica",
+      "suporteMarkdown": "Um painel decorativo foi construído com peças planas no formato de um **hexágono convexo** (polígono de 6 lados).",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual é a **soma das medidas dos ângulos internos** de cada peça hexagonal desse painel?",
+      "resolucaoComentada": "Um hexágono (n = 6) divide-se em n - 2 = 4 triângulos de 180°: Si = (6 - 2) × 180° = 4 × 180° = 720°.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 325.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D8",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_G_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "120°",
+          "ehGabarito": false,
+          "categoriaErro": "Troca do dado pedido",
+          "diagnosticoPedagogico": "Calculou a medida de um único ângulo interno de um hexágono regular (720° ÷ 6 = 120°) em vez da soma total.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "B",
+          "texto": "360°",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico",
+          "diagnosticoPedagogico": "Confundiu a soma dos ângulos internos do hexágono com 360° (soma interna do quadrilátero ou soma externa).",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "C",
+          "texto": "540°",
+          "ehGabarito": false,
+          "categoriaErro": "Erro na fórmula / número de lados",
+          "diagnosticoPedagogico": "Usou n - 3 (3 × 180° = 540°) ou confundiu hexágono (6 lados) com pentágono (5 lados).",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "D",
+          "texto": "720°",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D32-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Sequência numérica",
+      "suporteMarkdown": "Observe a sequência numérica abaixo, em que `n` indica a posição ocupada por cada termo (`n = 1, 2, 3, 4, ...`):\n\n**5, 8, 11, 14, ...**",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual expressão algébrica permite calcular o termo da posição `n` nessa sequência?",
+      "resolucaoComentada": "A sequência cresce sempre +3 a cada posição (3n). Testando n = 1, 2, 3: 3(1)+2=5, 3(2)+2=8, 3(3)+2=11. A expressão correta é 3n + 2.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 330.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D32",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_A_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3n + 2",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "5n",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 do D32 (testar apenas n = 1)",
+          "diagnosticoPedagogico": "Funciona para n = 1 (5), mas falha em n = 2 (5 × 2 = 10 ≠ 8).",
+          "habilidadeRevisarCodigo": "D32"
+        },
+        {
+          "letra": "C",
+          "texto": "n + 4",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico de testar apenas n = 1",
+          "diagnosticoPedagogico": "Acerta o 1º termo (1 + 4 = 5), mas gera 6 na 2ª posição em vez de 8.",
+          "habilidadeRevisarCodigo": "D32"
+        },
+        {
+          "letra": "D",
+          "texto": "2n + 3",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de razão e termo fixo",
+          "diagnosticoPedagogico": "Trocou o coeficiente de crescimento (3) pelo termo independente (2), gerando 7 em n = 2.",
+          "habilidadeRevisarCodigo": "D32"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-BNCC-G-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema geométrica",
+      "suporteMarkdown": "Em um mesmo instante da tarde, um poste vertical de **4 metros** de altura projeta no chão plano uma sombra de **3 metros** de comprimento. Ao lado dele, uma árvore vertical projeta uma sombra de **9 metros** de comprimento, formando dois triângulos retângulos semelhantes.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual é a altura dessa árvore?",
+      "resolucaoComentada": "Pela semelhança de triângulos: h / 9 = 4 / 3 → 3h = 36 → h = 12 metros (a sombra triplicou, logo a altura triplica).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 335.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "BNCC-MT9-G",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_G_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "6 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual",
+          "diagnosticoPedagogico": "Subtraiu os comprimentos das sombras (9 - 3 = 6) e respondeu essa diferença como altura.",
+          "habilidadeRevisarCodigo": "BNCC-MT9-G"
+        },
+        {
+          "letra": "B",
+          "texto": "6,75 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de lados correspondentes na proporção",
+          "diagnosticoPedagogico": "Montou a proporção trocada ((9 × 3) ÷ 4 = 6,75), misturando sombra com altura.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "C",
+          "texto": "10 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro aditivo clássico da semelhança",
+          "diagnosticoPedagogico": "Percebeu que a sombra aumentou 6 m (9 - 3) e somou 6 m à altura do poste (4 + 6 = 10), usando raciocínio aditivo.",
+          "habilidadeRevisarCodigo": "D29"
+        },
+        {
+          "letra": "D",
+          "texto": "12 metros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D1-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Descrição de trajeto em mapa urbano",
+      "suporteMarkdown": "Um estudante sai da escola caminhando em linha reta no sentido **Norte** por 2 quarteirões. Ao chegar ao cruzamento da Avenida Central, ele vira **90° à sua direita** e caminha 3 quarteirões até a praça. Na praça, ele vira novamente **90° à sua direita** e segue em frente até a biblioteca municipal.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "No último trecho do trajeto (da praça até a biblioteca), em qual direção cardeal o estudante está caminhando?",
+      "resolucaoComentada": "Partindo voltado para o Norte, o 1º giro de 90° à direita leva ao Leste. O 2º giro de 90° à direita (total 180°) leva ao Sul.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 220.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D1",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_G_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Leste",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "Identificou corretamente a direção após a 1ª curva à direita, mas ignorou a 2ª curva na praça.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "B",
+          "texto": "Norte",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual de giro",
+          "diagnosticoPedagogico": "Manteve a direção de saída sem notar que dois giros sucessivos de 90° no mesmo sentido invertem a direção (180°).",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "C",
+          "texto": "Oeste",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de referencial (direita/esquerda)",
+          "diagnosticoPedagogico": "Trocou direita por esquerda em um dos cruzamentos por manter o referencial fixo.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "D",
+          "texto": "Sul",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D19-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema em múltiplas etapas",
+      "suporteMarkdown": "Uma escola organizou uma visita cultural para **160 estudantes** e **8 professores** acompanhantes. Para o transporte do grupo inteiro em uma única viagem, a direção vai alugar ônibus com capacidade máxima para **40 passageiros** cada um.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual é o número mínimo de ônibus necessários para transportar todas essas pessoas ao mesmo tempo?",
+      "resolucaoComentada": "Total de pessoas: 160 + 8 = 168 passageiros. 168 ÷ 40 = 4 ônibus lotados e sobram 8 pessoas. Logo, são necessários 4 + 1 = 5 ônibus.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 235.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D19",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4 ônibus",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico de interpretação do resto / leitura parcial",
+          "diagnosticoPedagogico": "Esqueceu de somar os 8 professores (160 ÷ 40 = 4) ou dividiu 168 ÷ 40 e ignorou o resto de 8 passageiros.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "B",
+          "texto": "5 ônibus",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "6 ônibus",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de estimativa por excesso",
+          "diagnosticoPedagogico": "Acrescentou ônibus além do necessário sem conferir que 5 × 40 = 200 já comporta 168 pessoas.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "D",
+          "texto": "8 ônibus",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre resto e quociente",
+          "diagnosticoPedagogico": "Confundiu as 8 pessoas restantes (ou os 8 professores) com a quantidade total de veículos.",
+          "habilidadeRevisarCodigo": "D19"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D23-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema de simplificação fracionária",
+      "suporteMarkdown": "Em um levantamento sobre hábitos esportivos em uma turma do 9º ano, **18** dos **24** estudantes entrevistados afirmaram praticar atividade física regularmente, o que corresponde à fração **18/24** da turma.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual fração é equivalente a **18/24** na sua forma irredutível?",
+      "resolucaoComentada": "Dividindo numerador e denominador pelo MDC(18, 24) = 6: 18 ÷ 6 = 3 e 24 ÷ 6 = 4, obtendo 3/4.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 240.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D23",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1/2",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico nº 1 do D23",
+          "diagnosticoPedagogico": "Subtraiu o mesmo número em cima e embaixo ((18-12)/(24-12) = 1/2), achando que subtração preserva equivalência.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "B",
+          "texto": "2/3",
+          "ehGabarito": false,
+          "categoriaErro": "Erro algorítmico na simplificação",
+          "diagnosticoPedagogico": "Dividiu numerador e denominador por fatores diferentes (18 ÷ 9 = 2 e 24 ÷ 8 = 3).",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "C",
+          "texto": "3/4",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "4/3",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de termos",
+          "diagnosticoPedagogico": "Simplificou para 3 e 4, mas inverteu numerador e denominador gerando fração maior que 1.",
+          "habilidadeRevisarCodigo": "D23"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D2-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Descrição geométrica de sólido espacial",
+      "suporteMarkdown": "Uma embalagem promocional de chocolates foi fabricada no formato de um **prisma reto de base hexagonal** (com duas bases hexagonais paralelas e faces laterais retangulares).",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Quantas **faces** ao todo essa embalagem possui?",
+      "resolucaoComentada": "Um prisma de base n lados possui n faces laterais + 2 bases paralelas (n + 2). Para base hexagonal (n = 6): 6 + 2 = 8 faces.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 255.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D2",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_G_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "6 faces",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 do D2",
+          "diagnosticoPedagogico": "Contou apenas as 6 faces laterais (ou o número de lados da base), esquecendo as 2 bases.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "B",
+          "texto": "7 faces",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre prisma e pirâmide",
+          "diagnosticoPedagogico": "Aplicou a regra da pirâmide hexagonal (6 + 1 = 7), contando apenas uma base em vez de duas.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "C",
+          "texto": "8 faces",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "12 faces",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de elemento geométrico",
+          "diagnosticoPedagogico": "Calculou a quantidade de vértices do prisma hexagonal (2 × 6 = 12) em vez da quantidade de faces.",
+          "habilidadeRevisarCodigo": "D2"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D6-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema com mostrador de relógio",
+      "suporteMarkdown": "Em um relógio analógico convencional, o mostrador circular completo (`360°`) é dividido em **12 intervalos horários iguais**. Às **4 horas em ponto**, o ponteiro menor aponta exatamente para o número **4** e o ponteiro maior aponta exatamente para o número **12**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual é a medida do **menor ângulo** formado entre os dois ponteiros às 4 horas em ponto?",
+      "resolucaoComentada": "Cada intervalo horário vale 360° ÷ 12 = 30°. Entre 12 e 4 há 4 intervalos: 4 × 30° = 120°.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 260.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D6",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_G_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "40°",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de escala decimal",
+          "diagnosticoPedagogico": "Multiplicou 4 × 10° = 40°, assumindo escala de 10° por hora sem dividir 360° por 12.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "B",
+          "texto": "90°",
+          "ehGabarito": false,
+          "categoriaErro": "Erro visual / referência fixa",
+          "diagnosticoPedagogico": "Associou a abertura ao ângulo reto (3 horas = 90°), desconsiderando que às 4 horas a abertura já é obtusa.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "C",
+          "texto": "120°",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "240°",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de arco (maior pelo menor)",
+          "diagnosticoPedagogico": "Calculou o maior ângulo (360° - 120° = 240°) em vez do menor ângulo pedido no comando.",
+          "habilidadeRevisarCodigo": "D6"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D24-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Lista de medições decimais",
+      "suporteMarkdown": "Em uma competição escolar de salto em distância, quatro estudantes registraram as seguintes marcas, em metros:\n\n- **André:** 3,45 m\n- **Bruno:** 3,5 m\n- **Caio:** 3,095 m\n- **Diego:** 3,408 m",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual estudante obteve a **maior** marca no salto em distância?",
+      "resolucaoComentada": "Igualando a 3 casas decimais: André = 3,450; Bruno = 3,500; Caio = 3,095; Diego = 3,408. A maior marca é de Bruno (3,500 m).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 260.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D24",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "André",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico de comparação decimal",
+          "diagnosticoPedagogico": "Comparou partes decimais como inteiros (45 > 5), achando que 3,45 é maior que 3,5.",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "B",
+          "texto": "Bruno",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "Caio",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de contagem de algarismos",
+          "diagnosticoPedagogico": "Acreditou que o número com mais algarismos após a vírgula (095) é maior, ignorando o zero nos décimos.",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "D",
+          "texto": "Diego",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 do D24",
+          "diagnosticoPedagogico": "Comparou 408 > 95 > 45 > 5 como números naturais, escolhendo 3,408 como o maior.",
+          "habilidadeRevisarCodigo": "D24"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D22-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Uma biblioteca comunitária possui **450 livros** cadastrados em seu acervo. Desse total, **3/5** correspondem a obras de literatura brasileira.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Quantos livros desse acervo correspondem a obras de literatura brasileira?",
+      "resolucaoComentada": "Aplicando 3/5 como operador sobre 450: 450 ÷ 5 = 90 (equivale a 1/5); 90 × 3 = 270 livros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 270.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D22",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "90 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "Encontrou corretamente 1/5 (450 ÷ 5 = 90), mas esqueceu de multiplicar pelas 3 partes do numerador.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "B",
+          "texto": "150 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de numerador e denominador",
+          "diagnosticoPedagogico": "Dividiu o total pelo numerador (450 ÷ 3 = 150) em vez de dividir pelo denominador 5.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "C",
+          "texto": "180 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Troca pela fração complementar",
+          "diagnosticoPedagogico": "Calculou 2/5 de 450 (450 - 270 = 180), encontrando os livros que não são de literatura brasileira.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "D",
+          "texto": "270 livros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D36-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Tabela de dupla entrada",
+      "suporteMarkdown": "A tabela abaixo registra a quantidade de bicicletas vendidas por uma loja nos dois primeiros trimestres do ano, separadas por tamanho de aro:\n\n| Modelo | 1º Trimestre | 2º Trimestre |\n| :--- | :---: | :---: |\n| Aro 26 | 45 | 38 |\n| Aro 29 | 60 | 82 |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Considerando os dois modelos juntos, quantas bicicletas essa loja vendeu **a mais** no 2º trimestre em relação ao 1º trimestre?",
+      "resolucaoComentada": "1º trimestre: 45 + 60 = 105 bicicletas. 2º trimestre: 38 + 82 = 120 bicicletas. Diferença: 120 - 105 = 15 bicicletas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 275.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D36",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_E_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "15 bicicletas",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "22 bicicletas",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura parcial de uma única linha",
+          "diagnosticoPedagogico": "Calculou apenas o crescimento do modelo Aro 29 (82 - 60 = 22), ignorando a queda de 7 unidades no Aro 26.",
+          "habilidadeRevisarCodigo": "D36"
+        },
+        {
+          "letra": "C",
+          "texto": "29 bicicletas",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de sinal na variação",
+          "diagnosticoPedagogico": "Somou os valores absolutos das diferenças (7 + 22 = 29) em vez de compensar a queda do Aro 26.",
+          "habilidadeRevisarCodigo": "D36"
+        },
+        {
+          "letra": "D",
+          "texto": "225 bicicletas",
+          "ehGabarito": false,
+          "categoriaErro": "Armadilha da palavra-chave ('a mais')",
+          "diagnosticoPedagogico": "Somou os totais dos dois trimestres (105 + 120 = 225) em vez de calcular a diferença.",
+          "habilidadeRevisarCodigo": "D36"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D17-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Reta numérica com racionais negativos e positivos",
+      "suporteMarkdown": "Na reta numérica abaixo estão marcados os números inteiros consecutivos de **-3** até **+2**, sendo cada unidade dividida ao meio (em duas partes iguais). Os pontos **K**, **L**, **M** e **N** ocupam exatamente os pontos médios indicados:\n\n```text\n-3 --- K --- -2 --- L --- -1 --- M --- 0 --- N --- 1 --- | --- 2\n```",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual ponto representa a localização exata da fração **-3/2** nessa reta numérica?",
+      "resolucaoComentada": "Convertendo para decimal: -3/2 = -1,5. Como -1,5 está exatamente na metade entre -2 e -1, sua posição é o Ponto L.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 290.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D17",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Ponto K",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de leitura da fração",
+          "diagnosticoPedagogico": "Associou o numerador -3 à vizinhança de -3 (-2,5), sem efetuar a divisão -3 ÷ 2.",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "B",
+          "texto": "Ponto L",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "Ponto M",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 do D17 com negativos",
+          "diagnosticoPedagogico": "Posicionou -1,5 entre 0 e -1 (-0,5), invertendo o sentido de crescimento dos negativos à esquerda do zero.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "D",
+          "texto": "Ponto N",
+          "ehGabarito": false,
+          "categoriaErro": "Perda do sinal negativo",
+          "diagnosticoPedagogico": "Ignorou o sinal de menos e ainda marcou +0,5, confundindo a parte inteira do racional.",
+          "habilidadeRevisarCodigo": "D17"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D33-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema para modelagem algébrica",
+      "suporteMarkdown": "Para comprar um violão que custa **R$ 420,00**, Lucas pagou uma entrada de **R$ 120,00** no ato da compra e parcelou o valor restante em **5 prestações mensais iguais** de valor `x`, sem juros.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual equação do 1º grau permite determinar o valor `x` de cada prestação mensal?",
+      "resolucaoComentada": "O preço total (420) é formado pela soma das 5 prestações iguais (5x) com o valor único da entrada (120): 5x + 120 = 420.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 295.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D33",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_A_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5x + 120 = 420",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "5(x + 120) = 420",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 do D33",
+          "diagnosticoPedagogico": "Colocou parênteses multiplicando a entrada por 5, como se Lucas pagasse R$ 120,00 em cada um dos 5 meses.",
+          "habilidadeRevisarCodigo": "D33"
+        },
+        {
+          "letra": "C",
+          "texto": "120x + 5 = 420",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de coeficientes",
+          "diagnosticoPedagogico": "Inverteu o número de prestações (5) com o valor da entrada (120) na montagem algébrica.",
+          "habilidadeRevisarCodigo": "D33"
+        },
+        {
+          "letra": "D",
+          "texto": "5x - 120 = 420",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de sinal",
+          "diagnosticoPedagogico": "Usou subtração na entrada, o que resultaria em 5x = 540 (acima do preço total do violão).",
+          "habilidadeRevisarCodigo": "D33"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D5-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema de ampliação geométrica",
+      "suporteMarkdown": "Um logotipo retangular desenhado em uma malha quadriculada tem **área igual a 15 cm²**. Para imprimi-lo em um banner da feira cultural, um estudante ampliou a figura **triplicando** todas as medidas de seus lados, mantendo exatamente a mesma forma.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual será a área desse logotipo ampliado no banner?",
+      "resolucaoComentada": "Quando as dimensões lineares são multiplicadas por k = 3, a área multiplica-se por k² = 3² = 9: 15 × 9 = 135 cm².",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 315.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D5",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_G_COG_2",
+          "ehPrincipal": false
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_M_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "18 cm²",
+          "ehGabarito": false,
+          "categoriaErro": "Erro aditivo",
+          "diagnosticoPedagogico": "Somou o fator 3 à área original (15 + 3 = 18).",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "B",
+          "texto": "45 cm²",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 do D5",
+          "diagnosticoPedagogico": "Multiplicou a área apenas pelo fator linear k = 3 (15 × 3 = 45), tratando área igual a perímetro.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "C",
+          "texto": "90 cm²",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de potenciação",
+          "diagnosticoPedagogico": "Confundiu 3² = 9 com 3 × 2 = 6 e calculou 15 × 6 = 90.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "D",
+          "texto": "135 cm²",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D35-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Sistema de equações do 1º grau com interpretação gráfica",
+      "suporteMarkdown": "Em um plano cartesiano, foram desenhadas duas retas concorrentes que representam graficamente o sistema de equações do 1º grau abaixo:\n\n```text\n{ x + y = 7\n{ x - y = 1\n```",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Quais são as coordenadas `(x, y)` do ponto em que essas duas retas se cruzam no plano cartesiano?",
+      "resolucaoComentada": "Somando as duas equações: 2x = 8 → x = 4. Substituindo em x + y = 7: 4 + y = 7 → y = 3. Ponto de interseção: (4, 3).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 340.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D35",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_A_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "(4, 3)",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "(3, 4)",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 do D35 (inversão de coordenadas)",
+          "diagnosticoPedagogico": "Inverteu (x, y) para (y, x) testando apenas a 1ª equação sem verificar a 2ª (3 - 4 = -1 ≠ 1).",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "C",
+          "texto": "(7, 1)",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura mecânica dos termos independentes",
+          "diagnosticoPedagogico": "Copiou diretamente os termos à direita do sinal de igual (7 e 1) como se fossem as coordenadas do cruzamento.",
+          "habilidadeRevisarCodigo": "D35"
+        },
+        {
+          "letra": "D",
+          "texto": "(7, 0)",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão com interseção nos eixos",
+          "diagnosticoPedagogico": "Encontrou onde a 1ª reta corta o eixo x, ponto que não pertence à 2ª reta (7 - 0 ≠ 1).",
+          "habilidadeRevisarCodigo": "D35"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D11-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema geométrica",
+      "suporteMarkdown": "Para demarcar o círculo central de uma quadra poliesportiva, o pintor fixou um prego no ponto **O** (centro exato do círculo) e prendeu nele uma corda esticada de **3,6 metros** de comprimento, girando-a completamente para riscar a circunferência no chão.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual é a medida do **diâmetro** desse círculo central?",
+      "resolucaoComentada": "A corda presa ao centro é o raio (r = 3,6 m). Como o diâmetro é o dobro do raio (d = 2 × r), temos d = 2 × 3,6 = 7,2 metros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 245.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D11",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_G_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1,8 metro",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 do D11 (inversão raio/diâmetro)",
+          "diagnosticoPedagogico": "Dividiu a medida dada por 2 (3,6 ÷ 2 = 1,8), confundindo a relação entre raio e diâmetro.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "B",
+          "texto": "3,6 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual",
+          "diagnosticoPedagogico": "Considerou que o comprimento da corda presa ao centro já seria o próprio diâmetro.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "C",
+          "texto": "7,2 metros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "12,96 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de fórmula (2r vs. r²)",
+          "diagnosticoPedagogico": "Elevou o raio ao quadrado (3,6 × 3,6 = 12,96) em vez de multiplicá-lo por 2.",
+          "habilidadeRevisarCodigo": "D11"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D37-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Tabela de frequências para transcodificação em gráfico de setores",
+      "suporteMarkdown": "A tabela abaixo apresenta o resultado de uma pesquisa realizada com **200 estudantes** do 9º ano sobre a modalidade esportiva preferida nas aulas de Educação Física (cada estudante escolheu apenas uma opção):\n\n| Modalidade | Quantidade de estudantes |\n| :--- | :---: |\n| Futsal | 100 |\n| Vôlei | 50 |\n| Handebol | 30 |\n| Xadrez | 20 |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Para representar esses dados em um **gráfico de setores (pizza)**, quais percentuais correspondem corretamente às quatro modalidades?",
+      "resolucaoComentada": "Dividindo cada frequência por 200 (ou por 2 para base 100): Futsal = 50%, Vôlei = 25%, Handebol = 15% e Xadrez = 10% (soma = 100%).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 255.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D37",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_E_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Futsal 50%, Vôlei 20%, Handebol 15% e Xadrez 15%",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 do D37 (checar apenas o maior valor)",
+          "diagnosticoPedagogico": "Conferiu apenas Futsal (50%) e não validou Vôlei (50/200 = 25%) nem Xadrez (20/200 = 10%).",
+          "habilidadeRevisarCodigo": "D37"
+        },
+        {
+          "letra": "B",
+          "texto": "Futsal 50%, Vôlei 25%, Handebol 15% e Xadrez 10%",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "Futsal 50%, Vôlei 25%, Handebol 10% e Xadrez 15%",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de categorias menores",
+          "diagnosticoPedagogico": "Acertou Futsal e Vôlei, mas inverteu Handebol (15%) com Xadrez (10%).",
+          "habilidadeRevisarCodigo": "D37"
+        },
+        {
+          "letra": "D",
+          "texto": "Futsal 40%, Vôlei 30%, Handebol 20% e Xadrez 10%",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de proporcionalidade",
+          "diagnosticoPedagogico": "Escolheu distribuição decrescente somando 100%, ignorando que 100 de 200 representa exatamente 50%.",
+          "habilidadeRevisarCodigo": "D28"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D21-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema de conversão fração → porcentagem",
+      "suporteMarkdown": "Em um levantamento realizado na biblioteca de uma escola, constatou-se que **3/8** dos livros emprestados no último bimestre pertencem ao gênero de ficção científica.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual percentual corresponde exatamente à fração **3/8**?",
+      "resolucaoComentada": "Dividindo 3 ÷ 8 = 0,375. Multiplicando por 100 (duas casas à direita): 0,375 × 100 = 37,5%.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 265.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D21",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_N_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,375%",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "Executou 3 ÷ 8 = 0,375, mas acrescentou o símbolo % sem multiplicar o decimal por 100.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "B",
+          "texto": "3,75%",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico de casas decimais do D21",
+          "diagnosticoPedagogico": "Deslocou a vírgula apenas uma casa para a direita (× 10 em vez de × 100).",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "C",
+          "texto": "3,8%",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual clássico",
+          "diagnosticoPedagogico": "Transformou a fração 3/8 em 3,8 trocando o traço de fração por vírgula e colando %.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "D",
+          "texto": "37,5%",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D4-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Quadro de propriedades geométricas de quadriláteros",
+      "suporteMarkdown": "Um arquiteto projetou quatro peças planas com formato de quadrilátero para compor o piso de uma praça. As características geométricas de cada peça foram registradas no quadro abaixo:\n\n| Peça | Pares de lados paralelos | Medidas dos 4 lados | Ângulos internos |\n| :--- | :---: | :---: | :---: |\n| **Peça I** | 2 pares | 4 m, 4 m, 4 m, 4 m | 90°, 90°, 90°, 90° |\n| **Peça II** | 2 pares | 6 m, 4 m, 6 m, 4 m | 90°, 90°, 90°, 90° |\n| **Peça III** | 2 pares | 5 m, 5 m, 5 m, 5 m | 60°, 120°, 60°, 120° |\n| **Peça IV** | 1 par | 6 m, 3 m, 3 m, 3 m | 60°, 60°, 120°, 120° |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Com base nas propriedades registradas no quadro, qual afirmação classifica corretamente essas peças?",
+      "resolucaoComentada": "A Peça I tem 2 pares de lados paralelos, 4 ângulos retos (retângulo) e 4 lados iguais (losango), logo todo quadrado é também retângulo e losango.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 295.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D4",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_G_COG_1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A Peça I é um quadrado e também pode ser classificada como retângulo e losango.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "A Peça II é um retângulo e também pode ser classificada como losango e quadrado.",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico de inversão da inclusão de classes",
+          "diagnosticoPedagogico": "A Peça II tem lados adjacentes diferentes (6 m e 4 m), não atendendo à exigência de 4 lados iguais.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "C",
+          "texto": "A Peça III é um losango e também pode ser classificada como retângulo e quadrado.",
+          "ehGabarito": false,
+          "categoriaErro": "Erro conceitual (confundir losango com retângulo/quadrado)",
+          "diagnosticoPedagogico": "Ignorou que a Peça III tem ângulos de 60° e 120° (não retos), impedindo que seja retângulo ou quadrado.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "D",
+          "texto": "A Peça IV é um trapézio e também pode ser classificada como paralelogramo e losango.",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de paralelismo",
+          "diagnosticoPedagogico": "A Peça IV tem apenas 1 par de lados paralelos, não podendo ser paralelogramo nem losango.",
+          "habilidadeRevisarCodigo": "D4"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-D7-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema geométrica de homotetia",
+      "suporteMarkdown": "Um designer gráfico desenhou um logotipo no formato de um paralelogramo com lados medindo **6 cm** e **4 cm**, e ângulos internos medindo **60°** e **120°**. Em seguida, ele aplicou uma ampliação homotética de razão **2** (dobrando os lados) para obter uma figura semelhante em tamanho maior.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Quais são as medidas dos lados e dos ângulos internos da figura ampliada?",
+      "resolucaoComentada": "Na homotetia de razão 2, os lados multiplicam-se por 2 (12 cm e 8 cm), enquanto os ângulos internos são rigorosamente conservados (60° e 120°).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 315.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D7",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_G_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Lados de 8 cm e 6 cm; ângulos de 60° e 120°.",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 do D7 (raciocínio aditivo)",
+          "diagnosticoPedagogico": "Somou 2 cm a cada lado em vez de multiplicar pela razão 2, gerando uma figura não semelhante.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "B",
+          "texto": "Lados de 12 cm e 8 cm; ângulos de 60° e 120°.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "Lados de 12 cm e 8 cm; ângulos de 120° e 240°.",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico de ampliação de ângulos",
+          "diagnosticoPedagogico": "Multiplicou os lados por 2, mas também dobrou os ângulos internos, violando a conservação angular.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "D",
+          "texto": "Lados de 12 cm e 4 cm; ângulos de 60° e 120°.",
+          "ehGabarito": false,
+          "categoriaErro": "Ampliação em apenas uma dimensão",
+          "diagnosticoPedagogico": "Dobrou apenas o lado de 6 cm e manteve 4 cm inalterado, deformando a figura.",
+          "habilidadeRevisarCodigo": "D7"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "MAT-9-BNCC-M-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Situação-problema geométrica espacial",
+      "suporteMarkdown": "Uma cooperativa agrícola construiu um reservatório de água no formato de um **cilindro circular reto** com **diâmetro interno da base igual a 6 metros** e **altura interna igual a 5 metros**. (Considere `π = 3,14`.)",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "comando": "Qual é o volume interno máximo, em metros cúbicos (`m³`), desse reservatório?",
+      "resolucaoComentada": "Como o diâmetro é 6 m, o raio é r = 3 m. Volume do cilindro: V = π × r² × h = 3,14 × 3² × 5 = 3,14 × 45 = 141,3 m³.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 335.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "BNCC-MT9-M",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "EIXO_M_COG_2",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "47,1 m³",
+          "ehGabarito": false,
+          "categoriaErro": "Erro algorítmico na fórmula",
+          "diagnosticoPedagogico": "Encontrou r = 3 m, mas esqueceu de elevar o raio ao quadrado (3,14 × 3 × 5 = 47,1).",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "B",
+          "texto": "94,2 m³",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de fórmulas (área lateral vs. volume)",
+          "diagnosticoPedagogico": "Multiplicou o comprimento da circunferência pela altura (2 × 3,14 × 3 × 5 = 94,2), calculando área lateral.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "C",
+          "texto": "141,3 m³",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "565,2 m³",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico nº 1 de cilindro (BNCC-M)",
+          "diagnosticoPedagogico": "Substituiu o diâmetro (6 m) diretamente no lugar do raio na fórmula (3,14 × 6² × 5 = 565,2), quadruplicando o volume.",
+          "habilidadeRevisarCodigo": "D11"
+        }
+      ]
+    }
+  ]
+}

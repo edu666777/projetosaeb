@@ -1,0 +1,404 @@
+{
+  "versaoContrato": "1.0",
+  "referencia": "Parte 1 e Parte 6 - Guia Completo SAEB",
+  "etapas": [
+    {
+      "codigo": "EF_5_ANO",
+      "nome": "5º Ano do Ensino Fundamental",
+      "itensPorBloco": 11,
+      "blocosPorDisciplina": 2,
+      "numAlternativas": 4,
+      "tempoPorBlocoMin": 25,
+      "idebLInfLp": 49.0,
+      "idebLSupLp": 324.0,
+      "idebLInfMt": 60.0,
+      "idebLSupMt": 322.0,
+      "seriesNoFluxoIdeb": 5
+    },
+    {
+      "codigo": "EF_9_ANO",
+      "nome": "9º Ano do Ensino Fundamental",
+      "itensPorBloco": 13,
+      "blocosPorDisciplina": 2,
+      "numAlternativas": 4,
+      "tempoPorBlocoMin": 25,
+      "idebLInfLp": 100.0,
+      "idebLSupLp": 400.0,
+      "idebLInfMt": 100.0,
+      "idebLSupMt": 400.0,
+      "seriesNoFluxoIdeb": 4
+    }
+  ],
+  "disciplinas": [
+    {
+      "codigo": "LINGUA_PORTUGUESA",
+      "nome": "Língua Portuguesa"
+    },
+    {
+      "codigo": "MATEMATICA",
+      "nome": "Matemática"
+    }
+  ],
+  "escalaNiveis": [
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "nivelInep": 0,
+      "notaMinima": 0.0,
+      "notaMaxima": 124.99,
+      "padraoDesempenho": "INSUFICIENTE",
+      "descricaoPedagogica": "Dificuldade severa em localizar informações explícitas elementares em textos curtos."
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "nivelInep": 1,
+      "notaMinima": 125.0,
+      "notaMaxima": 149.99,
+      "padraoDesempenho": "INSUFICIENTE",
+      "descricaoPedagogica": "Localiza apenas informações explícitas muito diretas em textos curtos; dificuldade em assunto e finalidade."
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "nivelInep": 2,
+      "notaMinima": 150.0,
+      "notaMaxima": 174.99,
+      "padraoDesempenho": "BASICO",
+      "descricaoPedagogica": "Localiza informações diretas e interpreta textos multimodais simples; inicia identificação de tema e finalidade."
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "nivelInep": 3,
+      "notaMinima": 175.0,
+      "notaMaxima": 199.99,
+      "padraoDesempenho": "BASICO",
+      "descricaoPedagogica": "Compreende elementos narrativos e relações diretas, mas trava em inferências, coesão referencial e distinção fato/opinião."
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "nivelInep": 4,
+      "notaMinima": 200.0,
+      "notaMaxima": 224.99,
+      "padraoDesempenho": "PROFICIENTE",
+      "descricaoPedagogica": "Aprendizado adequado para o 5º ano. Realiza inferências, reconhece causa/consequência e relações de conectivos."
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "nivelInep": 5,
+      "notaMinima": 225.0,
+      "notaMaxima": 249.99,
+      "padraoDesempenho": "PROFICIENTE",
+      "descricaoPedagogica": "Consolida inferências implícitas, efeitos de pontuação e humor em gêneros variados."
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "nivelInep": 6,
+      "notaMinima": 250.0,
+      "notaMaxima": 274.99,
+      "padraoDesempenho": "AVANCADO",
+      "descricaoPedagogica": "Distingue fato de opinião em textos variados, compara textos sobre o mesmo tema e interpreta ironia e sentidos figurados."
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "nivelInep": 7,
+      "notaMinima": 275.0,
+      "notaMaxima": 299.99,
+      "padraoDesempenho": "AVANCADO",
+      "descricaoPedagogica": "Domínio avançado de leitura comparativa, conectivos complexos e efeitos expressivos."
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "nivelInep": 8,
+      "notaMinima": 300.0,
+      "notaMaxima": 324.99,
+      "padraoDesempenho": "AVANCADO",
+      "descricaoPedagogica": "Leitura crítica consolidada acima do esperado para os Anos Iniciais."
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "nivelInep": 9,
+      "notaMinima": 325.0,
+      "notaMaxima": null,
+      "padraoDesempenho": "AVANCADO",
+      "descricaoPedagogica": "Nível máximo da escala para o 5º ano em Língua Portuguesa."
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "nivelInep": 0,
+      "notaMinima": 0.0,
+      "notaMaxima": 124.99,
+      "padraoDesempenho": "INSUFICIENTE",
+      "descricaoPedagogica": "Déficit severo em reconhecimento numérico e operações elementares."
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "nivelInep": 1,
+      "notaMinima": 125.0,
+      "notaMaxima": 149.99,
+      "padraoDesempenho": "INSUFICIENTE",
+      "descricaoPedagogica": "Dificuldade em operações básicas, sistema de numeração decimal e leitura elementar de tabelas e figuras."
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "nivelInep": 2,
+      "notaMinima": 150.0,
+      "notaMaxima": 174.99,
+      "padraoDesempenho": "INSUFICIENTE",
+      "descricaoPedagogica": "Resolve adições simples e reconhece figuras básicas, mas apresenta lacunas em valor posicional e subtração com reagrupamento."
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "nivelInep": 3,
+      "notaMinima": 175.0,
+      "notaMaxima": 199.99,
+      "padraoDesempenho": "BASICO",
+      "descricaoPedagogica": "Resolve problemas diretos com naturais, sistema monetário e tabelas simples; trava em frações e decimais."
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "nivelInep": 4,
+      "notaMinima": 200.0,
+      "notaMaxima": 224.99,
+      "padraoDesempenho": "BASICO",
+      "descricaoPedagogica": "Resolve problemas com multiplicação/divisão e medidas usuais, mas trava em área/perímetro com escala, frações e duas etapas."
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "nivelInep": 5,
+      "notaMinima": 225.0,
+      "notaMaxima": 249.99,
+      "padraoDesempenho": "PROFICIENTE",
+      "descricaoPedagogica": "Aprendizado adequado para o 5º ano. Domina decimais/frações simples, porcentagens básicas, grandezas e geometria da etapa."
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "nivelInep": 6,
+      "notaMinima": 250.0,
+      "notaMaxima": 274.99,
+      "padraoDesempenho": "PROFICIENTE",
+      "descricaoPedagogica": "Consolida representações racionais, cálculos de área em malha, conversões de medidas e partilha proporcional."
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "nivelInep": 7,
+      "notaMinima": 275.0,
+      "notaMaxima": 299.99,
+      "padraoDesempenho": "AVANCADO",
+      "descricaoPedagogica": "Resolve problemas multi-etapas complexos, ampliação/redução com área e perímetro e análise refinada de gráficos."
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "nivelInep": 8,
+      "notaMinima": 300.0,
+      "notaMaxima": 324.99,
+      "padraoDesempenho": "AVANCADO",
+      "descricaoPedagogica": "Domínio avançado de proporcionalidade, racionais e geometria acima da etapa."
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "nivelInep": 9,
+      "notaMinima": 325.0,
+      "notaMaxima": 349.99,
+      "padraoDesempenho": "AVANCADO",
+      "descricaoPedagogica": "Desempenho excepcional em resolução de problemas complexos nos Anos Iniciais."
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "nivelInep": 10,
+      "notaMinima": 350.0,
+      "notaMaxima": null,
+      "padraoDesempenho": "AVANCADO",
+      "descricaoPedagogica": "Nível máximo da escala para o 5º ano em Matemática."
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "nivelInep": 0,
+      "notaMinima": 0.0,
+      "notaMaxima": 199.99,
+      "padraoDesempenho": "INSUFICIENTE",
+      "descricaoPedagogica": "Abaixo do esperado para o 5º ano. Compreensão restrita a informações literais em textos curtos e simples."
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "nivelInep": 1,
+      "notaMinima": 200.0,
+      "notaMaxima": 224.99,
+      "padraoDesempenho": "BASICO",
+      "descricaoPedagogica": "Localiza informações em textos médios e identifica tema e finalidade de gêneros cotidianos."
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "nivelInep": 2,
+      "notaMinima": 225.0,
+      "notaMaxima": 249.99,
+      "padraoDesempenho": "BASICO",
+      "descricaoPedagogica": "Reconhece relações causais diretas, coesão referencial simples e charges explícitas."
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "nivelInep": 3,
+      "notaMinima": 250.0,
+      "notaMaxima": 274.99,
+      "padraoDesempenho": "BASICO",
+      "descricaoPedagogica": "Realiza inferências intermediárias, mas trava em identificação de tese, relação tese x argumentos e posições distintas."
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "nivelInep": 4,
+      "notaMinima": 275.0,
+      "notaMaxima": 299.99,
+      "padraoDesempenho": "PROFICIENTE",
+      "descricaoPedagogica": "Aprendizado adequado para o 9º ano. Identifica tese e argumentos, diferencia fato de opinião impessoal e domina conectivos concessivos."
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "nivelInep": 5,
+      "notaMinima": 300.0,
+      "notaMaxima": 324.99,
+      "padraoDesempenho": "PROFICIENTE",
+      "descricaoPedagogica": "Analisa ironia, efeitos de pontuação expressiva, escolhas lexicais e comparação entre dois textos."
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "nivelInep": 6,
+      "notaMinima": 325.0,
+      "notaMaxima": 349.99,
+      "padraoDesempenho": "AVANCADO",
+      "descricaoPedagogica": "Leitura crítica madura: analisa escolhas lexicais/morfossintáticas sutis, ironia fina, intertextualidade e confronto de posições."
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "nivelInep": 7,
+      "notaMinima": 350.0,
+      "notaMaxima": 374.99,
+      "padraoDesempenho": "AVANCADO",
+      "descricaoPedagogica": "Domínio refinado de textos densos, modalização enunciativa e checagem crítica de informações."
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "nivelInep": 8,
+      "notaMinima": 375.0,
+      "notaMaxima": null,
+      "padraoDesempenho": "AVANCADO",
+      "descricaoPedagogica": "Nível máximo da escala para o 9º ano em Língua Portuguesa."
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "nivelInep": 0,
+      "notaMinima": 0.0,
+      "notaMaxima": 199.99,
+      "padraoDesempenho": "INSUFICIENTE",
+      "descricaoPedagogica": "Lacunas severas em aritmética básica e operações fundamentais dos Anos Iniciais."
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "nivelInep": 1,
+      "notaMinima": 200.0,
+      "notaMaxima": 224.99,
+      "padraoDesempenho": "INSUFICIENTE",
+      "descricaoPedagogica": "Abaixo do esperado para concluinte do 5º ano; trava em inteiros, frações e leitura de coordenadas."
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "nivelInep": 2,
+      "notaMinima": 225.0,
+      "notaMaxima": 249.99,
+      "padraoDesempenho": "BASICO",
+      "descricaoPedagogica": "Resolve problemas diretos com naturais, inteiros simples e leitura básica de gráficos e coordenadas."
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "nivelInep": 3,
+      "notaMinima": 250.0,
+      "notaMaxima": 274.99,
+      "padraoDesempenho": "BASICO",
+      "descricaoPedagogica": "Opera com racionais e medidas usuais, mas trava em álgebra, proporcionalidade inversa e geometria métrica."
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "nivelInep": 4,
+      "notaMinima": 275.0,
+      "notaMaxima": 299.99,
+      "padraoDesempenho": "BASICO",
+      "descricaoPedagogica": "Resolve porcentagem básica, área de polígonos simples e equações do 1º grau; na fronteira do Proficiente."
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "nivelInep": 5,
+      "notaMinima": 300.0,
+      "notaMaxima": 324.99,
+      "padraoDesempenho": "PROFICIENTE",
+      "descricaoPedagogica": "Aprendizado adequado para o 9º ano. Domina equações de 1º/2º grau, Pitágoras, áreas/volumes, razão/proporção e estatística."
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "nivelInep": 6,
+      "notaMinima": 325.0,
+      "notaMaxima": 349.99,
+      "padraoDesempenho": "PROFICIENTE",
+      "descricaoPedagogica": "Domina sistemas no plano cartesiano, semelhança/Tales, porcentagens sucessivas, função afim e volume de cilindros."
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "nivelInep": 7,
+      "notaMinima": 350.0,
+      "notaMaxima": 374.99,
+      "padraoDesempenho": "AVANCADO",
+      "descricaoPedagogica": "Alta capacidade de modelagem algébrica e geométrica e resolução de problemas não rotineiros."
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "nivelInep": 8,
+      "notaMinima": 375.0,
+      "notaMaxima": 399.99,
+      "padraoDesempenho": "AVANCADO",
+      "descricaoPedagogica": "Raciocínio dedutivo robusto integrando múltiplos eixos da Matemática."
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "nivelInep": 9,
+      "notaMinima": 400.0,
+      "notaMaxima": null,
+      "padraoDesempenho": "AVANCADO",
+      "descricaoPedagogica": "Nível máximo da escala para o 9º ano em Matemática."
+    }
+  ]
+}

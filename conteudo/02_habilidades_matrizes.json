@@ -1,0 +1,4501 @@
+{
+  "versaoContrato": "1.0",
+  "referencia": "Partes 2, 3 e 6 - Guia Completo SAEB",
+  "resumo": {
+    "totalDescritoresSaeb2001": 101,
+    "totalBlocosIneditosBncc": 16,
+    "totalEixosProcessosBncc": 26,
+    "totalRegistros": 143
+  },
+  "habilidades": [
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D1",
+      "eixoOuTopico": "Tema I - Espaço e Forma",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Identificar a localização/movimentação de objeto em mapas, croquis e outras representações gráficas.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 150,
+      "faixaSaebMax": 225,
+      "oQueCai": "Posição por referencial (esquerda/direita), trajetos em malha/mapas e coordenadas alfanuméricas.",
+      "oQueNaoCai": "Coordenadas negativas, escalas cartográficas complexas ou pontos subcolaterais.",
+      "errosTipicosResumo": "Inverter esquerda/direita do personagem; contar célula inicial como primeiro passo.",
+      "estrategiaDidatica": "Pergunta-âncora 'A partir de quem estamos olhando?' e marcação do giro antes de avançar.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_G_COG_1",
+          "grauCorrespondencia": "AMPLIADA",
+          "observacao": "Ampliado na BNCC com 1º quadrante cartesiano"
+        }
+      ],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D2",
+      "eixoOuTopico": "Tema I - Espaço e Forma",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Identificar propriedades comuns e diferenças entre poliedros e corpos redondos, relacionando figuras tridimensionais com suas planificações.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 175,
+      "faixaSaebMax": 250,
+      "oQueCai": "Poliedros vs. corpos redondos; contagem de faces/vértices/arestas; planificações de prismas, pirâmides, cilindro e cone.",
+      "oQueNaoCai": "Relação de Euler formal, poliedros de Platão ou área lateral/total.",
+      "errosTipicosResumo": "Planificações com faces sobrepostas; confundir prisma e pirâmide triangular ou cilindro e cone.",
+      "estrategiaDidatica": "Desmontagem mental de embalagens reais e nomeação pela forma da base.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_G_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D3",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D4",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D3",
+      "eixoOuTopico": "Tema I - Espaço e Forma",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Identificar propriedades comuns e diferenças entre figuras bidimensionais pelo número de lados, pelos tipos de ângulos.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 175,
+      "faixaSaebMax": 250,
+      "oQueCai": "Classificação de polígonos por lados e identificação de ângulos retos, agudos e obtusos.",
+      "oQueNaoCai": "Soma formal dos ângulos internos de polígonos quaisquer ou cálculo algébrico de ângulos.",
+      "errosTipicosResumo": "Achar que quadrado rotacionado deixa de ser quadrado; confundir agudo com obtuso.",
+      "estrategiaDidatica": "Usar canto de folha como esquadro de 90° e apresentar figuras rotacionadas.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_G_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D4",
+      "eixoOuTopico": "Tema I - Espaço e Forma",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Identificar quadriláteros observando as posições relativas entre seus lados (paralelos, concorrentes, perpendiculares).",
+      "ineditaBncc": false,
+      "faixaSaebMin": 200,
+      "faixaSaebMax": 275,
+      "oQueCai": "Retas paralelas/concorrentes/perpendiculares; trapézio, paralelogramo, retângulo, losango e quadrado.",
+      "oQueNaoCai": "Demonstrações formais de diagonais ou áreas sem malha.",
+      "errosTipicosResumo": "Confundir trapézio (1 par paralelo) com paralelogramo (2 pares); achar que concorrentes são sempre perpendiculares.",
+      "estrategiaDidatica": "Filtro de 2 perguntas: quantos pares paralelos? cantos retos / lados iguais?",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_G_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D3",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D5",
+      "eixoOuTopico": "Tema I - Espaço e Forma",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Reconhecer a conservação ou modificação de medidas dos lados, do perímetro, da área em ampliação e/ou redução de figuras poligonais usando malhas quadriculadas.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 225,
+      "faixaSaebMax": 300,
+      "oQueCai": "Ampliação/redução na malha (dobro/triplo/metade); conservação de forma/ângulos; efeito k no perímetro e k² na área.",
+      "oQueNaoCai": "Homotetia com centro externo ou razões fracionárias complexas.",
+      "errosTipicosResumo": "Ampliar só uma dimensão; achar que dobrar os lados apenas dobra a área (em vez de quadruplicar).",
+      "estrategiaDidatica": "Contagem visual: quadrado 1x1 dobrado vira 2x2 com 4 quadradinhos.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_G_COG_2",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D11",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D12",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D6",
+      "eixoOuTopico": "Tema II - Grandezas e Medidas",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Estimar a medida de grandezas utilizando unidades de medida convencionais ou não.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 150,
+      "faixaSaebMax": 200,
+      "oQueCai": "Escolha da unidade adequada (comprimento, massa, capacidade) e estimativas realistas.",
+      "oQueNaoCai": "Conversões em múltiplos passos ou notação científica.",
+      "errosTipicosResumo": "Confundir massa com capacidade; errar ordem de grandeza (ex.: porta de 2 cm).",
+      "estrategiaDidatica": "Âncoras cotidianas: 1 cm = dedo, 1 m = passo largo, 1 kg = açúcar, 1 L = leite.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_M_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D7",
+      "eixoOuTopico": "Tema II - Grandezas e Medidas",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Resolver problemas significativos utilizando unidades de medida padronizadas como km/m/cm/mm, kg/g/mg, l/ml.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 200,
+      "faixaSaebMax": 275,
+      "oQueCai": "Problemas exigindo conversão entre km/m/cm/mm, kg/g/mg e L/mL.",
+      "oQueNaoCai": "Unidades raras (dam, hm, dg, daL, hL) ou sistema imperial.",
+      "errosTipicosResumo": "Operar números em unidades diferentes sem converter; errar fator de conversão (1 kg = 100 g).",
+      "estrategiaDidatica": "Pergunta obrigatória 'As unidades falam a mesma língua?' e trio-ouro da base 1000.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_M_COG_2",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D6",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D8",
+      "eixoOuTopico": "Tema II - Grandezas e Medidas",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Estabelecer relações entre unidades de medida de tempo.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 175,
+      "faixaSaebMax": 225,
+      "oQueCai": "Conversão entre segundos/minutos/horas e dias/semanas/meses/bimestres/trimestres/semestres/anos/décadas.",
+      "oQueNaoCai": "Fusos horários internacionais ou astronomia de anos bissextos.",
+      "errosTipicosResumo": "Tratar tempo na base 100 (2h15min = 215 min); confundir bimestre e semestre.",
+      "estrategiaDidatica": "Contrastar relógio (base 60) com dinheiro (base 100).",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_M_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D9",
+      "eixoOuTopico": "Tema II - Grandezas e Medidas",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Estabelecer relações entre o horário de início e término e/ou o intervalo da duração de um evento ou acontecimento.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 175,
+      "faixaSaebMax": 250,
+      "oQueCai": "Leitura de relógio analógico/digital e cálculo de início, término ou duração.",
+      "oQueNaoCai": "Segundos fracionários ou escalas físicas complexas.",
+      "errosTipicosResumo": "Subtrair horários na base 100; trocar ponteiros; errar passagem de hora.",
+      "estrategiaDidatica": "Método dos saltos até a hora cheia para evitar erro de empréstimo na base 60.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_M_COG_2",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D8",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D10",
+      "eixoOuTopico": "Tema II - Grandezas e Medidas",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Num problema, estabelecer trocas entre cédulas e moedas do sistema monetário brasileiro, em função de seus valores.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 150,
+      "faixaSaebMax": 200,
+      "oQueCai": "Composição e troca equivalente de cédulas e moedas reais.",
+      "oQueNaoCai": "Câmbio de moedas estrangeiras ou juros bancários.",
+      "errosTipicosResumo": "Contar quantidade de moedas em vez do valor total; errar soma de centavos.",
+      "estrategiaDidatica": "Agrupar moedas em pacotes fechados de R$ 1,00 antes de somar.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_M_COG_2",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D11",
+      "eixoOuTopico": "Tema II - Grandezas e Medidas",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Resolver problema envolvendo o cálculo do perímetro de figuras planas, desenhadas em malhas quadriculadas.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 200,
+      "faixaSaebMax": 250,
+      "oQueCai": "Contorno de figuras (retângulos, figuras em L/T) em malha com escala unitária ou não unitária.",
+      "oQueNaoCai": "Perímetro de círculos ou Pitágoras para diagonais.",
+      "errosTipicosResumo": "Contar quadradinhos internos (área); contar vértices; ignorar legenda do lado da quadrícula.",
+      "estrategiaDidatica": "Associar perímetro a cerca/contorno e ler a legenda da malha antes de contar.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_M_COG_2",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D7",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D12",
+      "eixoOuTopico": "Tema II - Grandezas e Medidas",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Resolver problema envolvendo o cálculo ou estimativa de áreas de figuras planas, desenhadas em malhas quadriculadas.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 225,
+      "faixaSaebMax": 275,
+      "oQueCai": "Contagem de quadradinhos inteiros, composição de meios-quadrados, estimativa de áreas irregulares e escala de malha.",
+      "oQueNaoCai": "Fórmulas formais de trapézio, losango ou círculo sem malha.",
+      "errosTipicosResumo": "Calcular perímetro no lugar da área; multiplicar quadradinhos pelo lado linear em vez da área do quadradinho.",
+      "estrategiaDidatica": "Associar área a piso/azulejo e 'casar metades' de meios-quadrados.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_M_COG_2",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D11",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D13",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Reconhecer e utilizar características do sistema de numeração decimal, tais como agrupamentos e trocas na base 10 e princípio do valor posicional.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 150,
+      "faixaSaebMax": 225,
+      "oQueCai": "Valor posicional/relativo, trocas na base 10 e números naturais até 6 ordens (centena de milhar).",
+      "oQueNaoCai": "Outras bases numéricas ou números negativos.",
+      "errosTipicosResumo": "Responder valor absoluto em vez de relativo; confundir algarismo das dezenas com total de dezenas.",
+      "estrategiaDidatica": "Uso do QVL com classes (simples e milhares) e pergunta dupla sobre algarismo vs. agrupamentos.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D14",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Identificar a localização de números naturais na reta numérica.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 175,
+      "faixaSaebMax": 225,
+      "oQueCai": "Identificar naturais em retas com escalas unitárias ou múltiplas (5, 10, 20, 50, 100).",
+      "oQueNaoCai": "Números negativos ou escalas logarítmicas.",
+      "errosTipicosResumo": "Assumir salto de 1 em 1 automaticamente; contar o ponto inicial como primeiro salto.",
+      "estrategiaDidatica": "Protocolo em 2 passos: descobrir tamanho do salto dividindo a diferença pelos intervalos e contar espaços.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D13",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D15",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Reconhecer a decomposição de números naturais nas suas diversas ordens.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 150,
+      "faixaSaebMax": 225,
+      "oQueCai": "Decomposição aditiva e nominal por ordens, incluindo zeros intercalados e formas não canônicas.",
+      "oQueNaoCai": "Fatoração em números primos.",
+      "errosTipicosResumo": "Omitir zero de ordem vazia (4069 virar 469); concatenar parcelas como texto.",
+      "estrategiaDidatica": "Chamar o zero de 'guardador de vaga' de toda ordem vazia no QVL.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D13",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D16",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Reconhecer a composição e a decomposição de números naturais em sua forma polinomial.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 200,
+      "faixaSaebMax": 250,
+      "oQueCai": "Forma multiplicativa-aditiva (ex.: 5 x 1000 + 3 x 10 + 7 x 1), inclusive fora de ordem.",
+      "oQueNaoCai": "Potências de base 10 com expoentes ou notação científica.",
+      "errosTipicosResumo": "Somar fatores em vez de multiplicar; esquecer zero em ordem ausente.",
+      "estrategiaDidatica": "Resolver cada produto separadamente e somar alinhando pela direita.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D15",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D17",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Calcular o resultado de uma adição ou subtração de números naturais.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 150,
+      "faixaSaebMax": 200,
+      "oQueCai": "Adições com reserva e subtrações com reagrupamento, especialmente com zeros no minuendo.",
+      "oQueNaoCai": "Expressões extensas com colchetes/chaves ou inteiros negativos.",
+      "errosTipicosResumo": "Fazer 'maior menos menor' em cada coluna; errar empréstimo em cascata sobre zeros.",
+      "estrategiaDidatica": "Reagrupamento com sentido de troca na base 10 e prova real por adição.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D13",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D15",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D18",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Calcular o resultado de uma multiplicação ou divisão de números naturais.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 175,
+      "faixaSaebMax": 250,
+      "oQueCai": "Multiplicação por 1 ou 2 algarismos; divisão com ou sem resto e zero intercalado no quociente.",
+      "oQueNaoCai": "Quociente decimal periódico ou divisores de 3+ algarismos.",
+      "errosTipicosResumo": "Omitir zero intercalado no quociente (4212 ÷ 4 = 153); não deslocar a 2ª linha na multiplicação.",
+      "estrategiaDidatica": "Regra 'abaixou e não deu para dividir: zero no quociente!' + prova real.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D17",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D19",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Resolver problema com números naturais, envolvendo diferentes significados da adição ou subtração: juntar, alteração de um estado inicial (positiva ou negativa), comparação e mais de uma transformação (positiva ou negativa).",
+      "ineditaBncc": false,
+      "faixaSaebMin": 175,
+      "faixaSaebMax": 250,
+      "oQueCai": "Problemas de juntar, transformação (inclusive estado inicial desconhecido), comparação e duas transformações.",
+      "oQueNaoCai": "Equações algébricas formais com incógnita x.",
+      "errosTipicosResumo": "Armadilha da palavra-chave ('a mais' levando a somar quando o problema exige subtração).",
+      "estrategiaDidatica": "Banir decoreba de palavra-chave e usar barras visuais de comparação.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_2",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D17",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D20",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Resolver problema com números naturais, envolvendo diferentes significados da multiplicação ou divisão: multiplicação comparativa, ideia de proporcionalidade, configuração retangular e combinatória.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 200,
+      "faixaSaebMax": 275,
+      "oQueCai": "Proporcionalidade simples, configuração retangular, multiplicação comparativa, combinatória e interpretação do resto.",
+      "oQueNaoCai": "Fórmulas de arranjo/combinação ou regra de três composta.",
+      "errosTipicosResumo": "Somar em vez de multiplicar na combinatória; ignorar resto em problemas de transporte/embalagem.",
+      "estrategiaDidatica": "Diagrama de árvore na combinatória e treino explícito de interpretação do resto.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_2",
+          "grauCorrespondencia": "AMPLIADA",
+          "observacao": "Proporcionalidade conversa com Eixo A na BNCC"
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D18",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D21",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Identificar diferentes representações de um mesmo número racional.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 225,
+      "faixaSaebMax": 300,
+      "oQueCai": "Equivalência entre fração, decimal e porcentagem (1/2, 1/4, 3/4, 1/10, centésimos).",
+      "oQueNaoCai": "Dízimas periódicas complexas ou fração geratriz.",
+      "errosTipicosResumo": "Trocar traço da fração por vírgula (1/4 = 1,4 ou 3/4 = 3,4); confundir 1/4 com 0,4.",
+      "estrategiaDidatica": "Quarteto de Ouro ancorado em R$ 1,00 e divisão numerador ÷ denominador.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D24",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D22",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Identificar a localização de números racionais representados na forma decimal na reta numérica.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 225,
+      "faixaSaebMax": 275,
+      "oQueCai": "Décimos e centésimos em intervalos subdivididos em 10, 5, 4 ou 2 partes.",
+      "oQueNaoCai": "Decimais negativos ou números irracionais.",
+      "errosTipicosResumo": "Achar 2,15 > 2,5; confundir décimos (2,7) com centésimos (2,07).",
+      "estrategiaDidatica": "Igualar casas decimais com zero e usar analogia da régua escolar.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D14",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D23",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Resolver problema utilizando a escrita decimal de cédulas e moedas do sistema monetário brasileiro.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 175,
+      "faixaSaebMax": 250,
+      "oQueCai": "Compras com múltiplos itens, troco, soma de gastos e multiplicação por inteiro.",
+      "oQueNaoCai": "Juros compostos ou descontos sucessivos.",
+      "errosTipicosResumo": "Desalinhar vírgula; errar empréstimo no troco com zeros; esquecer quantidade de itens.",
+      "estrategiaDidatica": "Regra 'vírgula sob vírgula' e completar inteiros com ,00.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_2",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        },
+        {
+          "codigoBncc": "EIXO_M_COG_2",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D10",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D19",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D24",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Identificar fração como representação que pode estar associada a diferentes significados.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 200,
+      "faixaSaebMax": 275,
+      "oQueCai": "Relação parte-todo (contínuo e discreto) e quociente de divisão.",
+      "oQueNaoCai": "Operações com frações de denominadores diferentes via MMC formal.",
+      "errosTipicosResumo": "Colocar parte restante no denominador em vez do total (5/7 em vez de 5/12); ignorar partes desiguais.",
+      "estrategiaDidatica": "Fórmula visual: Parte desejada sobre TOTAL de partes IGUAIS.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_1",
+          "grauCorrespondencia": "AMPLIADA",
+          "observacao": "BNCC inclui frações equivalentes e maiores que 1"
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D18",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D25",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Resolver problema com números racionais expressos na forma decimal envolvendo diferentes significados da adição ou subtração.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 200,
+      "faixaSaebMax": 275,
+      "oQueCai": "Problemas contextualizados de adição e subtração com até 3 casas decimais.",
+      "oQueNaoCai": "Multiplicação/divisão de decimal por decimal (na BNCC entra operação simples com natural).",
+      "errosTipicosResumo": "Alinhar pela direita em vez da vírgula; descer algarismo sem completar zero na subtração.",
+      "estrategiaDidatica": "Dois passos obrigatórios: alinhar vírgulas e igualar casas decimais com zeros.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_2",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D23",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D26",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Resolver problema envolvendo noções de porcentagem (25%, 50%, 100%).",
+      "ineditaBncc": false,
+      "faixaSaebMin": 225,
+      "faixaSaebMax": 275,
+      "oQueCai": "Porcentagens notáveis (50%, 25%, 100% e, na BNCC, 10% e 75%) em descontos, acréscimos e partes do todo.",
+      "oQueNaoCai": "Porcentagens quebradas (13,7%) ou aumentos sucessivos.",
+      "errosTipicosResumo": "Subtrair o número da porcentagem direto do preço (120 - 25 = 95); marcar desconto em vez do valor final.",
+      "estrategiaDidatica": "Cálculo mental estruturado (50%=÷2, 25%=÷4, 10%=÷10, 75%=50%+25%) e releitura da pergunta final.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_2",
+          "grauCorrespondencia": "AMPLIADA",
+          "observacao": "BNCC amplia para 10% e 75%"
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D21",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D27",
+      "eixoOuTopico": "Tema IV - Tratamento da Informação",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Ler informações e dados apresentados em tabelas.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 150,
+      "faixaSaebMax": 225,
+      "oQueCai": "Tabelas simples e de dupla entrada (localização, soma por linha/coluna e comparação).",
+      "oQueNaoCai": "Tabelas de frequência acumulada ou intervalos de classe.",
+      "errosTipicosResumo": "Cruzar linha/coluna errada; somar coluna Total junto com parcelas.",
+      "estrategiaDidatica": "Cruzamento visual em 'L' e verificação de título e unidade.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_E_COG_2",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D28",
+      "eixoOuTopico": "Tema IV - Tratamento da Informação",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Ler informações e dados apresentados em gráficos (particularmente em gráficos de colunas).",
+      "ineditaBncc": false,
+      "faixaSaebMin": 150,
+      "faixaSaebMax": 250,
+      "oQueCai": "Gráficos de colunas, barras, linhas, pictóricos com legenda de escala e setores simples.",
+      "oQueNaoCai": "Histogramas contínuos ou regressão.",
+      "errosTipicosResumo": "Ignorar escala do eixo vertical ou legenda do gráfico pictórico (contar 1 ícone = 1 unidade).",
+      "estrategiaDidatica": "Checklist de 3 segundos: título, eixos/escala e legenda.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_E_COG_2",
+          "grauCorrespondencia": "AMPLIADA",
+          "observacao": "BNCC expande tipos de gráficos"
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D27",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D1",
+      "eixoOuTopico": "Tema I - Espaço e Forma",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Identificar a localização/movimentação de objeto em mapas, croquis e outras representações gráficas.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 200,
+      "faixaSaebMax": 250,
+      "oQueCai": "Trajetos urbanos/plantas com giros de 90° direita/esquerda e pontos cardeais.",
+      "oQueNaoCai": "Distância analítica entre pontos ou azimutes trigonométricos.",
+      "errosTipicosResumo": "Manter referencial fixo no leitor em vez de girar junto com quem caminha.",
+      "estrategiaDidatica": "Girar mentalmente alinhando o deslocamento para frente antes de virar.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_G_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D1",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D2",
+      "eixoOuTopico": "Tema I - Espaço e Forma",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Identificar propriedades comuns e diferenças entre figuras bidimensionais e tridimensionais, relacionando-as com as suas planificações.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 225,
+      "faixaSaebMax": 275,
+      "oQueCai": "Prismas, pirâmides, cilindros, cones, planificações, contagem de faces/vértices/arestas e vistas ortogonais.",
+      "oQueNaoCai": "Planos secantes ou poliedros truncados.",
+      "errosTipicosResumo": "Esquecer as 2 bases no prisma (contar só faces laterais); confundir prisma com pirâmide.",
+      "estrategiaDidatica": "Regras rápidas: faces do prisma = n+2; faces da pirâmide = n+1.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_G_COG_1",
+          "grauCorrespondencia": "AMPLIADA",
+          "observacao": "BNCC adiciona vistas ortogonais"
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D2",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D3",
+      "eixoOuTopico": "Tema I - Espaço e Forma",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Identificar propriedades de triângulos pela comparação de medidas de lados e ângulos.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 250,
+      "faixaSaebMax": 300,
+      "oQueCai": "Classificação por lados/ângulos, soma interna 180°, ângulos da base no isósceles e condição de existência.",
+      "oQueNaoCai": "Lei dos senos/cossenos ou demonstração de ortocentro.",
+      "errosTipicosResumo": "Achar possível dois ângulos retos/obtusos; esquecer de dividir por 2 os ângulos da base.",
+      "estrategiaDidatica": "Três pilares: soma = 180°; lados iguais ↔ ângulos opostos iguais; desigualdade triangular.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_G_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D6",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D4",
+      "eixoOuTopico": "Tema I - Espaço e Forma",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Identificar relação entre quadriláteros por meio de suas propriedades.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 275,
+      "faixaSaebMax": 325,
+      "oQueCai": "Inclusão de classes (todo quadrado é retângulo e losango), lados, ângulos e diagonais.",
+      "oQueNaoCai": "Demonstrações axiomáticas complexas.",
+      "errosTipicosResumo": "Tratar quadrado e retângulo como conjuntos separados; inverter inclusão de classes.",
+      "estrategiaDidatica": "Diagrama de Inclusão: Trapézio → Paralelogramo → Retângulo / Losango → Quadrado.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_G_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D3",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D5",
+      "eixoOuTopico": "Tema I - Espaço e Forma",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Reconhecer a conservação ou modificação de medidas dos lados, do perímetro, da área em ampliação e/ou redução de figuras poligonais usando malhas quadriculadas.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 275,
+      "faixaSaebMax": 350,
+      "oQueCai": "Conservação de ângulos; escala linear k em lados/perímetro e quadrática k² na área.",
+      "oQueNaoCai": "Cisalhamento ou transformações não proporcionais.",
+      "errosTipicosResumo": "Multiplicar área por k em vez de k²; achar que os ângulos também multiplicam por k.",
+      "estrategiaDidatica": "Quadro fixo: Ângulos = iguais | Lados e Perímetro = x k | Área = x k².",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_G_COG_2",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        },
+        {
+          "codigoBncc": "EIXO_M_COG_2",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D5",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D6",
+      "eixoOuTopico": "Tema I - Espaço e Forma",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Reconhecer ângulos como mudança de direção ou giros, identificando ângulos retos e não retos.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 225,
+      "faixaSaebMax": 275,
+      "oQueCai": "Frações de volta (360°), mostrador de relógio (30°/h), complementares (90°), suplementares (180°) e OPV.",
+      "oQueNaoCai": "Radianos ou ciclo trigonométrico.",
+      "errosTipicosResumo": "Confundir complementar com suplementar; achar que tamanho do segmento altera o ângulo.",
+      "estrategiaDidatica": "Mostrador do relógio (360° ÷ 12 = 30° por hora) para cálculos rápidos.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_G_COG_1",
+          "grauCorrespondencia": "AMPLIADA",
+          "observacao": "BNCC expande para paralelas e transversal"
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D3",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D7",
+      "eixoOuTopico": "Tema I - Espaço e Forma",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Reconhecer que as imagens de uma figura construída por uma transformação homotética são semelhantes, identificando propriedades e/ou medidas que se modificam ou não se alteram.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 300,
+      "faixaSaebMax": 350,
+      "oQueCai": "Semelhança por homotetia, conservação de ângulos, razão de semelhança e proporcionalidade de lados.",
+      "oQueNaoCai": "Homotetia no plano complexo.",
+      "errosTipicosResumo": "Somar constante aos lados em vez de multiplicar pela razão; dobrar ângulos internos.",
+      "estrategiaDidatica": "Teste de quociente constante em todos os pares de lados correspondentes.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_G_COG_2",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D5",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D29",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D8",
+      "eixoOuTopico": "Tema I - Espaço e Forma",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Resolver problema utilizando propriedades dos polígonos (soma de seus ângulos internos, número de diagonais, cálculo da medida de cada ângulo interno nos polígonos regulares).",
+      "ineditaBncc": false,
+      "faixaSaebMin": 300,
+      "faixaSaebMax": 375,
+      "oQueCai": "Si = (n-2)*180°, ângulo interno regular Si/n, ângulo externo 360°/n e diagonais n(n-3)/2.",
+      "oQueNaoCai": "Polígonos estrelados ou não convexos em diagonais.",
+      "errosTipicosResumo": "Esquecer ÷2 nas diagonais; confundir soma interna com ângulo interno único; usar n-3 no lugar de n-2.",
+      "estrategiaDidatica": "Deduzir Si por triangulação a partir de um vértice (n-2 triângulos).",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_G_COG_2",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D3",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D4",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D9",
+      "eixoOuTopico": "Tema I - Espaço e Forma",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Interpretar informações apresentadas por meio de coordenadas cartesianas.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 225,
+      "faixaSaebMax": 275,
+      "oQueCai": "Leitura e localização de pares (x, y) nos 4 quadrantes e sobre os eixos.",
+      "oQueNaoCai": "Equação geral da reta ou cônicas.",
+      "errosTipicosResumo": "Inverter (x, y) para (y, x); errar sinais nos 4 quadrantes ou sobre eixos.",
+      "estrategiaDidatica": "Ordem alfabética (x, y) e mapa de sinais dos 4 quadrantes.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_G_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D1",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D10",
+      "eixoOuTopico": "Tema I - Espaço e Forma",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Utilizar relações métricas do triângulo retângulo para resolver problemas significativos.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 300,
+      "faixaSaebMax": 375,
+      "oQueCai": "Teorema de Pitágoras (escadas, diagonais, alturas, distâncias) e relações métricas com altura relativa à hipotenusa.",
+      "oQueNaoCai": "Trigonometria avançada de arcos não notáveis.",
+      "errosTipicosResumo": "Somar quadrados quando a incógnita é cateto; esquecer de tirar raiz quadrada; somar medidas sem elevar ao quadrado.",
+      "estrategiaDidatica": "Circular primeiro a hipotenusa (oposta a 90°) e dominar ternas pitagóricas (3-4-5, 6-8-10, 5-12-13).",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_G_COG_2",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D3",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D27",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D11",
+      "eixoOuTopico": "Tema I - Espaço e Forma",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Reconhecer círculo/circunferência, seus elementos e algumas de suas relações.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 250,
+      "faixaSaebMax": 325,
+      "oQueCai": "Centro, raio, diâmetro (d = 2r), corda, arco, circunferência vs. círculo e ângulo central.",
+      "oQueNaoCai": "Potência de ponto ou equação cartesiana da circunferência.",
+      "errosTipicosResumo": "Confundir raio com diâmetro (dividir em vez de multiplicar por 2); chamar qualquer corda de diâmetro.",
+      "estrategiaDidatica": "Diâmetro é a maior corda: passa pelo centro e vale 2 raios.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_G_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D12",
+      "eixoOuTopico": "Tema II - Grandezas e Medidas",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Resolver problema envolvendo o cálculo de perímetro de figuras planas.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 250,
+      "faixaSaebMax": 325,
+      "oQueCai": "Perímetro de polígonos compostos e comprimento da circunferência (2*pi*r), inclusive múltiplas voltas.",
+      "oQueNaoCai": "Comprimento de elipses ou cálculo integral.",
+      "errosTipicosResumo": "Esquecer lados não rotulados; usar pi*r² no lugar de 2*pi*r; esquecer nº de voltas.",
+      "estrategiaDidatica": "Listar cada trecho do contorno e associar 2*pi*r a comprimento (expoente 1 no raio).",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_M_COG_2",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D11",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D15",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D13",
+      "eixoOuTopico": "Tema II - Grandezas e Medidas",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Resolver problema envolvendo o cálculo de área de figuras planas.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 275,
+      "faixaSaebMax": 350,
+      "oQueCai": "Áreas de retângulo, triângulo, paralelogramo, trapézio, losango, círculo e figuras compostas/hachuradas.",
+      "oQueNaoCai": "Fórmula de Heron ou determinantes.",
+      "errosTipicosResumo": "Esquecer ÷2 em triângulo/trapézio/losango; subtrair dimensões antes de multiplicar em área hachurada.",
+      "estrategiaDidatica": "Derivar fórmulas do retângulo e aplicar sempre Área Total - Área Retirada.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_M_COG_2",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D11",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D12",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D14",
+      "eixoOuTopico": "Tema II - Grandezas e Medidas",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Resolver problema envolvendo noções de volume.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 275,
+      "faixaSaebMax": 350,
+      "oQueCai": "Cubos, blocos retangulares, prismas retos, cilindros (BNCC) e conversão m³/dm³ para litros.",
+      "oQueNaoCai": "Esferas ou troncos de sólidos.",
+      "errosTipicosResumo": "Somar dimensões em vez de multiplicar; usar 1 m³ = 100 L em vez de 1.000 L.",
+      "estrategiaDidatica": "Fórmula-mestra Área da Base x Altura + pontes 1 dm³ = 1 L e 1 m³ = 1.000 L.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_M_COG_2",
+          "grauCorrespondencia": "AMPLIADA",
+          "observacao": "BNCC inclui cilindro reto"
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D13",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D15",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D15",
+      "eixoOuTopico": "Tema II - Grandezas e Medidas",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Resolver problema utilizando relações entre diferentes unidades de medida.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 250,
+      "faixaSaebMax": 325,
+      "oQueCai": "Comprimento, massa, capacidade, tempo (horas decimais), área (m²/cm²), volume e grandezas compostas/digitais.",
+      "oQueNaoCai": "Conversões de engenharia (BTU, atm, mol).",
+      "errosTipicosResumo": "Converter 2,4 h em 2h40min; usar fator 100 em vez de 10.000 de m² para cm².",
+      "estrategiaDidatica": "Linear pula de 10, área de 100, volume de 1000; parte decimal da hora multiplica sempre por 60.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_M_COG_2",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D7",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D8",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D16",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Identificar a localização de números inteiros na reta numérica.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 200,
+      "faixaSaebMax": 275,
+      "oQueCai": "Ordenação e posição de inteiros positivos, zero e negativos em escalas variadas.",
+      "oQueNaoCai": "Equações modulares.",
+      "errosTipicosResumo": "Inverter ordem dos negativos (-10 > -2); assumir escala unitária sem calcular o salto.",
+      "estrategiaDidatica": "Metáfora do termômetro/extrato: quanto mais à direita na reta, maior o número.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D14",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D17",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Identificar a localização de números racionais na reta numérica.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 250,
+      "faixaSaebMax": 325,
+      "oQueCai": "Frações e decimais positivos e negativos na reta (BNCC inclui irracionais aproximados).",
+      "oQueNaoCai": "Construção geométrica com compasso de irracionais.",
+      "errosTipicosResumo": "Posicionar -1,5 entre 0 e -1 em vez de entre -1 e -2; confundir 3/2 com 3,2.",
+      "estrategiaDidatica": "Converter fração para decimal e marcar primeiro os dois inteiros vizinhos.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D16",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D21",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D18",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Efetuar cálculos com números inteiros, envolvendo as operações (adição, subtração, multiplicação, divisão, potenciação).",
+      "ineditaBncc": false,
+      "faixaSaebMin": 225,
+      "faixaSaebMax": 300,
+      "oQueCai": "Expressões com inteiros envolvendo as 4 operações e potências com/sem parênteses.",
+      "oQueNaoCai": "Expressões gigantes sem propósito pedagógico.",
+      "errosTipicosResumo": "Aplicar regra de multiplicação na soma (-3 - 5 = +8); confundir (-3)² = +9 com -3² = -9.",
+      "estrategiaDidatica": "Separar dívida/crédito (soma) de regra de sinais (produto/divisão) e atenção aos parênteses.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D16",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D19",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Resolver problema com números naturais, envolvendo diferentes significados das operações (adição, subtração, multiplicação, divisão, potenciação).",
+      "ineditaBncc": false,
+      "faixaSaebMin": 225,
+      "faixaSaebMax": 275,
+      "oQueCai": "Problemas de 2 ou 3 etapas encadeadas, interpretação de resto e crescimento exponencial simples.",
+      "oQueNaoCai": "Teoria dos números avançada (congruência modular).",
+      "errosTipicosResumo": "Parar na resposta intermediária; ignorar resto em transporte/embalagens.",
+      "estrategiaDidatica": "Numerar etapas e conferir se o valor final responde exatamente à pergunta.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_2",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D19",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D20",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D20",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Resolver problema com números inteiros envolvendo as operações (adição, subtração, multiplicação, divisão, potenciação).",
+      "ineditaBncc": false,
+      "faixaSaebMin": 250,
+      "faixaSaebMax": 300,
+      "oQueCai": "Temperatura, saldo bancário, elevador/subsolo, altitude/profundidade e linha do tempo a.C./d.C.",
+      "oQueNaoCai": "Termodinâmica ou conversões Kelvin/Fahrenheit.",
+      "errosTipicosResumo": "Calcular amplitude entre -4 e +12 fazendo 12 - 4 = 8; ignorar sinal do saldo inicial.",
+      "estrategiaDidatica": "Linha vertical com o zero no centro para visualizar distância total.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_2",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D18",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D21",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Reconhecer as diferentes representações de um número racional.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 250,
+      "faixaSaebMax": 325,
+      "oQueCai": "Conversão fluente entre fração irredutível, decimal exato, porcentagem e dízima periódica simples.",
+      "oQueNaoCai": "Fração geratriz de dízimas compostas longas.",
+      "errosTipicosResumo": "Escrever 3/8 = 3,8%; errar multiplicação por 100 (0,375 virar 3,75%).",
+      "estrategiaDidatica": "Rota de 2 passos: Fração → Decimal (divide) → Porcentagem (x 100).",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D23",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D22",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Identificar fração como representação que pode estar associada a diferentes significados.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 250,
+      "faixaSaebMax": 300,
+      "oQueCai": "Parte-todo, razão, quociente e operador multiplicativo (ex.: 3/5 de 450).",
+      "oQueNaoCai": "Frações algébricas racionais complexas.",
+      "errosTipicosResumo": "Inverter numerador/denominador no operador; calcular fração complementar.",
+      "estrategiaDidatica": "Operador: divide pelo de baixo (acha 1 parte), multiplica pelo de cima.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_2",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D24",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D23",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Identificar frações equivalentes.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 225,
+      "faixaSaebMax": 275,
+      "oQueCai": "Simplificação até forma irredutível, equivalência e comparação de frações.",
+      "oQueNaoCai": "Simplificação de polinômios de grau 3+.",
+      "errosTipicosResumo": "Somar ou subtrair o mesmo número em cima e embaixo achando manter equivalência.",
+      "estrategiaDidatica": "Equivalência vale exclusivamente para multiplicação ou divisão simultânea.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D24",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D24",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Reconhecer as representações decimais dos números racionais como uma extensão do sistema de numeração decimal, identificando a existência de 'ordens' como décimos, centésimos e milésimos.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 225,
+      "faixaSaebMax": 275,
+      "oQueCai": "Composição/decomposição decimal e ordenação de decimais com quantidades diferentes de casas.",
+      "oQueNaoCai": "Bases não decimais.",
+      "errosTipicosResumo": "Achar 3,408 > 3,5 porque 408 > 5; ignorar zeros intercalados após a vírgula.",
+      "estrategiaDidatica": "Empilhar vírgula sob vírgula e completar todas as casas com zeros à direita.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D13",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D25",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Efetuar cálculos que envolvam operações com números racionais (adição, subtração, multiplicação, divisão, potenciação).",
+      "ineditaBncc": false,
+      "faixaSaebMin": 250,
+      "faixaSaebMax": 325,
+      "oQueCai": "Operações completas com frações (denominadores diferentes), decimais e expoentes inteiros (inclusive negativos).",
+      "oQueNaoCai": "Expoentes fracionários em expressões extensas.",
+      "errosTipicosResumo": "Somar numerador+numerador e denominador+denominador (1/2 + 2/5 = 3/7); esquecer inversão na divisão.",
+      "estrategiaDidatica": "Denominador igual via equivalência na soma; inverte a 2ª na divisão.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D18",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D23",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D24",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D26",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Resolver problema com números racionais envolvendo as operações (adição, subtração, multiplicação, divisão, potenciação).",
+      "ineditaBncc": false,
+      "faixaSaebMin": 275,
+      "faixaSaebMax": 350,
+      "oQueCai": "Problemas reais combinando frações e decimais, especialmente 'fração do restante'.",
+      "oQueNaoCai": "Juros compostos com logaritmos.",
+      "errosTipicosResumo": "Calcular a 2ª fração sobre o total inicial em vez de sobre o restante.",
+      "estrategiaDidatica": "Desenho em barra fracionada para visualizar o restante após cada gasto.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_2",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D25",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D27",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Efetuar cálculos simples com valores aproximados de radicais.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 275,
+      "faixaSaebMax": 350,
+      "oQueCai": "Estimativa de raízes não exatas, simplificação simples e soma de radicais semelhantes.",
+      "oQueNaoCai": "Racionalização com conjugados complexos ou radicais duplos.",
+      "errosTipicosResumo": "Dividir radicando por 2 (√75 = 37,5); fazer √(a+b) = √a + √b.",
+      "estrategiaDidatica": "Dominar quadrados perfeitos de 1² a 15² para enquadrar qualquer raiz rapidamente.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D18",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D28",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Resolver problema que envolva porcentagem.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 275,
+      "faixaSaebMax": 350,
+      "oQueCai": "Descontos, acréscimos, percentual parte/todo, valor original, porcentagens sucessivas e juros simples.",
+      "oQueNaoCai": "Juros compostos resolvidos por logaritmo.",
+      "errosTipicosResumo": "Achar que +10% seguido de -10% volta ao valor original; somar taxas sucessivas.",
+      "estrategiaDidatica": "Fator multiplicativo (+10% → x1,10; -10% → x0,90).",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_N_COG_2",
+          "grauCorrespondencia": "AMPLIADA",
+          "observacao": "BNCC reforça sucessivas e juros simples"
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D21",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D25",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D29",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Resolver problema que envolva variação proporcional, direta ou inversa, entre grandezas.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 275,
+      "faixaSaebMax": 350,
+      "oQueCai": "Regra de três simples direta e inversa, razão, escala e divisão proporcional.",
+      "oQueNaoCai": "Regra de três composta com 4+ grandezas.",
+      "errosTipicosResumo": "Multiplicar cruzado sempre, mesmo em grandezas inversamente proporcionais (operários/dias, velocidade/tempo).",
+      "estrategiaDidatica": "Análise das setas antes de calcular: se dobra uma e a outra cai à metade, multiplica reto na linha.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_A_COG_2",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D23",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D25",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D30",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Calcular o valor numérico de uma expressão algébrica.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 275,
+      "faixaSaebMax": 325,
+      "oQueCai": "Substituição de variáveis (inclusive negativos e frações) em fórmulas fornecidas.",
+      "oQueNaoCai": "Polinômios multivariáveis extensos sem contexto.",
+      "errosTipicosResumo": "Substituir negativo sem parênteses (-2² = -4); concatenar coeficiente com valor (2x com x=5 virar 25).",
+      "estrategiaDidatica": "Regra mecânica: sempre usar parênteses ao substituir qualquer letra por número.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_A_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D18",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D25",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D31",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Resolver problema que envolva equação do 2º grau.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 300,
+      "faixaSaebMax": 375,
+      "oQueCai": "Equações completas e incompletas em contextos geométricos/numéricos, descartando raízes sem sentido físico.",
+      "oQueNaoCai": "Números complexos (Δ < 0) ou equações biquadradas.",
+      "errosTipicosResumo": "Errar sinais em -b ou -4ac; esquecer ÷2a; não descartar raiz negativa.",
+      "estrategiaDidatica": "Incompletas sem Bhaskara; soma e produto quando a=1; conferência no contexto.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_A_COG_2",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D18",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D27",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D33",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D32",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Identificar a expressão algébrica que expressa uma regularidade observada em sequências de números ou figuras (padrões).",
+      "ineditaBncc": false,
+      "faixaSaebMin": 300,
+      "faixaSaebMax": 375,
+      "oQueCai": "Generalização de padrões numéricos/figurais em função da posição n.",
+      "oQueNaoCai": "Recorrências de 2ª ordem ou soma de PGs infinitas.",
+      "errosTipicosResumo": "Testar a alternativa apenas para n = 1 (onde opções falsas empatam).",
+      "estrategiaDidatica": "Identificar crescimento constante (razão * n) e testar sempre n = 1, 2 e 3.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_A_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D30",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D33",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D33",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Identificar uma equação ou inequação do 1º grau que expressa um problema.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 275,
+      "faixaSaebMax": 350,
+      "oQueCai": "Modelagem algébrica (e resolução na BNCC) de equações e inequações do 1º grau.",
+      "oQueNaoCai": "Sistemas simultâneos de inequações produto/quociente.",
+      "errosTipicosResumo": "Multiplicar taxa fixa junto com x usando parênteses indevidos; inverter sinal da desigualdade.",
+      "estrategiaDidatica": "Definir quem é x e traduzir em blocos (fixo = isolado; por unidade = multiplica x).",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_A_COG_1",
+          "grauCorrespondencia": "AMPLIADA",
+          "observacao": "BNCC exige também resolução explícita"
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D30",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D34",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Identificar um sistema de equações do 1º grau que expressa um problema.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 300,
+      "faixaSaebMax": 350,
+      "oQueCai": "Modelagem e resolução de problemas clássicos com 2 incógnitas e 2 condições.",
+      "oQueNaoCai": "Sistemas 3x3 ou escalonamento matricial.",
+      "errosTipicosResumo": "Misturar coeficientes de quantidade e valor; responder a incógnita trocada.",
+      "estrategiaDidatica": "Separar Equação 1 (quantidade de objetos) e Equação 2 (valor/rodas/pontos).",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_A_COG_2",
+          "grauCorrespondencia": "AMPLIADA",
+          "observacao": "BNCC exige também resolução explícita"
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D33",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D35",
+      "eixoOuTopico": "Tema III - Números e Operações / Álgebra e Funções",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Identificar a relação entre as representações algébrica e geométrica de um sistema de equações do 1º grau.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 325,
+      "faixaSaebMax": 375,
+      "oQueCai": "Ponto de interseção (x, y) de duas retas concorrentes como solução simultânea do sistema.",
+      "oQueNaoCai": "Discussão por determinantes (Cramer) de sistemas SPI/SI complexos.",
+      "errosTipicosResumo": "Inverter (x, y) para (y, x); confundir solução com corte nos eixos ou copiar termos independentes.",
+      "estrategiaDidatica": "A solução é o cruzamento das retas e precisa validar as duas equações simultaneamente.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_A_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D9",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D34",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D36",
+      "eixoOuTopico": "Tema IV - Tratamento da Informação",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Resolver problema envolvendo informações apresentadas em tabelas e/ou gráficos.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 225,
+      "faixaSaebMax": 325,
+      "oQueCai": "Extração e cálculo (diferença, variação, soma, média, %) em tabelas duplas e gráficos compostos.",
+      "oQueNaoCai": "Estatística inferencial ou testes de hipótese.",
+      "errosTipicosResumo": "Ler barra da legenda errada; ignorar queda em uma categoria ao calcular saldo total.",
+      "estrategiaDidatica": "Transcrever valores relevantes verificando legenda e unidade antes de operar.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_E_COG_2",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D37",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D37",
+      "eixoOuTopico": "Tema IV - Tratamento da Informação",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Associar informações apresentadas em listas e/ou tabelas simples aos gráficos que as representam e vice-versa.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 225,
+      "faixaSaebMax": 300,
+      "oQueCai": "Transcodificação fiel entre tabela/lista e gráfico de colunas, linhas ou setores.",
+      "oQueNaoCai": "Construção manual com transferidor.",
+      "errosTipicosResumo": "Conferir apenas o maior valor sem validar categorias intermediárias e menores.",
+      "estrategiaDidatica": "Eliminação em 3 pontos: maior valor, menor valor e categoria intermediária (soma = 100%).",
+      "deParaBncc": [
+        {
+          "codigoBncc": "EIXO_E_COG_1",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D27",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D28",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D1",
+      "eixoOuTopico": "Tópico I - Procedimentos de Leitura",
+      "eixoCognitivo": "A",
+      "descricaoOficial": "Localizar informações explícitas em um texto.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 125,
+      "faixaSaebMax": 175,
+      "oQueCai": "Dados literais (quem, onde, quando, por que) em textos curtos ou médios com leve paráfrase.",
+      "oQueNaoCai": "Conhecimento prévio externo fora do texto.",
+      "errosTipicosResumo": "Responder por chute de memória sem voltar ao parágrafo; misturar palavras-chave de outro trecho.",
+      "estrategiaDidatica": "Hábito de 'voltar e sublinhar a prova' no parágrafo exato.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_A_LOCALIZAR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D2",
+      "eixoOuTopico": "Tópico IV - Coerência e Coesão no Processamento do Texto",
+      "eixoCognitivo": "B",
+      "descricaoOficial": "Estabelecer relações entre partes de um texto, identificando repetições ou substituições que contribuem para a continuidade de um texto.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 175,
+      "faixaSaebMax": 250,
+      "oQueCai": "Coesão referencial: pronomes pessoais, possessivos, demonstrativos, advérbios de lugar e sinônimos.",
+      "oQueNaoCai": "Classificação gramatical de tipos de pronomes.",
+      "errosTipicosResumo": "Ligar o pronome ao substantivo fisicamente mais próximo ignorando o sentido.",
+      "estrategiaDidatica": "Técnica do 'Troca e Confere' substituindo o pronome por cada alternativa na frase.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_B_ANALISAR_INFERIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D1",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D3",
+      "eixoOuTopico": "Tópico I - Procedimentos de Leitura",
+      "eixoCognitivo": "B",
+      "descricaoOficial": "Inferir o sentido de uma palavra ou expressão.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 175,
+      "faixaSaebMax": 250,
+      "oQueCai": "Significado contextual de palavras pouco comuns, polissêmicas ou expressões figuradas.",
+      "oQueNaoCai": "Definições isoladas de dicionário ou nomes técnicos de figuras de linguagem.",
+      "errosTipicosResumo": "Escolher o sentido literal de expressão figurada (ex.: 'frio na barriga' = ar-condicionado).",
+      "estrategiaDidatica": "Teste da Substituição na frase inteira conferindo pistas do parágrafo.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_B_ANALISAR_INFERIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D1",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D6",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D4",
+      "eixoOuTopico": "Tópico I - Procedimentos de Leitura",
+      "eixoCognitivo": "B",
+      "descricaoOficial": "Inferir uma informação implícita em um texto.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 175,
+      "faixaSaebMax": 250,
+      "oQueCai": "Conclusões não escritas literalmente, sustentadas por pistas textuais (sentimentos, intenções, motivos).",
+      "oQueNaoCai": "Especulação sem lastro no suporte ou teoria literária.",
+      "errosTipicosResumo": "Apego literal (rejeitar por não estar escrito) ou extrapolação sem pistas.",
+      "estrategiaDidatica": "Fórmula: Pista do Texto + Conhecimento de Mundo = Conclusão.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_B_ANALISAR_INFERIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D3",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D5",
+      "eixoOuTopico": "Tópico II - Implicações do Suporte, do Gênero e/ou do Enunciador",
+      "eixoCognitivo": "B",
+      "descricaoOficial": "Interpretar texto com auxílio de material gráfico diverso (propagandas, quadrinhos, foto, etc.).",
+      "ineditaBncc": false,
+      "faixaSaebMin": 150,
+      "faixaSaebMax": 225,
+      "oQueCai": "Integração obrigatória entre texto verbal e imagens em tirinhas, HQs, cartazes, infográficos e capas.",
+      "oQueNaoCai": "Teoria de design gráfico ou história da arte.",
+      "errosTipicosResumo": "Ler apenas os balões ignorando a expressão facial ou ação desenhada.",
+      "estrategiaDidatica": "Leitura em duas camadas: observar a cena muda primeiro e depois cruzar com as falas.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_B_ANALISAR_INFERIR",
+          "grauCorrespondencia": "AMPLIADA",
+          "observacao": "Ampliado com gêneros digitais multissemióticos"
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D1",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D6",
+      "eixoOuTopico": "Tópico I - Procedimentos de Leitura",
+      "eixoCognitivo": "B",
+      "descricaoOficial": "Identificar o tema de um texto.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 150,
+      "faixaSaebMax": 225,
+      "oQueCai": "Assunto central/global de notícias, textos informativos, fábulas, poemas e crônicas.",
+      "oQueNaoCai": "Identificação de tese argumentativa (9º ano).",
+      "errosTipicosResumo": "Reducionismo (marcar detalhe isolado de uma frase como assunto principal) ou generalização excessiva.",
+      "estrategiaDidatica": "Cruzar título + 1º parágrafo + palavras que se repetem no texto todo.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_B_ANALISAR_INFERIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D1",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D9",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D7",
+      "eixoOuTopico": "Tópico IV - Coerência e Coesão no Processamento do Texto",
+      "eixoCognitivo": "B",
+      "descricaoOficial": "Identificar o conflito gerador do enredo e os elementos que constroem a narrativa.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 175,
+      "faixaSaebMax": 250,
+      "oQueCai": "Personagens, narrador (1ª/3ª pessoa), tempo, espaço, desfecho e conflito gerador.",
+      "oQueNaoCai": "Escolas literárias ou discurso indireto livre complexo.",
+      "errosTipicosResumo": "Confundir conflito gerador com situação inicial (rotina) ou desfecho.",
+      "estrategiaDidatica": "4 degraus da narrativa: normalidade → evento que muda tudo (conflito) → busca → desfecho.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_B_ANALISAR_INFERIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D2",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D8",
+      "eixoOuTopico": "Tópico IV - Coerência e Coesão no Processamento do Texto",
+      "eixoCognitivo": "B",
+      "descricaoOficial": "Estabelecer relação causa/consequência entre partes e elementos do texto.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 175,
+      "faixaSaebMax": 250,
+      "oQueCai": "Identificar motivo (causa) ou efeito (consequência), com ou sem conectivo explícito.",
+      "oQueNaoCai": "Classificação sintática de orações adverbiais.",
+      "errosTipicosResumo": "Inverter causa e consequência; confundir ordem cronológica com causalidade.",
+      "estrategiaDidatica": "Testar na frase-molde: '[CAUSA] aconteceu, POR ISSO [CONSEQUÊNCIA] aconteceu'.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_B_ANALISAR_INFERIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D1",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D2",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D9",
+      "eixoOuTopico": "Tópico II - Implicações do Suporte, do Gênero e/ou do Enunciador",
+      "eixoCognitivo": "B/C",
+      "descricaoOficial": "Identificar a finalidade de textos de diferentes gêneros.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 150,
+      "faixaSaebMax": 225,
+      "oQueCai": "Função social (informar, instruir, convencer, alertar, divertir, convidar, narrar, emocionar).",
+      "oQueNaoCai": "Tipologias textuais acadêmicas por nome técnico.",
+      "errosTipicosResumo": "Confundir finalidade (para que serve) com tema (sobre o que fala); confundir campanha com anúncio comercial.",
+      "estrategiaDidatica": "Perguntar 'Por que alguém escreveu isso e onde circula?' associando a verbos de ação claros.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_B_ANALISAR_INFERIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D1",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D5",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D10",
+      "eixoOuTopico": "Tópico VI - Variação Linguística",
+      "eixoCognitivo": "C",
+      "descricaoOficial": "Identificar as marcas linguísticas que evidenciam o locutor e o interlocutor de um texto.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 175,
+      "faixaSaebMax": 250,
+      "oQueCai": "Registros formal, informal/coloquial, regional, gírias, técnico/científico ou infantil sem preconceito linguístico.",
+      "oQueNaoCai": "Nomenclatura sociolinguística (diatópica/diastrática).",
+      "errosTipicosResumo": "Rotular informal/regional como 'errado'; confundir locutor e interlocutor.",
+      "estrategiaDidatica": "Metáfora da roupa adequada ao ambiente e grifo de palavras-pista.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_C_AVALIAR_REFLETIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D9",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D11",
+      "eixoOuTopico": "Tópico I - Procedimentos de Leitura",
+      "eixoCognitivo": "C",
+      "descricaoOficial": "Distinguir um fato da opinião relativa a esse fato.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 200,
+      "faixaSaebMax": 275,
+      "oQueCai": "Separar acontecimento verificável de julgamento de valor (adjetivos avaliativos, advérbios e verbos de opinião).",
+      "oQueNaoCai": "Epistemologia filosófica.",
+      "errosTipicosResumo": "Achar que frase com a qual o aluno concorda é fato; confundir categoria de concurso com opinião.",
+      "estrategiaDidatica": "Detector de Opinião + teste: 'Dá para provar com câmera/régua/calendário ou alguém pode discordar?'.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_C_AVALIAR_REFLETIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D4",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D6",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D12",
+      "eixoOuTopico": "Tópico IV - Coerência e Coesão no Processamento do Texto",
+      "eixoCognitivo": "B",
+      "descricaoOficial": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios, etc.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 200,
+      "faixaSaebMax": 275,
+      "oQueCai": "Valor contextual de conectivos: tempo, lugar, modo, oposição, causa, finalidade, condição, adição, conclusão.",
+      "oQueNaoCai": "Decorar tabelas isoladas de conjunções.",
+      "errosTipicosResumo": "Olhar palavra vizinha em vez do conectivo destacado; confundir oposição (porém) com tempo/finalidade.",
+      "estrategiaDidatica": "Agrupar em famílias de sentido e aplicar substituição por conectivo familiar (porém = mas).",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_B_ANALISAR_INFERIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D8",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D13",
+      "eixoOuTopico": "Tópico V - Relações entre Recursos Expressivos e Efeitos de Sentido",
+      "eixoCognitivo": "C",
+      "descricaoOficial": "Identificar efeitos de ironia ou humor em textos variados.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 200,
+      "faixaSaebMax": 275,
+      "oQueCai": "Quebra de expectativa, duplo sentido/trocadilho, literalidade ingênua ou contraste fala/ação.",
+      "oQueNaoCai": "Sátira política densa ou ironia machadiana.",
+      "errosTipicosResumo": "Marcar resumo de fato comum da história sem apontar o ponto exato da quebra de expectativa.",
+      "estrategiaDidatica": "Perguntar 'O que esperávamos vs. o que surpreendeu?' e listar os dois sentidos nos trocadilhos.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_C_AVALIAR_REFLETIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D4",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D5",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D14",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D14",
+      "eixoOuTopico": "Tópico V - Relações entre Recursos Expressivos e Efeitos de Sentido",
+      "eixoCognitivo": "B/C",
+      "descricaoOficial": "Identificar o efeito de sentido decorrente do uso da pontuação e de outras notações.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 175,
+      "faixaSaebMax": 250,
+      "oQueCai": "Efeito expressivo de !, ?, ..., aspas, travessão, negrito, itálico e CAIXA ALTA.",
+      "oQueNaoCai": "Regras prescritivas de vírgula ou crase.",
+      "errosTipicosResumo": "Responder função escolar genérica ('termina frase') em vez do efeito emocional/expressivo na cena.",
+      "estrategiaDidatica": "Ler em voz alta com e sem o sinal para ouvir mudança de emoção/entonação.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_C_AVALIAR_REFLETIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D4",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D15",
+      "eixoOuTopico": "Tópico III - Relação entre Textos",
+      "eixoCognitivo": "B/C",
+      "descricaoOficial": "Reconhecer diferentes formas de tratar uma informação na comparação de textos que tratam do mesmo tema, em função das condições em que ele foi produzido e daquelas em que será recebido.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 200,
+      "faixaSaebMax": 275,
+      "oQueCai": "Comparação de Texto 1 e Texto 2 sobre mesmo tema (semelhança temática e diferenças de gênero, objetivo e linguagem).",
+      "oQueNaoCai": "Confronto de teses argumentativas antagônicas complexas.",
+      "errosTipicosResumo": "Marcar característica verdadeira apenas para 1 texto; confundir diferença de gênero com contradição.",
+      "estrategiaDidatica": "Quadro comparativo de 3 linhas: Assunto | Finalidade | Linguagem.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_B_ANALISAR_INFERIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        },
+        {
+          "codigoBncc": "PROC_C_AVALIAR_REFLETIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D6",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D9",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D10",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D1",
+      "eixoOuTopico": "Tópico I - Procedimentos de Leitura",
+      "eixoCognitivo": "A",
+      "descricaoOficial": "Localizar informações explícitas em um texto.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 175,
+      "faixaSaebMax": 225,
+      "oQueCai": "Dados objetivos em textos densos (reportagens, divulgação científica, crônicas) com paráfrase.",
+      "oQueNaoCai": "Memória externa fora do suporte.",
+      "errosTipicosResumo": "Atribuir dado verdadeiro ao recorte errado ou ignorar ressalvas ('apesar de').",
+      "estrategiaDidatica": "Scanning dirigido conferindo quem, quando e sob qual condição.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_A_LOCALIZAR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D1",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D2",
+      "eixoOuTopico": "Tópico IV - Coerência e Coesão no Processamento do Texto",
+      "eixoCognitivo": "B",
+      "descricaoOficial": "Estabelecer relações entre partes de um texto, identificando repetições ou substituições que contribuem para a continuidade de um texto.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 225,
+      "faixaSaebMax": 300,
+      "oQueCai": "Pronomes relativos, oblíquos, elipses e encapsulamento anafórico ('essa prática', 'isso').",
+      "oQueNaoCai": "Classificação sintática do pronome relativo.",
+      "errosTipicosResumo": "No encapsulamento, marcar apenas o último substantivo da frase anterior em vez da ideia inteira.",
+      "estrategiaDidatica": "Perguntar 'Qual acontecimento inteiro essa expressão resume?'.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_B_ANALISAR_INFERIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D1",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D3",
+      "eixoOuTopico": "Tópico I - Procedimentos de Leitura",
+      "eixoCognitivo": "B",
+      "descricaoOficial": "Inferir o sentido de uma palavra ou expressão.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 225,
+      "faixaSaebMax": 300,
+      "oQueCai": "Vocabulário formal menos usual, metáforas, conotação e polissemia em crônicas e artigos.",
+      "oQueNaoCai": "Definições isoladas de dicionário ou nomes técnicos de tropos.",
+      "errosTipicosResumo": "Apego ao sentido denotativo ignorando a metáfora ('cobrar juros altos' = boleto escolar).",
+      "estrategiaDidatica": "Janela de 3 frases + identificação do tom positivo/negativo + Teste da Substituição.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_B_ANALISAR_INFERIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D1",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D6",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D4",
+      "eixoOuTopico": "Tópico I - Procedimentos de Leitura",
+      "eixoCognitivo": "B",
+      "descricaoOficial": "Inferir uma informação implícita em um texto.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 250,
+      "faixaSaebMax": 325,
+      "oQueCai": "Pressupostos, subentendidos, críticas veladas e intenções em crônicas, charges e artigos.",
+      "oQueNaoCai": "Interpretações subjetivas sem evidência textual.",
+      "errosTipicosResumo": "Extrapolação radical ('sempre/nunca') ou apego literal.",
+      "estrategiaDidatica": "Regra da Pista Obrigatória: exigir pelo menos duas pistas concretas do texto.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_B_ANALISAR_INFERIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D3",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D5",
+      "eixoOuTopico": "Tópico II - Implicações do Suporte, do Gênero e/ou do Enunciador",
+      "eixoCognitivo": "B",
+      "descricaoOficial": "Interpretar texto com auxílio de material gráfico diverso (propagandas, quadrinhos, foto, etc.).",
+      "ineditaBncc": false,
+      "faixaSaebMin": 200,
+      "faixaSaebMax": 275,
+      "oQueCai": "Charges sociais/políticas, cartuns, publicidade e infográficos jornalísticos.",
+      "oQueNaoCai": "Cálculos estatísticos avançados.",
+      "errosTipicosResumo": "Apenas descrever o desenho sem captar a crítica nascida do contraste imagem + frase.",
+      "estrategiaDidatica": "Roteiro de 3 perguntas: o que diz? o que mostra? que crítica nasce do choque entre os dois?",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_B_ANALISAR_INFERIR",
+          "grauCorrespondencia": "AMPLIADA",
+          "observacao": "BNCC amplia para memes e infográficos digitais"
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D5",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D6",
+      "eixoOuTopico": "Tópico I - Procedimentos de Leitura",
+      "eixoCognitivo": "B",
+      "descricaoOficial": "Identificar o tema de um texto.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 200,
+      "faixaSaebMax": 275,
+      "oQueCai": "Síntese global do assunto em reportagens, artigos, crônicas e textos científicos.",
+      "oQueNaoCai": "Resumo formal ou fichamento.",
+      "errosTipicosResumo": "Confundir abertura ilustrativa com tema central; confundir tema neutro com tese opinativa.",
+      "estrategiaDidatica": "Tema = sintagma nominal neutro; Tese = frase com posicionamento.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_B_ANALISAR_INFERIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D1",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D7",
+      "eixoOuTopico": "Tópico IV - Coerência e Coesão no Processamento do Texto",
+      "eixoCognitivo": "B",
+      "descricaoOficial": "Identificar a tese de um texto.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 275,
+      "faixaSaebMax": 350,
+      "oQueCai": "Posicionamento central defendido pelo autor em artigos de opinião, editoriais, cartas e resenhas.",
+      "oQueNaoCai": "Identificação de tese em textos puramente instrucionais/narrativos.",
+      "errosTipicosResumo": "Marcar contra-argumento citado pelo autor (antes do 'mas') como se fosse a tese dele; confundir tema ou argumento com tese.",
+      "estrategiaDidatica": "Regra '[TESE] PORQUE [ARGUMENTOS]' e atenção máxima às viradas após adversativas.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_B_ANALISAR_INFERIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D9",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D14",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D8",
+      "eixoOuTopico": "Tópico IV - Coerência e Coesão no Processamento do Texto",
+      "eixoCognitivo": "B/C",
+      "descricaoOficial": "Estabelecer relação entre a tese e os argumentos oferecidos para sustentá-la.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 275,
+      "faixaSaebMax": 350,
+      "oQueCai": "Identificar qual dado, fala de autoridade, exemplo ou nexo causal comprova a tese defendida.",
+      "oQueNaoCai": "Classificação latina de falácias lógicas.",
+      "errosTipicosResumo": "Escolher mera reafirmação circular da tese ou contextualização histórica sem força probatória.",
+      "estrategiaDidatica": "Pergunta-teste: 'Qual frase responde diretamente à pergunta: Qual é a prova disso?'.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_B_ANALISAR_INFERIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        },
+        {
+          "codigoBncc": "PROC_C_AVALIAR_REFLETIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D7",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D9",
+      "eixoOuTopico": "Tópico IV - Coerência e Coesão no Processamento do Texto",
+      "eixoCognitivo": "B",
+      "descricaoOficial": "Diferenciar as partes principais das secundárias em um texto.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 250,
+      "faixaSaebMax": 325,
+      "oQueCai": "Hierarquia semântica: informação nuclear vs. detalhes, exemplos ou comentários entre travessões/parênteses.",
+      "oQueNaoCai": "Análise sintática de oração principal vs. subordinada.",
+      "errosTipicosResumo": "Achar que detalhe curioso ou primeira frase é sempre principal.",
+      "estrategiaDidatica": "Teste do Corte (Tesoura): se apagar o trecho, o texto ainda cumpre seu objetivo central?",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_B_ANALISAR_INFERIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D6",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D10",
+      "eixoOuTopico": "Tópico IV - Coerência e Coesão no Processamento do Texto",
+      "eixoCognitivo": "B",
+      "descricaoOficial": "Identificar o conflito gerador do enredo e os elementos que constroem a narrativa.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 225,
+      "faixaSaebMax": 300,
+      "oQueCai": "Conflito gerador, clímax, desfecho e foco narrativo (1ª vs. 3ª pessoa) em contos e crônicas.",
+      "oQueNaoCai": "Escolas literárias ou biografia de autores.",
+      "errosTipicosResumo": "Confundir fala em 1ª pessoa dentro de diálogo com narrador em 1ª pessoa; confundir conflito com desfecho.",
+      "estrategiaDidatica": "Observar verbos FORA dos diálogos para identificar o narrador.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_B_ANALISAR_INFERIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D2",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D11",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D11",
+      "eixoOuTopico": "Tópico IV - Coerência e Coesão no Processamento do Texto",
+      "eixoCognitivo": "B",
+      "descricaoOficial": "Estabelecer relação causa/consequência entre partes e elementos do texto.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 225,
+      "faixaSaebMax": 300,
+      "oQueCai": "Nexos causais em textos informativos/científicos, inclusive implícitos ou com ordem invertida.",
+      "oQueNaoCai": "Classificação sintática de orações causais/consecutivas.",
+      "errosTipicosResumo": "Inverter causa e efeito quando o texto abre pela consequência e explica a causa depois.",
+      "estrategiaDidatica": "Ordenar a cadeia lógica Origem (Causa) → Efeito (Consequência).",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_B_ANALISAR_INFERIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D2",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D12",
+      "eixoOuTopico": "Tópico II - Implicações do Suporte, do Gênero e/ou do Enunciador",
+      "eixoCognitivo": "B/C",
+      "descricaoOficial": "Identificar a finalidade de textos de diferentes gêneros.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 200,
+      "faixaSaebMax": 275,
+      "oQueCai": "Notícia, reportagem, artigo de opinião, resenha crítica, divulgação científica, regulamento, crônica e campanha.",
+      "oQueNaoCai": "Decoreba classificatória sem função concreta.",
+      "errosTipicosResumo": "Confundir resenha (avalia) com sinopse (só resume), ou artigo de opinião com notícia.",
+      "estrategiaDidatica": "Cruzar suporte/fonte com presença ou ausência de juízo de valor.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_B_ANALISAR_INFERIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D9",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D13",
+      "eixoOuTopico": "Tópico VI - Variação Linguística",
+      "eixoCognitivo": "C",
+      "descricaoOficial": "Identificar as marcas linguísticas que evidenciam o locutor e o interlocutor de um texto.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 225,
+      "faixaSaebMax": 300,
+      "oQueCai": "Registros formal, informal, técnico-jurídico/científico, regional, geracional e histórico.",
+      "oQueNaoCai": "Julgamento normativo preconceituoso ou teoria sociolinguística.",
+      "errosTipicosResumo": "Confundir linguagem técnica/jurídica com poética ou regional; achar variação sinônimo de erro.",
+      "estrategiaDidatica": "Triângulo de adequação: Locutor + Interlocutor + Gênero/Situação.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_C_AVALIAR_REFLETIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D12",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D14",
+      "eixoOuTopico": "Tópico I - Procedimentos de Leitura",
+      "eixoCognitivo": "C",
+      "descricaoOficial": "Distinguir um fato da opinião relativa a esse fato.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 250,
+      "faixaSaebMax": 325,
+      "oQueCai": "Fatos verificáveis vs. juízos de valor, inclusive opiniões impessoais redigidas em 3ª pessoa.",
+      "oQueNaoCai": "Discussão filosófica sobre objetividade absoluta.",
+      "errosTipicosResumo": "Achar que só existe opinião com 'eu acho' em 1ª pessoa, ignorando adjetivos avaliativos em 3ª pessoa.",
+      "estrategiaDidatica": "Caçar modalizadores avaliativos escondidos em frases impessoais (indispensável, precipitado, desastroso).",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_C_AVALIAR_REFLETIR",
+          "grauCorrespondencia": "AMPLIADA",
+          "observacao": "BNCC conecta com modalização"
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D9",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D15",
+      "eixoOuTopico": "Tópico IV - Coerência e Coesão no Processamento do Texto",
+      "eixoCognitivo": "B",
+      "descricaoOficial": "Estabelecer relações lógico-discursivas presentes no texto, marcadas por conjunções, advérbios, etc.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 250,
+      "faixaSaebMax": 325,
+      "oQueCai": "Concessão (embora, ainda que), adversidade, conclusão, finalidade, condição, proporção e causa.",
+      "oQueNaoCai": "Tabela decorada fora de contexto.",
+      "errosTipicosResumo": "Confundir concessão ('embora') com causa ou condição — campeão de erro no 9º ano.",
+      "estrategiaDidatica": "Substituição por conectivo cotidiano: embora = mesmo que; contudo = mas; visto que = porque.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_B_ANALISAR_INFERIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D11",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D16",
+      "eixoOuTopico": "Tópico V - Relações entre Recursos Expressivos e Efeitos de Sentido",
+      "eixoCognitivo": "C",
+      "descricaoOficial": "Identificar efeitos de ironia ou humor em textos variados.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 250,
+      "faixaSaebMax": 325,
+      "oQueCai": "Ironia crítica em crônicas, charges e artigos; quebra de expectativa e exagero humorístico.",
+      "oQueNaoCai": "Classificação literária de sátiras clássicas.",
+      "errosTipicosResumo": "Leitura literal da ironia (levar a sério elogio irônico sobre obra atrasada ou problema social).",
+      "estrategiaDidatica": "Alarme de curto-circuito semântico: elogio colado a situação absurda = sentido oposto (ironia).",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_C_AVALIAR_REFLETIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D4",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D17",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D18",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D17",
+      "eixoOuTopico": "Tópico V - Relações entre Recursos Expressivos e Efeitos de Sentido",
+      "eixoCognitivo": "C",
+      "descricaoOficial": "Reconhecer o efeito de sentido decorrente do uso da pontuação e de outras notações.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 250,
+      "faixaSaebMax": 325,
+      "oQueCai": "Aspas de ironia/distanciamento, parênteses/travessões comentadores, reticências e pergunta retórica.",
+      "oQueNaoCai": "Regras normativas desvinculadas de sentido.",
+      "errosTipicosResumo": "Reduzir toda aspa a citação/fala literal, ignorando aspas de ironia ou distanciamento crítico.",
+      "estrategiaDidatica": "Mapear os 3 usos de aspas no SAEB: citação, destaque/gíria e ironia.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_C_AVALIAR_REFLETIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D4",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D18",
+      "eixoOuTopico": "Tópico V - Relações entre Recursos Expressivos e Efeitos de Sentido",
+      "eixoCognitivo": "C",
+      "descricaoOficial": "Reconhecer o efeito de sentido decorrente da escolha de uma determinada palavra ou expressão.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 275,
+      "faixaSaebMax": 350,
+      "oQueCai": "Carga valorativa/ideológica, metáfora expressiva, hipérbole, eufemismo e antítese.",
+      "oQueNaoCai": "Exigir nome grego da figura de linguagem sem foco no efeito.",
+      "errosTipicosResumo": "Responder sentido literal isolado ('avalanche' = neve/clima) sem explicar o efeito de excesso/impacto.",
+      "estrategiaDidatica": "Pergunta de laboratório: 'O que a frase perderia de força ou crítica com uma palavra neutra?'.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_C_AVALIAR_REFLETIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D3",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D4",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D19",
+      "eixoOuTopico": "Tópico V - Relações entre Recursos Expressivos e Efeitos de Sentido",
+      "eixoCognitivo": "C",
+      "descricaoOficial": "Reconhecer o efeito de sentido decorrente da exploração de recursos ortográficos e/ou morfossintáticos.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 275,
+      "faixaSaebMax": 350,
+      "oQueCai": "Imperativo persuasivo, diminutivo irônico/pejorativo, repetição enfática, 'nós' inclusivo, tempos verbais e alongamentos.",
+      "oQueNaoCai": "Análise morfossintática mecânica (ex.: transitividade verbal isolada).",
+      "errosTipicosResumo": "Achar que repetição intencional é falta de vocabulário; confundir 'nós' inclusivo com 'eu'.",
+      "estrategiaDidatica": "Dominar os 5 campeões do D19: imperativo, diminutivo irônico, repetição enfática, 'nós' inclusivo e alongamento.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_C_AVALIAR_REFLETIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D4",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D20",
+      "eixoOuTopico": "Tópico III - Relação entre Textos",
+      "eixoCognitivo": "B/C",
+      "descricaoOficial": "Reconhecer diferentes formas de tratar uma informação na comparação de textos que tratam do mesmo tema, em função das condições em que ele foi produzido e daquelas em que será recebido.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 275,
+      "faixaSaebMax": 350,
+      "oQueCai": "Comparação de gênero, suporte, público-alvo, tom (objetivo vs. poético/irônico) e recorte entre dois textos.",
+      "oQueNaoCai": "Historiografia externa fora das pistas do suporte.",
+      "errosTipicosResumo": "Confundir diferença de linguagem/gênero com contradição factual; inverter características entre Texto 1 e 2.",
+      "estrategiaDidatica": "Cruzar 4 variáveis: Gênero | Finalidade | Tom/Linguagem | Aspecto destacado.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_B_ANALISAR_INFERIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        },
+        {
+          "codigoBncc": "PROC_C_AVALIAR_REFLETIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D5",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D12",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D13",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_2001",
+      "codigo": "D21",
+      "eixoOuTopico": "Tópico III - Relação entre Textos",
+      "eixoCognitivo": "C",
+      "descricaoOficial": "Reconhecer posições distintas entre duas ou mais opiniões relativas ao mesmo fato ou ao mesmo tema.",
+      "ineditaBncc": false,
+      "faixaSaebMin": 275,
+      "faixaSaebMax": 350,
+      "oQueCai": "Comparação de pontos de vista/teses (opostas, convergentes ou complementares) sobre um mesmo tema.",
+      "oQueNaoCai": "Julgar qual autor 'está certo'.",
+      "errosTipicosResumo": "Misturar opinião pessoal do aluno; chamar divergência direta de complementaridade ou neutralidade.",
+      "estrategiaDidatica": "Resumir cada texto em 1 linha de posicionamento (A favor vs. Contra) antes de ler as alternativas.",
+      "deParaBncc": [
+        {
+          "codigoBncc": "PROC_C_AVALIAR_REFLETIR",
+          "grauCorrespondencia": "DIRETA",
+          "observacao": null
+        }
+      ],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D7",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D8",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "EIXO_N_COG_1",
+      "eixoOuTopico": "Eixo N - Números",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Eixo N - Números — Eixo Cognitivo 1: Compreender e aplicar conceitos e procedimentos.",
+      "ineditaBncc": false,
+      "faixaSaebMin": null,
+      "faixaSaebMax": null,
+      "oQueCai": null,
+      "oQueNaoCai": null,
+      "errosTipicosResumo": null,
+      "estrategiaDidatica": null,
+      "deParaBncc": [],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "EIXO_N_COG_2",
+      "eixoOuTopico": "Eixo N - Números",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Eixo N - Números — Eixo Cognitivo 2: Resolver problemas e argumentar.",
+      "ineditaBncc": false,
+      "faixaSaebMin": null,
+      "faixaSaebMax": null,
+      "oQueCai": null,
+      "oQueNaoCai": null,
+      "errosTipicosResumo": null,
+      "estrategiaDidatica": null,
+      "deParaBncc": [],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "EIXO_A_COG_1",
+      "eixoOuTopico": "Eixo A - Álgebra",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Eixo A - Álgebra — Eixo Cognitivo 1: Compreender e aplicar conceitos e procedimentos.",
+      "ineditaBncc": false,
+      "faixaSaebMin": null,
+      "faixaSaebMax": null,
+      "oQueCai": null,
+      "oQueNaoCai": null,
+      "errosTipicosResumo": null,
+      "estrategiaDidatica": null,
+      "deParaBncc": [],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "EIXO_A_COG_2",
+      "eixoOuTopico": "Eixo A - Álgebra",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Eixo A - Álgebra — Eixo Cognitivo 2: Resolver problemas e argumentar.",
+      "ineditaBncc": false,
+      "faixaSaebMin": null,
+      "faixaSaebMax": null,
+      "oQueCai": null,
+      "oQueNaoCai": null,
+      "errosTipicosResumo": null,
+      "estrategiaDidatica": null,
+      "deParaBncc": [],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "EIXO_G_COG_1",
+      "eixoOuTopico": "Eixo G - Geometria",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Eixo G - Geometria — Eixo Cognitivo 1: Compreender e aplicar conceitos e procedimentos.",
+      "ineditaBncc": false,
+      "faixaSaebMin": null,
+      "faixaSaebMax": null,
+      "oQueCai": null,
+      "oQueNaoCai": null,
+      "errosTipicosResumo": null,
+      "estrategiaDidatica": null,
+      "deParaBncc": [],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "EIXO_G_COG_2",
+      "eixoOuTopico": "Eixo G - Geometria",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Eixo G - Geometria — Eixo Cognitivo 2: Resolver problemas e argumentar.",
+      "ineditaBncc": false,
+      "faixaSaebMin": null,
+      "faixaSaebMax": null,
+      "oQueCai": null,
+      "oQueNaoCai": null,
+      "errosTipicosResumo": null,
+      "estrategiaDidatica": null,
+      "deParaBncc": [],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "EIXO_M_COG_1",
+      "eixoOuTopico": "Eixo M - Grandezas e Medidas",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Eixo M - Grandezas e Medidas — Eixo Cognitivo 1: Compreender e aplicar conceitos e procedimentos.",
+      "ineditaBncc": false,
+      "faixaSaebMin": null,
+      "faixaSaebMax": null,
+      "oQueCai": null,
+      "oQueNaoCai": null,
+      "errosTipicosResumo": null,
+      "estrategiaDidatica": null,
+      "deParaBncc": [],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "EIXO_M_COG_2",
+      "eixoOuTopico": "Eixo M - Grandezas e Medidas",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Eixo M - Grandezas e Medidas — Eixo Cognitivo 2: Resolver problemas e argumentar.",
+      "ineditaBncc": false,
+      "faixaSaebMin": null,
+      "faixaSaebMax": null,
+      "oQueCai": null,
+      "oQueNaoCai": null,
+      "errosTipicosResumo": null,
+      "estrategiaDidatica": null,
+      "deParaBncc": [],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "EIXO_E_COG_1",
+      "eixoOuTopico": "Eixo E - Probabilidade e Estatística",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Eixo E - Probabilidade e Estatística — Eixo Cognitivo 1: Compreender e aplicar conceitos e procedimentos.",
+      "ineditaBncc": false,
+      "faixaSaebMin": null,
+      "faixaSaebMax": null,
+      "oQueCai": null,
+      "oQueNaoCai": null,
+      "errosTipicosResumo": null,
+      "estrategiaDidatica": null,
+      "deParaBncc": [],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "EIXO_E_COG_2",
+      "eixoOuTopico": "Eixo E - Probabilidade e Estatística",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Eixo E - Probabilidade e Estatística — Eixo Cognitivo 2: Resolver problemas e argumentar.",
+      "ineditaBncc": false,
+      "faixaSaebMin": null,
+      "faixaSaebMax": null,
+      "oQueCai": null,
+      "oQueNaoCai": null,
+      "errosTipicosResumo": null,
+      "estrategiaDidatica": null,
+      "deParaBncc": [],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "EIXO_N_COG_1",
+      "eixoOuTopico": "Eixo N - Números",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Eixo N - Números — Eixo Cognitivo 1: Compreender e aplicar conceitos e procedimentos.",
+      "ineditaBncc": false,
+      "faixaSaebMin": null,
+      "faixaSaebMax": null,
+      "oQueCai": null,
+      "oQueNaoCai": null,
+      "errosTipicosResumo": null,
+      "estrategiaDidatica": null,
+      "deParaBncc": [],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "EIXO_N_COG_2",
+      "eixoOuTopico": "Eixo N - Números",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Eixo N - Números — Eixo Cognitivo 2: Resolver problemas e argumentar.",
+      "ineditaBncc": false,
+      "faixaSaebMin": null,
+      "faixaSaebMax": null,
+      "oQueCai": null,
+      "oQueNaoCai": null,
+      "errosTipicosResumo": null,
+      "estrategiaDidatica": null,
+      "deParaBncc": [],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "EIXO_A_COG_1",
+      "eixoOuTopico": "Eixo A - Álgebra",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Eixo A - Álgebra — Eixo Cognitivo 1: Compreender e aplicar conceitos e procedimentos.",
+      "ineditaBncc": false,
+      "faixaSaebMin": null,
+      "faixaSaebMax": null,
+      "oQueCai": null,
+      "oQueNaoCai": null,
+      "errosTipicosResumo": null,
+      "estrategiaDidatica": null,
+      "deParaBncc": [],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "EIXO_A_COG_2",
+      "eixoOuTopico": "Eixo A - Álgebra",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Eixo A - Álgebra — Eixo Cognitivo 2: Resolver problemas e argumentar.",
+      "ineditaBncc": false,
+      "faixaSaebMin": null,
+      "faixaSaebMax": null,
+      "oQueCai": null,
+      "oQueNaoCai": null,
+      "errosTipicosResumo": null,
+      "estrategiaDidatica": null,
+      "deParaBncc": [],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "EIXO_G_COG_1",
+      "eixoOuTopico": "Eixo G - Geometria",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Eixo G - Geometria — Eixo Cognitivo 1: Compreender e aplicar conceitos e procedimentos.",
+      "ineditaBncc": false,
+      "faixaSaebMin": null,
+      "faixaSaebMax": null,
+      "oQueCai": null,
+      "oQueNaoCai": null,
+      "errosTipicosResumo": null,
+      "estrategiaDidatica": null,
+      "deParaBncc": [],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "EIXO_G_COG_2",
+      "eixoOuTopico": "Eixo G - Geometria",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Eixo G - Geometria — Eixo Cognitivo 2: Resolver problemas e argumentar.",
+      "ineditaBncc": false,
+      "faixaSaebMin": null,
+      "faixaSaebMax": null,
+      "oQueCai": null,
+      "oQueNaoCai": null,
+      "errosTipicosResumo": null,
+      "estrategiaDidatica": null,
+      "deParaBncc": [],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "EIXO_M_COG_1",
+      "eixoOuTopico": "Eixo M - Grandezas e Medidas",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Eixo M - Grandezas e Medidas — Eixo Cognitivo 1: Compreender e aplicar conceitos e procedimentos.",
+      "ineditaBncc": false,
+      "faixaSaebMin": null,
+      "faixaSaebMax": null,
+      "oQueCai": null,
+      "oQueNaoCai": null,
+      "errosTipicosResumo": null,
+      "estrategiaDidatica": null,
+      "deParaBncc": [],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "EIXO_M_COG_2",
+      "eixoOuTopico": "Eixo M - Grandezas e Medidas",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Eixo M - Grandezas e Medidas — Eixo Cognitivo 2: Resolver problemas e argumentar.",
+      "ineditaBncc": false,
+      "faixaSaebMin": null,
+      "faixaSaebMax": null,
+      "oQueCai": null,
+      "oQueNaoCai": null,
+      "errosTipicosResumo": null,
+      "estrategiaDidatica": null,
+      "deParaBncc": [],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "EIXO_E_COG_1",
+      "eixoOuTopico": "Eixo E - Probabilidade e Estatística",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Eixo E - Probabilidade e Estatística — Eixo Cognitivo 1: Compreender e aplicar conceitos e procedimentos.",
+      "ineditaBncc": false,
+      "faixaSaebMin": null,
+      "faixaSaebMax": null,
+      "oQueCai": null,
+      "oQueNaoCai": null,
+      "errosTipicosResumo": null,
+      "estrategiaDidatica": null,
+      "deParaBncc": [],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "EIXO_E_COG_2",
+      "eixoOuTopico": "Eixo E - Probabilidade e Estatística",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Eixo E - Probabilidade e Estatística — Eixo Cognitivo 2: Resolver problemas e argumentar.",
+      "ineditaBncc": false,
+      "faixaSaebMin": null,
+      "faixaSaebMax": null,
+      "oQueCai": null,
+      "oQueNaoCai": null,
+      "errosTipicosResumo": null,
+      "estrategiaDidatica": null,
+      "deParaBncc": [],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "BNCC-MT5-A",
+      "eixoOuTopico": "Eixo A - Álgebra",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Álgebra no 5º ano: sequências recursivas, propriedades da igualdade e partilha em duas partes proporcionais.",
+      "ineditaBncc": true,
+      "faixaSaebMin": 225,
+      "faixaSaebMax": 300,
+      "oQueCai": "Sequências numéricas/figurais recursivas; propriedade da igualdade (balança); partilha desigual/proporcional.",
+      "oQueNaoCai": "Equações formais com manipulação de x nos dois membros ou números negativos.",
+      "errosTipicosResumo": "Na partilha 'um recebe o dobro', dividir o total por 2 em vez de 3; na igualdade, somar apenas um lado.",
+      "estrategiaDidatica": "Modelo visual de caixinhas/partes iguais e metáfora da balança em equilíbrio.",
+      "deParaBncc": [],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D20",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "BNCC-MT5-E",
+      "eixoOuTopico": "Eixo E - Probabilidade e Estatística",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Probabilidade equiprovável no 5º ano: espaço amostral e representação fracionária da chance de eventos simples.",
+      "ineditaBncc": true,
+      "faixaSaebMin": 225,
+      "faixaSaebMax": 275,
+      "oQueCai": "Listar espaço amostral de dados, moedas e urnas; comparar chances; expressar probabilidade como fração.",
+      "oQueNaoCai": "Probabilidade condicional, eventos dependentes complexos ou arranjos.",
+      "errosTipicosResumo": "Falácia do apostador; escrever razão favoráveis/desfavoráveis em vez de favoráveis/total.",
+      "estrategiaDidatica": "Conectar diretamente ao D24: casos favoráveis no numerador sobre total de casos possíveis no denominador.",
+      "deParaBncc": [],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D24",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D20",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "BNCC-MT5-GM",
+      "eixoOuTopico": "Eixos G e M - Geometria / Grandezas e Medidas",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "1º quadrante do plano cartesiano, leitura de temperatura (°C) e volume por empilhamento de cubos unitários.",
+      "ineditaBncc": true,
+      "faixaSaebMin": 200,
+      "faixaSaebMax": 275,
+      "oQueCai": "Pares ordenados (x, y) no 1º quadrante; termômetros em °C; contagem de cubos unitários empilhados em camadas.",
+      "oQueNaoCai": "Coordenadas negativas ou fórmulas de volume de cilindros/cones.",
+      "errosTipicosResumo": "Inverter (x, y) para (y, x); esquecer cubos ocultos que sustentam a pilha.",
+      "estrategiaDidatica": "Regra 'corredor (horizontal) depois elevador (vertical)' e contagem de cubos por camadas.",
+      "deParaBncc": [],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D1",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D20",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "BNCC-MT5-N",
+      "eixoOuTopico": "Eixo N - Números",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Multiplicação e divisão simples de decimais por naturais, frações equivalentes e frações maiores que a unidade.",
+      "ineditaBncc": true,
+      "faixaSaebMin": 225,
+      "faixaSaebMax": 300,
+      "oQueCai": "Multiplicar/dividir valor decimal ou monetário por natural simples; frações equivalentes e impróprias (> 1).",
+      "oQueNaoCai": "Divisão de decimal por decimal com 3 casas ou operações com radicais.",
+      "errosTipicosResumo": "Colocar resto da divisão direto após a vírgula; achar fração imprópria impossível.",
+      "estrategiaDidatica": "Uso de dinheiro (troca de reais por centavos) e barras inteiras para frações impróprias.",
+      "deParaBncc": [],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D18",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D23",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D24",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "BNCC-MT9-N",
+      "eixoOuTopico": "Eixo N - Números",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Notação científica, reconhecimento/localização de números irracionais e dízimas periódicas.",
+      "ineditaBncc": true,
+      "faixaSaebMin": 275,
+      "faixaSaebMax": 350,
+      "oQueCai": "Notação científica (1 <= a < 10); potências de base 10 com expoente inteiro; irracionais vs. dízimas periódicas.",
+      "oQueNaoCai": "Logaritmos ou expoentes irracionais.",
+      "errosTipicosResumo": "Deixar mantissa fora de [1, 10) (ex.: 45 x 10^-5); trocar sinal do expoente em números menores que 1.",
+      "estrategiaDidatica": "Regra: número grande (>=10) tem expoente positivo; pequeno (0,00...) tem expoente negativo.",
+      "deParaBncc": [],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D24",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D25",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "BNCC-MT9-A",
+      "eixoOuTopico": "Eixo A - Álgebra",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Funções no 9º ano: lei de formação, tabelas e gráficos da função afim e noções de função quadrática.",
+      "ineditaBncc": true,
+      "faixaSaebMin": 300,
+      "faixaSaebMax": 375,
+      "oQueCai": "Lei de formação f(x) = ax + b (taxa fixa b e variável a); crescimento/decrescimento; corte em y; noção de parábola.",
+      "oQueNaoCai": "Função exponencial, logarítmica, modular ou trigonométrica.",
+      "errosTipicosResumo": "Inverter taxa fixa e taxa variável; somar taxa fixa à variável antes de multiplicar por x.",
+      "estrategiaDidatica": "Conectar a corrida por aplicativo/aluguel (fixo + variável por unidade) e testar com valores pequenos.",
+      "deParaBncc": [],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D29",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D33",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "BNCC-MT9-G",
+      "eixoOuTopico": "Eixo G - Geometria",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Retas paralelas cortadas por transversal, Teorema de Tales, semelhança de triângulos e transformações geométricas.",
+      "ineditaBncc": true,
+      "faixaSaebMin": 275,
+      "faixaSaebMax": 375,
+      "oQueCai": "Ângulos em paralelas com transversal; Teorema de Tales; semelhança de triângulos (sombras/alturas); reflexão, translação e rotação.",
+      "oQueNaoCai": "Geometria projetiva ou matrizes de transformação.",
+      "errosTipicosResumo": "Igualar ângulo agudo a obtuso; usar raciocínio aditivo na semelhança; confundir sobra da base com lado total.",
+      "estrategiaDidatica": "Desenhar triângulos sobrepostos separados; em paralelas: agudos iguais, obtusos iguais, agudo + obtuso = 180°.",
+      "deParaBncc": [],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D6",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D7",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D29",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "BNCC-MT9-M",
+      "eixoOuTopico": "Eixo M - Grandezas e Medidas",
+      "eixoCognitivo": "2",
+      "descricaoOficial": "Volume de cilindro circular reto, área total de superfície e grandezas compostas (velocidade, densidade, consumo).",
+      "ineditaBncc": true,
+      "faixaSaebMin": 300,
+      "faixaSaebMax": 350,
+      "oQueCai": "Volume de cilindro (pi * r^2 * h); velocidade média, densidade demográfica e consumo.",
+      "oQueNaoCai": "Cinemática vetorial ou aceleração (MRUV).",
+      "errosTipicosResumo": "Usar diâmetro no lugar do raio na fórmula do cilindro (quadruplicando o volume); dividir tempo por distância.",
+      "estrategiaDidatica": "Unificar sólidos retos em Área da Base x Altura e ler a unidade composta como fórmula (km/h = km ÷ h).",
+      "deParaBncc": [],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D11",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D13",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D14",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "MATEMATICA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "BNCC-MT9-E",
+      "eixoOuTopico": "Eixo E - Probabilidade e Estatística",
+      "eixoCognitivo": "1",
+      "descricaoOficial": "Medidas de tendência central (média, mediana e moda), probabilidade de eventos e análise crítica de gráficos.",
+      "ineditaBncc": true,
+      "faixaSaebMin": 275,
+      "faixaSaebMax": 350,
+      "oQueCai": "Média simples/ponderada, mediana (ímpar e par) e moda; probabilidade simples e composta; gráficos enganosos.",
+      "oQueNaoCai": "Variância, desvio padrão ou distribuição normal.",
+      "errosTipicosResumo": "Calcular mediana sem ordenar os dados antes; confundir moda com maior número; dividir ponderada pelo nº de linhas.",
+      "estrategiaDidatica": "Mnemônico: Média = soma e divide; Moda = mais aparece; Mediana = meio depois da fila crescente.",
+      "deParaBncc": [],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D21",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D22",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "MATEMATICA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D36",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "PROC_A_LOCALIZAR",
+      "eixoOuTopico": "Processo Cognitivo A - Localizar / Reconhecer",
+      "eixoCognitivo": "A",
+      "descricaoOficial": "Recuperar informações explícitas e elementos formais visíveis no texto.",
+      "ineditaBncc": false,
+      "faixaSaebMin": null,
+      "faixaSaebMax": null,
+      "oQueCai": null,
+      "oQueNaoCai": null,
+      "errosTipicosResumo": null,
+      "estrategiaDidatica": null,
+      "deParaBncc": [],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "PROC_B_ANALISAR_INFERIR",
+      "eixoOuTopico": "Processo Cognitivo B - Analisar / Inferir / Relacionar",
+      "eixoCognitivo": "B",
+      "descricaoOficial": "Construir sentidos implícitos, estabelecer coesão, causa/consequência, finalidade e comparar textos.",
+      "ineditaBncc": false,
+      "faixaSaebMin": null,
+      "faixaSaebMax": null,
+      "oQueCai": null,
+      "oQueNaoCai": null,
+      "errosTipicosResumo": null,
+      "estrategiaDidatica": null,
+      "deParaBncc": [],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "PROC_C_AVALIAR_REFLETIR",
+      "eixoOuTopico": "Processo Cognitivo C - Avaliar / Refletir",
+      "eixoCognitivo": "C",
+      "descricaoOficial": "Distinguir fato de opinião, analisar efeitos de sentido expressivos, modalização e variação linguística.",
+      "ineditaBncc": false,
+      "faixaSaebMin": null,
+      "faixaSaebMax": null,
+      "oQueCai": null,
+      "oQueNaoCai": null,
+      "errosTipicosResumo": null,
+      "estrategiaDidatica": null,
+      "deParaBncc": [],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "PROC_A_LOCALIZAR",
+      "eixoOuTopico": "Processo Cognitivo A - Localizar / Reconhecer",
+      "eixoCognitivo": "A",
+      "descricaoOficial": "Recuperar informações explícitas e elementos formais visíveis no texto.",
+      "ineditaBncc": false,
+      "faixaSaebMin": null,
+      "faixaSaebMax": null,
+      "oQueCai": null,
+      "oQueNaoCai": null,
+      "errosTipicosResumo": null,
+      "estrategiaDidatica": null,
+      "deParaBncc": [],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "PROC_B_ANALISAR_INFERIR",
+      "eixoOuTopico": "Processo Cognitivo B - Analisar / Inferir / Relacionar",
+      "eixoCognitivo": "B",
+      "descricaoOficial": "Construir sentidos implícitos, estabelecer coesão, causa/consequência, finalidade e comparar textos.",
+      "ineditaBncc": false,
+      "faixaSaebMin": null,
+      "faixaSaebMax": null,
+      "oQueCai": null,
+      "oQueNaoCai": null,
+      "errosTipicosResumo": null,
+      "estrategiaDidatica": null,
+      "deParaBncc": [],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "PROC_C_AVALIAR_REFLETIR",
+      "eixoOuTopico": "Processo Cognitivo C - Avaliar / Refletir",
+      "eixoCognitivo": "C",
+      "descricaoOficial": "Distinguir fato de opinião, analisar efeitos de sentido expressivos, modalização e variação linguística.",
+      "ineditaBncc": false,
+      "faixaSaebMin": null,
+      "faixaSaebMax": null,
+      "oQueCai": null,
+      "oQueNaoCai": null,
+      "errosTipicosResumo": null,
+      "estrategiaDidatica": null,
+      "deParaBncc": [],
+      "prerequisitos": []
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "BNCC-LP5-1",
+      "eixoOuTopico": "Leitura e Multiletramento (BNCC)",
+      "eixoCognitivo": "B/C",
+      "descricaoOficial": "Multiletramento e gêneros digitais/multissemióticos no 5º ano (postagens, hashtags, emojis, infográficos e campanhas digitais).",
+      "ineditaBncc": true,
+      "faixaSaebMin": 175,
+      "faixaSaebMax": 250,
+      "oQueCai": "Leitura integrada de postagens de redes sociais, hashtags, emojis, comentários, infográficos e campanhas digitais.",
+      "oQueNaoCai": "Programação ou conceitos técnicos avançados de redes sociais.",
+      "errosTipicosResumo": "Desconsiderar função comunicativa de hashtags e emojis como se fossem mero enfeite.",
+      "estrategiaDidatica": "Analisar cada elemento da tela (autor, imagem, legenda, hashtag) como parte do sentido.",
+      "deParaBncc": [],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D5",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D9",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "BNCC-LP5-2",
+      "eixoOuTopico": "Análise Linguística/Semiótica (BNCC)",
+      "eixoCognitivo": "B/C",
+      "descricaoOficial": "Análise linguística e semiótica integrada ao sentido (valor afetivo de diminutivos/aumentativos, repetições enfáticas e imperativo).",
+      "ineditaBncc": true,
+      "faixaSaebMin": 200,
+      "faixaSaebMax": 275,
+      "oQueCai": "Efeito de sentido de diminutivos/aumentativos (carinho, desprezo, ênfase), repetições intencionais e verbos no imperativo.",
+      "oQueNaoCai": "Classificação morfológica mecânica isolada de texto.",
+      "errosTipicosResumo": "Interpretar diminutivo sempre como tamanho físico pequeno (ex.: 'cafezinho' = pouco café).",
+      "estrategiaDidatica": "Contrastar pares mínimos mostrando que o contexto define o valor afetivo/expressivo.",
+      "deParaBncc": [],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D3",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D14",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "BNCC-LP5-3",
+      "eixoOuTopico": "Produção de Textos (BNCC - Amostral)",
+      "eixoCognitivo": "C",
+      "descricaoOficial": "Produção textual de narrativa ou relato curto com adequação ao tema/gênero, progressão narrativa, coesão básica e pontuação.",
+      "ineditaBncc": true,
+      "faixaSaebMin": 175,
+      "faixaSaebMax": 275,
+      "oQueCai": "Produção de narrativa/relato curto a partir de proposta ou imagens (tema, início-meio-fim, coesão e paragrafação).",
+      "oQueNaoCai": "Dissertação argumentativa modelo ENEM.",
+      "errosTipicosResumo": "Repetição excessiva de 'aí/daí'; ausência de desfecho ou paragrafação.",
+      "estrategiaDidatica": "Rubricas curtas de autoavaliação em 4 critérios objetivos.",
+      "deParaBncc": [],
+      "prerequisitos": [
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D7",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_5_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D12",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "BNCC-LP9-1",
+      "eixoOuTopico": "Campo Jornalístico-Midiático (BNCC)",
+      "eixoCognitivo": "C",
+      "descricaoOficial": "Curadoria da informação e checagem crítica: confronto manchete vs. corpo da notícia, sensacionalismo e credibilidade de fontes.",
+      "ineditaBncc": true,
+      "faixaSaebMin": 275,
+      "faixaSaebMax": 350,
+      "oQueCai": "Diferenciar notícia, reportagem, editorial, opinião e publipost; identificar clickbait/sensacionalismo e checar fontes.",
+      "oQueNaoCai": "Teoria acadêmica da comunicação social.",
+      "errosTipicosResumo": "Acreditar na manchete sensacionalista sem confrontar com as ressalvas do corpo do texto.",
+      "estrategiaDidatica": "Confronto sistemático Manchete vs. Corpo do Texto + checklist de 3 pontos de confiabilidade.",
+      "deParaBncc": [],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D12",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D14",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "BNCC-LP9-2",
+      "eixoOuTopico": "Análise Linguística / Modalização (BNCC)",
+      "eixoCognitivo": "C",
+      "descricaoOficial": "Modalização e posicionamento enunciativo: reconhecer graus de certeza, dúvida, hipótese, obrigatoriedade e julgamento.",
+      "ineditaBncc": true,
+      "faixaSaebMin": 275,
+      "faixaSaebMax": 350,
+      "oQueCai": "Advérbios modalizadores (supostamente, certamente, lamentavelmente) e verbos auxiliares (poder, dever, precisar).",
+      "oQueNaoCai": "Classificação morfossintática isolada de advérbios.",
+      "errosTipicosResumo": "Tratar uma hipótese ('pode contribuir', 'estudo preliminar') como certeza absoluta comprovada.",
+      "estrategiaDidatica": "Comparar versões mínimas da mesma frase mudando o modalizador (vai / pode / deveria).",
+      "deParaBncc": [],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D4",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D14",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "BNCC-LP9-3",
+      "eixoOuTopico": "Multimodalidade e Gêneros Digitais (BNCC)",
+      "eixoCognitivo": "B/C",
+      "descricaoOficial": "Interpretação crítica de memes, fios/threads argumentativos, transcrições de podcasts e infográficos complexos.",
+      "ineditaBncc": true,
+      "faixaSaebMin": 225,
+      "faixaSaebMax": 325,
+      "oQueCai": "Leitura integrada de memes (expectativa vs. realidade), threads, transcrições e infográficos complexos.",
+      "oQueNaoCai": "Análise técnica de software ou design gráfico.",
+      "errosTipicosResumo": "Ignorar quebra de expectativa entre legenda e imagem ou extrapolar causas fora dos quadros.",
+      "estrategiaDidatica": "Tratar o meme como evolução contemporânea da charge: integrar imagem, legenda e referência.",
+      "deParaBncc": [],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D5",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D16",
+          "prioridade": 1
+        }
+      ]
+    },
+    {
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "tipoMatriz": "SAEB_BNCC",
+      "codigo": "BNCC-LP9-4",
+      "eixoOuTopico": "Intertextualidade (BNCC)",
+      "eixoCognitivo": "C",
+      "descricaoOficial": "Intertextualidade explícita e implícita: reconhecer diálogos entre textos, paráfrase, paródia, citação e alusão.",
+      "ineditaBncc": true,
+      "faixaSaebMin": 275,
+      "faixaSaebMax": 350,
+      "oQueCai": "Recriação de provérbios, contos, versos ou fatos em campanhas e crônicas; diferença entre paráfrase e paródia.",
+      "oQueNaoCai": "Historiografia literária avançada.",
+      "errosTipicosResumo": "Confundir paródia (subversão/humor/adaptação) com reprodução literal ou paráfrase.",
+      "estrategiaDidatica": "Regra prática: Paráfrase mantém a direção; Paródia vira ou recria para ironizar, criticar ou adaptar.",
+      "deParaBncc": [],
+      "prerequisitos": [
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D16",
+          "prioridade": 1
+        },
+        {
+          "etapa": "EF_9_ANO",
+          "disciplina": "LINGUA_PORTUGUESA",
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D20",
+          "prioridade": 1
+        }
+      ]
+    }
+  ]
+}

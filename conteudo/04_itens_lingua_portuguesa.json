@@ -1,0 +1,2849 @@
+{
+  "versaoContrato": "1.0",
+  "referencia": "Parte 4 (04C, 04D, 04G, 04H) e Parte 6 - Guia Completo SAEB",
+  "resumo": {
+    "totalItens": 44,
+    "itens5Ano": 20,
+    "itens9Ano": 24,
+    "totalAlternativas": 176,
+    "totalDistratoresDiagnosticos": 132
+  },
+  "itens": [
+    {
+      "codigoExterno": "LP-5-D1-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "INFANTIL_5_ANO",
+      "tipoSuporte": "Texto informativo curto (curiosidade científica)",
+      "suporteMarkdown": "**O cochilo das girafas**\n\nAs girafas são os animais terrestres mais altos do planeta, mas têm um hábito curioso na hora de dormir. Por viverem em áreas abertas onde podem ser atacadas por predadores, elas dormem muito pouco: em média, apenas cerca de duas horas por dia, divididas em pequenos cochilos de poucos minutos.\n\nNa maior parte das vezes, as girafas descansam em pé, o que facilita uma fuga rápida em caso de perigo. Apenas quando se sentem realmente seguras é que dobram as pernas longas, deitam no chão e apoiam o pescoço sobre o próprio corpo para dormir um pouco mais profundamente.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "De acordo com esse texto, por que as girafas costumam dormir em pé?",
+      "resolucaoComentada": "A informação aparece explicitamente no início do 2º parágrafo: 'as girafas descansam em pé, o que facilita uma fuga rápida em caso de perigo'.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 145.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D1",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_A_LOCALIZAR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Porque suas pernas são longas demais para dobrar no chão.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura fragmentada",
+          "diagnosticoPedagogico": "Aproveitou 'pernas longas' do texto, mas distorceu o fato (elas dobram as pernas quando se sentem seguras).",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "B",
+          "texto": "Porque essa posição facilita fugir rapidamente em caso de perigo.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "Porque elas preferem descansar apenas durante o período da tarde.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação",
+          "diagnosticoPedagogico": "Inseriu informação ausente no texto (não há menção ao período da tarde).",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "D",
+          "texto": "Porque o pescoço pesado impede que fiquem deitadas por muito tempo.",
+          "ehGabarito": false,
+          "categoriaErro": "Senso comum / leitura fragmentada",
+          "diagnosticoPedagogico": "Combinou a menção ao pescoço com uma explicação inventada fora do suporte.",
+          "habilidadeRevisarCodigo": "D1"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-5-D9-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Texto instrucional (manual/passo a passo)",
+      "suporteMarkdown": "**Como montar uma horta em garrafa PET**\n\n**Materiais:**\n- 1 garrafa PET limpa de 2 litros;\n- Tesoura sem ponta;\n- Terra adubada e sementes de cebolinha.\n\n**Modo de fazer:**\n1. Peça a um adulto para cortar a garrafa ao meio no sentido do comprimento.\n2. Faça pequenos furos no fundo da garrafa para a água escorrer.\n3. Coloque a terra adubada e espalhe as sementes sem afundar demais.\n4. Regue um pouco todos os dias e deixe em local com luz solar.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "Esse texto tem a finalidade principal de",
+      "resolucaoComentada": "A estrutura dividida em Materiais e Modo de fazer numerado, com verbos no imperativo, caracteriza um texto instrucional voltado a ensinar a construir uma horta caseira.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 155.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D9",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_B_ANALISAR_INFERIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ensinar o passo a passo para construir uma horta caseira.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "convencer o leitor a comprar sementes de cebolinha.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual",
+          "diagnosticoPedagogico": "Confundiu texto instrucional com anúncio publicitário por causa da menção a sementes.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "C",
+          "texto": "informar quantas garrafas PET são recicladas por ano.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual (tema por finalidade)",
+          "diagnosticoPedagogico": "Confundiu o gênero com uma notícia informativa sobre reciclagem.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "D",
+          "texto": "contar a história de uma criança que plantou temperos.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual",
+          "diagnosticoPedagogico": "Confundiu texto instrucional com narrativa, apesar de não haver personagens nem enredo.",
+          "habilidadeRevisarCodigo": "D9"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-5-D6-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Notícia escolar / comunitária",
+      "suporteMarkdown": "**Estudantes criam biblioteca comunitária em ponto de ônibus**\n\nMoradores do bairro Jardim das Flores agora podem ler enquanto esperam o transporte coletivo. Um grupo de alunos do 5º ano da Escola Municipal Horizonte reformou uma antiga estante de madeira e instalou o móvel no ponto de ônibus em frente à praça central.\n\nO espaço começou com oitenta livros doados por famílias e professores. A regra é simples: qualquer passageiro pode pegar um livro emprestado gratuitamente e devolver quando terminar a leitura, ou deixar outro exemplar no lugar. Em menos de um mês, o acervo já dobrou de tamanho.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "Qual é o assunto principal desse texto?",
+      "resolucaoComentada": "Tanto o título quanto os dois parágrafos concentram-se na iniciativa dos estudantes de criar uma biblioteca comunitária gratuita no ponto de ônibus.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 160.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D6",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_B_ANALISAR_INFERIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O atraso dos ônibus no bairro Jardim das Flores.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação",
+          "diagnosticoPedagogico": "Inferiu atraso dos ônibus apenas por haver passageiros esperando, assunto ausente no texto.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "B",
+          "texto": "A reforma de móveis antigos feitos de madeira.",
+          "ehGabarito": false,
+          "categoriaErro": "Reducionismo (parte pelo todo)",
+          "diagnosticoPedagogico": "Pegou um detalhe secundário do 1º parágrafo ('reformou uma antiga estante') como assunto central.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "C",
+          "texto": "A criação de uma biblioteca gratuita em um ponto de ônibus.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "O aumento no preço dos livros para estudantes da escola.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação / senso comum",
+          "diagnosticoPedagogico": "Inventou um motivo econômico inexistente no texto.",
+          "habilidadeRevisarCodigo": "D6"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-5-D5-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Tirinha descrita para ilustração (3 quadrinhos)",
+      "suporteMarkdown": "*(Descrição visual da tirinha de 3 quadrinhos:)*\n- **Quadrinho 1:** Dois garotos, Pedro e Cauã, caminham na rua sob um sol forte. Pedro segura um celular olhando para baixo e diz: *\"Hoje resolvi sair de casa para aproveitar a natureza!\"*\n- **Quadrinho 2:** Eles entram em um parque cheio de árvores, borboletas e um lago com patos. Cauã olha admirado ao redor, enquanto Pedro continua andando de cabeça baixa, focado na tela do celular, dizendo: *\"Nada melhor que respirar ar puro longe das telas!\"*\n- **Quadrinho 3:** Pedro tromba de frente com o tronco de uma árvore grande, derruba o celular na grama e fica com estrelinhas girando na cabeça, enquanto Cauã coloca a mão no rosto com expressão de quem já esperava por aquilo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "A leitura conjunta das falas e das imagens dessa tirinha mostra que Pedro",
+      "resolucaoComentada": "O sentido nasce do contraste direto entre a fala de Pedro ('longe das telas') e a imagem nos três quadrinhos, que o mostra andando preso ao celular até bater na árvore.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 165.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D5",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_B_ANALISAR_INFERIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ficou distraído observando os patos no lago do parque.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura fragmentada",
+          "diagnosticoPedagogico": "Atribuiu a Pedro a atenção ao cenário que, na imagem, pertencia ao amigo Cauã.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "B",
+          "texto": "conseguiu se desconectar totalmente do celular durante o passeio.",
+          "ehGabarito": false,
+          "categoriaErro": "Apego literal",
+          "diagnosticoPedagogico": "Acreditou apenas na fala do balão sem verificar que a imagem contradiz o que Pedro afirma.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "C",
+          "texto": "avisou ao amigo sobre o perigo de andar distraído perto das árvores.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação",
+          "diagnosticoPedagogico": "Inventou um conselho inexistente nas falas e nas cenas desenhadas.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "D",
+          "texto": "falava em ficar longe das telas, mas não parava de olhar o celular.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-5-D2-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "INFANTIL_5_ANO",
+      "tipoSuporte": "Fábula curta",
+      "suporteMarkdown": "**A coruja e o vagalume**\n\nEm uma noite sem lua, uma coruja jovem pousou no galho mais alto de uma mangueira procurando alimento. De repente, um pequeno vagalume passou brilhando diante dos seus olhos e se escondeu atrás de uma folha larga.\n\nCuriosa, a ave desceu silenciosamente até o galho de baixo para observá-lo de perto. O inseto, assustado com a aproximação repentina, apagou sua luz imediatamente e permaneceu imóvel até que a visitante desistisse e voasse para outro quintal.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "No trecho *\"desceu silenciosamente até o galho de baixo para observá-**lo** de perto\"*, a palavra destacada refere-se",
+      "resolucaoComentada": "No parágrafo anterior, o vagalume passou brilhando e se escondeu. A coruja desceu para observar o vagalume de perto (observá-lo).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 185.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D2",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_B_ANALISAR_INFERIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ao vagalume.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "ao galho alto.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura fragmentada / proximidade física",
+          "diagnosticoPedagogico": "Associou o pronome ao substantivo masculino 'galho' mais próximo na frase, ignorando o sentido.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "C",
+          "texto": "ao alimento.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura fragmentada",
+          "diagnosticoPedagogico": "Escolheu o primeiro substantivo masculino citado no início sem acompanhar a progressão da cena.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "D",
+          "texto": "ao quintal.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura fragmentada",
+          "diagnosticoPedagogico": "Escolheu um termo masculino que só aparece no final do texto, fora da retomada anafórica.",
+          "habilidadeRevisarCodigo": "D2"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-5-D7-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "INFANTIL_5_ANO",
+      "tipoSuporte": "Conto curto",
+      "suporteMarkdown": "**O mapa do tesouro de papel**\n\nTodo sábado de manhã, Sofia e seu avô costumavam organizar a pequena oficina de marcenaria nos fundos da casa. Eles varriam a serragem, guardavam os martelos e separavam sobras de madeira para construir carrinhos.\n\nNaquele sábado, porém, ao puxar uma gaveta emperrada que não era aberta havia muitos anos, Sofia encontrou um envelope amarelado com um mapa desenhado à mão indicando três pistas pelo jardim. Empolgada, a menina convenceu o avô a interromper a arrumação para decifrar o enigma. Depois de seguir as pistas até o pé de jabuticaba, encontraram uma caixinha de metal com fotografias antigas da infância do próprio avô.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "Qual acontecimento deu origem à história narrada nesse texto?",
+      "resolucaoComentada": "O conflito gerador é o evento que quebra a rotina inicial (marcado por 'porém'): Sofia encontrar o envelope amarelado com o mapa desenhado na gaveta.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 190.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D7",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_B_ANALISAR_INFERIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A rotina de Sofia e do avô de limpar a marcenaria aos sábados.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual",
+          "diagnosticoPedagogico": "Confundiu o conflito gerador com a situação inicial apresentada no 1º parágrafo.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "B",
+          "texto": "A construção de carrinhos feitos com sobras de madeira.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual",
+          "diagnosticoPedagogico": "Marcou outra atividade habitual da situação inicial que não gera o movimento da trama.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "C",
+          "texto": "A descoberta de um envelope antigo com um mapa na gaveta.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "O achado de uma caixinha com fotos perto da jabuticabeira.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual",
+          "diagnosticoPedagogico": "Confundiu o conflito gerador com o desfecho (resolução final da busca).",
+          "habilidadeRevisarCodigo": "D7"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-5-D8-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Relato informativo / notícia curta",
+      "suporteMarkdown": "**Feira de ciências muda de data**\n\nA diretoria da Escola Estadual Ipê anunciou que a tradicional Feira de Ciências, prevista para sexta-feira no pátio aberto, foi transferida para a próxima quarta-feira. A decisão foi tomada depois que a previsão do tempo indicou chuvas fortes e ventos intensos durante toda a tarde de sexta.\n\nCom a mudança, as equipes do 5º ano ganharam mais alguns dias para revisar seus cartazes e testar novamente as maquetes antes da apresentação às famílias.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "De acordo com esse texto, a Feira de Ciências foi transferida para quarta-feira porque",
+      "resolucaoComentada": "A causa do adiamento está explícita no segundo período: a previsão indicou chuvas fortes e ventos intensos para a tarde de sexta-feira.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 195.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D8",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_B_ANALISAR_INFERIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "as equipes ainda precisavam testar suas maquetes.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual (inversão causa/consequência)",
+          "diagnosticoPedagogico": "Marcou uma consequência da mudança ('ganharam mais dias') como se fosse a causa do adiamento.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "B",
+          "texto": "havia previsão de chuvas fortes e ventos para sexta-feira.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "o pátio aberto da escola estava passando por reformas.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação",
+          "diagnosticoPedagogico": "Inventou uma causa plausível fora do texto, mas inexistente no suporte.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "D",
+          "texto": "as famílias não poderiam comparecer na sexta-feira.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação",
+          "diagnosticoPedagogico": "Associou a menção às famílias no 2º parágrafo a um motivo de ausência inexistente.",
+          "habilidadeRevisarCodigo": "D8"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-5-D3-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "INFANTIL_5_ANO",
+      "tipoSuporte": "Crônica infantil curta",
+      "suporteMarkdown": "**Dia de apresentação**\n\nFaltavam apenas cinco minutos para o início da peça de teatro na escola. Mateus já tinha decorado todas as suas falas durante a semana, mas, quando viu o auditório lotado de pais e colegas, sentiu um frio na barriga e começou a tremer.\n\nPercebendo o nervosismo do amigo nos bastidores, Clara segurou sua mão e disse:\n— Calma, Mateus! Quando a cortina abrir, não dê bobeira: respire fundo e vai dar tudo certo.\n\nMateus sorriu, respirou devagar e entrou no palco confiante.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "Nesse texto, a expressão **\"sentiu um frio na barriga\"** significa que Mateus",
+      "resolucaoComentada": "No contexto, a expressão figurada 'frio na barriga' — reforçada por 'começou a tremer' e 'percebendo o nervosismo' — indica nervosismo e ansiedade.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 205.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D3",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_B_ANALISAR_INFERIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "percebeu que o ar-condicionado do auditório estava forte.",
+          "ehGabarito": false,
+          "categoriaErro": "Apego literal (cegueira inferencial)",
+          "diagnosticoPedagogico": "Interpretou a palavra 'frio' ao pé da letra, associando-a à temperatura do ambiente.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "B",
+          "texto": "ficou com dor de estômago antes de subir ao palco.",
+          "ehGabarito": false,
+          "categoriaErro": "Apego literal",
+          "diagnosticoPedagogico": "Levou 'barriga' literalmente como sintoma físico de mal-estar.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "C",
+          "texto": "lembrou que havia esquecido de lanchar na escola.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação / apego literal",
+          "diagnosticoPedagogico": "Associou a sensação na barriga à fome, ideia totalmente ausente no texto.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "D",
+          "texto": "ficou muito nervoso e ansioso com a apresentação.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-5-D4-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "INFANTIL_5_ANO",
+      "tipoSuporte": "Crônica curta",
+      "suporteMarkdown": "**O guarda-chuva esquecido**\n\nQuando Bruno saiu de casa para a escola às sete da manhã, o céu estava azul e sem nenhuma nuvem. Sua mãe ainda tentou entregar-lhe o guarda-chuva perto da porta, mas o menino riu e saiu correndo com a mochila nas costas.\n\nAo meio-dia, na hora da saída, o céu já estava escuro e caía um temporal forte. Bruno chegou em casa encharcado da cabeça aos pés, deixou os tênis na área de serviço e, antes mesmo de a mãe falar qualquer palavra, disse baixinho:\n— Amanhã eu levo, mãe.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "Pela fala final de Bruno, pode-se concluir que ele",
+      "resolucaoComentada": "As pistas (recusou o guarda-chuva, chegou encharcado, falou baixinho antes de a mãe dizer algo: 'Amanhã eu levo, mãe') permitem inferir que reconheceu que deveria ter ouvido o conselho da mãe.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 210.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D4",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_B_ANALISAR_INFERIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "reconheceu que deveria ter ouvido o conselho da mãe.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "ficou bravo porque a mãe esqueceu de lhe dar o guarda-chuva.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição / leitura fragmentada",
+          "diagnosticoPedagogico": "Inverteu o fato do 1º parágrafo (a mãe tentou entregar, e ele recusou).",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "C",
+          "texto": "decidiu faltar à aula no dia seguinte por causa da chuva.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação",
+          "diagnosticoPedagogico": "Concluiu o oposto da frase 'Amanhã eu levo', que pressupõe ir à escola.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "D",
+          "texto": "gostou de voltar para casa tomando banho de chuva.",
+          "ehGabarito": false,
+          "categoriaErro": "Apego literal / leitura incorreta de tom",
+          "diagnosticoPedagogico": "Ignorou o tom constrangido ('disse baixinho') e a promessa de levar o objeto no dia seguinte.",
+          "habilidadeRevisarCodigo": "D4"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-5-D12-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Texto informativo curto",
+      "suporteMarkdown": "**O voo do beija-flor**\n\nO beija-flor é uma das menores aves do mundo, mas possui uma capacidade impressionante de voo. Ele consegue bater as asas dezenas de vezes por segundo e até voar de costas, algo raro entre os pássaros.\n\nPara manter tanta energia durante o dia, essa ave precisa se alimentar com muita frequência do néctar das flores. À noite, porém, quando fica difícil encontrar alimento no escuro, seu corpo reduz bastante os batimentos do coração e entra em um estado de descanso profundo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "No trecho *\"À noite, **porém**, quando fica difícil encontrar alimento no escuro\"*, a palavra destacada estabelece uma relação de",
+      "resolucaoComentada": "O conectivo 'porém' (equivalente a 'mas') contrasta o comportamento ativo durante o dia com o descanso profundo à noite — relação de oposição.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 235.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D12",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_B_ANALISAR_INFERIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "tempo.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura fragmentada / proximidade física",
+          "diagnosticoPedagogico": "Olhou para as expressões vizinhas 'À noite' e 'quando' e atribuiu a ideia de tempo a 'porém'.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "B",
+          "texto": "oposição.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "explicação.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de conectivos",
+          "diagnosticoPedagogico": "Confundiu oposição (porém) com explicação/causa (porque, pois).",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "D",
+          "texto": "finalidade.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura fragmentada",
+          "diagnosticoPedagogico": "Confundiu o valor de 'porém' com o 'Para' usado no início do parágrafo.",
+          "habilidadeRevisarCodigo": "D12"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-5-D11-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Pequena reportagem / resenha informativa",
+      "suporteMarkdown": "**Festival de pipas reúne moradores no domingo**\n\nNo último domingo, mais de trezentas pessoas participaram do Festival de Pipas realizado no Parque da Lagoa. O evento começou às oito horas da manhã e contou com oficinas gratuitas para ensinar crianças a montar pipas sem o uso de linha cortante.\n\nDurante a tarde, os participantes concorreram nas categorias de pipa mais colorida e pipa mais criativa. Sem dúvida, essa foi a brincadeira mais emocionante e divertida já promovida na cidade.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "Nesse texto, o trecho que expressa uma **opinião** é:",
+      "resolucaoComentada": "A frase contém marcas claras de avaliação subjetiva do autor ('Sem dúvida', 'mais emocionante e divertida'), expressando um julgamento pessoal.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 250.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D11",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_C_AVALIAR_REFLETIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "\"No último domingo, mais de trezentas pessoas participaram do Festival de Pipas...\"",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual",
+          "diagnosticoPedagogico": "Confundiu um dado numérico verificável (data e número de participantes) com opinião.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "B",
+          "texto": "\"O evento começou às oito horas da manhã e contou com oficinas gratuitas...\"",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual",
+          "diagnosticoPedagogico": "Marcou informações factuais sobre horário e oferta de oficinas gratuitas.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "C",
+          "texto": "\"Durante a tarde, os participantes concorreram nas categorias de pipa mais colorida...\"",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura fragmentada",
+          "diagnosticoPedagogico": "Viu a palavra 'mais' ('mais colorida') e achou ser opinião, sem notar que são apenas os nomes objetivos das categorias.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "D",
+          "texto": "\"Sem dúvida, essa foi a brincadeira mais emocionante e divertida já promovida na cidade.\"",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-5-D15-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Comparação de dois textos (Informativo e Postagem digital)",
+      "suporteMarkdown": "**Texto 1**\nAs abelhas desempenham um papel essencial na natureza: ao pousarem de flor em flor em busca de néctar, elas transportam o pólen e permitem que muitas plantas produzam frutos e sementes. Sem esse trabalho, chamado polinização, diversos alimentos consumidos diariamente pelas pessoas ficariam mais raros.\n\n**Texto 2**\n*[Postagem em rede social — Perfil @VerdeNaEscola]*\nSem abelhas, não tem maçã, morango nem maracujá na sua mesa!\nPlante flores no seu quintal ou na varanda e ajude a proteger esses pequenos insetos hoje mesmo. Curta e compartilhe essa ideia com seus amigos!\n`#SalveAsAbelhas` `#NaturezaViva`",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "Comparando o Texto 1 e o Texto 2, percebe-se que ambos falam sobre a importância das abelhas, mas diferem porque",
+      "resolucaoComentada": "Os dois textos tratam da importância das abelhas, mas o Texto 1 tem caráter explicativo/científico (define polinização), enquanto o Texto 2 é uma postagem digital convidando o leitor a agir.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 260.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D15",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_B_ANALISAR_INFERIR",
+          "ehPrincipal": false
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "BNCC-LP5-1",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o Texto 1 defende a criação de abelhas em casa, enquanto o Texto 2 critica essa prática.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual (falsa contradição)",
+          "diagnosticoPedagogico": "Interpretou a diferença de gênero como se os dois textos tivessem opiniões opostas.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "B",
+          "texto": "o Texto 1 usa linguagem de rede social, enquanto o Texto 2 explica o processo com termos técnicos.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão dos textos",
+          "diagnosticoPedagogico": "Trocou as características do Texto 1 pelas do Texto 2.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "C",
+          "texto": "o Texto 1 explica cientificamente o trabalho das abelhas, enquanto o Texto 2 convida o leitor a agir para protegê-las.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "o Texto 1 trata apenas da produção de mel, enquanto o Texto 2 fala somente sobre o plantio de frutas.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação / senso comum",
+          "diagnosticoPedagogico": "Inseriu 'produção de mel' (ausente no Texto 1) por associação de senso comum.",
+          "habilidadeRevisarCodigo": "D15"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-5-D10-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "INFANTIL_5_ANO",
+      "tipoSuporte": "Bilhete / mensagem cotidiana",
+      "suporteMarkdown": "Oi, Dani!\n\nTô passando só pra avisar que o treino de queimada de hoje vai ser na quadra coberta por causa do sol quente. Não esquece de trazer tua garrafa d'água, viu? A gente se vê lá no portão às três!\n\nUm abraço,\nCaio",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "As expressões **\"Tô\"**, **\"pra\"** e **\"viu?\"** mostram que a linguagem usada nesse texto é",
+      "resolucaoComentada": "As reduções próprias da oralidade ('Tô', 'pra'), o marcador conversacional ('viu?') e a proximidade caracterizam registro informal entre amigos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 175.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D10",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_C_AVALIAR_REFLETIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "científica, voltada a pesquisadores de esportes.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de registro",
+          "diagnosticoPedagogico": "Confundiu linguagem cotidiana com vocabulário científico por causa da menção a treino.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "B",
+          "texto": "formal, típica de documentos da diretoria escolar.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição de registro",
+          "diagnosticoPedagogico": "Atribuiu formalidade a um texto com clara intimidade e abreviações orais.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "C",
+          "texto": "informal, própria de uma conversa entre amigos.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "antiga, usada em cartas de séculos passados.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de tipos de variação",
+          "diagnosticoPedagogico": "Confundiu variação coloquial atual com variação histórica.",
+          "habilidadeRevisarCodigo": "D10"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-5-D14-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "INFANTIL_5_ANO",
+      "tipoSuporte": "Trecho de conto infantil",
+      "suporteMarkdown": "**O barulho no quintal**\n\nJá passava das oito da noite quando Lucas escutou um arranhado leve perto da porta da cozinha. Ele pegou a lanterna, caminhou devagar pelo corredor e encostou o ouvido na madeira. O som parou por alguns segundos e, de repente, recomeçou ainda mais forte.\n\nLucas respirou fundo, girou a maçaneta bem devagar e abriu a porta... Era o gatinho do vizinho tentando alcançar um novelo de lã esquecido na varanda.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "No trecho *\"girou a maçaneta bem devagar e abriu a porta**...**\"*, as reticências foram usadas para criar um efeito de",
+      "resolucaoComentada": "Ao interromper brevemente a frase logo antes da revelação ('Era o gatinho do vizinho'), as reticências prolongam a expectativa e constroem suspense.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 180.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D14",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_C_AVALIAR_REFLETIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "suspense antes de revelar quem fazia o barulho.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "raiva do menino por ter sido acordado à noite.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação emocional",
+          "diagnosticoPedagogico": "Atribuiu raiva ao personagem, sentimento ausente no texto.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "C",
+          "texto": "ordem para que o gatinho saísse da varanda.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de função expressiva",
+          "diagnosticoPedagogico": "Associou reticências a uma ordem, efeito ligado ao imperativo e exclamação.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "D",
+          "texto": "dúvida sobre onde ficava a porta da cozinha.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura fragmentada",
+          "diagnosticoPedagogico": "Confundiu o mistério sobre o barulho com dúvida sobre o local da porta.",
+          "habilidadeRevisarCodigo": "D14"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-5-D13-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "INFANTIL_5_ANO",
+      "tipoSuporte": "Diálogo humorístico / anedota escolar",
+      "suporteMarkdown": "**Aula de Geografia**\n\nDurante uma conversa em casa, o pai quis testar o que o filho tinha aprendido na escola naquela semana:\n— Filho, você sabe me dizer onde fica a boca do rio?\nO menino pensou um pouco, olhou sério para o pai e respondeu:\n— A boca eu ainda não estudei, pai, mas tenho certeza de que fica bem longe dos pés da serra!",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "O humor desse texto nasce do fato de o menino",
+      "resolucaoComentada": "A graça vem do duplo sentido/interpretação literal: o menino associa 'boca do rio' (foz) e 'pés da serra' (base da montanha) a partes reais do corpo humano.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 205.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D13",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_C_AVALIAR_REFLETIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "esquecer o nome da disciplina que tinha estudado na escola.",
+          "ehGabarito": false,
+          "categoriaErro": "Reducionismo / fato comum",
+          "diagnosticoPedagogico": "Focou em esquecimento banal que não explica o trocadilho da resposta final.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "B",
+          "texto": "descobrir o lugar exato onde nascem todos os rios do país.",
+          "ehGabarito": false,
+          "categoriaErro": "Apego literal / contradição",
+          "diagnosticoPedagogico": "Afirmou que o menino acertou a localização geográfica, quando ele admite não ter estudado.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "C",
+          "texto": "corrigir o pai usando termos difíceis de mapas geográficos.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de sentido",
+          "diagnosticoPedagogico": "Interpretou a resposta bem-humorada como uma correção técnica séria.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "D",
+          "texto": "interpretar expressões geográficas como partes do corpo humano.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-5-BNCC-LP5-1-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Postagem digital educativa com legenda, emojis e hashtags",
+      "suporteMarkdown": "*[Postagem no perfil @TurmaDoQuinto]*\n*[Descrição da imagem: fotografia de uma pilha de cadernos limpos, borrachas e lápis coloridos organizados sobre uma mesa da sala de aula.]*\n\n**Legenda:**\nMissão cumprida! Nossa turma arrecadou 65 kits de material escolar para doar às crianças do bairro vizinho. Obrigado a cada família que participou! 👏📚✨\n`#SolidariedadeNaEscola` `#AprenderJuntos` `#MaterialEscolar`",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "Nessa postagem digital, as hashtags **`#SolidariedadeNaEscola`** e **`#AprenderJuntos`** servem principalmente para",
+      "resolucaoComentada": "Em redes sociais, hashtags funcionam como etiquetas temáticas que sintetizam o assunto da publicação e facilitam que outras pessoas encontrem a postagem.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 205.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "BNCC-LP5-1",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_B_ANALISAR_INFERIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "corrigir erros de escrita encontrados no texto da legenda.",
+          "ehGabarito": false,
+          "categoriaErro": "Senso comum",
+          "diagnosticoPedagogico": "Atribuiu função de correção gramatical a um recurso de indexação digital.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "B",
+          "texto": "destacar o tema da ação e facilitar que outras pessoas encontrem a postagem.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "informar o endereço completo e o horário de entrega dos cadernos.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação",
+          "diagnosticoPedagogico": "Presumiu dados logísticos ausentes em todo o texto das hashtags.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "D",
+          "texto": "substituir as fotografias quando a imagem não carrega na tela.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão técnica",
+          "diagnosticoPedagogico": "Confundiu a função das hashtags com texto alternativo/descrição de imagem.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-5-D10-002",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Trecho informativo técnico (orientação de saúde)",
+      "suporteMarkdown": "**Orientações ao paciente**\n\nRecomenda-se a ingestão de líquidos em abundância durante o tratamento. Caso persistam sintomas como febre contínua ou desconforto abdominal após quarenta e oito horas, suspenda o uso do medicamento e procure avaliação médica imediata.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "Pelas palavras empregadas no trecho, como **\"ingestão\"**, **\"persistam\"** e **\"avaliação médica\"**, conclui-se que esse texto utiliza linguagem",
+      "resolucaoComentada": "O vocabulário preciso e impessoal ('recomenda-se', 'ingestão', 'sintomas', 'desconforto abdominal') marca o registro formal e técnico da área da saúde.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 215.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D10",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_C_AVALIAR_REFLETIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "formal e técnica, típica da área da saúde.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "regional, própria de conversas do interior.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de tipos de variação",
+          "diagnosticoPedagogico": "Confundiu vocabulário especializado com regionalismo popular.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "C",
+          "texto": "infantil, criada para histórias de ninar.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição de interlocutor",
+          "diagnosticoPedagogico": "Desconsiderou o vocabulário adulto e especializado presente nas palavras destacadas.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "D",
+          "texto": "esportiva, usada em narrações de jogos.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação",
+          "diagnosticoPedagogico": "Associou o texto a um campo profissional totalmente distante do vocabulário apresentado.",
+          "habilidadeRevisarCodigo": "D10"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-5-BNCC-LP5-2-001",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "INFANTIL_5_ANO",
+      "tipoSuporte": "Crônica afetiva curta",
+      "suporteMarkdown": "**Sábado na casa da avó**\n\nAssim que entramos pelo portão, o cheiro de bolo de milho já tomava conta do corredor inteiro. Minha avó enxugou as mãos no avental, abriu um sorriso largo e disse:\n— Entrem, meus netinhos! Hoje preparei aquele cafezinho bem quente que vocês adoram.\n\nNaquela sala simples, com a mesa cheia de biscoitos e histórias antigas, o tempo parecia passar mais devagar.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "Na fala da avó, o uso do diminutivo em **\"cafezinho\"** expressa principalmente a ideia de",
+      "resolucaoComentada": "No contexto acolhedor ('sorriso largo', 'meus netinhos', 'que vocês adoram'), o diminutivo em 'cafezinho' expressa carinho e acolhimento, não tamanho físico.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 220.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "BNCC-LP5-2",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_C_AVALIAR_REFLETIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "que sobrou muito pouco café na garrafa térmica.",
+          "ehGabarito": false,
+          "categoriaErro": "Apego literal (erro clássico de diminutivo)",
+          "diagnosticoPedagogico": "Interpretou o sufixo -inho literalmente como quantidade pequena, ignorando o clima afetivo.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "B",
+          "texto": "que o café foi servido em xícaras minúsculas de brinquedo.",
+          "ehGabarito": false,
+          "categoriaErro": "Apego literal / extrapolação",
+          "diagnosticoPedagogico": "Associou o diminutivo ao tamanho físico das xícaras, detalhe inexistente no texto.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "C",
+          "texto": "carinho e acolhimento ao receber os netos em casa.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "pressa para que os netos tomassem o lanche e fossem embora.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição",
+          "diagnosticoPedagogico": "Opôs-se diretamente à cena descrita no 2º parágrafo ('o tempo parecia passar mais devagar').",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-5-D14-002",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "NEUTRO",
+      "tipoSuporte": "Narrativa curta com diálogo",
+      "suporteMarkdown": "**A maquete sumida**\n\nNa manhã da apresentação, Helena abriu o armário da sala de aula e encontrou a prateleira completamente vazia. A maquete do sistema solar, que o grupo havia levado três tardes inteiras para montar, não estava lá.\n\nSem acreditar no que via, ela arregalou os olhos e gritou para a turma:\n— Gente, CADÊ A NOSSA MAQUETE?!\n\nDois segundos depois, a professora entrou pela porta segurando a caixa cuidadosamente e explicou que a havia levado para a secretaria para evitar que alguém esbarrasse nela.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "Na fala *\"Gente, **CADÊ A NOSSA MAQUETE?!**\"*, o uso conjunto das letras maiúsculas com os pontos de interrogação e exclamação indica que Helena estava",
+      "resolucaoComentada": "A combinação de CAIXA ALTA (grito), '?' (pergunta) e '!' (forte emoção), apoiada por 'arregalou os olhos e gritou', expressa desespero e grande surpresa.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 235.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D14",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_C_AVALIAR_REFLETIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sussurrando para não atrapalhar a explicação da professora.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição",
+          "diagnosticoPedagogico": "Descreveu tom baixo, oposto do grito marcado pelas maiúsculas e pelo verbo 'gritou'.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "B",
+          "texto": "calma e satisfeita com o resultado do trabalho em grupo.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição emocional",
+          "diagnosticoPedagogico": "Ignorou o conflito momentâneo do sumiço da maquete e a reação assustada.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "C",
+          "texto": "fazendo uma pergunta rotineira sobre o horário do recreio.",
+          "ehGabarito": false,
+          "categoriaErro": "Senso comum / definição genérica",
+          "diagnosticoPedagogico": "Reduziu '?' a pergunta comum, ignorando a carga emocional adicionada por '!' e caixa alta.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "D",
+          "texto": "desesperada e muito surpresa com o desaparecimento do trabalho.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-5-D13-002",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "INFANTIL_5_ANO",
+      "tipoSuporte": "Crônica infantil curta",
+      "suporteMarkdown": "**O cão de guarda feroz**\n\nQuando adotamos o Bolinha, um cachorro bem pequeno e peludo, meu pai colocou uma placa enorme no portão com letras vermelhas: \"CUIDADO COM O CÃO\". Ele garantia que nenhum desconhecido teria coragem de entrar no quintal sem avisar.\n\nNa semana seguinte, o entregador de água abriu o portão pela primeira vez, olhou assustado para todos os lados e quase derrubou o garrafão quando viu Bolinha correr em sua direção. O cachorro parou diante dele, deitou de barriga para cima e ficou balançando o rabo esperando carinho. Desde aquele dia, meu pai pensa em trocar a placa por \"CUIDADO: CÃO CARENTE\".",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "O efeito de humor presente nesse texto é provocado principalmente pelo contraste entre",
+      "resolucaoComentada": "A graça nasce da quebra de expectativa entre o aviso assustador da placa ('CUIDADO COM O CÃO') e o comportamento completamente dócil de Bolinha pedindo carinho.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 250.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D13",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_C_AVALIAR_REFLETIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o tamanho do garrafão de água e a altura do portão da casa.",
+          "ehGabarito": false,
+          "categoriaErro": "Reducionismo",
+          "diagnosticoPedagogico": "Selecionou dois objetos citados na narrativa que não constroem o contraste humorístico.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "B",
+          "texto": "o aviso assustador na placa e o comportamento dócil do cachorro.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "a cor vermelha das letras e o pelo escuro do animal adotado.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura fragmentada / extrapolação",
+          "diagnosticoPedagogico": "Focou na cor da placa e inventou a cor do pelo do animal (não informada no texto).",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "D",
+          "texto": "a pressa do entregador e a demora do pai para abrir a porta.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação",
+          "diagnosticoPedagogico": "Mencionou ações que não ocorrem na história.",
+          "habilidadeRevisarCodigo": "D13"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-9-D1-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Texto de divulgação científica",
+      "suporteMarkdown": "**Asfalto mais claro para aliviar o calor urbano**\n\nEm cidades grandes, ruas e telhados escuros absorvem grande parte da radiação solar durante o dia e devolvem esse calor para o ambiente até mesmo à noite, intensificando o fenômeno conhecido como ilha de calor urbana.\n\nPara testar alternativas de baixo custo, pesquisadores de uma universidade aplicaram uma tinta mineral refletiva sobre o asfalto de seis quarteirões residenciais durante o verão. As medições realizadas ao longo de quatro meses mostraram que a temperatura da superfície pintada ficou até 5 °C menor nos horários de sol mais forte. Apesar do resultado positivo, a equipe observou que o revestimento desgasta mais rápido em avenidas com tráfego pesado de caminhões, sendo mais indicado para ruas de bairro e ciclovias.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "De acordo com esse texto, em quais locais o revestimento refletivo testado é mais indicado?",
+      "resolucaoComentada": "A resposta está localizada explicitamente no encerramento do 2º parágrafo: 'sendo mais indicado para ruas de bairro e ciclovias'.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 205.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D1",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_A_LOCALIZAR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Em telhados escuros de prédios comerciais do centro.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura fragmentada",
+          "diagnosticoPedagogico": "Pinçou 'telhados escuros' do 1º parágrafo, onde o termo explica o problema da ilha de calor.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "B",
+          "texto": "Em avenidas largas com tráfego pesado de caminhões.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual (inversão de condição)",
+          "diagnosticoPedagogico": "Citou exatamente o local onde o revestimento desgasta mais rápido e é menos indicado.",
+          "habilidadeRevisarCodigo": "D1"
+        },
+        {
+          "letra": "C",
+          "texto": "Em ruas residenciais de bairro e em ciclovias.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "Em rodovias intermunicipais de grande extensão.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação",
+          "diagnosticoPedagogico": "Mencionou rodovias intermunicipais, elemento totalmente inexistente no texto.",
+          "habilidadeRevisarCodigo": "D1"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-9-D12-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Resenha crítica cultural",
+      "suporteMarkdown": "**Uma aventura animada que surpreende pela sensibilidade**\n\nLançado no início do ano, o filme *A Última Estação do Vento* acompanha a jornada de dois irmãos que atravessam um vale seco em busca de uma antiga nascente de água. Com duração de 95 minutos, a animação combina traços feitos à mão com uma trilha sonora delicada.\n\nEmbora o ritmo do primeiro terço seja lento demais e possa cansar espectadores mais apressados, o roteiro compensa na segunda metade ao tratar de memória e amizade sem cair em lições óbvias. Vale o ingresso, especialmente para quem aprecia histórias que confiam na inteligência do público jovem.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "A finalidade principal desse texto é",
+      "resolucaoComentada": "O texto combina breve resumo da obra com avaliação crítica de pontos fortes e fracos ('lento demais', 'roteiro compensa', 'vale o ingresso'), definindo uma resenha crítica.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 220.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D12",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_B_ANALISAR_INFERIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "apresentar um filme e avaliar seus pontos fortes e fracos.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "divulgar os horários e o valor dos ingressos nos cinemas.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura fragmentada",
+          "diagnosticoPedagogico": "Prendeu-se à expressão 'vale o ingresso' e confundiu resenha com programação de cinema.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "C",
+          "texto": "narrar detalhadamente o desfecho da aventura dos dois irmãos.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual",
+          "diagnosticoPedagogico": "Confundiu resenha com resumo completo ou conto, quando o texto nem revela o desfecho.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "D",
+          "texto": "ensinar técnicas de desenho à mão usadas em animações.",
+          "ehGabarito": false,
+          "categoriaErro": "Reducionismo",
+          "diagnosticoPedagogico": "Apoiou-se na menção pontual a 'traços feitos à mão' para atribuir finalidade instrucional.",
+          "habilidadeRevisarCodigo": "D12"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-9-D2-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Notícia / reportagem curta",
+      "suporteMarkdown": "**Escolas adotam horário de leitura silenciosa no início das aulas**\n\nDesde o começo do semestre, doze escolas públicas municipais passaram a reservar os quinze primeiros minutos do turno para a leitura livre de livros escolhidos pelos próprios estudantes, sem cobrança de ficha ou prova posterior.\n\nSegundo os coordenadores pedagógicos, **essa prática** aumentou a procura por empréstimos nas bibliotecas escolares e reduziu a agitação nas salas logo no início da manhã. Para manter o ritmo, cada turma passou a organizar um pequeno rodízio semanal de recomendações de livros entre os colegas.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "No segundo parágrafo, a expressão destacada **\"essa prática\"** retoma",
+      "resolucaoComentada": "Trata-se de encapsulamento anafórico: 'essa prática' sintetiza toda a ação descrita no 1º parágrafo (reservar 15 minutos diários para leitura livre).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 255.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D2",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_B_ANALISAR_INFERIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a cobrança de fichas e provas sobre os livros lidos.",
+          "ehGabarito": false,
+          "categoriaErro": "Proximidade física (erro clássico de encapsulamento)",
+          "diagnosticoPedagogico": "Pegou o último elemento escrito no 1º parágrafo, ignorando a palavra 'sem' que o negava.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "B",
+          "texto": "a reserva diária de quinze minutos para leitura livre na escola.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "o aumento da procura por empréstimos nas bibliotecas escolares.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual (efeito pela causa)",
+          "diagnosticoPedagogico": "Confundiu o referente anterior com a consequência informada logo depois da expressão.",
+          "habilidadeRevisarCodigo": "D2"
+        },
+        {
+          "letra": "D",
+          "texto": "o rodízio semanal de recomendações de livros entre os colegas.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura fragmentada",
+          "diagnosticoPedagogico": "Apontou uma ação citada apenas na última frase do 2º parágrafo (posterior à expressão).",
+          "habilidadeRevisarCodigo": "D2"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-9-D11-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Texto informativo ambiental",
+      "suporteMarkdown": "**Menos peixes na lagoa**\n\nNos últimos dois anos, pescadores artesanais da Lagoa Clara relataram uma queda acentuada na quantidade de peixes capturados durante a estação seca. Biólogos que analisaram amostras da água apontaram que o lançamento contínuo de esgoto doméstico sem tratamento elevou excessivamente a presença de algas, o que reduziu o oxigênio dissolvido na lagoa.\n\nDiante do prejuízo, associações locais passaram a cobrar da prefeitura a instalação de uma estação de tratamento e a recuperação da mata ao redor das margens.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "De acordo com esse texto, o que causou diretamente a redução de oxigênio na água da Lagoa Clara?",
+      "resolucaoComentada": "Cadeia causal: esgoto sem tratamento → aumento excessivo de algas → redução de oxigênio dissolvido → queda na quantidade de peixes.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 265.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D11",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_B_ANALISAR_INFERIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A cobrança feita pelos pescadores junto à prefeitura.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual (inversão causa/consequência)",
+          "diagnosticoPedagogico": "Marcou uma reação posterior ao prejuízo como se fosse a causa do problema ambiental.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "B",
+          "texto": "A diminuição da quantidade de peixes capturados.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual (inversão causa/consequência)",
+          "diagnosticoPedagogico": "Inverteu o nexo causal devido à ordem do texto (a queda de peixes é efeito, não causa).",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "C",
+          "texto": "A recuperação recente da mata ao redor das margens.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura fragmentada / contradição",
+          "diagnosticoPedagogico": "Citou uma medida ainda cobrada para o futuro como se fosse causa passada.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "D",
+          "texto": "O aumento excessivo de algas provocado pelo esgoto sem tratamento.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-9-D14-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Nota jornalística com comentário",
+      "suporteMarkdown": "**Transporte coletivo ganha nova linha expressa**\n\nA empresa responsável pelo transporte municipal iniciou, na segunda-feira, a operação da linha expressa que liga o distrito industrial ao terminal central em vinte minutos. Os ônibus circulam a cada quinze minutos nos horários de pico e contam com ar-condicionado e rampas de acessibilidade.\n\nNo primeiro dia de funcionamento, cerca de quatro mil passageiros utilizaram o novo trajeto. A ampliação do serviço representa um avanço indispensável para modernizar a mobilidade da região.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "Nesse texto, o trecho que apresenta uma **opinião** é:",
+      "resolucaoComentada": "Mesmo escrita em 3ª pessoa impessoal (sem 'eu acho'), a frase traz avaliação subjetiva explícita em 'avanço indispensável'.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 280.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D14",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_C_AVALIAR_REFLETIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "\"A ampliação do serviço representa um avanço indispensável para modernizar a mobilidade da região.\"",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "\"A empresa responsável pelo transporte municipal iniciou, na segunda-feira, a operação da linha expressa...\"",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual",
+          "diagnosticoPedagogico": "Marcou o relato factual do início da operação e do dia da semana.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "C",
+          "texto": "\"Os ônibus circulam a cada quinze minutos nos horários de pico e contam com ar-condicionado...\"",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual",
+          "diagnosticoPedagogico": "Selecionou uma descrição técnica verificável sobre intervalos e equipamentos físicos.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "D",
+          "texto": "\"No primeiro dia de funcionamento, cerca de quatro mil passageiros utilizaram o novo trajeto.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual",
+          "diagnosticoPedagogico": "Confundiu um dado numérico factual de passageiros com opinião pessoal.",
+          "habilidadeRevisarCodigo": "D14"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-9-D15-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Trecho de artigo informativo sobre hábitos de estudo",
+      "suporteMarkdown": "**Revisar pouco todo dia funciona melhor**\n\nEstudos sobre memória humana mostram que distribuir o estudo ao longo da semana produz resultados mais duradouros do que concentrar todas as horas na véspera da prova. **Embora** muitos estudantes sintam a impressão de aprender mais rápido quando estudam por várias horas seguidas, o cérebro esquece boa parte desse conteúdo poucos dias depois.\n\nPor isso, sessões curtas de revisão espaçada ajudam a consolidar o aprendizado com menos cansaço mental.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "No trecho *\"**Embora** muitos estudantes sintam a impressão de aprender mais rápido\"*, a palavra destacada introduz uma ideia de",
+      "resolucaoComentada": "A conjunção 'Embora' (equivalente a 'mesmo que') admite um fato contrário que não impede a conclusão principal — relação de concessão.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 285.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D15",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_B_ANALISAR_INFERIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "causa.",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico do D15",
+          "diagnosticoPedagogico": "Confundiu concessão com causa (porque, visto que), sem notar o contraste entre as duas orações.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "B",
+          "texto": "condição.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de conectivos",
+          "diagnosticoPedagogico": "Associou o verbo no subjuntivo ('sintam') a uma hipótese condicional ('se'), ignorando a oposição concessiva.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "C",
+          "texto": "concessão.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "finalidade.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de conectivos",
+          "diagnosticoPedagogico": "Confundiu o valor concessivo com objetivo ('para que').",
+          "habilidadeRevisarCodigo": "D15"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-9-D17-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Crônica curta cotidiana",
+      "suporteMarkdown": "**Cinco minutinhos**\n\nToda vez que combinamos de sair às sete da noite, meu irmão aparece pronto na sala às sete e meia e jura que só precisou de \"cinco minutinhos\" para escolher a camisa. O relógio da parede parece funcionar em outra velocidade quando ele entra no quarto.\n\nNa semana passada, resolvemos adotar uma estratégia simples: avisamos que o jantar começaria às seis e meia. Resultado? Pela primeira vez no ano, conseguimos chegar no horário combinado — às sete em ponto.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "Nesse texto, as aspas em **\"cinco minutinhos\"** foram empregadas para",
+      "resolucaoComentada": "Colocar 'cinco minutinhos' entre aspas logo após informar que o irmão atrasa 30 minutos destaca com ironia uma fala que contradiz a realidade.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 285.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D17",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_C_AVALIAR_REFLETIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "indicar que se trata de uma expressão estrangeira desconhecida.",
+          "ehGabarito": false,
+          "categoriaErro": "Senso comum / definição genérica",
+          "diagnosticoPedagogico": "Citou um uso escolar genérico de aspas (estrangeirismo), mas a expressão é do português cotidiano.",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "B",
+          "texto": "destacar com ironia uma fala do irmão que não corresponde à realidade.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "mostrar que a frase foi retirada de um livro científico sobre o tempo.",
+          "ehGabarito": false,
+          "categoriaErro": "Senso comum / extrapolação",
+          "diagnosticoPedagogico": "Aplicou mecanicamente a regra de citação acadêmica em uma crônica familiar.",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "D",
+          "texto": "apontar um erro de ortografia cometido pelo personagem ao falar.",
+          "ehGabarito": false,
+          "categoriaErro": "Senso comum",
+          "diagnosticoPedagogico": "Confundiu destaque irônico/coloquial com erro ortográfico.",
+          "habilidadeRevisarCodigo": "D17"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-9-D7-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Artigo de opinião curto",
+      "suporteMarkdown": "**Mais do que proibir, é preciso ensinar a usar o celular**\n\nDiante da distração crescente em sala de aula, muitas pessoas defendem que recolher os celulares na entrada da escola resolve completamente o problema da falta de foco dos adolescentes. A medida até traz alívio imediato durante as aulas, mas trata apenas o sintoma, e não a raiz da questão.\n\nFora dos muros escolares, os jovens continuam cercados por notificações, algoritmos desenhados para prender a atenção e redes sociais disponíveis a qualquer hora. Sem orientação prática sobre gerenciamento de tempo, limites digitais e leitura crítica das telas, o estudante volta para casa tão vulnerável à distração quanto antes. Por isso, a escola precisa ir além da simples proibição e incluir a educação digital como parte ativa da formação dos alunos.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "Qual é a **tese** defendida pelo autor desse texto?",
+      "resolucaoComentada": "Anunciada no título e consolidada após 'Por isso', a tese defende que a escola deve ir além da proibição e ensinar os alunos a usar o celular de forma consciente.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 310.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D7",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_B_ANALISAR_INFERIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Recolher os celulares na entrada da escola resolve definitivamente a falta de foco.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual (erro clássico nº 1 do D7)",
+          "diagnosticoPedagogico": "Marcou o contra-argumento atribuído a terceiros ('muitas pessoas defendem...') que o autor refuta após 'mas'.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "B",
+          "texto": "Os algoritmos das redes sociais foram criados para auxiliar na concentração dos jovens.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição",
+          "diagnosticoPedagogico": "Inverteu o argumento do 2º parágrafo sobre algoritmos que favorecem a distração.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "C",
+          "texto": "A proibição do celular traz resultados negativos já durante os primeiros minutos de aula.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição / extrapolação",
+          "diagnosticoPedagogico": "Negou a concessão feita pelo autor ('traz alívio imediato durante as aulas').",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "D",
+          "texto": "A escola deve ultrapassar a simples proibição e ensinar os alunos a usar o celular de forma consciente.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-9-D8-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Artigo de opinião curto",
+      "suporteMarkdown": "**Árvores urbanas são infraestrutura, não enfeite**\n\nPlanejar uma cidade sem áreas arborizadas é um erro grave de gestão pública. Durante muito tempo, o plantio de árvores em calçadas e praças foi tratado apenas como detalhe estético, facilmente sacrificado para abrir mais vagas de estacionamento.\n\nNo entanto, levantamentos de engenharia ambiental demonstram que ruas bem arborizadas reduzem a temperatura do ar em até 4 °C, absorvem parte da água das chuvas — diminuindo alagamentos — e ainda filtram poeira e poluentes. Investir em sombra urbana, portanto, significa economizar recursos em saúde pública e drenagem.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "Qual trecho do texto funciona como **argumento** para sustentar a tese de que árvores urbanas são essenciais ao planejamento da cidade?",
+      "resolucaoComentada": "O trecho traz provas concretas de engenharia ambiental (redução de temperatura, absorção de chuva e filtragem de poluentes) que justificam a tese.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 315.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D8",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_B_ANALISAR_INFERIR",
+          "ehPrincipal": false
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_C_AVALIAR_REFLETIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "\"...ruas bem arborizadas reduzem a temperatura do ar em até 4 °C, absorvem parte da água das chuvas...\"",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "\"Planejar uma cidade sem áreas arborizadas é um erro grave de gestão pública.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual (circularidade)",
+          "diagnosticoPedagogico": "Selecionou uma reafirmação da própria tese, e não uma prova que a sustente.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "C",
+          "texto": "\"Durante muito tempo, o plantio de árvores em calçadas e praças foi tratado apenas como detalhe estético...\"",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual",
+          "diagnosticoPedagogico": "Marcou uma contextualização histórica do problema sem força probatória dos benefícios técnicos.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "D",
+          "texto": "\"Árvores urbanas são infraestrutura, não enfeite\"",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual",
+          "diagnosticoPedagogico": "Escolheu o título, que sintetiza a própria tese sem apresentar evidência.",
+          "habilidadeRevisarCodigo": "D8"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-9-D18-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Crônica reflexiva",
+      "suporteMarkdown": "**O silêncio que desapareceu**\n\nBasta acordar pela manhã e desbloquear o celular para ser atingido por uma **avalanche** de notificações: mensagens de trabalho, promoções relâmpago, alertas de notícias urgentes e vídeos curtos disputando cada segundo da nossa atenção.\n\nAntes mesmo do primeiro gole de café, a mente já parece cansada de responder, curtir e acompanhar assuntos que nem sequer escolhemos procurar. Talvez o verdadeiro luxo moderno não seja estar conectado o tempo inteiro, mas conseguir passar uma hora sem nenhum aviso piscando na tela.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "No primeiro parágrafo, a escolha da palavra **\"avalanche\"** reforça a ideia de que as notificações chegam ao usuário de forma",
+      "resolucaoComentada": "Em sentido metafórico, 'avalanche' transmite impacto repentino, volume excessivo e dificuldade de controle diante de tantos avisos simultâneos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 320.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D18",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_C_AVALIAR_REFLETIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "lenta, organizada e fácil de selecionar ao acordar.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição",
+          "diagnosticoPedagogico": "Apresentou características opostas ao campo semântico de avalanche e ao cansaço descrito.",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "B",
+          "texto": "rara, silenciosa e restrita a assuntos profissionais.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição / reducionismo",
+          "diagnosticoPedagogico": "Contrariou a enumeração intensa de avisos variados descrita após os dois-pontos.",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "C",
+          "texto": "excessiva, repentina e difícil de controlar ao mesmo tempo.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "fria, impessoal e ligada apenas a notícias sobre o clima.",
+          "ehGabarito": false,
+          "categoriaErro": "Apego literal (cegueira inferencial)",
+          "diagnosticoPedagogico": "Associou avalanche ao sentido literal de neve/frio/clima, ignorando a metáfora.",
+          "habilidadeRevisarCodigo": "D18"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-9-D21-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Comparação de dois textos opinativos curtos sobre o mesmo tema",
+      "suporteMarkdown": "**Texto 1 — Carta de leitor**\nA decisão de tornar o uso de uniforme obrigatório para todas as turmas da rede municipal merece apoio. Além de gerar economia para as famílias — que não precisam comprar roupas diferentes todos os dias —, o uniforme reduz comparações entre marcas de vestuário e reforça o sentimento de pertencimento à escola.\n\n**Texto 2 — Comentário em fórum estudantil**\nObrigarmos todos os alunos do 9º ano a vestir exatamente a mesma roupa todos os dias não resolve problemas de desigualdade na escola. Em vez de impor um uniforme único, seria mais saudável permitir roupas livres dentro de regras simples de bom senso, incentivando a autonomia e a expressão pessoal dos jovens.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "Em relação à obrigatoriedade do uso de uniforme escolar, as opiniões expressas no Texto 1 e no Texto 2 são",
+      "resolucaoComentada": "O Texto 1 defende explicitamente a obrigatoriedade do uniforme, enquanto o Texto 2 critica a imposição e propõe roupas livres — posições claramente opostas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 330.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D21",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_C_AVALIAR_REFLETIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "semelhantes, pois ambos defendem que o uniforme traz economia às famílias.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura fragmentada",
+          "diagnosticoPedagogico": "Atribuiu a ambos os textos um argumento que pertence exclusivamente ao Texto 1.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "B",
+          "texto": "opostas, pois o Texto 1 defende a obrigatoriedade e o Texto 2 propõe roupas livres.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "complementares, pois o Texto 1 trata do 5º ano e o Texto 2 trata do Ensino Médio.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual / extrapolação",
+          "diagnosticoPedagogico": "Rotulou divergência direta como complementaridade e inventou etapas ausentes nos textos.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "D",
+          "texto": "neutras, pois nenhum dos dois textos apresenta posicionamento sobre a medida.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual",
+          "diagnosticoPedagogico": "Classificou como neutros dois textos claramente opinativos.",
+          "habilidadeRevisarCodigo": "D14"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-9-BNCC-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Notícia digital curta (manchete + corpo)",
+      "suporteMarkdown": "**MANCHETE:** *Cientistas provam que chocolate elimina totalmente o estresse em uma semana!*\n\n**CORPO DA NOTÍCIA:** Um estudo preliminar publicado por pesquisadores de nutrição acompanhou quarenta voluntários adultos durante sete dias. Segundo os autores, o consumo moderado de pequenas porções de chocolate amargo **pode contribuir** para uma leve redução da sensação de cansaço em parte dos participantes. A própria equipe ressalta, porém, que os resultados ainda são iniciais e **não comprovam** efeito permanente contra o estresse, exigindo pesquisas mais amplas.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "Ao comparar a manchete com o corpo da notícia, observa-se uma falha de confiabilidade informacional porque a manchete",
+      "resolucaoComentada": "Enquanto o corpo usa modalizadores de cautela ('estudo preliminar', 'pode contribuir', 'não comprovam'), a manchete exagera com certeza absoluta ('provam', 'elimina totalmente').",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 325.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "BNCC-LP9-1",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "BNCC-LP9-2",
+          "ehPrincipal": false
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_C_AVALIAR_REFLETIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "utiliza linguagem excessivamente técnica que impede a compreensão do leitor comum.",
+          "ehGabarito": false,
+          "categoriaErro": "Senso comum",
+          "diagnosticoPedagogico": "Atribuiu o problema à linguagem técnica, quando a manchete é justamente simples e apelativa.",
+          "habilidadeRevisarCodigo": "BNCC-LP9-1"
+        },
+        {
+          "letra": "B",
+          "texto": "omite completamente o alimento que foi analisado pelos pesquisadores no estudo.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura fragmentada / contradição",
+          "diagnosticoPedagogico": "Afirmou que o alimento foi omitido, mas 'chocolate' aparece explícito na manchete.",
+          "habilidadeRevisarCodigo": "BNCC-LP9-1"
+        },
+        {
+          "letra": "C",
+          "texto": "concorda integralmente com as ressalvas feitas pela equipe no final da pesquisa.",
+          "ehGabarito": false,
+          "categoriaErro": "Apego literal / cegueira para modalização",
+          "diagnosticoPedagogico": "Ignorou o choque entre 'provam / elimina totalmente' e 'pode contribuir / não comprovam'.",
+          "habilidadeRevisarCodigo": "BNCC-LP9-2"
+        },
+        {
+          "letra": "D",
+          "texto": "transforma uma possibilidade inicial e limitada em uma certeza exagerada para atrair cliques.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-9-D6-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Reportagem de divulgação científica",
+      "suporteMarkdown": "**O mapa silencioso das abelhas sem ferrão**\n\nQuem caminha pela calçada movimentada de uma grande avenida raramente imagina que, dentro do oco de uma árvore antiga ou na fresta de um muro, pode existir uma colmeia ativa de abelhas nativas brasileiras. Diferentemente das abelhas europeias, espécies como a jataí e a mandaçaia não possuem ferrão e convivem de forma pacífica com moradores urbanos.\n\nNos últimos anos, projetos escolares e comunitários passaram a instalar caixas de madeira apropriadas em praças e jardins públicos para proteger esses polinizadores. Além de contribuir para a biodiversidade das cidades, o manejo dessas colmeias tornou-se uma ferramenta prática de educação ambiental para estudantes.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "Qual é o tema central desse texto?",
+      "resolucaoComentada": "Os dois parágrafos articulam a convivência pacífica com abelhas nativas sem ferrão nas cidades e projetos de preservação e educação ambiental.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 215.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D6",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_B_ANALISAR_INFERIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Os perigos causados por insetos que vivem em muros de avenidas.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição / reducionismo",
+          "diagnosticoPedagogico": "Inverteu o sentido do texto (que destaca convivência pacífica) e prendeu-se a detalhe de abertura.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "B",
+          "texto": "A preservação e a convivência com abelhas nativas sem ferrão nas cidades.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "As técnicas industriais de colheita de mel de abelhas europeias.",
+          "ehGabarito": false,
+          "categoriaErro": "Reducionismo / extrapolação",
+          "diagnosticoPedagogico": "Agarrou a menção breve a abelhas europeias e inseriu produção industrial de mel ausente no texto.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "D",
+          "texto": "A construção de móveis de madeira para reformas de praças públicas.",
+          "ehGabarito": false,
+          "categoriaErro": "Reducionismo (parte pelo todo)",
+          "diagnosticoPedagogico": "Distorceu o detalhe das caixas de madeira como se o assunto fosse marcenaria urbana.",
+          "habilidadeRevisarCodigo": "D6"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-9-D5-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Charge social descrita para renderização visual",
+      "suporteMarkdown": "*(Descrição fiel da charge para ilustração na plataforma:)*\nEm uma sala de jantar à noite, quatro pessoas da mesma família (pai, mãe e dois filhos adolescentes) estão sentadas ao redor da mesa com pratos de comida intocados. Cada uma delas olha fixamente para a tela do próprio celular, sem trocar olhar com ninguém. Na parede ao fundo há um quadro grande com os dizeres: **\"A tecnologia aproxima as pessoas\"**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "A relação entre a cena desenhada e a frase no quadro da parede produz uma crítica voltada",
+      "resolucaoComentada": "A crítica nasce do contraste direto entre a frase da parede ('A tecnologia aproxima as pessoas') e a família isolada nos próprios celulares à mesa.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 225.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D5",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_B_ANALISAR_INFERIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ao alto custo dos alimentos servidos nas refeições familiares.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura descritiva / extrapolação",
+          "diagnosticoPedagogico": "Viu pratos intocados e criou explicação econômica desconectada da frase da parede.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "B",
+          "texto": "à falta de qualidade da iluminação nas salas de jantar modernas.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura descritiva desconexa",
+          "diagnosticoPedagogico": "Comentou o ambiente noturno sem interpretar a contradição central da charge.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "C",
+          "texto": "à dificuldade dos pais em aprender a usar aplicativos no celular.",
+          "ehGabarito": false,
+          "categoriaErro": "Senso comum / contradição",
+          "diagnosticoPedagogico": "Aplicou estereótipo externo contrariando o desenho que mostra todos igualmente presos às telas.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "D",
+          "texto": "ao distanciamento entre pessoas próximas causado pelo uso excessivo de telas.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-9-D10-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Conto juvenil curto",
+      "suporteMarkdown": "**O caderno trocado**\n\nNo final da aula de quinta-feira, Beatriz guardou seus livros apressada porque precisava pegar o ônibus antes da chuva. Apenas quando abriu a mochila em casa percebeu que havia trazido, por engano, um caderno de capa preta idêntico ao seu, mas cheio de desenhos de arquitetura e anotações de outra pessoa.\n\n— Eu preciso achar o dono disso antes da prova de amanhã! — murmurou ela, folheando as páginas em busca de algum nome.\n\nSem encontrar assinatura na contracapa, Beatriz notou um ingresso antigo de cinema usado como marcador, com o nome de um colega da turma da tarde escrito no verso. Na manhã seguinte, chegou vinte minutos mais cedo à escola, procurou o estudante no pátio e descobriu que ele também havia passado a noite inteira tentando devolver o caderno dela.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "Nesse conto, o acontecimento que desencadeia o conflito da narrativa e o tipo de narrador empregado são, respectivamente,",
+      "resolucaoComentada": "O conflito gerador é a descoberta do caderno trocado. Fora da fala da personagem no travessão, toda a narração está em 3ª pessoa ('Beatriz guardou', 'murmurou ela').",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 255.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D10",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_B_ANALISAR_INFERIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a descoberta de que o caderno trazido pertencia a outra pessoa; narrador em 3ª pessoa.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "a pressa de Beatriz para pegar o ônibus antes da chuva; narrador em 1ª pessoa.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de elemento + erro clássico de foco narrativo",
+          "diagnosticoPedagogico": "Confundiu situação inicial com conflito e achou narrador em 1ª pessoa por causa do diálogo.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "C",
+          "texto": "o encontro dos dois estudantes no pátio da escola pela manhã; narrador em 3ª pessoa.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual",
+          "diagnosticoPedagogico": "Acertou o narrador em 3ª pessoa, mas confundiu o conflito gerador com o desfecho.",
+          "habilidadeRevisarCodigo": "D10"
+        },
+        {
+          "letra": "D",
+          "texto": "a fala de Beatriz ao folhear as páginas sem assinatura; narrador em 1ª pessoa.",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico de foco narrativo",
+          "diagnosticoPedagogico": "Confundiu o pronome 'Eu' dentro do discurso direto da personagem com a voz do narrador.",
+          "habilidadeRevisarCodigo": "D10"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-9-D13-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Fragmento de regulamento / cláusula contratual",
+      "suporteMarkdown": "**Cláusula 7ª — Do cancelamento e reembolso**\n\nFica assegurado ao contratante o direito de rescisão unilateral do presente instrumento no prazo de sete dias corridos, contados a partir da data de assinatura, sem incidência de multa rescisória, mediante notificação formal protocolada junto à administração.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "As expressões **\"rescisão unilateral\"**, **\"presente instrumento\"** e **\"mediante notificação formal\"** evidenciam o uso de uma linguagem",
+      "resolucaoComentada": "O jargão especializado ('contratante', 'rescisão unilateral', 'presente instrumento') identifica o registro técnico e jurídico típico de contratos e regulamentos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 260.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D13",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_C_AVALIAR_REFLETIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "coloquial, típica de mensagens trocadas em redes sociais.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição de registro",
+          "diagnosticoPedagogico": "Atribuiu informalidade a um texto com alto grau de formalidade e vocabulário técnico.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "B",
+          "texto": "poética, marcada por metáforas e sonoridade literária.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de campo discursivo",
+          "diagnosticoPedagogico": "Confundiu linguagem rebuscada/técnica com linguagem literária/poética.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "C",
+          "texto": "técnica e jurídica, própria de contratos e regulamentos.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "regional, restrita a moradores de uma área geográfica específica.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de tipos de variação",
+          "diagnosticoPedagogico": "Confundiu variação profissional (jargão) com variação geográfica/regional.",
+          "habilidadeRevisarCodigo": "D13"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-9-D3-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Crônica curta",
+      "suporteMarkdown": "**O peso das pequenas escolhas**\n\nDurante todo o ano letivo, Tiago deixou para estudar na véspera das avaliações. No primeiro bimestre conseguiu escapar por pouco; no segundo, as notas começaram a cair. Quando chegou novembro, a quantidade de conteúdos acumulados tinha virado uma bola de neve que já não cabia mais nas madrugadas de revisão.\n\nSó então ele entendeu que adiar obrigações simples pode parecer confortável no começo, mas cobra juros altos mais adiante.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "No segundo parágrafo, a expressão **\"cobra juros altos\"** foi utilizada com o sentido de",
+      "resolucaoComentada": "Em sentido metafórico, 'cobrar juros altos' significa que adiar obrigações acumula problemas e traz consequências muito mais difíceis e desgastantes depois.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 270.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D3",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_B_ANALISAR_INFERIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "exigir o pagamento de multas em dinheiro à secretaria da escola.",
+          "ehGabarito": false,
+          "categoriaErro": "Apego literal (cegueira inferencial)",
+          "diagnosticoPedagogico": "Interpretou 'cobrar' e 'juros' literalmente como multa financeira da escola.",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "B",
+          "texto": "trazer consequências muito mais difíceis e desgastantes no futuro.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "oferecer recompensas financeiras aos estudantes mais organizados.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição de sentido",
+          "diagnosticoPedagogico": "Inverteu a carga negativa do aviso para algo positivo ('recompensas').",
+          "habilidadeRevisarCodigo": "D3"
+        },
+        {
+          "letra": "D",
+          "texto": "aumentar o valor das mensalidades escolares no final do ano.",
+          "ehGabarito": false,
+          "categoriaErro": "Apego literal / extrapolação",
+          "diagnosticoPedagogico": "Transferiu a metáfora financeira para preço de mensalidade escolar, ideia ausente do texto.",
+          "habilidadeRevisarCodigo": "D3"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-9-D9-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Texto expositivo de divulgação científica",
+      "suporteMarkdown": "**Por que o sono consolida o aprendizado**\n\nDormir bem não é apenas um período de descanso físico: durante as fases mais profundas do sono, o cérebro reorganiza as informações adquiridas ao longo do dia e transfere memórias recentes para áreas de armazenamento duradouro.\n\nEstudos em neurociência mostram que adolescentes que dormem menos de sete horas por noite apresentam queda perceptível na capacidade de concentração e retenção de conteúdos escolares. Em alguns experimentos, voluntários costumam usar sensores leves na testa — parecidos com uma faixa esportiva de cor cinza — para registrar a atividade elétrica cerebral enquanto dormem. Por isso, manter horários regulares para deitar é um aliado direto do desempenho nos estudos.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "Nesse texto, qual informação é **secundária** (poderia ser retirada sem prejudicar a mensagem central)?",
+      "resolucaoComentada": "Pelo Teste do Corte, a aparência física dos sensores ('parecidos com uma faixa esportiva de cor cinza') é mero detalhe ilustrativo acessório.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 280.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D9",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_B_ANALISAR_INFERIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O cérebro transfere memórias recentes para áreas duradouras durante o sono.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual",
+          "diagnosticoPedagogico": "Selecionou a explicação científica nuclear do 1º parágrafo.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "B",
+          "texto": "Dormir menos de sete horas reduz a concentração e a retenção de conteúdos.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual",
+          "diagnosticoPedagogico": "Marcou a evidência principal que liga falta de sono à queda de aprendizagem.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "C",
+          "texto": "Manter horários regulares de sono auxilia diretamente o desempenho escolar.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual",
+          "diagnosticoPedagogico": "Apontou a conclusão principal do texto (introduzida por 'Por isso') como secundária.",
+          "habilidadeRevisarCodigo": "D9"
+        },
+        {
+          "letra": "D",
+          "texto": "Os sensores usados na testa dos voluntários parecem uma faixa esportiva cinza.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-9-D4-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Crônica curta",
+      "suporteMarkdown": "**A vaga reservada**\n\nO estacionamento do mercado estava lotado no sábado de manhã. Um motorista deu duas voltas procurando espaço e, impaciente, parou o carro sobre a vaga pintada de azul com o símbolo de pessoa com deficiência, bem em frente à entrada principal.\n\nAo descer do veículo apressado, encontrou o olhar sério de uma senhora que aguardava ao lado em uma cadeira de rodas. Sem dizer uma única palavra, o motorista baixou a cabeça, entrou novamente no carro, deu marcha à ré e seguiu em busca de uma vaga no fundo do estacionamento.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "Pelos gestos descritos no segundo parágrafo, infere-se que o motorista",
+      "resolucaoComentada": "O conjunto de pistas (olhar sério da senhora em cadeira de rodas, silêncio, baixar a cabeça e sair da vaga) sustenta a inferência de que ele se sentiu envergonhado ao reconhecer o erro.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 290.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D4",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_B_ANALISAR_INFERIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sentiu-se envergonhado ao perceber que ocupava uma vaga sem ter direito a ela.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "precisou buscar um documento esquecido no fundo do estacionamento.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação",
+          "diagnosticoPedagogico": "Inventou uma justificativa sem nenhuma pista textual.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "C",
+          "texto": "decidiu desistir das compras porque o mercado já estava fechando.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição",
+          "diagnosticoPedagogico": "O texto informa sábado de manhã e mostra o motorista buscando outra vaga, não indo embora.",
+          "habilidadeRevisarCodigo": "D4"
+        },
+        {
+          "letra": "D",
+          "texto": "recebeu uma multa imediata aplicada pela senhora na entrada da loja.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação",
+          "diagnosticoPedagogico": "Atribuiu à senhora uma autoridade e uma ação (multa) inexistentes na cena silenciosa.",
+          "habilidadeRevisarCodigo": "D4"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-9-D16-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Crônica urbana crítica",
+      "suporteMarkdown": "**Obras eternas**\n\nHá exatamente onze meses, a prefeitura interditou metade da Avenida das Palmeiras para consertar um vazamento na rede de água. Desde então, os cones laranjas já fazem parte da paisagem, ganharam apelidos dos comerciantes e resistiram bravamente a três mudanças de estação.\n\nOs motoristas da região são, sem dúvida, privilegiados: graças à incrível agilidade desse serviço, podem contemplar diariamente a mesma escavação parada por vinte minutos no congestionamento, sem precisar pagar ingresso em nenhum museu.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "No segundo parágrafo, o autor emprega os termos **\"privilegiados\"** e **\"incrível agilidade\"** com efeito de",
+      "resolucaoComentada": "Chamar de 'privilegiados' e 'incrível agilidade' motoristas parados há 11 meses em congestionamento cria curto-circuito semântico típico de ironia crítica.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 310.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D16",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_C_AVALIAR_REFLETIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "elogio sincero à qualidade do atendimento oferecido pela prefeitura.",
+          "ehGabarito": false,
+          "categoriaErro": "Apego literal (erro clássico nº 1 do D16)",
+          "diagnosticoPedagogico": "Levou os elogios ao pé da letra, ignorando a contradição com 'onze meses' e 'escavação parada'.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "B",
+          "texto": "agradecimento pela inauguração de um novo museu na avenida.",
+          "ehGabarito": false,
+          "categoriaErro": "Apego literal",
+          "diagnosticoPedagogico": "Interpretou literalmente a comparação humorística com 'museu'.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "C",
+          "texto": "ironia para criticar a demora excessiva e o transtorno da obra parada.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "dúvida sobre a data exata em que o vazamento de água começou.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição",
+          "diagnosticoPedagogico": "O 1º parágrafo informa explicitamente o prazo exato ('há exatamente onze meses').",
+          "habilidadeRevisarCodigo": "D16"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-9-D19-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Texto de campanha de conscientização ambiental",
+      "suporteMarkdown": "**A água que falta amanhã começa no desperdício de hoje**\n\nTodos os dias, **nós** abrimos a torneira sem pensar duas vezes, **nós** prolongamos o banho sem necessidade e **nós** deixamos pequenos vazamentos passarem despercebidos em casa. Enquanto tratarmos a água como um recurso infinito, a conta chegará mais cedo do que imaginamos.\n\n**Feche** a torneira ao escovar os dentes, **verifique** os registros da sua casa e **reduza** o tempo de banho. Cada gota economizada faz diferença!",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "No primeiro parágrafo, a repetição do pronome **\"nós\"** associada aos verbos na 1ª pessoa do plural produz o efeito de",
+      "resolucaoComentada": "O uso enfático e repetido da 1ª pessoa do plural ('nós' inclusivo) aproxima autor e leitor, incluindo o leitor como corresponsável pelo desperdício cotidiano.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 315.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D19",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_C_AVALIAR_REFLETIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "incluir o leitor como corresponsável pelo desperdício cotidiano de água.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "apontar que apenas o autor do texto comete erros ao usar a torneira.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão gramatical/semântica",
+          "diagnosticoPedagogico": "Confundiu 1ª pessoa do plural ('nós' = autor + leitor) com 1ª pessoa do singular ('eu').",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "C",
+          "texto": "demonstrar falta de vocabulário do redator ao repetir a mesma palavra.",
+          "ehGabarito": false,
+          "categoriaErro": "Senso comum (erro clássico do D19)",
+          "diagnosticoPedagogico": "Tratou uma repetição retórica intencional como defeito de escrita ou pobreza lexical.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "D",
+          "texto": "afastar o leitor do problema, tratando-o como culpa exclusiva das empresas.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição",
+          "diagnosticoPedagogico": "Afirmou exatamente o oposto do efeito gerado pelo texto.",
+          "habilidadeRevisarCodigo": "D19"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-9-D20-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Comparação de dois textos (Verbete científico e Poema)",
+      "suporteMarkdown": "**Texto 1**\nA seca no semiárido brasileiro decorre da irregularidade das chuvas associada às altas taxas de evaporação ao longo do ano. Quando o período de estiagem se prolonga, ocorre queda na umidade do solo, redução do nível dos reservatórios e impacto direto sobre a agricultura familiar.\n\n**Texto 2**\nQuando a nuvem esquece o caminho do sertão,\no chão se parte em mapa de espera,\no rio encolhe em fio de silêncio\ne o olhar do lavrador vigia o horizonte\nà espera do primeiro cheiro de terra molhada.",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "Embora o Texto 1 e o Texto 2 abordem o tema da seca, eles se diferenciam principalmente porque",
+      "resolucaoComentada": "Ambos tratam da seca, mas o Texto 1 adota linguagem objetiva e explicativa, enquanto o Texto 2 constrói retrato poético e subjetivo em versos e metáforas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 320.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_2001",
+          "codigo": "D20",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_B_ANALISAR_INFERIR",
+          "ehPrincipal": false
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_C_AVALIAR_REFLETIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o Texto 1 nega os efeitos da falta de chuva no solo, enquanto o Texto 2 os confirma.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de papel textual (falsa contradição)",
+          "diagnosticoPedagogico": "Confundiu diferença de linguagem com discordância factual (o Texto 1 cita queda na umidade do solo).",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "B",
+          "texto": "o Texto 1 trata o fenômeno com linguagem objetiva e explicativa, enquanto o Texto 2 o retrata de modo poético e subjetivo.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "o Texto 1 apresenta instruções passo a passo para agricultores, enquanto o Texto 2 relata uma notícia recente.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de gênero",
+          "diagnosticoPedagogico": "Classificou incorretamente ambos os textos (nem instrucional nem notícia).",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "D",
+          "texto": "o Texto 1 foi escrito em versos com ritmo literário, enquanto o Texto 2 utiliza dados estatísticos oficiais.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão dos textos + extrapolação",
+          "diagnosticoPedagogico": "Atribuiu versos ao Texto 1 (quando estão no Texto 2) e inventou dados estatísticos ausentes.",
+          "habilidadeRevisarCodigo": "D20"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-9-BNCC-LP9-3-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Meme digital descrito para renderização visual (2 quadros comparativos)",
+      "suporteMarkdown": "*(Descrição fiel do meme digital em 2 quadros para renderização na plataforma:)*\n- **Quadro superior — Legenda:** *\"Eu às 22h planejando minha rotina de estudos:\"* — **Imagem:** Um estudante aparece sereno e impecavelmente organizado diante de uma escrivaninha limpa, com calendário colorido, livros empilhados e expressão determinada.\n- **Quadro inferior — Legenda:** *\"Eu no dia seguinte às 14h quando chega a hora de começar:\"* — **Imagem:** O mesmo estudante aparece deitado no sofá olhando para o teto, com os livros fechados no chão e a legenda menor no canto: *\"Só mais cinco minutos de descanso...\"*",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "A combinação entre as legendas e as duas imagens desse meme produz humor ao satirizar",
+      "resolucaoComentada": "O meme explora o contraste 'expectativa vs. realidade' para ridicularizar a procrastinação entre planejar uma rotina perfeita e executá-la na prática.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 315.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "BNCC-LP9-3",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_C_AVALIAR_REFLETIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a dificuldade de encontrar livros atualizados para estudar em casa.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação",
+          "diagnosticoPedagogico": "Inventou falta de acesso a livros, quando os livros aparecem disponíveis nos dois quadros.",
+          "habilidadeRevisarCodigo": "BNCC-LP9-3"
+        },
+        {
+          "letra": "B",
+          "texto": "a falta de mesas adequadas nas bibliotecas escolares públicas.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação",
+          "diagnosticoPedagogico": "Transferiu uma cena doméstica para bibliotecas públicas sem lastro no suporte.",
+          "habilidadeRevisarCodigo": "BNCC-LP9-3"
+        },
+        {
+          "letra": "C",
+          "texto": "o cansaço físico causado por praticar esportes antes das aulas.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação / senso comum",
+          "diagnosticoPedagogico": "Criou uma causa para o descanso totalmente inexistente nas legendas e imagens.",
+          "habilidadeRevisarCodigo": "BNCC-LP9-3"
+        },
+        {
+          "letra": "D",
+          "texto": "a distância entre planejar uma rotina perfeita e conseguir executá-la na prática.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "LP-9-BNCC-LP9-4-001",
+      "etapa": "EF_9_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "JUVENIL_9_ANO",
+      "tipoSuporte": "Comparação de ditado popular original e cartaz paródico",
+      "suporteMarkdown": "**Texto 1 (Ditado popular tradicional)**\n*\"Quem vê cara não vê coração.\"*\n\n**Texto 2 (Cartaz de campanha de segurança digital na escola)**\n*\"Quem vê perfil não vê intenção.\nAntes de aceitar desconhecidos ou compartilhar seus dados pessoais online, desconfie e converse com um adulto de confiança.\"*",
+      "suporteImagemUrl": null,
+      "suporteFonte": "Texto autoral elaborado para fins didáticos.",
+      "comando": "Ao recriar o ditado popular do Texto 1 na frase *\"Quem vê perfil não vê intenção\"*, o Texto 2 estabelece um diálogo entre textos com o objetivo de",
+      "resolucaoComentada": "O cartaz usa intertextualidade substituindo 'cara' por 'perfil' e 'coração' por 'intenção', aproveitando o provérbio conhecido para alertar sobre perfis falsos online.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 330.0,
+      "aParam": 1.0,
+      "cParam": 0.2,
+      "habilidades": [
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "BNCC-LP9-4",
+          "ehPrincipal": true
+        },
+        {
+          "tipoMatriz": "SAEB_BNCC",
+          "codigo": "PROC_C_AVALIAR_REFLETIR",
+          "ehPrincipal": false
+        }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "comprovar que ditados populares antigos deixaram de fazer sentido hoje.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição",
+          "diagnosticoPedagogico": "Afirmou que o ditado perdeu sentido, quando o cartaz se apoia justamente na atualidade da ideia.",
+          "habilidadeRevisarCodigo": "BNCC-LP9-4"
+        },
+        {
+          "letra": "B",
+          "texto": "reproduzir literalmente o conselho tradicional sem alterar seu contexto.",
+          "ehGabarito": false,
+          "categoriaErro": "Apego literal / erro conceitual",
+          "diagnosticoPedagogico": "Ignorou a substituição das palavras-chave e a transposição para o ambiente digital.",
+          "habilidadeRevisarCodigo": "BNCC-LP9-4"
+        },
+        {
+          "letra": "C",
+          "texto": "adaptar uma expressão conhecida para alertar jovens sobre riscos em perfis falsos na internet.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "criticar o uso de fotografias reais em redes sociais voltadas para estudantes.",
+          "ehGabarito": false,
+          "categoriaErro": "Reducionismo / distorção",
+          "diagnosticoPedagogico": "Restringiu o alerta a fotografias reais, quando o foco explícito é aceitar desconhecidos e compartilhar dados.",
+          "habilidadeRevisarCodigo": "BNCC-LP9-4"
+        }
+      ]
+    }
+  ]
+}

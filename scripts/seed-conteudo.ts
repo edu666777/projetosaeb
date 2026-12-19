@@ -1,11 +1,12 @@
 /**
- * Importa /conteudo para o banco. Idempotente: pode rodar quantas vezes quiser
+ * Importa /conteudo para o banco em lotes (rápido mesmo sobre WAN/Supabase).
+ * Idempotente: pode rodar quantas vezes quiser
  * (faz upsert por chaves naturais: código da habilidade, codigoExterno do item, letra da alternativa).
  */
-import { sql } from "drizzle-orm";
+import { inArray, sql } from "drizzle-orm";
+import { chaveHabilidade } from "../src/conteudo/contrato";
 import { createDb, fecharDb } from "../src/db/client";
 import * as s from "../src/db/schema";
-import { chaveHabilidade } from "../src/conteudo/contrato";
 import { carregarConteudo } from "./_conteudo";
 import { carregarEnv } from "./_env";
 
@@ -19,23 +20,35 @@ async function main() {
   }
   const db = createDb();
 
-  await db.transaction(async (tx) => {
-    // 1. Etapas
-    for (const e of c.etapas.etapas) {
-      const v = {
+  try {
+    await db.transaction(async (tx) => {
+      // 1. Etapas (1 lote)
+      const etapasVals = c.etapas.etapas.map((e) => ({
         etapa: e.codigo,
         nome: e.nome,
         itensPorBloco: e.itensPorBloco,
         blocosPorDisciplina: e.blocosPorDisciplina,
         numAlternativas: e.numAlternativas,
         tempoPorBlocoMin: e.tempoPorBlocoMin,
-      };
-      await tx.insert(s.etapasConfig).values(v).onConflictDoUpdate({ target: s.etapasConfig.etapa, set: v });
-    }
+      }));
+      if (etapasVals.length) {
+        await tx
+          .insert(s.etapasConfig)
+          .values(etapasVals)
+          .onConflictDoUpdate({
+            target: s.etapasConfig.etapa,
+            set: {
+              nome: sql`excluded.nome`,
+              itensPorBloco: sql`excluded.itens_por_bloco`,
+              blocosPorDisciplina: sql`excluded.blocos_por_disciplina`,
+              numAlternativas: sql`excluded.num_alternativas`,
+              tempoPorBlocoMin: sql`excluded.tempo_por_bloco_min`,
+            },
+          });
+      }
 
-    // 2. Escala de proficiência
-    for (const n of c.etapas.escalaNiveis) {
-      const v = {
+      // 2. Escala de proficiência (1 lote)
+      const escalaVals = c.etapas.escalaNiveis.map((n) => ({
         etapa: n.etapa,
         disciplina: n.disciplina,
         nivel: n.nivelInep,
@@ -43,17 +56,25 @@ async function main() {
         notaMaxima: n.notaMaxima,
         padrao: n.padraoDesempenho,
         descricao: n.descricaoPedagogica,
-      };
-      await tx
-        .insert(s.escalaNiveis)
-        .values(v)
-        .onConflictDoUpdate({ target: [s.escalaNiveis.etapa, s.escalaNiveis.disciplina, s.escalaNiveis.nivel], set: v });
-    }
+      }));
+      if (escalaVals.length) {
+        await tx
+          .insert(s.escalaNiveis)
+          .values(escalaVals)
+          .onConflictDoUpdate({
+            target: [s.escalaNiveis.etapa, s.escalaNiveis.disciplina, s.escalaNiveis.nivel],
+            set: {
+              notaMinima: sql`excluded.nota_minima`,
+              notaMaxima: sql`excluded.nota_maxima`,
+              padrao: sql`excluded.padrao`,
+              descricao: sql`excluded.descricao`,
+            },
+          });
+      }
 
-    // 3. Habilidades
-    const habId = new Map<string, string>();
-    for (const h of c.habilidades.habilidades) {
-      const v = {
+      // 3. Habilidades (lotes de 100)
+      const habId = new Map<string, string>();
+      const habVals = c.habilidades.habilidades.map((h) => ({
         etapa: h.etapa,
         disciplina: h.disciplina,
         tipoMatriz: h.tipoMatriz,
@@ -69,28 +90,53 @@ async function main() {
         errosTipicos: h.errosTipicosResumo,
         estrategiaDidatica: h.estrategiaDidatica,
         deParaBncc: h.deParaBncc,
-        prerequisitos: h.prerequisitos.map((p) => ({ codigo: p.codigo, tipoMatriz: p.tipoMatriz, prioridade: p.prioridade })),
-      };
-      const [row] = await tx
-        .insert(s.habilidades)
-        .values(v)
-        .onConflictDoUpdate({
-          target: [s.habilidades.etapa, s.habilidades.disciplina, s.habilidades.tipoMatriz, s.habilidades.codigo],
-          set: v,
-        })
-        .returning({ id: s.habilidades.id });
-      habId.set(chaveHabilidade(h), row.id);
-    }
-    // Para "habilidadeRevisarCodigo" (só vem o código): procura SAEB_2001 primeiro, depois BNCC.
-    const porCodigo = (etapa: string, disc: string, codigo: string) =>
-      habId.get(`${etapa}|${disc}|SAEB_2001|${codigo}`) ?? habId.get(`${etapa}|${disc}|SAEB_BNCC|${codigo}`) ?? null;
+        prerequisitos: h.prerequisitos.map((p) => ({
+          codigo: p.codigo,
+          tipoMatriz: p.tipoMatriz,
+          prioridade: p.prioridade,
+        })),
+      }));
 
-    // 4. Itens + alternativas
-    let n = 0;
-    for (const lote of c.lotes)
-      for (const it of lote.itens) {
+      for (let i = 0; i < habVals.length; i += 100) {
+        const rows = await tx
+          .insert(s.habilidades)
+          .values(habVals.slice(i, i + 100))
+          .onConflictDoUpdate({
+            target: [s.habilidades.etapa, s.habilidades.disciplina, s.habilidades.tipoMatriz, s.habilidades.codigo],
+            set: {
+              eixo: sql`excluded.eixo`,
+              eixoCognitivo: sql`excluded.eixo_cognitivo`,
+              descricao: sql`excluded.descricao`,
+              ineditaBncc: sql`excluded.inedita_bncc`,
+              faixaSaebMin: sql`excluded.faixa_saeb_min`,
+              faixaSaebMax: sql`excluded.faixa_saeb_max`,
+              oQueCai: sql`excluded.o_que_cai`,
+              oQueNaoCai: sql`excluded.o_que_nao_cai`,
+              errosTipicos: sql`excluded.erros_tipicos`,
+              estrategiaDidatica: sql`excluded.estrategia_didatica`,
+              deParaBncc: sql`excluded.de_para_bncc`,
+              prerequisitos: sql`excluded.prerequisitos`,
+            },
+          })
+          .returning({
+            id: s.habilidades.id,
+            etapa: s.habilidades.etapa,
+            disciplina: s.habilidades.disciplina,
+            tipoMatriz: s.habilidades.tipoMatriz,
+            codigo: s.habilidades.codigo,
+          });
+        for (const r of rows) habId.set(chaveHabilidade(r), r.id);
+      }
+
+      // Para "habilidadeRevisarCodigo" (só vem o código): procura SAEB_2001 primeiro, depois BNCC.
+      const porCodigo = (etapa: string, disc: string, codigo: string) =>
+        habId.get(`${etapa}|${disc}|SAEB_2001|${codigo}`) ?? habId.get(`${etapa}|${disc}|SAEB_BNCC|${codigo}`) ?? null;
+
+      // 4. Itens + vínculos + alternativas em lote
+      const todosItens = c.lotes.flatMap((lote) => lote.itens);
+      const itemVals = todosItens.map((it) => {
         const principal = it.habilidades.find((h) => h.ehPrincipal)!;
-        const v = {
+        return {
           codigoExterno: it.codigoExterno,
           etapa: it.etapa,
           disciplina: it.disciplina,
@@ -109,42 +155,96 @@ async function main() {
           cParam: it.cParam,
           habilidadePrincipalId: habId.get(chaveHabilidade({ ...principal, etapa: it.etapa, disciplina: it.disciplina }))!,
         };
-        const [row] = await tx
-          .insert(s.itens)
-          .values(v)
-          .onConflictDoUpdate({ target: s.itens.codigoExterno, set: v })
-          .returning({ id: s.itens.id });
+      });
 
-        await tx.delete(s.itemHabilidades).where(sql`${s.itemHabilidades.itemId} = ${row.id}`);
-        await tx.insert(s.itemHabilidades).values(
-          it.habilidades.map((h) => ({
-            itemId: row.id,
+      const itemIdPorCod = new Map<string, string>();
+      for (let i = 0; i < itemVals.length; i += 100) {
+        const rows = await tx
+          .insert(s.itens)
+          .values(itemVals.slice(i, i + 100))
+          .onConflictDoUpdate({
+            target: s.itens.codigoExterno,
+            set: {
+              etapa: sql`excluded.etapa`,
+              disciplina: sql`excluded.disciplina`,
+              status: sql`excluded.status`,
+              faixaEtariaSuporte: sql`excluded.faixa_etaria_suporte`,
+              tipoSuporte: sql`excluded.tipo_suporte`,
+              suporteMarkdown: sql`excluded.suporte_markdown`,
+              suporteImagemUrl: sql`excluded.suporte_imagem_url`,
+              suporteFonte: sql`excluded.suporte_fonte`,
+              comando: sql`excluded.comando`,
+              resolucaoComentada: sql`excluded.resolucao_comentada`,
+              ehItemAncora: sql`excluded.eh_item_ancora`,
+              nivelDificuldade: sql`excluded.nivel_dificuldade`,
+              bSaeb: sql`excluded.b_saeb`,
+              aParam: sql`excluded.a_param`,
+              cParam: sql`excluded.c_param`,
+              habilidadePrincipalId: sql`excluded.habilidade_principal_id`,
+            },
+          })
+          .returning({ id: s.itens.id, codigoExterno: s.itens.codigoExterno });
+        for (const r of rows) itemIdPorCod.set(r.codigoExterno, r.id);
+      }
+
+      const itemIds = [...itemIdPorCod.values()];
+      for (let i = 0; i < itemIds.length; i += 200) {
+        await tx.delete(s.itemHabilidades).where(inArray(s.itemHabilidades.itemId, itemIds.slice(i, i + 200)));
+      }
+
+      const vinculosVals: (typeof s.itemHabilidades.$inferInsert)[] = [];
+      const altsVals: (typeof s.alternativas.$inferInsert)[] = [];
+      for (const it of todosItens) {
+        const iid = itemIdPorCod.get(it.codigoExterno)!;
+        for (const h of it.habilidades) {
+          vinculosVals.push({
+            itemId: iid,
             habilidadeId: habId.get(chaveHabilidade({ ...h, etapa: it.etapa, disciplina: it.disciplina }))!,
             ehPrincipal: h.ehPrincipal,
-          })),
-        );
-
+          });
+        }
         for (const a of it.alternativas) {
-          const va = {
-            itemId: row.id,
+          altsVals.push({
+            itemId: iid,
             letra: a.letra,
             texto: a.texto,
             ehGabarito: a.ehGabarito,
             categoriaErro: a.categoriaErro,
             diagnostico: a.diagnosticoPedagogico,
-            habilidadeRevisarId: a.habilidadeRevisarCodigo ? porCodigo(it.etapa, it.disciplina, a.habilidadeRevisarCodigo) : null,
-          };
-          await tx
-            .insert(s.alternativas)
-            .values(va)
-            .onConflictDoUpdate({ target: [s.alternativas.itemId, s.alternativas.letra], set: va });
+            habilidadeRevisarId: a.habilidadeRevisarCodigo
+              ? porCodigo(it.etapa, it.disciplina, a.habilidadeRevisarCodigo)
+              : null,
+          });
         }
-        n++;
       }
-    console.log(`✔ ${c.etapas.etapas.length} etapas, ${c.etapas.escalaNiveis.length} níveis, ${habId.size} habilidades, ${n} itens`);
-  });
-  c.avisos.forEach((a) => console.log("⚠", a));
-  await fecharDb(db);
+
+      for (let i = 0; i < vinculosVals.length; i += 300) {
+        await tx.insert(s.itemHabilidades).values(vinculosVals.slice(i, i + 300)).onConflictDoNothing();
+      }
+      for (let i = 0; i < altsVals.length; i += 300) {
+        await tx
+          .insert(s.alternativas)
+          .values(altsVals.slice(i, i + 300))
+          .onConflictDoUpdate({
+            target: [s.alternativas.itemId, s.alternativas.letra],
+            set: {
+              texto: sql`excluded.texto`,
+              ehGabarito: sql`excluded.eh_gabarito`,
+              categoriaErro: sql`excluded.categoria_erro`,
+              diagnostico: sql`excluded.diagnostico`,
+              habilidadeRevisarId: sql`excluded.habilidade_revisar_id`,
+            },
+          });
+      }
+
+      console.log(
+        `✔ ${c.etapas.etapas.length} etapas, ${c.etapas.escalaNiveis.length} níveis, ${habId.size} habilidades, ${todosItens.length} itens`,
+      );
+    });
+    c.avisos.forEach((a) => console.log("⚠", a));
+  } finally {
+    await fecharDb(db);
+  }
 }
 
 main().catch((e) => {

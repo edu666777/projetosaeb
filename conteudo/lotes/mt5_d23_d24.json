@@ -1,0 +1,1766 @@
+{
+  "versaoContrato": "1.0",
+  "itens": [
+    {
+      "codigoExterno": "SAEB-MT5-D23-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema com cédulas e moedas",
+      "suporteMarkdown": "Pedro abriu o cofrinho para contar quanto já conseguiu guardar para comprar uma bola de futebol. Veja as cédulas e moedas que ele encontrou:",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CEDULAS_MOEDAS",
+        "descricaoAlt": "Duas cédulas de R$ 10, uma cédula de R$ 5, três cédulas de R$ 2, duas moedas de R$ 1 e três moedas de 50 centavos.",
+        "itens": [
+          { "valor": 10, "quantidade": 2, "tipo": "CEDULA" },
+          { "valor": 5, "quantidade": 1, "tipo": "CEDULA" },
+          { "valor": 2, "quantidade": 3, "tipo": "CEDULA" },
+          { "valor": 1, "quantidade": 2, "tipo": "MOEDA" },
+          { "valor": 0.5, "quantidade": 3, "tipo": "MOEDA" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a quantia total que Pedro guardou no cofrinho?",
+      "resolucaoComentada": "Calculando o valor de cada grupo: 2 cédulas de R$ 10,00 = R$ 20,00; 1 cédula de R$ 5,00 = R$ 5,00; 3 cédulas de R$ 2,00 = R$ 6,00; 2 moedas de R$ 1,00 = R$ 2,00; 3 moedas de R$ 0,50 = R$ 1,50. Somando tudo: 20,00 + 5,00 + 6,00 + 2,00 + 1,50 = R$ 34,50.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 165,
+      "aParam": 1.05,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D23", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 18,50",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração de quantidades repetidas",
+          "diagnosticoPedagogico": "Você somou apenas uma unidade de cada cédula e moeda (10 + 5 + 2 + 1 + 0,50 = 18,50). Lembre-se de multiplicar cada valor pela quantidade indicada (×2, ×3).",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 34,50",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 33,50",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no agrupamento de moedas em reais",
+          "diagnosticoPedagogico": "Você contou as cédulas e moedas de R$ 1,00 corretamente (R$ 33,00), mas contou apenas 50 centavos nas três moedas de 50 centavos; juntas, 3 moedas de 50¢ formam R$ 1,50.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 36,00",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre centavos e reais",
+          "diagnosticoPedagogico": "Você somou as três moedas de 50 centavos como se cada uma valesse R$ 1,00 (33,00 + 3,00 = 36,00). Duas moedas de 50¢ formam R$ 1,00, e três formam R$ 1,50.",
+          "habilidadeRevisarCodigo": "D23"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D23-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de preços de cantina",
+      "suporteMarkdown": "Observe a tabela de preços da cantina da escola. No recreio, Sofia comprou **1 pão de queijo** e **1 suco natural**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz de preços da Cantina Saborosa: Pão de queijo R$ 4,50; Suco natural R$ 5,25; Sanduíche natural R$ 8,50; Salada de frutas R$ 6,75.",
+        "selo": "CARDÁPIO",
+        "titulo": "Cantina Saborosa",
+        "subtitulo": "Lanches preparados na hora",
+        "destaques": [
+          "Pão de queijo — R$ 4,50",
+          "Suco natural — R$ 5,25",
+          "Sanduíche natural — R$ 8,50",
+          "Salada de frutas — R$ 6,75"
+        ],
+        "rodape": "Atendimento no recreio"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quanto Sofia pagou pelo lanche?",
+      "resolucaoComentada": "Somando os preços do pão de queijo e do suco natural com vírgula embaixo de vírgula: R$ 4,50 + R$ 5,25. Nos reais: 4 + 5 = 9. Nos centavos: 50 + 25 = 75. Logo, Sofia pagou R$ 9,75.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 175,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D23", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 9,30",
+          "ehGabarito": false,
+          "categoriaErro": "Desalinhamento das casas decimais",
+          "diagnosticoPedagogico": "Você somou 5 com 25 centavos (obtendo 30 centavos), mas em R$ 4,50 o algarismo 5 vale 50 centavos, e não 5 centavos.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 9,50",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão parcial de centavos na adição",
+          "diagnosticoPedagogico": "Você somou os reais (4 + 5 = 9) e manteve os 50 centavos do pão de queijo, esquecendo de somar os 25 centavos do suco.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 9,75",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 10,75",
+          "ehGabarito": false,
+          "categoriaErro": "Reagrupamento indevido na adição decimal",
+          "diagnosticoPedagogico": "Ao somar 50 centavos com 25 centavos obtemos 75 centavos, que não chega a completar 1 real; por isso não há 'vai um' para a parte inteira.",
+          "habilidadeRevisarCodigo": "D23"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D23-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de compra e troco",
+      "suporteMarkdown": "Na padaria do bairro, Mateus comprou um bolo de cenoura por **R$ 16,50** e pagou com uma cédula de **R$ 20,00**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quanto Mateus recebeu de troco?",
+      "resolucaoComentada": "Para achar o troco, subtraímos o preço do bolo do valor entregue: 20,00 - 16,50. Podemos pensar assim: de R$ 16,50 até R$ 17,00 faltam R$ 0,50; de R$ 17,00 até R$ 20,00 faltam R$ 3,00. Juntando: R$ 3,50.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 185,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D23", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 3,50",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 4,50",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no empréstimo para centavos",
+          "diagnosticoPedagogico": "Você subtraiu 20 - 16 = 4 e manteve os 50 centavos, mas esqueceu que foi preciso usar R$ 1,00 dos R$ 20,00 para pagar os 50 centavos do bolo.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 3,00",
+          "ehGabarito": false,
+          "categoriaErro": "Descarte dos centavos no troco",
+          "diagnosticoPedagogico": "Você descontou 17 reais de 20 reais, mas esqueceu os 50 centavos que sobram entre R$ 16,50 e R$ 17,00.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 36,50",
+          "ehGabarito": false,
+          "categoriaErro": "Troca da operação (adição em vez de subtração)",
+          "diagnosticoPedagogico": "Você somou 20,00 + 16,50. Para descobrir o troco, é preciso subtrair o valor gasto do dinheiro entregue ao caixa.",
+          "habilidadeRevisarCodigo": "D23"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D23-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema com cédulas e moedas",
+      "suporteMarkdown": "Luana quer comprar um livro infantil que custa **R$ 32,00**. A ilustração abaixo mostra todo o dinheiro que ela já juntou:",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CEDULAS_MOEDAS",
+        "descricaoAlt": "Duas cédulas de R$ 10, duas cédulas de R$ 2, duas moedas de 50 centavos e três moedas de 25 centavos.",
+        "itens": [
+          { "valor": 10, "quantidade": 2, "tipo": "CEDULA" },
+          { "valor": 2, "quantidade": 2, "tipo": "CEDULA" },
+          { "valor": 0.5, "quantidade": 2, "tipo": "MOEDA" },
+          { "valor": 0.25, "quantidade": 3, "tipo": "MOEDA" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos reais ainda faltam para Luana comprar o livro?",
+      "resolucaoComentada": "Primeiro somamos o dinheiro de Luana: 2 × R$ 10,00 = R$ 20,00; 2 × R$ 2,00 = R$ 4,00; 2 × R$ 0,50 = R$ 1,00; 3 × R$ 0,25 = R$ 0,75. Total juntado: 20,00 + 4,00 + 1,00 + 0,75 = R$ 25,75. Agora calculamos quanto falta para R$ 32,00: 32,00 - 25,75 = R$ 6,25.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 198,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D23", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 7,25",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no empréstimo na subtração com zeros",
+          "diagnosticoPedagogico": "Na conta 32,00 - 25,75, você fez 32 - 25 = 7 sem descontar R$ 1,00 emprestado para subtrair os 75 centavos.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 7,75",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração apenas da parte inteira mantendo centavos",
+          "diagnosticoPedagogico": "Você fez 32 - 25 = 7 e repetiu os 75 centavos. De R$ 25,75 até R$ 26,00 faltam apenas 25 centavos, e de R$ 26,00 até R$ 32,00 faltam R$ 6,00.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 25,75",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária na resolução",
+          "diagnosticoPedagogico": "Você acertou a quantia que Luana já juntou (R$ 25,75), mas a pergunta pede quanto ainda falta para completar os R$ 32,00 do livro.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 6,25",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D23-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de preços de feira livre",
+      "suporteMarkdown": "Na feira de domingo, Dona Carla olhou o cartaz de preços da barraca do Seu Antônio e comprou **3 quilos de laranja**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz da Barraca do Seu Antônio com ofertas: Quilo da banana R$ 6,50; Quilo da laranja R$ 4,80; Quilo da maçã R$ 9,20; Quilo do mamão R$ 7,40.",
+        "selo": "OFERTA DO DIA",
+        "titulo": "Barraca do Seu Antônio",
+        "subtitulo": "Frutas selecionadas na feira",
+        "destaques": [
+          "Quilo da banana — R$ 6,50",
+          "Quilo da laranja — R$ 4,80",
+          "Quilo da maçã — R$ 9,20",
+          "Quilo do mamão — R$ 7,40"
+        ],
+        "rodape": "Todos os domingos na praça"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quanto Dona Carla pagou pelos 3 quilos de laranja?",
+      "resolucaoComentada": "Cada quilo de laranja custa R$ 4,80. Para 3 quilos, multiplicamos 3 × 4,80: 3 × R$ 4,00 = R$ 12,00 e 3 × R$ 0,80 = R$ 2,40. Somando: 12,00 + 2,40 = R$ 14,40.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 210,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D23", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 12,40",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão do reagrupamento dos centavos na multiplicação",
+          "diagnosticoPedagogico": "Ao fazer 3 × 80 centavos = 240 centavos (R$ 2,40), você colocou 40 centavos, mas esqueceu de somar os R$ 2,00 aos R$ 12,00.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 14,40",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 12,80",
+          "ehGabarito": false,
+          "categoriaErro": "Multiplicação apenas da parte inteira",
+          "diagnosticoPedagogico": "Você multiplicou apenas os reais (3 × 4 = 12) e repetiu os 80 centavos. Os centavos também precisam ser multiplicados por 3.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 19,50",
+          "ehGabarito": false,
+          "categoriaErro": "Seleção incorreta de dado no cartaz",
+          "diagnosticoPedagogico": "Você multiplicou por 3 o preço da banana (3 × 6,50 = 19,50). Confira novamente no cartaz o preço do quilo da laranja (R$ 4,80).",
+          "habilidadeRevisarCodigo": "D23"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D23-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema com cédulas e moedas",
+      "suporteMarkdown": "No início do mês, Tiago recebeu sua mesada nas cédulas e moedas representadas abaixo:",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CEDULAS_MOEDAS",
+        "descricaoAlt": "Uma cédula de R$ 20, três cédulas de R$ 5, quatro moedas de R$ 1, quatro moedas de 25 centavos e cinco moedas de 10 centavos.",
+        "itens": [
+          { "valor": 20, "quantidade": 1, "tipo": "CEDULA" },
+          { "valor": 5, "quantidade": 3, "tipo": "CEDULA" },
+          { "valor": 1, "quantidade": 4, "tipo": "MOEDA" },
+          { "valor": 0.25, "quantidade": 4, "tipo": "MOEDA" },
+          { "valor": 0.1, "quantidade": 5, "tipo": "MOEDA" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual foi o valor total da mesada recebida por Tiago?",
+      "resolucaoComentada": "Somando cada grupo: 1 × R$ 20,00 = R$ 20,00; 3 × R$ 5,00 = R$ 15,00; 4 × R$ 1,00 = R$ 4,00; 4 × R$ 0,25 = R$ 1,00; 5 × R$ 0,10 = R$ 0,50. Total: 20,00 + 15,00 + 4,00 + 1,00 + 0,50 = R$ 40,50.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 180,
+      "aParam": 1.05,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D23", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 26,35",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração das quantidades de cédulas e moedas",
+          "diagnosticoPedagogico": "Você somou apenas uma unidade de cada valor exibido (20 + 5 + 1 + 0,25 + 0,10 = 26,35), sem multiplicar pelas quantidades (×3, ×4 e ×5).",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 39,50",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão do valor das moedas de 25 centavos",
+          "diagnosticoPedagogico": "Você esqueceu de incluir R$ 1,00 correspondente às quatro moedas de 25 centavos (4 × 0,25 = 1,00).",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 40,50",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 45,00",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre centavos e reais",
+          "diagnosticoPedagogico": "Você contou as cinco moedas de 10 centavos como se valessem R$ 5,00 (40,00 + 5,00 = 45,00). Cinco moedas de 10¢ formam R$ 0,50.",
+          "habilidadeRevisarCodigo": "D23"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D23-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela de preços de sorveteria",
+      "suporteMarkdown": "Em uma sorveteria, Bruno observou os preços na tabela abaixo:\n\n| Produto | Preço |\n| --- | --- |\n| Picolé de fruta | R$ 3,50 |\n| Picolé de chocolate | R$ 4,75 |\n| Casquinha | R$ 6,50 |\n| Copinho duplo | R$ 9,25 |\n\nEle comprou **1 picolé de chocolate** e **1 casquinha**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual foi o valor total gasto por Bruno na sorveteria?",
+      "resolucaoComentada": "Somamos o preço do picolé de chocolate (R$ 4,75) com o da casquinha (R$ 6,50): 4,75 + 6,50. Nos centavos, 75 + 50 = 125 centavos = R$ 1,25. Nos reais, 4 + 6 + 1 = 11 reais. Total: R$ 11,25.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 192,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D23", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 11,25",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 10,25",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão do reagrupamento dos centavos",
+          "diagnosticoPedagogico": "Ao somar 75 + 50 = 125 centavos, você escreveu 25 centavos mas esqueceu de somar o R$ 1,00 extra aos R$ 10,00 (4 + 6).",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 10,80",
+          "ehGabarito": false,
+          "categoriaErro": "Desalinhamento das casas decimais",
+          "diagnosticoPedagogico": "Você somou 75 centavos com 5 centavos (obtendo 80 centavos), tratando R$ 6,50 como se fosse R$ 6,05. Alinhe sempre a vírgula antes de somar.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 12,75",
+          "ehGabarito": false,
+          "categoriaErro": "Seleção incorreta de itens na tabela",
+          "diagnosticoPedagogico": "Você somou o picolé de fruta (R$ 3,50) com o copinho duplo (R$ 9,25). Bruno comprou picolé de chocolate (R$ 4,75) e casquinha (R$ 6,50).",
+          "habilidadeRevisarCodigo": "D23"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D23-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema com cédulas e troco",
+      "suporteMarkdown": "Na banca de revistas, Rafael escolheu uma revista em quadrinhos que custava **R$ 13,80** e entregou ao vendedor todas as cédulas mostradas abaixo:",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CEDULAS_MOEDAS",
+        "descricaoAlt": "Uma cédula de R$ 10 e duas cédulas de R$ 5.",
+        "itens": [
+          { "valor": 10, "quantidade": 1, "tipo": "CEDULA" },
+          { "valor": 5, "quantidade": 2, "tipo": "CEDULA" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quanto Rafael recebeu de troco?",
+      "resolucaoComentada": "Primeiro calculamos o valor entregue ao vendedor: 1 cédula de R$ 10,00 + 2 cédulas de R$ 5,00 = 10,00 + 10,00 = R$ 20,00. Agora subtraímos o preço da revista: 20,00 - 13,80 = R$ 6,20 (de R$ 13,80 para R$ 14,00 faltam R$ 0,20, e de R$ 14,00 para R$ 20,00 faltam R$ 6,00).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 205,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D23", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 1,20",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração da quantidade de cédulas",
+          "diagnosticoPedagogico": "Você contou apenas uma cédula de R$ 5,00 (totalizando R$ 15,00) e fez 15,00 - 13,80 = 1,20. Observe o marcador '×2' indicando duas cédulas de R$ 5,00.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 7,20",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no empréstimo na subtração com zeros",
+          "diagnosticoPedagogico": "Ao fazer 20,00 - 13,80, você subtraiu 20 - 13 = 7, esquecendo de reduzir 20 para 19 reais ao emprestar R$ 1,00 para os centavos.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 7,80",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração apenas dos reais mantendo os centavos",
+          "diagnosticoPedagogico": "Você fez 20 - 13 = 7 e repetiu os 80 centavos. Como R$ 13,80 passa de R$ 13,00, o troco é menor do que R$ 7,00.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 6,20",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D23-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de preços de papelaria",
+      "suporteMarkdown": "Observe os preços no cartaz da papelaria abaixo. Beatriz comprou **4 canetas coloridas** e **1 bloco de notas**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz da Papelaria Criativa: Lápis grafite R$ 1,75; Borracha macia R$ 2,40; Caneta colorida R$ 3,60; Bloco de notas R$ 7,50.",
+        "selo": "VOLTA ÀS AULAS",
+        "titulo": "Papelaria Criativa",
+        "subtitulo": "Materiais escolares",
+        "destaques": [
+          "Lápis grafite — R$ 1,75",
+          "Borracha macia — R$ 2,40",
+          "Caneta colorida — R$ 3,60",
+          "Bloco de notas — R$ 7,50"
+        ],
+        "rodape": "Preços por unidade"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual foi o valor total da compra de Beatriz?",
+      "resolucaoComentada": "Primeiro calculamos o custo das 4 canetas coloridas: 4 × R$ 3,60 = R$ 14,40 (pois 4 × 3 = 12 e 4 × 0,60 = 2,40). Depois somamos o bloco de notas: 14,40 + 7,50 = R$ 21,90.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 218,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D23", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 11,10",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura parcial de quantidade",
+          "diagnosticoPedagogico": "Você somou apenas 1 caneta colorida (R$ 3,60) com 1 bloco de notas (R$ 7,50), esquecendo que Beatriz comprou 4 canetas.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 21,90",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 19,90",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de reagrupamento na multiplicação decimal",
+          "diagnosticoPedagogico": "Ao calcular 4 × R$ 3,60, você multiplicou 4 × 60 centavos = R$ 2,40, mas esqueceu de somar os R$ 2,00 aos R$ 12,00 antes de adicionar o bloco de notas.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 20,10",
+          "ehGabarito": false,
+          "categoriaErro": "Multiplicação apenas da parte inteira",
+          "diagnosticoPedagogico": "Você multiplicou apenas os R$ 3,00 por 4 (obtendo R$ 12,60 pelas canetas) sem multiplicar os 60 centavos por 4.",
+          "habilidadeRevisarCodigo": "D23"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D23-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de economia e compra",
+      "suporteMarkdown": "Para comprar um jogo de tabuleiro que custa **R$ 68,50**, Camila guardou **R$ 12,75 por semana** durante **4 semanas**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos reais ainda faltam para Camila conseguir comprar o jogo de tabuleiro?",
+      "resolucaoComentada": "Em 4 semanas, Camila guardou 4 × R$ 12,75. Como 4 × 12 = 48 e 4 × 0,75 = 3,00, ela juntou 48,00 + 3,00 = R$ 51,00. Para saber quanto falta: 68,50 - 51,00 = R$ 17,50.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 225,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D23", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 55,75",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração da quantidade de semanas",
+          "diagnosticoPedagogico": "Você descontou apenas o valor guardado em 1 semana (68,50 - 12,75 = 55,75). Primeiro multiplique R$ 12,75 pelas 4 semanas.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 51,00",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária na resolução",
+          "diagnosticoPedagogico": "Você calculou corretamente o total que Camila juntou em 4 semanas (R$ 51,00), mas faltou subtrair esse valor do preço do jogo (R$ 68,50).",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 17,50",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 19,75",
+          "ehGabarito": false,
+          "categoriaErro": "Multiplicação apenas da parte inteira",
+          "diagnosticoPedagogico": "Você multiplicou apenas R$ 12,00 por 4 (achando R$ 48,75 em vez de R$ 51,00) e depois subtraiu de R$ 68,50. Os 75 centavos também são guardados em cada uma das 4 semanas.",
+          "habilidadeRevisarCodigo": "D23"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D23-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema com cédulas e troco",
+      "suporteMarkdown": "Na farmácia, o pai de Igor comprou um protetor solar por **R$ 36,45** e entregou ao atendente as cédulas mostradas abaixo:",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CEDULAS_MOEDAS",
+        "descricaoAlt": "Duas cédulas de R$ 20 e uma cédula de R$ 10.",
+        "itens": [
+          { "valor": 20, "quantidade": 2, "tipo": "CEDULA" },
+          { "valor": 10, "quantidade": 1, "tipo": "CEDULA" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quanto o pai de Igor recebeu de troco?",
+      "resolucaoComentada": "O valor entregue foi 2 × R$ 20,00 + R$ 10,00 = R$ 50,00. Calculando o troco: 50,00 - 36,45. De R$ 36,45 até R$ 37,00 faltam R$ 0,55; de R$ 37,00 até R$ 50,00 faltam R$ 13,00. Assim, o troco foi R$ 13,55.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 232,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D23", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 13,55",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 14,55",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no empréstimo na subtração com zeros",
+          "diagnosticoPedagogico": "Na conta 50,00 - 36,45, você calculou 50 - 36 = 14 sem reduzir 50 para 49 reais após emprestar R$ 1,00 para subtrair os 45 centavos.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 14,45",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração apenas da parte inteira mantendo centavos",
+          "diagnosticoPedagogico": "Você subtraiu 50 - 36 = 14 e manteve os 45 centavos sem realizar o empréstimo. Lembre-se de que 36,45 + 14,45 = 50,90, passando de R$ 50,00.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 13,65",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de empréstimo nos centavos",
+          "diagnosticoPedagogico": "Você acertou a parte inteira (R$ 13), mas ao calcular 100 - 45 centavos esqueceu o empréstimo na casa dos décimos, obtendo 65 em vez de 55 centavos.",
+          "habilidadeRevisarCodigo": "D23"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D23-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de preços de pastelaria",
+      "suporteMarkdown": "Em um passeio na praça, a família de Gabriel pediu **2 pastéis de queijo**, **1 pastel de carne** e **2 caldos de cana** na barraca abaixo. O pai de Gabriel pagou toda a conta com uma cédula de **R$ 50,00**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz da Pastelaria do Parque: Pastel de queijo R$ 8,50; Pastel de carne R$ 9,25; Caldo de cana R$ 5,75; Água mineral R$ 3,50.",
+        "selo": "PREÇOS",
+        "titulo": "Pastelaria do Parque",
+        "subtitulo": "Pastéis fritos na hora",
+        "destaques": [
+          "Pastel de queijo — R$ 8,50",
+          "Pastel de carne — R$ 9,25",
+          "Caldo de cana — R$ 5,75",
+          "Água mineral — R$ 3,50"
+        ],
+        "rodape": "Sábados e domingos na praça"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quanto o pai de Gabriel recebeu de troco?",
+      "resolucaoComentada": "Calculamos o valor de cada item pedido: 2 pastéis de queijo = 2 × 8,50 = R$ 17,00; 1 pastel de carne = R$ 9,25; 2 caldos de cana = 2 × 5,75 = R$ 11,50. Somando tudo: 17,00 + 9,25 + 11,50 = R$ 37,75. Agora calculamos o troco: 50,00 - 37,75 = R$ 12,25.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 245,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D23", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 13,25",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no empréstimo na subtração com zeros",
+          "diagnosticoPedagogico": "Você acertou o total da conta (R$ 37,75), mas em 50,00 - 37,75 esqueceu de reduzir 50 para 49 reais ao emprestar R$ 1,00 para os centavos.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 26,50",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão das quantidades dos itens",
+          "diagnosticoPedagogico": "Você somou apenas 1 unidade de cada produto (8,50 + 9,25 + 5,75 = 23,50) e subtraiu de R$ 50,00. Faltou contar 2 pastéis de queijo e 2 caldos de cana.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 37,75",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária na resolução",
+          "diagnosticoPedagogico": "Você calculou corretamente o valor total gasto na pastelaria (R$ 37,75), mas a questão pergunta quanto foi recebido de troco dos R$ 50,00.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 12,25",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D23-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema com cédulas e moedas",
+      "suporteMarkdown": "Para decorar a festa junina da turma, Mariana levou as cédulas e moedas abaixo e comprou **4 pacotes de bandeirinhas** que custavam **R$ 7,85 cada**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CEDULAS_MOEDAS",
+        "descricaoAlt": "Uma cédula de R$ 20, uma cédula de R$ 10, uma cédula de R$ 5, duas moedas de R$ 1, uma moeda de 50 centavos e duas moedas de 25 centavos.",
+        "itens": [
+          { "valor": 20, "quantidade": 1, "tipo": "CEDULA" },
+          { "valor": 10, "quantidade": 1, "tipo": "CEDULA" },
+          { "valor": 5, "quantidade": 1, "tipo": "CEDULA" },
+          { "valor": 1, "quantidade": 2, "tipo": "MOEDA" },
+          { "valor": 0.5, "quantidade": 1, "tipo": "MOEDA" },
+          { "valor": 0.25, "quantidade": 2, "tipo": "MOEDA" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Após pagar pelos 4 pacotes de bandeirinhas, quanto dinheiro sobrou com Mariana?",
+      "resolucaoComentada": "Primeiro somamos o dinheiro que Mariana levou: 20,00 + 10,00 + 5,00 + 2,00 + 0,50 + 0,50 = R$ 38,00. Depois calculamos o gasto com os 4 pacotes: 4 × 7,85 = R$ 31,40 (pois 4 × 7 = 28,00 e 4 × 0,85 = 3,40). Por fim, subtraímos: 38,00 - 31,40 = R$ 6,60.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 252,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D23", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 7,60",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no empréstimo na subtração com zeros",
+          "diagnosticoPedagogico": "Você acertou o dinheiro levado (R$ 38,00) e o custo dos pacotes (R$ 31,40), mas em 38,00 - 31,40 fez 38 - 31 = 7 sem descontar o real emprestado para os centavos.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 6,60",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 9,60",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão do reagrupamento dos centavos na multiplicação",
+          "diagnosticoPedagogico": "Ao multiplicar 4 × 7,85, você obteve 28,40 em vez de 31,40 (esquecendo de somar os R$ 3,00 vindos de 4 × 0,85 = 3,40), e fez 38,00 - 28,40 = 9,60.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 30,15",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura parcial de quantidade",
+          "diagnosticoPedagogico": "Você descontou o preço de apenas 1 pacote de bandeirinhas (38,00 - 7,85 = 30,15). Lembre-se de que Mariana comprou 4 pacotes.",
+          "habilidadeRevisarCodigo": "D23"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D23-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de compra em etapas",
+      "suporteMarkdown": "Em uma loja de artigos esportivos, o professor Eduardo comprou **3 petecas iguais** e **1 apito que custou R$ 14,25**. Ele pagou toda a compra com uma cédula de **R$ 100,00** e recebeu **R$ 31,00** de troco.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quanto custou cada peteca?",
+      "resolucaoComentada": "1º passo: descobrir o valor total gasto na loja: 100,00 - 31,00 = R$ 69,00. 2º passo: descontar o preço do apito para achar o valor das 3 petecas juntas: 69,00 - 14,25 = R$ 54,75. 3º passo: dividir igualmente por 3: 54 ÷ 3 = 18 reais e 0,75 ÷ 3 = 0,25 reais, ou seja, R$ 18,25 cada peteca.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 260,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D23", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 23,00",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão de etapa intermediária (não descontar o apito)",
+          "diagnosticoPedagogico": "Você dividiu o gasto total (R$ 69,00) diretamente por 3, sem descontar antes os R$ 14,25 gastos com o apito.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 27,75",
+          "ehGabarito": false,
+          "categoriaErro": "Troca da operação (adição em vez de subtração)",
+          "diagnosticoPedagogico": "Você somou o preço do apito ao total gasto (69,00 + 14,25 = 83,25) em vez de subtrair, e depois dividiu por 3. O valor do apito já faz parte dos R$ 69,00.",
+          "habilidadeRevisarCodigo": "D23"
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 18,25",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 54,75",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária na resolução",
+          "diagnosticoPedagogico": "Você encontrou corretamente o preço das 3 petecas juntas (R$ 54,75), mas faltou dividir por 3 para descobrir o preço de uma única peteca.",
+          "habilidadeRevisarCodigo": "D23"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D24-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Representação visual de fração em barra",
+      "suporteMarkdown": "A figura abaixo representa uma barra de chocolate dividida em **8 pedaços iguais**. As partes pintadas mostram os pedaços que Laura já comeu.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Barra retangular dividida em 8 partes iguais, com 3 partes pintadas e 5 partes em branco.",
+        "formato": "BARRA",
+        "figuras": [
+          { "denominador": 8, "numerador": 3, "legenda": "Barra de chocolate" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual fração representa a parte da barra de chocolate que Laura **comeu**?",
+      "resolucaoComentada": "A barra inteira está dividida em 8 partes iguais (esse é o denominador). Laura comeu 3 partes pintadas (esse é o numerador). Portanto, a fração é 3/8.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 180,
+      "aParam": 1.05,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D24", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3/8",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "3/5",
+          "ehGabarito": false,
+          "categoriaErro": "Uso da parte restante no denominador",
+          "diagnosticoPedagogico": "Você colocou os 5 pedaços em branco no denominador. Em uma fração parte-todo, o denominador deve indicar o total de partes iguais da barra (8).",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "C",
+          "texto": "5/8",
+          "ehGabarito": false,
+          "categoriaErro": "Troca entre parte solicitada e parte restante",
+          "diagnosticoPedagogico": "5/8 representa os pedaços que ainda sobraram em branco, mas a questão pede a parte que Laura comeu (3 partes pintadas).",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "D",
+          "texto": "8/3",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de numerador e denominador",
+          "diagnosticoPedagogico": "Você colocou o total de partes (8) em cima e as partes comidas (3) embaixo. Na fração, o total de divisões do inteiro fica sempre no denominador (embaixo).",
+          "habilidadeRevisarCodigo": "D24"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D24-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Representação visual de fração em círculo",
+      "suporteMarkdown": "Uma pizza foi cortada em **6 fatias iguais**. Na imagem abaixo, as fatias pintadas representam as que já foram servidas aos convidados.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Círculo dividido em 6 fatias iguais, com 4 fatias pintadas e 2 fatias em branco.",
+        "formato": "PIZZA",
+        "figuras": [
+          { "denominador": 6, "numerador": 4, "legenda": "Pizza dividida em 6 fatias" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual fração representa as fatias da pizza que **ainda restam** (em branco)?",
+      "resolucaoComentada": "A pizza inteira tem 6 fatias iguais (denominador = 6). Como 4 fatias já foram servidas (pintadas), restam 6 - 4 = 2 fatias em branco (numerador = 2). A fração é 2/6.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 190,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D24", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4/6",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura da parte pintada em vez da restante",
+          "diagnosticoPedagogico": "4/6 corresponde às fatias já servidas (pintadas). Observe que o comando pergunta pelas fatias que ainda restam em branco.",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "B",
+          "texto": "2/4",
+          "ehGabarito": false,
+          "categoriaErro": "Uso da parte complementar no denominador",
+          "diagnosticoPedagogico": "Você acertou que restam 2 fatias, mas usou as 4 fatias servidas no denominador em vez do total de 6 fatias da pizza.",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "C",
+          "texto": "6/2",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de numerador e denominador",
+          "diagnosticoPedagogico": "Você inverteu a fração: o número de fatias que restam (2) vai em cima (numerador) e o total de fatias (6) vai embaixo (denominador).",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "D",
+          "texto": "2/6",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D24-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de fração discreta",
+      "suporteMarkdown": "Em uma fruteira há **9 frutas**, sendo **4 maçãs** e **5 peras**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual fração representa a quantidade de **maçãs** em relação ao total de frutas da fruteira?",
+      "resolucaoComentada": "O conjunto inteiro tem 9 frutas (denominador = 9) e a parte solicitada são as 4 maçãs (numerador = 4). Logo, a fração é 4/9.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 200,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D24", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4/5",
+          "ehGabarito": false,
+          "categoriaErro": "Uso da parte restante no denominador",
+          "diagnosticoPedagogico": "Você colocou a quantidade de peras (5) no denominador em vez do total de frutas da fruteira (9).",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "B",
+          "texto": "4/9",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "5/9",
+          "ehGabarito": false,
+          "categoriaErro": "Troca do elemento solicitado",
+          "diagnosticoPedagogico": "5/9 representa a fração de peras. Releia o comando com atenção: a pergunta é sobre a quantidade de maçãs (4 de 9).",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "D",
+          "texto": "9/4",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de numerador e denominador",
+          "diagnosticoPedagogico": "Você colocou o total de frutas (9) no numerador e as maçãs (4) no denominador. O todo deve ficar sempre embaixo.",
+          "habilidadeRevisarCodigo": "D24"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D24-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de fração de quantidade",
+      "suporteMarkdown": "Diego tem uma coleção com **20 figurinhas** repetidas e resolveu dar **1/4** delas para o seu primo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas figurinhas Diego deu para o seu primo?",
+      "resolucaoComentada": "Encontrar 1/4 de 20 figurinhas significa dividir o total de 20 figurinhas em 4 grupos iguais e pegar 1 grupo: 20 ÷ 4 = 5 figurinhas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 210,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D24", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4 figurinhas",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre denominador e quantidade final",
+          "diagnosticoPedagogico": "O número 4 na fração 1/4 indica em quantas partes iguais devemos dividir as 20 figurinhas, e não a quantidade dada (20 ÷ 4 = 5).",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "B",
+          "texto": "16 figurinhas",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração do denominador em vez de divisão",
+          "diagnosticoPedagogico": "Você subtraiu 20 - 4 = 16. Para calcular 1/4 de um número, devemos dividir esse número por 4.",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "C",
+          "texto": "5 figurinhas",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "15 figurinhas",
+          "ehGabarito": false,
+          "categoriaErro": "Cálculo da parte restante em vez da parte dada",
+          "diagnosticoPedagogico": "15 figurinhas é o que ainda ficou com Diego (20 - 5 = 15), mas a questão pergunta quantas ele deu ao primo.",
+          "habilidadeRevisarCodigo": "D24"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D24-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Representação visual de fração em barra",
+      "suporteMarkdown": "A figura abaixo representa o canteiro retangular da horta da escola, dividido em **10 partes iguais**. A parte pintada já foi plantada com alface.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Barra retangular dividida em 10 partes iguais, com as 5 primeiras partes pintadas e as 5 restantes em branco.",
+        "formato": "BARRA",
+        "figuras": [
+          { "denominador": 10, "numerador": 5, "legenda": "Canteiro da horta" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual das frações abaixo também representa a parte do canteiro plantada com alface?",
+      "resolucaoComentada": "Foram pintadas 5 partes de um total de 10 partes iguais, o que corresponde à fração 5/10. Como 5 é exatamente a metade de 10, a parte pintada representa metade do canteiro, ou seja, a fração equivalente 1/2.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 220,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D24", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1/2",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "1/5",
+          "ehGabarito": false,
+          "categoriaErro": "Uso da parte pintada como denominador unitário",
+          "diagnosticoPedagogico": "Você usou o 5 das partes pintadas no denominador, mas 1/5 seria bem menor que a metade do canteiro (seriam apenas 2 partes de 10).",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "C",
+          "texto": "1/10",
+          "ehGabarito": false,
+          "categoriaErro": "Representação de apenas uma parte unitária",
+          "diagnosticoPedagogico": "1/10 representa apenas um único quadradinho da barra, e não os 5 quadradinhos pintados juntos.",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "D",
+          "texto": "5/15",
+          "ehGabarito": false,
+          "categoriaErro": "Soma indevida das partes no denominador",
+          "diagnosticoPedagogico": "Você somou as 5 partes pintadas com as 10 partes totais (5 + 10 = 15). O canteiro inteiro tem apenas 10 partes, e 5 de 10 equivalem à metade (1/2).",
+          "habilidadeRevisarCodigo": "D24"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D24-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Representação visual de fração em círculo",
+      "suporteMarkdown": "Dona Lúcia dividiu uma torta de morango em **8 fatias iguais**. A parte pintada na figura abaixo representa as fatias vendidas pela manhã.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Círculo dividido em 8 fatias iguais, com 5 fatias pintadas e 3 fatias em branco.",
+        "formato": "PIZZA",
+        "figuras": [
+          { "denominador": 8, "numerador": 5, "legenda": "Torta de morango" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual fração representa a parte da torta vendida pela manhã?",
+      "resolucaoComentada": "A torta foi repartida em 8 fatias iguais (denominador = 8), e 5 fatias estão pintadas indicando o que foi vendido (numerador = 5). Logo, a fração é 5/8.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 195,
+      "aParam": 1.05,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D24", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3/8",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura da parte restante em vez da parte pintada",
+          "diagnosticoPedagogico": "3/8 representa as fatias que sobraram em branco, mas a questão pede a fração das 5 fatias pintadas (vendidas).",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "B",
+          "texto": "5/3",
+          "ehGabarito": false,
+          "categoriaErro": "Uso da parte restante no denominador",
+          "diagnosticoPedagogico": "Você colocou as 3 fatias em branco no denominador em vez do total de 8 fatias da torta inteira.",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "C",
+          "texto": "5/8",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "8/5",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de numerador e denominador",
+          "diagnosticoPedagogico": "Você inverteu a fração, colocando o total de fatias (8) em cima e a parte vendida (5) embaixo.",
+          "habilidadeRevisarCodigo": "D24"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D24-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Representação visual de fração em barra",
+      "suporteMarkdown": "A barra abaixo representa uma pista de caminhada dividida em **12 trechos iguais**. Os trechos pintados mostram o que Carlos já percorreu.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Barra retangular dividida em 12 trechos iguais, com 7 trechos pintados e 5 trechos em branco.",
+        "formato": "BARRA",
+        "figuras": [
+          { "denominador": 12, "numerador": 7, "legenda": "Pista de caminhada" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual fração da pista **ainda falta** para Carlos completar a caminhada?",
+      "resolucaoComentada": "A pista inteira possui 12 trechos iguais (denominador = 12). Como Carlos já percorreu 7 trechos pintados, faltam 12 - 7 = 5 trechos em branco (numerador = 5). Portanto, falta 5/12 da pista.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 205,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D24", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "7/12",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura da parte já concluída em vez da restante",
+          "diagnosticoPedagogico": "7/12 é a parte que Carlos já percorreu (pintada). A pergunta pede a fração que ainda falta percorrer (em branco).",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "B",
+          "texto": "5/12",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "5/7",
+          "ehGabarito": false,
+          "categoriaErro": "Uso da parte percorrida no denominador",
+          "diagnosticoPedagogico": "Você colocou os 7 trechos já percorridos no denominador, mas o denominador deve mostrar o total de 12 trechos da pista.",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "D",
+          "texto": "12/5",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de numerador e denominador",
+          "diagnosticoPedagogico": "Você colocou o total de trechos (12) em cima e os trechos restantes (5) embaixo. O todo vai sempre no denominador.",
+          "habilidadeRevisarCodigo": "D24"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D24-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de fração como quociente",
+      "suporteMarkdown": "Na hora do lanche, **3 bolos** iguais foram repartidos igualmente entre **4 amigos**, sem sobrar nenhum pedaço.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual fração de bolo cada amigo recebeu?",
+      "resolucaoComentada": "Quando dividimos 3 bolos igualmente entre 4 amigos, fazemos a divisão 3 ÷ 4, que pode ser representada diretamente pela fração 3/4. Pensando nos pedaços: cada bolo é dividido em 4 quartos, e cada amigo recebe 1/4 de cada um dos 3 bolos, totalizando 3/4 de bolo.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 218,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D24", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1/4",
+          "ehGabarito": false,
+          "categoriaErro": "Divisão de apenas um inteiro",
+          "diagnosticoPedagogico": "1/4 é o que cada amigo recebe de apenas 1 bolo. Como há 3 bolos para dividir entre os 4 amigos, cada um recebe 3 vezes 1/4, ou seja, 3/4.",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "B",
+          "texto": "1/3",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre quantidade de objetos e divisor",
+          "diagnosticoPedagogico": "Você colocou a quantidade de bolos (3) no denominador, esquecendo que os bolos estão sendo divididos entre 4 amigos.",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "C",
+          "texto": "4/3",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão entre dividendo e divisor",
+          "diagnosticoPedagogico": "Você inverteu a divisão (escreveu 4 ÷ 3 em vez de 3 ÷ 4). Como são 3 bolos para 4 pessoas, cada pessoa recebe menos que 1 bolo inteiro (3/4).",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "D",
+          "texto": "3/4",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D24-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de fração discreta",
+      "suporteMarkdown": "Para uma gincana da escola, uma equipe foi formada por **7 meninas** e **8 meninos**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual fração representa a quantidade de **meninas** em relação ao total de participantes dessa equipe?",
+      "resolucaoComentada": "Primeiro calculamos o total de participantes da equipe: 7 meninas + 8 meninos = 15 participantes (denominador = 15). Como há 7 meninas (numerador = 7), a fração é 7/15.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 228,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D24", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "7/15",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "7/8",
+          "ehGabarito": false,
+          "categoriaErro": "Uso da outra parte no denominador em vez do todo",
+          "diagnosticoPedagogico": "Você colocou a quantidade de meninos (8) no denominador. Antes de montar a fração, some meninas e meninos para encontrar o total da equipe (7 + 8 = 15).",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "C",
+          "texto": "8/15",
+          "ehGabarito": false,
+          "categoriaErro": "Troca da parte solicitada",
+          "diagnosticoPedagogico": "Você acertou o total da equipe (15), mas escreveu a fração dos meninos (8/15) em vez da fração das meninas (7/15).",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "D",
+          "texto": "15/7",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de numerador e denominador",
+          "diagnosticoPedagogico": "Você colocou o total de participantes (15) em cima e o número de meninas (7) embaixo. Na fração parte-todo, o total fica sempre no denominador.",
+          "habilidadeRevisarCodigo": "D24"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D24-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Representação visual de fração maior que um inteiro",
+      "suporteMarkdown": "Em um piquenique, duas pizzas do mesmo tamanho foram cortadas em **4 fatias iguais** cada uma. As fatias pintadas mostram tudo o que a turma comeu.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Duas pizzas divididas em 4 fatias iguais cada: a Pizza 1 tem todas as 4 fatias pintadas e a Pizza 2 tem 3 fatias pintadas e 1 em branco.",
+        "formato": "PIZZA",
+        "figuras": [
+          { "denominador": 4, "numerador": 4, "legenda": "Pizza 1" },
+          { "denominador": 4, "numerador": 3, "legenda": "Pizza 2" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual fração representa a quantidade de pizza comida pela turma em relação a **uma pizza inteira**?",
+      "resolucaoComentada": "Cada pizza inteira foi dividida em 4 fatias iguais, então o denominador é 4. Somando as fatias pintadas das duas pizzas, temos 4 + 3 = 7 fatias consumidas (numerador = 7). Logo, a fração é 7/4.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 238,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D24", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "7/8",
+          "ehGabarito": false,
+          "categoriaErro": "Soma dos denominadores de dois inteiros",
+          "diagnosticoPedagogico": "Você somou as fatias das duas pizzas no denominador (4 + 4 = 8), mas a referência pedida é uma pizza inteira, que tem 4 fatias. Por isso o denominador permanece 4.",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "B",
+          "texto": "3/4",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura de apenas uma das figuras",
+          "diagnosticoPedagogico": "3/4 representa apenas a parte comida da Pizza 2, desconsiderando a Pizza 1 inteira (4/4) que também foi consumida.",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "C",
+          "texto": "7/4",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "4/7",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de numerador e denominador em fração imprópria",
+          "diagnosticoPedagogico": "Você inverteu a fração para deixar o número menor em cima. Quando comemos mais de um inteiro, o numerador fica maior que o denominador (7/4).",
+          "habilidadeRevisarCodigo": "D24"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D24-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de fração de quantidade",
+      "suporteMarkdown": "Na biblioteca da sala há **30 livros** de aventura. A professora emprestou **2/5** desses livros para os alunos lerem no fim de semana.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos livros de aventura foram emprestados?",
+      "resolucaoComentada": "Para calcular 2/5 de 30 livros: primeiro dividimos 30 em 5 partes iguais para achar 1/5 (30 ÷ 5 = 6 livros). Depois multiplicamos por 2 para obter 2/5: 2 × 6 = 12 livros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 245,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D24", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "6 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Parada na fração unitária",
+          "diagnosticoPedagogico": "Você calculou corretamente 1/5 de 30 (6 livros), mas esqueceu de multiplicar por 2 para obter 2/5.",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "B",
+          "texto": "12 livros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "15 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Divisão pelo numerador em vez do denominador",
+          "diagnosticoPedagogico": "Você dividiu 30 pelo numerador 2 (achando a metade, 15). Em 2/5, dividimos o total pelo denominador 5 e multiplicamos pelo numerador 2.",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "D",
+          "texto": "18 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Cálculo da quantidade restante",
+          "diagnosticoPedagogico": "18 livros (3/5 de 30) é a quantidade que continuou na biblioteca, e não os 2/5 que foram emprestados.",
+          "habilidadeRevisarCodigo": "D24"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D24-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Comparação visual de frações em barras",
+      "suporteMarkdown": "Júlia, Pedro e Marina cortaram fitas do **mesmo comprimento** e pintaram algumas partes iguais de cada fita, como mostram as figuras abaixo:",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Três barras de mesmo tamanho: Fita de Júlia dividida em 3 partes com 2 pintadas (2/3); Fita de Pedro dividida em 6 partes com 4 pintadas (4/6); Fita de Marina dividida em 8 partes com 5 pintadas (5/8).",
+        "formato": "BARRA",
+        "figuras": [
+          { "denominador": 3, "numerador": 2, "legenda": "Fita de Júlia" },
+          { "denominador": 6, "numerador": 4, "legenda": "Fita de Pedro" },
+          { "denominador": 8, "numerador": 5, "legenda": "Fita de Marina" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Observando as partes pintadas em cada fita, qual afirmação é **verdadeira**?",
+      "resolucaoComentada": "Júlia pintou 2/3, Pedro pintou 4/6 e Marina pintou 5/8. Como multiplicar numerador e denominador de 2/3 por 2 gera 4/6, as frações 2/3 e 4/6 são equivalentes — e nas figuras de mesmo tamanho vemos que a parte pintada de Júlia e a de Pedro terminam exatamente na mesma posição (e ambas são maiores que 5/8 de Marina).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 258,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D24", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Marina pintou a maior fração porque 5/8 tem o maior denominador.",
+          "ehGabarito": false,
+          "categoriaErro": "Associação incorreta entre denominador maior e fração maior",
+          "diagnosticoPedagogico": "Quanto maior o denominador, menores ficam os pedaços em que o inteiro foi dividido. Pelas barras, vê-se que 5/8 é menor do que 2/3 e 4/6.",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "B",
+          "texto": "Pedro pintou mais do que Júlia porque 4 partes são mais do que 2 partes.",
+          "ehGabarito": false,
+          "categoriaErro": "Comparação apenas dos numeradores",
+          "diagnosticoPedagogico": "Embora 4 seja maior que 2, cada parte da fita de Pedro (1/6) tem metade do tamanho de cada parte da fita de Júlia (1/3). Juntas, 4/6 e 2/3 têm o mesmo comprimento.",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "C",
+          "texto": "Júlia pintou menos do que Marina porque 2 é menor do que 5.",
+          "ehGabarito": false,
+          "categoriaErro": "Comparação apenas dos numeradores ignorando o tamanho das partes",
+          "diagnosticoPedagogico": "Não podemos comparar apenas os numeradores quando as barras foram divididas em quantidades diferentes de partes: 2 terços ocupam mais espaço do que 5 oitavos.",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "D",
+          "texto": "Júlia e Pedro pintaram a mesma fração de fita, pois 2/3 e 4/6 são frações equivalentes.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D24-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Fração visual associada a quantidade",
+      "suporteMarkdown": "Em uma votação com os **32 alunos** do 5º ano para escolher o destino do passeio escolar, o círculo abaixo representa o total de votos dividido em **8 partes iguais**. A parte pintada corresponde aos alunos que votaram no **zoológico**, e a parte em branco corresponde aos alunos que votaram no **museu**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Círculo dividido em 8 fatias iguais representando 32 alunos, com 3 fatias pintadas (zoológico) e 5 fatias em branco (museu).",
+        "formato": "PIZZA",
+        "figuras": [
+          { "denominador": 8, "numerador": 3, "legenda": "Votos da turma (32 alunos)" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos alunos votaram no **museu**?",
+      "resolucaoComentada": "O círculo inteiro representa 32 alunos divididos em 8 partes iguais, logo cada fatia equivale a 32 ÷ 8 = 4 alunos. A parte em branco (museu) tem 8 - 3 = 5 fatias, ou seja, 5/8 da turma. Assim, 5 × 4 = 20 alunos votaram no museu.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 268,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D24", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "20 alunos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "12 alunos",
+          "ehGabarito": false,
+          "categoriaErro": "Cálculo da parte pintada em vez da parte em branco",
+          "diagnosticoPedagogico": "Você calculou 3/8 de 32 (12 alunos), que são os votos do zoológico (parte pintada). O museu corresponde às 5 fatias em branco (5/8 de 32 = 20).",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "C",
+          "texto": "5 alunos",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre número de fatias e número de alunos",
+          "diagnosticoPedagogico": "5 é a quantidade de fatias em branco na figura, mas cada fatia representa 4 alunos (32 ÷ 8 = 4), totalizando 5 × 4 = 20 alunos.",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "D",
+          "texto": "24 alunos",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração do denominador do total",
+          "diagnosticoPedagogico": "Você subtraiu o número de fatias do total de alunos (32 - 8 = 24). Para descobrir o valor de cada fatia, é preciso dividir 32 por 8.",
+          "habilidadeRevisarCodigo": "D24"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D24-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de reconstrução do todo pela fração",
+      "suporteMarkdown": "Em uma caixa de bombons, **3/5** dos bombons são de morango e os **12 bombons restantes** são de chocolate.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a quantidade **total** de bombons nessa caixa?",
+      "resolucaoComentada": "A caixa inteira corresponde a 5/5. Se 3/5 são de morango, os bombons de chocolate representam 5/5 - 3/5 = 2/5 da caixa. Como 2 partes iguais (2/5) equivalem a 12 bombons, cada parte (1/5) equivale a 12 ÷ 2 = 6 bombons. Logo, o total da caixa (5/5) é 5 × 6 = 30 bombons.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 278,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D24", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "20 bombons",
+          "ehGabarito": false,
+          "categoriaErro": "Associação da quantidade restante à fração dada",
+          "diagnosticoPedagogico": "Você dividiu 12 por 3 (achando 4 por parte e 5 × 4 = 20), mas os 12 bombons de chocolate correspondem à fração restante (2/5), e não aos 3/5 de morango.",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "B",
+          "texto": "18 bombons",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária (cálculo apenas da outra parte)",
+          "diagnosticoPedagogico": "Você descobriu corretamente que há 18 bombons de morango (3 × 6), mas faltou somar os 12 bombons de chocolate para encontrar o total da caixa (18 + 12 = 30).",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "C",
+          "texto": "15 bombons",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação do numerador como quantidade absoluta",
+          "diagnosticoPedagogico": "Você somou 12 + 3 = 15, tratando 3/5 como se fossem apenas 3 bombons. A fração 3/5 indica 3 de 5 partes iguais do total.",
+          "habilidadeRevisarCodigo": "D24"
+        },
+        {
+          "letra": "D",
+          "texto": "30 bombons",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    }
+  ]
+}

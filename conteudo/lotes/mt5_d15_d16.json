@@ -1,0 +1,1664 @@
+{
+  "versaoContrato": "1.0",
+  "itens": [
+    {
+      "codigoExterno": "SAEB-MT5-D15-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de decomposição numérica",
+      "suporteMarkdown": "Na feira de livros da escola, cada visitante recebe um ingresso numerado para participar do sorteio de uma coleção infantil. O ingresso recebido por Tiago traz o número **2.475**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a decomposição aditiva correta do número **2.475** em suas ordens?",
+      "resolucaoComentada": "No número 2.475, o algarismo 2 ocupa a ordem das unidades de milhar (2.000), o 4 ocupa as centenas (400), o 7 ocupa as dezenas (70) e o 5 ocupa as unidades (5). Logo, a decomposição correta é 2.000 + 400 + 70 + 5.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 152,
+      "aParam": 1.05,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2 + 4 + 7 + 5",
+          "ehGabarito": false,
+          "categoriaErro": "Soma dos valores absolutos",
+          "diagnosticoPedagogico": "Você somou apenas os algarismos isolados, sem considerar o valor que cada um tem de acordo com a posição no número (2.000, 400, 70 e 5).",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "B",
+          "texto": "200 + 40 + 70 + 5",
+          "ehGabarito": false,
+          "categoriaErro": "Redução indevida de ordens",
+          "diagnosticoPedagogico": "Em 2.475, o algarismo 2 vale 2.000 (unidades de milhar) e o 4 vale 400 (centenas). Essa soma daria apenas 315.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "C",
+          "texto": "2.000 + 400 + 70 + 5",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "2.000 + 40 + 700 + 5",
+          "ehGabarito": false,
+          "categoriaErro": "Troca entre centenas e dezenas",
+          "diagnosticoPedagogico": "Você trocou o valor das centenas com o das dezenas: no número 2.475, o 4 vale 400 e o 7 vale 70.",
+          "habilidadeRevisarCodigo": "D15"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D15-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de campanha escolar",
+      "suporteMarkdown": "A turma do 5º ano registrou no cartaz do mural a quantidade de tampinhas recicláveis arrecadadas durante a gincana solidária.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz intitulado Campanha de Tampinhas, com a contagem da turma do 5º ano: 3 unidades de milhar, 5 centenas, 2 dezenas e 8 unidades.",
+        "selo": "GINCANA SOLIDÁRIA",
+        "titulo": "CAMPANHA DE TAMPINHAS",
+        "subtitulo": "Contagem da turma do 5º ano",
+        "destaques": [
+          "3 unidades de milhar",
+          "5 centenas",
+          "2 dezenas",
+          "8 unidades"
+        ],
+        "rodape": "Meta da semana cumprida!"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas tampinhas a turma do 5º ano arrecadou ao todo?",
+      "resolucaoComentada": "Convertendo cada ordem para seu valor numérico: 3 unidades de milhar = 3.000; 5 centenas = 500; 2 dezenas = 20; e 8 unidades = 8. Somando todas as parcelas: 3.000 + 500 + 20 + 8 = 3.528 tampinhas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 162,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3.528",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "3.258",
+          "ehGabarito": false,
+          "categoriaErro": "Troca entre centenas e dezenas",
+          "diagnosticoPedagogico": "Você inverteu as centenas com as dezenas. O cartaz informa 5 centenas (500) e 2 dezenas (20), formando 3.528.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "C",
+          "texto": "3.582",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão entre dezenas e unidades",
+          "diagnosticoPedagogico": "Você trocou as duas últimas ordens de lugar: são 2 dezenas (20) e 8 unidades (8), não 8 dezenas e 2 unidades.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "D",
+          "texto": "35.280",
+          "ehGabarito": false,
+          "categoriaErro": "Deslocamento de ordens para a esquerda",
+          "diagnosticoPedagogico": "Você acrescentou um zero no final, transformando as 3 unidades de milhar em 3 dezenas de milhar (30.000).",
+          "habilidadeRevisarCodigo": "D15"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D15-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de composição numérica",
+      "suporteMarkdown": "Uma biblioteca comunitária recebeu uma grande doação de livros infantis e anotou a quantidade no caderno de registros na forma decomposta:\n\n**6.000 + 800 + 3**",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual número natural representa o total de livros doados à biblioteca?",
+      "resolucaoComentada": "Alinhando cada parcela às ordens do Quadro Valor de Lugar: 6 unidades de milhar (6.000), 8 centenas (800), 0 dezenas (ordem vazia preenchida com zero) e 3 unidades (3). Portanto, 6.000 + 800 + 3 = 6.803.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 172,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "683",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão do zero de ordem vazia",
+          "diagnosticoPedagogico": "Você juntou os algarismos 6, 8 e 3 sem colocar o zero para guardar a vaga das dezenas, fazendo o número cair para a casa das centenas.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "B",
+          "texto": "6.083",
+          "ehGabarito": false,
+          "categoriaErro": "Posicionamento incorreto do zero intercalado",
+          "diagnosticoPedagogico": "A ordem vazia é a das dezenas, e não a das centenas. O 8 representa 800 (centenas), então o zero deve ficar entre o 8 e o 3.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "C",
+          "texto": "6.830",
+          "ehGabarito": false,
+          "categoriaErro": "Troca entre dezenas e unidades",
+          "diagnosticoPedagogico": "Você colocou o algarismo 3 na ordem das dezenas (30) e o zero nas unidades. Como a parcela é apenas 3, ela fica na ordem das unidades.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "D",
+          "texto": "6.803",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D15-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de leitura de ordens",
+      "suporteMarkdown": "Antes de sair para um passeio pedagógico ao museu de ciências, o motorista mostrou aos alunos que o marcador de quilometragem do ônibus indicava **15.040** quilômetros rodados.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Como o número **15.040** pode ser decomposto de acordo com o nome de suas ordens?",
+      "resolucaoComentada": "Analisando o número 15.040 da direita para a esquerda: 0 unidades, 4 dezenas (40), 0 centenas, 5 unidades de milhar (5.000) e 1 dezena de milhar (10.000). Portanto, corresponde a 1 dezena de milhar, 5 unidades de milhar e 4 dezenas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 184,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1 unidade de milhar, 5 centenas e 4 dezenas",
+          "ehGabarito": false,
+          "categoriaErro": "Subestimação das ordens",
+          "diagnosticoPedagogico": "Essa decomposição forma o número 1.540. Em 15.040, há cinco algarismos, então o 1 está na ordem das dezenas de milhar.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "B",
+          "texto": "1 dezena de milhar, 5 unidades de milhar e 4 dezenas",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "1 dezena de milhar, 5 unidades de milhar e 4 centenas",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre centenas e dezenas",
+          "diagnosticoPedagogico": "Você acertou a classe dos milhares, mas em 15.040 o algarismo 4 está na casa das dezenas (40), enquanto a casa das centenas está vazia (0).",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "D",
+          "texto": "1 dezena de milhar, 5 centenas e 4 unidades",
+          "ehGabarito": false,
+          "categoriaErro": "Desalinhamento das ordens intermediárias",
+          "diagnosticoPedagogico": "Essa descrição representa o número 10.504. Observe a posição dos zeros em 15.040 para identificar corretamente o valor de 5 e 4.",
+          "habilidadeRevisarCodigo": "D15"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D15-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema com zeros intercalados",
+      "suporteMarkdown": "Na entrada de um parque ecológico, a catraca eletrônica registrou um total de **30.709** visitantes durante o mês de julho.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual das expressões abaixo apresenta a decomposição aditiva correta do número **30.709**?",
+      "resolucaoComentada": "No número 30.709, temos: 3 na ordem das dezenas de milhar (30.000), 0 unidades de milhar, 7 na ordem das centenas (700), 0 dezenas e 9 na ordem das unidades (9). Somando os valores não nulos, obtemos 30.000 + 700 + 9.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 194,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3.000 + 700 + 9",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre dezena e unidade de milhar",
+          "diagnosticoPedagogico": "Essa soma resulta em 3.709. Como 30.709 possui cinco algarismos, o 3 está nas dezenas de milhar e vale 30.000.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "B",
+          "texto": "30.000 + 70 + 9",
+          "ehGabarito": false,
+          "categoriaErro": "Redução da ordem das centenas",
+          "diagnosticoPedagogico": "Você associou o 7 às dezenas (70), o que formaria 30.079. Em 30.709, o 7 está na terceira ordem da direita para a esquerda, valendo 700.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "C",
+          "texto": "30.000 + 700 + 9",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "30.000 + 7.000 + 9",
+          "ehGabarito": false,
+          "categoriaErro": "Deslocamento do algarismo para a classe dos milhares",
+          "diagnosticoPedagogico": "A expressão 30.000 + 7.000 + 9 corresponde a 37.009. O algarismo 7 em 30.709 ocupa a casa das centenas (700), pois a casa das unidades de milhar está com zero.",
+          "habilidadeRevisarCodigo": "D15"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D15-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de produção",
+      "suporteMarkdown": "Uma oficina artesanal de brinquedos produziu **7.290** carrinhos de madeira ao longo de um mês para abastecer lojas de várias cidades.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual alternativa mostra corretamente a decomposição do número **7.290**?",
+      "resolucaoComentada": "Identificando cada algarismo em sua ordem: 7 unidades de milhar = 7.000; 2 centenas = 200; 9 dezenas = 90; e 0 unidades. Portanto, 7.290 = 7.000 + 200 + 90.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 168,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "7.000 + 200 + 90",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "7.000 + 200 + 9",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração do zero final nas unidades",
+          "diagnosticoPedagogico": "Essa soma resulta em 7.209. O zero na última posição mostra que o algarismo 9 está nas dezenas, valendo 90.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "C",
+          "texto": "700 + 20 + 9",
+          "ehGabarito": false,
+          "categoriaErro": "Redução de todas as ordens",
+          "diagnosticoPedagogico": "Você diminuiu uma ordem de cada algarismo, formando 729. O zero final indica que há 4 ordens no número 7.290.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "D",
+          "texto": "7.000 + 20 + 90",
+          "ehGabarito": false,
+          "categoriaErro": "Valor posicional incorreto das centenas",
+          "diagnosticoPedagogico": "O algarismo 2 está na casa das centenas e vale 200, não 20. A soma 7.000 + 20 + 90 daria 7.110.",
+          "habilidadeRevisarCodigo": "D15"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D15-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Bilhete ilustrado de sorteio",
+      "suporteMarkdown": "Para deixar o sorteio da feira cultural mais divertido, os organizadores imprimiram o número de cada bilhete escrito por ordens, como no cartão abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Bilhete do sorteio da Feira Cultural com o código em decomposição: 8 dezenas de milhar, 3 centenas e 6 unidades.",
+        "selo": "FEIRA CULTURAL",
+        "titulo": "BILHETE DO SORTEIO",
+        "subtitulo": "Código em decomposição",
+        "destaques": [
+          "8 dezenas de milhar",
+          "3 centenas",
+          "6 unidades"
+        ],
+        "rodape": "Guarde este bilhete!"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual número natural corresponde ao código desse bilhete?",
+      "resolucaoComentada": "Preenchendo cada ordem do Quadro Valor de Lugar: 8 dezenas de milhar (80.000), 0 unidades de milhar, 3 centenas (300), 0 dezenas e 6 unidades (6). Somando tudo: 80.000 + 300 + 6 = 80.306.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 188,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "836",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão dos zeros de ordens vazias",
+          "diagnosticoPedagogico": "Você apenas juntou os algarismos 8, 3 e 6, ignorando as ordens vazias das unidades de milhar e das dezenas.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "B",
+          "texto": "8.306",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre dezena e unidade de milhar",
+          "diagnosticoPedagogico": "Você tratou 8 dezenas de milhar como 8 unidades de milhar (8.000). Lembre-se de que 8 dezenas de milhar equivalem a 80.000.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "C",
+          "texto": "83.006",
+          "ehGabarito": false,
+          "categoriaErro": "Troca da ordem das centenas pela unidade de milhar",
+          "diagnosticoPedagogico": "Você colocou o 3 na casa das unidades de milhar (3.000). O bilhete informa 3 centenas (300), então as unidades de milhar ficam com zero.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "D",
+          "texto": "80.306",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D15-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Expressão aditiva fora de ordem",
+      "suporteMarkdown": "Em uma atividade sobre o sistema de numeração decimal, o professor escreveu no quadro as parcelas de um número natural fora da ordem habitual:\n\n**500 + 40.000 + 7 + 20**",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual número natural é formado ao compor essas parcelas?",
+      "resolucaoComentada": "Organizando as parcelas da maior ordem para a menor: 40.000 (4 dezenas de milhar) + 0 (0 unidades de milhar) + 500 (5 centenas) + 20 (2 dezenas) + 7 (7 unidades). Realizando a soma: 40.000 + 500 + 20 + 7 = 40.527.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 196,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "54.720",
+          "ehGabarito": false,
+          "categoriaErro": "Concatenação na ordem de leitura",
+          "diagnosticoPedagogico": "Você juntou os algarismos 5, 4, 7 e 2 na sequência em que apareceram, sem reorganizar as parcelas por valor posicional.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "B",
+          "texto": "40.527",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "45.270",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão do zero intermediário com deslocamento",
+          "diagnosticoPedagogico": "Você deixou de colocar o zero na casa das unidades de milhar e empurrou os demais algarismos para a esquerda.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "D",
+          "texto": "4.527",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre 40.000 e 4.000",
+          "diagnosticoPedagogico": "A maior parcela é 40.000 (quarenta mil), e não 4.000. Por isso, o número composto tem cinco algarismos: 40.527.",
+          "habilidadeRevisarCodigo": "D15"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D15-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela de ordens numéricas",
+      "suporteMarkdown": "Uma distribuidora de alimentos conferiu o estoque de pacotes de arroz separando a quantidade por ordens no quadro a seguir:\n\n| Ordem | Quantidade |\n| :--- | :---: |\n| Dezenas de milhar | 2 |\n| Unidades de milhar | 0 |\n| Centenas | 9 |\n| Dezenas | 5 |\n| Unidades | 0 |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o total de pacotes de arroz registrados nessa tabela?",
+      "resolucaoComentada": "Lendo cada ordem da tabela: 2 dezenas de milhar (20.000), 0 unidades de milhar (0), 9 centenas (900), 5 dezenas (50) e 0 unidades (0). Somando: 20.000 + 900 + 50 = 20.950 pacotes.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 202,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2.950",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão do zero das unidades de milhar",
+          "diagnosticoPedagogico": "Você deixou de registrar o zero da ordem das unidades de milhar, reduzindo 2 dezenas de milhar (20.000) para 2.000.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "B",
+          "texto": "29.050",
+          "ehGabarito": false,
+          "categoriaErro": "Troca entre unidades de milhar e centenas",
+          "diagnosticoPedagogico": "Você colocou o 9 nas unidades de milhar e o 0 nas centenas. Na tabela, há 0 unidades de milhar e 9 centenas.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "C",
+          "texto": "20.950",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "20.905",
+          "ehGabarito": false,
+          "categoriaErro": "Troca entre dezenas e unidades",
+          "diagnosticoPedagogico": "Você colocou o algarismo 5 na casa das unidades. A tabela mostra 5 dezenas (50) e 0 unidades.",
+          "habilidadeRevisarCodigo": "D15"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D15-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Comparação de registros estudantis",
+      "suporteMarkdown": "Durante uma gincana de Matemática, quatro estudantes precisaram decompor o número **12.604** no quadro. Veja o que cada um escreveu:\n\n- **Bianca:** 10.000 + 2.000 + 600 + 4\n- **Diego:** 12.000 + 60 + 4\n- **Helena:** 1.000 + 2.000 + 600 + 4\n- **Murilo:** 10.000 + 200 + 60 + 4",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual estudante escreveu uma decomposição correta para o número **12.604**?",
+      "resolucaoComentada": "Verificando a soma de cada estudante: Bianca escreveu 10.000 + 2.000 + 600 + 4 = 12.604 (correto); Diego obteve 12.064; Helena obteve 3.604; e Murilo obteve 10.264. Portanto, apenas Bianca acertou.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 208,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Bianca",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "Diego",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no valor da ordem das centenas",
+          "diagnosticoPedagogico": "Diego escreveu 60 em vez de 600. A expressão dele soma 12.064, e não 12.604.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "C",
+          "texto": "Helena",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre dezena e unidade de milhar",
+          "diagnosticoPedagogico": "Helena colocou 1.000 em vez de 10.000 para o primeiro algarismo, obtendo 3.604 em vez de 12.604.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "D",
+          "texto": "Murilo",
+          "ehGabarito": false,
+          "categoriaErro": "Deslocamento de ordens intermediárias",
+          "diagnosticoPedagogico": "Murilo usou 200 e 60 no lugar de 2.000 e 600. A soma dele resulta em 10.264.",
+          "habilidadeRevisarCodigo": "D15"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D15-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema com decomposição não canônica",
+      "suporteMarkdown": "Para o início das aulas, uma papelaria de bairro verificou que tinha em seu estoque **14 centenas** e **5 unidades** de lápis de cor.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos lápis de cor havia ao todo no estoque dessa papelaria?",
+      "resolucaoComentada": "Cada centena equivale a 100 unidades. Assim, 14 centenas equivalem a 14 × 100 = 1.400 unidades (ou 1 unidade de milhar + 4 centenas). Somando as 5 unidades restantes: 1.400 + 5 = 1.405 lápis de cor.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 214,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "145",
+          "ehGabarito": false,
+          "categoriaErro": "Concatenação sem considerar o valor da centena",
+          "diagnosticoPedagogico": "Você juntou 14 com 5 e obteve 145, tratando 14 centenas como se fossem 14 dezenas (140). Lembre-se de que 14 centenas valem 1.400.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "B",
+          "texto": "1.450",
+          "ehGabarito": false,
+          "categoriaErro": "Posicionamento das unidades na ordem das dezenas",
+          "diagnosticoPedagogico": "Você converteu corretamente 14 centenas em 1.400, mas colocou o 5 na casa das dezenas (50) em vez de na casa das unidades (5).",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "C",
+          "texto": "14.005",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre centena e unidade de milhar",
+          "diagnosticoPedagogico": "Você multiplicou 14 por 1.000 em vez de 100. Como são 14 centenas, temos 1.400 + 5 = 1.405.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "D",
+          "texto": "1.405",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D15-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Ficha ilustrada de estoque",
+      "suporteMarkdown": "O responsável pelo almoxarifado de uma escola anotou na ficha abaixo a quantidade de cadernos guardados, agrupados por lotes.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Ficha de estoque de cadernos do Depósito Escolar com os lotes: 2 unidades de milhar, 15 centenas, 3 dezenas e 4 unidades.",
+        "selo": "DEPÓSITO ESCOLAR",
+        "titulo": "FICHA DE ESTOQUE — CADERNOS",
+        "subtitulo": "Lotes separados por agrupamento",
+        "destaques": [
+          "2 unidades de milhar",
+          "15 centenas",
+          "3 dezenas",
+          "4 unidades"
+        ],
+        "rodape": "Conferência mensal do almoxarifado"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o número total de cadernos no depósito escolar?",
+      "resolucaoComentada": "Transformando cada agrupamento em unidades: 2 unidades de milhar = 2.000; 15 centenas = 1.500 (pois 10 centenas formam 1 unidade de milhar e sobram 5 centenas); 3 dezenas = 30; e 4 unidades = 4. Somando tudo: 2.000 + 1.500 + 30 + 4 = 3.534 cadernos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 224,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2.153",
+          "ehGabarito": false,
+          "categoriaErro": "Justaposição incompleta sem reagrupamento",
+          "diagnosticoPedagogico": "Você juntou os números 2, 15 e 3 sem reagrupar as 15 centenas em 1 unidade de milhar e 5 centenas, além de omitir as 4 unidades.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "B",
+          "texto": "3.534",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "21.534",
+          "ehGabarito": false,
+          "categoriaErro": "Concatenação direta das quantidades de cada ordem",
+          "diagnosticoPedagogico": "Você escreveu 2, 15, 3 e 4 lado a lado. Em cada ordem cabe apenas um algarismo: 15 centenas valem 1.500, que devem ser somadas a 2.000.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "D",
+          "texto": "2.534",
+          "ehGabarito": false,
+          "categoriaErro": "Reagrupamento parcial das centenas",
+          "diagnosticoPedagogico": "Você colocou o 5 nas centenas, mas esqueceu de somar as outras 10 centenas (1 unidade de milhar) às 2 unidades de milhar já existentes.",
+          "habilidadeRevisarCodigo": "D15"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D15-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de decomposição não canônica",
+      "suporteMarkdown": "Segundo dados de um estudo escolar de Geografia, certo município brasileiro tem **46.280** habitantes. A professora desafiou a turma a escrever esse número usando apenas **centenas** e **dezenas**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual das decomposições abaixo representa exatamente o número **46.280**?",
+      "resolucaoComentada": "No número 46.280, podemos separar a parte das centenas inteiras (46.200) e o restante em dezenas (80). Como 46.200 ÷ 100 = 462 centenas e 80 ÷ 10 = 8 dezenas, temos 462 centenas e 8 dezenas (462 × 100 + 8 × 10 = 46.200 + 80 = 46.280).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 234,
+      "aParam": 1.4,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "46 centenas e 280 dezenas",
+          "ehGabarito": false,
+          "categoriaErro": "Divisão visual do número sem equivalência posicional",
+          "diagnosticoPedagogico": "Você separou os blocos 46 e 280 visualmente, mas 46 centenas (4.600) mais 280 dezenas (2.800) somam apenas 7.400.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "B",
+          "texto": "462 unidades de milhar e 8 dezenas",
+          "ehGabarito": false,
+          "categoriaErro": "Superestimação da ordem agrupada",
+          "diagnosticoPedagogico": "462 unidades de milhar equivalem a 462.000, o que é dez vezes maior do que 46.200. O agrupamento correto de 46.200 é em centenas (462 centenas).",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "C",
+          "texto": "462 centenas e 8 dezenas",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "46 dezenas de milhar e 28 dezenas",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre 46 unidades de milhar e 46 dezenas de milhar",
+          "diagnosticoPedagogico": "46 dezenas de milhar valem 460.000, e não 46.000. Somando com 28 dezenas (280), obteríamos 460.280.",
+          "habilidadeRevisarCodigo": "D15"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D15-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Análise de decomposições equivalentes",
+      "suporteMarkdown": "Uma cooperativa agrícola colheu **58.430** laranjas em uma semana. Para conferir a contagem, quatro decomposições desse número foram anotadas em uma planilha:\n\n- **I.** 5 dezenas de milhar + 84 centenas + 3 dezenas\n- **II.** 58 unidades de milhar + 43 dezenas\n- **III.** 50.000 + 8.000 + 40 + 30\n- **IV.** 584 centenas + 3 unidades",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quais dessas decomposições representam corretamente o número **58.430**?",
+      "resolucaoComentada": "Calculando o valor de cada decomposição:\n- I: 50.000 + 8.400 + 30 = 58.430 (correta).\n- II: 58.000 + 430 = 58.430 (correta).\n- III: 50.000 + 8.000 + 40 + 30 = 58.070 (incorreta, pois falta o valor 400 nas centenas).\n- IV: 58.400 + 3 = 58.403 (incorreta, pois 30 equivale a 3 dezenas, e não a 3 unidades).\nLogo, apenas I e II estão corretas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 244,
+      "aParam": 1.42,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Apenas I e II.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "Apenas I e IV.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre unidades e dezenas em decomposição não canônica",
+          "diagnosticoPedagogico": "Na decomposição IV, 584 centenas + 3 unidades formam 58.403, e não 58.430. Além disso, II também está correta (58.000 + 430 = 58.430).",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "C",
+          "texto": "Apenas II e III.",
+          "ehGabarito": false,
+          "categoriaErro": "Desatenção ao valor posicional da centena",
+          "diagnosticoPedagogico": "Em III está escrito 40 em vez de 400, então a soma dá 58.070. Já em I, 50.000 + 8.400 + 30 resulta exatamente em 58.430.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "D",
+          "texto": "Apenas I, II e IV.",
+          "ehGabarito": false,
+          "categoriaErro": "Aceitação de ordem final trocada",
+          "diagnosticoPedagogico": "Você reconheceu muito bem as decomposições I e II, mas atenção à IV: 3 unidades valem 3, gerando 58.403; para dar 58.430 seriam necessárias 3 dezenas.",
+          "habilidadeRevisarCodigo": "D15"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D16-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Expressão na forma polinomial",
+      "suporteMarkdown": "Para organizar a entrega de materiais escolares no início do ano, a diretora registrou a quantidade de cadernos novos da seguinte maneira:\n\n**3 × 1.000 + 4 × 100 + 6 × 10 + 2 × 1**",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos cadernos novos foram registrados pela diretora?",
+      "resolucaoComentada": "Resolvendo primeiro cada multiplicação: 3 × 1.000 = 3.000; 4 × 100 = 400; 6 × 10 = 60; e 2 × 1 = 2. Agora somamos os resultados: 3.000 + 400 + 60 + 2 = 3.462 cadernos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 182,
+      "aParam": 1.08,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D16", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1.126",
+          "ehGabarito": false,
+          "categoriaErro": "Adição de todos os fatores em vez de multiplicação",
+          "diagnosticoPedagogico": "Você somou todos os números da expressão (3 + 1.000 + 4 + 100 + 6 + 10 + 2 + 1 = 1.126). Na forma polinomial, primeiro fazemos cada multiplicação e depois somamos os resultados.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "B",
+          "texto": "3.462",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "3.642",
+          "ehGabarito": false,
+          "categoriaErro": "Troca entre centenas e dezenas",
+          "diagnosticoPedagogico": "Você inverteu o 4 e o 6: o 4 está multiplicado por 100 (400) e o 6 está multiplicado por 10 (60), formando 3.462.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "D",
+          "texto": "34.620",
+          "ehGabarito": false,
+          "categoriaErro": "Deslocamento de todas as ordens para a esquerda",
+          "diagnosticoPedagogico": "Você acrescentou um zero no final, mudando 3 × 1.000 para 30.000. Como o maior multiplicador é 1.000, o número possui quatro algarismos: 3.462.",
+          "habilidadeRevisarCodigo": "D16"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D16-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de decomposição polinomial",
+      "suporteMarkdown": "Na final do campeonato juvenil de futebol, o estádio municipal recebeu um público de **4.825** torcedores.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual expressão representa o número **4.825** na forma polinomial?",
+      "resolucaoComentada": "Multiplicando cada algarismo pelo valor de sua ordem: 4 está nas unidades de milhar (4 × 1.000), 8 está nas centenas (8 × 100), 2 está nas dezenas (2 × 10) e 5 está nas unidades (5 × 1). Logo, 4.825 = 4 × 1.000 + 8 × 100 + 2 × 10 + 5 × 1.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 192,
+      "aParam": 1.12,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D16", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4 × 100 + 8 × 10 + 2 × 1 + 5",
+          "ehGabarito": false,
+          "categoriaErro": "Multiplicadores uma ordem abaixo",
+          "diagnosticoPedagogico": "Essa expressão resulta em 487. Como 4.825 tem quatro algarismos, o 4 deve multiplicar 1.000, o 8 multiplica 100, o 2 multiplica 10 e o 5 multiplica 1.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "B",
+          "texto": "4 × 1.000 + 8 × 10 + 2 × 100 + 5 × 1",
+          "ehGabarito": false,
+          "categoriaErro": "Troca dos multiplicadores de centena e dezena",
+          "diagnosticoPedagogico": "Você trocou os multiplicadores do 8 e do 2. Essa expressão soma 4.285, pois 2 × 100 = 200 e 8 × 10 = 80.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "C",
+          "texto": "4 + 1.000 + 8 + 100 + 2 + 10 + 5 + 1",
+          "ehGabarito": false,
+          "categoriaErro": "Uso de adição em vez de multiplicação",
+          "diagnosticoPedagogico": "Na forma polinomial, cada algarismo multiplica o valor de sua ordem (× 1.000, × 100, × 10, × 1), e não soma com ele.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "D",
+          "texto": "4 × 1.000 + 8 × 100 + 2 × 10 + 5 × 1",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D16-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Ficha ilustrada de pontuação",
+      "suporteMarkdown": "Ao final de um torneio de Matemática na escola, a Equipe Azul recebeu a ficha de pontuação ilustrada abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Ficha de pontuação da Equipe Azul no Torneio de Matemática, com três parcelas: 6 vezes 1.000 pontos, 2 vezes 100 pontos e 9 vezes 1 ponto.",
+        "selo": "TORNEIO DE MATEMÁTICA",
+        "titulo": "FICHA DE PONTUAÇÃO — EQUIPE AZUL",
+        "subtitulo": "Pontos obtidos por rodada",
+        "destaques": [
+          "6 × 1.000 pontos",
+          "2 × 100 pontos",
+          "9 × 1 ponto"
+        ],
+        "rodape": "Some todos os produtos para obter o total"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual foi a pontuação total alcançada pela Equipe Azul?",
+      "resolucaoComentada": "Calculando cada produto da ficha: 6 × 1.000 = 6.000; 2 × 100 = 200; e 9 × 1 = 9. Como não há parcela multiplicada por 10, a ordem das dezenas fica com zero. Somando: 6.000 + 200 + 9 = 6.209 pontos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 200,
+      "aParam": 1.18,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D16", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "6.209",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "629",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão do zero em ordem ausente",
+          "diagnosticoPedagogico": "Você juntou 6, 2 e 9 sem preencher a ordem vazia das dezenas com zero, transformando 6.000 em 600.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "C",
+          "texto": "6.290",
+          "ehGabarito": false,
+          "categoriaErro": "Posicionamento incorreto das unidades",
+          "diagnosticoPedagogico": "Você colocou o 9 na casa das dezenas (90), mas na ficha aparece 9 × 1, que corresponde a 9 unidades.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "D",
+          "texto": "1.118",
+          "ehGabarito": false,
+          "categoriaErro": "Soma de fatores em vez de multiplicação",
+          "diagnosticoPedagogico": "Você somou todos os números da ficha (6 + 1.000 + 2 + 100 + 9 + 1 = 1.118) em vez de multiplicar cada quantidade pelo seu peso.",
+          "habilidadeRevisarCodigo": "D16"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D16-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema com zeros na forma polinomial",
+      "suporteMarkdown": "Uma livraria vendeu **7.040** exemplares de uma coleção de aventuras infantojuvenis durante o primeiro semestre.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual expressão corresponde à decomposição polinomial do número **7.040**?",
+      "resolucaoComentada": "No número 7.040, o algarismo 7 ocupa as unidades de milhar (7 × 1.000), a casa das centenas está vazia (0), o algarismo 4 ocupa as dezenas (4 × 10) e a casa das unidades está vazia (0). Assim, a forma polinomial é 7 × 1.000 + 4 × 10.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 210,
+      "aParam": 1.22,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D16", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "7 × 1.000 + 4 × 100",
+          "ehGabarito": false,
+          "categoriaErro": "Troca da ordem da dezena pela centena",
+          "diagnosticoPedagogico": "Essa expressão representa 7.400. Em 7.040, a ordem das centenas é zero e o 4 está nas dezenas (4 × 10).",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "B",
+          "texto": "7 × 1.000 + 4 × 1",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração do zero nas unidades",
+          "diagnosticoPedagogico": "Você desconsiderou o zero final e associou o 4 às unidades, o que formaria 7.004 e não 7.040.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "C",
+          "texto": "7 × 1.000 + 4 × 10",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "7 × 10.000 + 4 × 10",
+          "ehGabarito": false,
+          "categoriaErro": "Multiplicador de ordem superior ao correto",
+          "diagnosticoPedagogico": "7 × 10.000 resulta em 70.000, formando 70.040. Como 7.040 tem quatro algarismos, o 7 multiplica 1.000.",
+          "habilidadeRevisarCodigo": "D16"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D16-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Expressão polinomial fora de ordem",
+      "suporteMarkdown": "Em um desafio de cálculo mental, a turma precisou descobrir qual número natural estava escondido na expressão escrita fora de ordem:\n\n**8 × 10 + 3 × 1.000 + 5 × 1 + 2 × 100**",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o número natural representado por essa expressão?",
+      "resolucaoComentada": "Resolvendo cada produto separadamente: 8 × 10 = 80; 3 × 1.000 = 3.000; 5 × 1 = 5; e 2 × 100 = 200. Organizando da maior ordem para a menor e somando: 3.000 + 200 + 80 + 5 = 3.285.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 218,
+      "aParam": 1.26,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D16", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "8.352",
+          "ehGabarito": false,
+          "categoriaErro": "Concatenação dos algarismos na ordem de leitura",
+          "diagnosticoPedagogico": "Você juntou 8, 3, 5 e 2 na ordem em que apareceram, sem observar por quanto cada algarismo estava multiplicado.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "B",
+          "texto": "3.285",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "3.825",
+          "ehGabarito": false,
+          "categoriaErro": "Troca entre centenas e dezenas",
+          "diagnosticoPedagogico": "Você colocou o 8 nas centenas e o 2 nas dezenas. Repare que na expressão temos 2 × 100 (200) e 8 × 10 (80).",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "D",
+          "texto": "1.129",
+          "ehGabarito": false,
+          "categoriaErro": "Soma de fatores em vez de multiplicação",
+          "diagnosticoPedagogico": "Você somou todos os números da expressão (8 + 10 + 3 + 1.000 + 5 + 1 + 2 + 100 = 1.129) em vez de resolver cada multiplicação primeiro.",
+          "habilidadeRevisarCodigo": "D16"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D16-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de produção",
+      "suporteMarkdown": "Durante um fim de semana movimentado, uma padaria anotou a quantidade de pães franceses assados usando a seguinte forma polinomial:\n\n**2 × 1.000 + 5 × 100 + 9 × 10 + 4 × 1**",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos pães franceses essa padaria assou no fim de semana?",
+      "resolucaoComentada": "Efetuando cada multiplicação: 2 × 1.000 = 2.000; 5 × 100 = 500; 9 × 10 = 90; e 4 × 1 = 4. Somando os resultados: 2.000 + 500 + 90 + 4 = 2.594 pães.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 196,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D16", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1.131",
+          "ehGabarito": false,
+          "categoriaErro": "Adição de fatores em vez de multiplicação",
+          "diagnosticoPedagogico": "Você somou todos os números da expressão (2 + 1.000 + 5 + 100 + 9 + 10 + 4 + 1 = 1.131). Lembre-se de multiplicar cada algarismo pelo valor de sua ordem antes de somar.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "B",
+          "texto": "2.954",
+          "ehGabarito": false,
+          "categoriaErro": "Troca entre centenas e dezenas",
+          "diagnosticoPedagogico": "Você trocou o 5 (5 × 100 = 500) com o 9 (9 × 10 = 90). O correto é 2.594.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "C",
+          "texto": "2.549",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão entre dezenas e unidades",
+          "diagnosticoPedagogico": "Você trocou as duas últimas ordens: 9 × 10 vale 90 e 4 × 1 vale 4, resultando em 2.594.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "D",
+          "texto": "2.594",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D16-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de quilometragem",
+      "suporteMarkdown": "Ao longo de um mês de entregas entre municípios, um caminhão percorreu exatamente **9.160** quilômetros.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual expressão apresenta corretamente a decomposição polinomial do número **9.160**?",
+      "resolucaoComentada": "Em 9.160, temos 9 unidades de milhar (9 × 1.000), 1 centena (1 × 100), 6 dezenas (6 × 10) e 0 unidades. Portanto, a forma polinomial correta é 9 × 1.000 + 1 × 100 + 6 × 10.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 204,
+      "aParam": 1.18,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D16", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "9 × 1.000 + 1 × 100 + 6 × 10",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "9 × 1.000 + 1 × 100 + 6 × 1",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração do zero nas unidades",
+          "diagnosticoPedagogico": "Essa expressão resulta em 9.106. O zero no final de 9.160 indica que o 6 ocupa as dezenas, portanto deve ser multiplicado por 10.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "C",
+          "texto": "9 × 100 + 1 × 10 + 6 × 1",
+          "ehGabarito": false,
+          "categoriaErro": "Redução de todas as ordens",
+          "diagnosticoPedagogico": "Você reduziu todos os multiplicadores em uma ordem, formando o número 916 em vez de 9.160.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "D",
+          "texto": "9 × 1.000 + 6 × 100 + 1 × 10",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão dos algarismos das centenas e dezenas",
+          "diagnosticoPedagogico": "Você trocou o 1 e o 6 de posição, obtendo 9.610. Em 9.160, o 1 vale 1 × 100 e o 6 vale 6 × 10.",
+          "habilidadeRevisarCodigo": "D16"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D16-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Etiqueta ilustrada de patrimônio",
+      "suporteMarkdown": "Para uma atividade de investigação matemática, o técnico do laboratório de informática colou em um computador a etiqueta de código patrimonial representada abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Etiqueta de registro do laboratório de informática com código de tombamento na forma polinomial: 4 vezes 10.000, 7 vezes 100, 3 vezes 10 e 8 vezes 1.",
+        "selo": "PATRIMÔNIO ESCOLAR",
+        "titulo": "ETIQUETA DE REGISTRO — LAB. INFORMÁTICA",
+        "subtitulo": "Código de tombamento (forma polinomial)",
+        "destaques": [
+          "4 × 10.000",
+          "7 × 100",
+          "3 × 10",
+          "8 × 1"
+        ],
+        "rodape": "Escola Municipal Ipê Amarelo"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual número natural está registrado nessa etiqueta de tombamento?",
+      "resolucaoComentada": "Calculando cada produto da etiqueta: 4 × 10.000 = 40.000; não há produto por 1.000, então a ordem das unidades de milhar recebe zero; 7 × 100 = 700; 3 × 10 = 30; e 8 × 1 = 8. Somando: 40.000 + 700 + 30 + 8 = 40.738.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 214,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D16", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4.738",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão do zero na unidade de milhar",
+          "diagnosticoPedagogico": "Você deixou de colocar o zero na ordem vazia das unidades de milhar, tratando 4 × 10.000 como se fosse 4 × 1.000.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "B",
+          "texto": "47.380",
+          "ehGabarito": false,
+          "categoriaErro": "Deslocamento das ordens inferiores para a esquerda",
+          "diagnosticoPedagogico": "Você preencheu o final com zero e empurrou 7, 3 e 8 para a esquerda. Repare que a ordem vazia é a das unidades de milhar, entre o 4 e o 7.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "C",
+          "texto": "40.738",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "47.038",
+          "ehGabarito": false,
+          "categoriaErro": "Posicionamento incorreto do zero intercalado",
+          "diagnosticoPedagogico": "Você colocou o zero nas centenas e o 7 nas unidades de milhar. Como na etiqueta consta 7 × 100, o 7 pertence às centenas e o zero fica nas unidades de milhar.",
+          "habilidadeRevisarCodigo": "D16"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D16-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Expressão polinomial fora de ordem com zeros intercalados",
+      "suporteMarkdown": "Uma gráfica imprimiu folhetos educativos sobre economia de água e registrou o total produzido por meio da expressão fora de ordem:\n\n**6 × 10 + 9 × 1 + 2 × 10.000**",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos folhetos educativos foram impressos ao todo?",
+      "resolucaoComentada": "Resolvendo cada multiplicação separadamente: 6 × 10 = 60; 9 × 1 = 9; e 2 × 10.000 = 20.000. Como não há parcelas para unidades de milhar nem para centenas, ambas recebem zero. Somando: 20.000 + 60 + 9 = 20.069 folhetos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 222,
+      "aParam": 1.28,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D16", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "692",
+          "ehGabarito": false,
+          "categoriaErro": "Concatenação na ordem de leitura",
+          "diagnosticoPedagogico": "Você juntou 6, 9 e 2 na ordem em que apareceram, sem calcular o valor de cada produto (especialmente 2 × 10.000 = 20.000).",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "B",
+          "texto": "20.069",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "2.069",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão de um zero intercalado",
+          "diagnosticoPedagogico": "Você usou apenas um zero intermediário, como se 2 × 10.000 fosse 2.000. Aqui faltam duas ordens (unidades de milhar e centenas), resultando em 20.069.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "D",
+          "texto": "20.690",
+          "ehGabarito": false,
+          "categoriaErro": "Deslocamento das dezenas e unidades",
+          "diagnosticoPedagogico": "Você posicionou o 6 nas centenas (600) e o 9 nas dezenas (90). Pela expressão, temos 6 × 10 = 60 e 9 × 1 = 9.",
+          "habilidadeRevisarCodigo": "D16"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D16-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema com dois zeros intercalados",
+      "suporteMarkdown": "O relatório anual de um teatro municipal indicou que **30.502** espectadores assistiram às apresentações culturais realizadas ao longo do ano.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a decomposição polinomial correta do número **30.502**?",
+      "resolucaoComentada": "Identificando a ordem de cada algarismo diferente de zero em 30.502: o 3 está nas dezenas de milhar (3 × 10.000), o 5 está nas centenas (5 × 100) e o 2 está nas unidades (2 × 1). Portanto, 30.502 = 3 × 10.000 + 5 × 100 + 2 × 1.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 228,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D16", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3 × 1.000 + 5 × 100 + 2 × 1",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre dezena de milhar e unidade de milhar",
+          "diagnosticoPedagogico": "Essa expressão equivale a 3.502. Como 30.502 tem cinco algarismos, o 3 deve multiplicar 10.000.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "B",
+          "texto": "3 × 10.000 + 5 × 1.000 + 2 × 1",
+          "ehGabarito": false,
+          "categoriaErro": "Multiplicador incorreto na ordem do 5",
+          "diagnosticoPedagogico": "Essa soma resulta em 35.002. Em 30.502, o zero ocupa as unidades de milhar e o 5 ocupa as centenas (5 × 100).",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "C",
+          "texto": "3 × 10.000 + 5 × 100 + 2 × 10",
+          "ehGabarito": false,
+          "categoriaErro": "Multiplicador incorreto na ordem do 2",
+          "diagnosticoPedagogico": "Você multiplicou 2 por 10, formando 30.520. Como o 2 é o último algarismo de 30.502, ele representa 2 × 1.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "D",
+          "texto": "3 × 10.000 + 5 × 100 + 2 × 1",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D16-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Igualdade polinomial com termo faltante",
+      "suporteMarkdown": "No relatório de um viveiro municipal que produziu **64.805** mudas de árvores nativas, ficou faltando preencher um termo da forma polinomial:\n\n**64.805 = 6 × 10.000 + 4 × 1.000 + _____ + 5 × 1**",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual produto completa corretamente essa igualdade?",
+      "resolucaoComentada": "Calculando os termos já presentes: 6 × 10.000 = 60.000; 4 × 1.000 = 4.000; e 5 × 1 = 5. Juntos, eles somam 64.005. Para chegar a 64.805, falta 800, que na forma polinomial corresponde a 8 × 100.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 235,
+      "aParam": 1.32,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D16", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "8 × 100",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "8 × 10",
+          "ehGabarito": false,
+          "categoriaErro": "Subestimação da ordem do termo faltante",
+          "diagnosticoPedagogico": "Colocando 8 × 10 (80), a soma daria 64.085. Em 64.805, o algarismo 8 ocupa as centenas e vale 8 × 100.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "C",
+          "texto": "8 × 1.000",
+          "ehGabarito": false,
+          "categoriaErro": "Superestimação da ordem do termo faltante",
+          "diagnosticoPedagogico": "Se acrescentarmos 8 × 1.000 (8.000), o total passa para 72.005. A ordem das unidades de milhar já está preenchida por 4 × 1.000; falta a centena (8 × 100).",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "D",
+          "texto": "80 × 100",
+          "ehGabarito": false,
+          "categoriaErro": "Duplicação de zero no fator",
+          "diagnosticoPedagogico": "80 × 100 é igual a 8.000, o que daria 72.005. Para representar 800, multiplicamos apenas 8 por 100.",
+          "habilidadeRevisarCodigo": "D16"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D16-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela comparativa de expressões polinomiais",
+      "suporteMarkdown": "Quatro equipes de uma olimpíada escolar registraram suas pontuações finais usando expressões polinomiais na tabela abaixo:\n\n| Equipe | Expressão da pontuação |\n| :--- | :--- |\n| **Aurora** | 7 × 1.000 + 8 × 100 + 5 × 1 |\n| **Brisa** | 7 × 1.000 + 9 × 10 + 8 × 100 |\n| **Cometa** | 8 × 10 + 7 × 1.000 + 9 × 100 |\n| **Duna** | 9 × 1 + 7 × 1.000 + 8 × 10 |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual equipe obteve a **maior** pontuação final?",
+      "resolucaoComentada": "Compondo a pontuação de cada equipe:\n- Aurora: 7.000 + 800 + 5 = 7.805 pontos.\n- Brisa: 7.000 + 90 + 800 = 7.890 pontos.\n- Cometa: 80 + 7.000 + 900 = 7.980 pontos.\n- Duna: 9 + 7.000 + 80 = 7.089 pontos.\nComparando os totais, a maior pontuação é 7.980, da equipe Cometa.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 244,
+      "aParam": 1.38,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D16", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Aurora",
+          "ehGabarito": false,
+          "categoriaErro": "Escolha pela expressão em ordem canônica",
+          "diagnosticoPedagogico": "A expressão de Aurora soma 7.805 pontos. Mesmo estando fora de ordem, Cometa soma 7.000 + 900 + 80 = 7.980 pontos, que é maior.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "B",
+          "texto": "Brisa",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura sequencial ignorando os multiplicadores",
+          "diagnosticoPedagogico": "Ao ler 7, 9 e 8 seguidos em Brisa, parece 7.980, mas o 9 está multiplicado por 10 (90) e o 8 por 100 (800), totalizando 7.890. Já Cometa tem 9 × 100 e 8 × 10, somando 7.980.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "C",
+          "texto": "Cometa",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "Duna",
+          "ehGabarito": false,
+          "categoriaErro": "Comparação pelo primeiro algarismo escrito",
+          "diagnosticoPedagogico": "A expressão de Duna começa com o algarismo 9, mas ele multiplica 1 (9 unidades). No total, Duna fez 7.089 pontos, a menor das quatro pontuações.",
+          "habilidadeRevisarCodigo": "D16"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D16-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Expressão polinomial com reagrupamento",
+      "suporteMarkdown": "Uma distribuidora de livros didáticos enviou remessas para escolas de várias regiões conforme o cálculo registrado na nota abaixo:\n\n**3 × 10.000 + 14 × 1.000 + 5 × 100 + 2 × 1**",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos livros didáticos foram enviados ao todo nessa remessa?",
+      "resolucaoComentada": "Resolvendo cada multiplicação separadamente: 3 × 10.000 = 30.000; 14 × 1.000 = 14.000; 5 × 100 = 500; e 2 × 1 = 2. Somando com atenção ao reagrupamento das dezenas de milhar e ao zero na casa das dezenas: 30.000 + 14.000 = 44.000; 44.000 + 500 + 2 = 44.502 livros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 254,
+      "aParam": 1.42,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D16", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "31.452",
+          "ehGabarito": false,
+          "categoriaErro": "Concatenação dos fatores sem reagrupamento nem zero intercalado",
+          "diagnosticoPedagogico": "Você juntou 3, 14, 5 e 2 sem calcular cada produto. Resolva separadamente: 3 × 10.000 = 30.000 e 14 × 1.000 = 14.000, que juntos dão 44.000.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "B",
+          "texto": "44.502",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "44.520",
+          "ehGabarito": false,
+          "categoriaErro": "Posicionamento das unidades na ordem das dezenas",
+          "diagnosticoPedagogico": "Você acertou a soma 30.000 + 14.000 + 500 = 44.500, mas colocou o 2 nas dezenas (20). Como o último termo é 2 × 1, o zero fica nas dezenas e o 2 nas unidades: 44.502.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "D",
+          "texto": "314.502",
+          "ehGabarito": false,
+          "categoriaErro": "Justaposição de fatores na classe dos milhares",
+          "diagnosticoPedagogico": "Você escreveu 3 e 14 lado a lado como 314 milhares. Como 3 × 10.000 = 30.000 e 14 × 1.000 = 14.000, devemos somar esses valores (44.000).",
+          "habilidadeRevisarCodigo": "D16"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D16-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Análise de equivalência polinomial",
+      "suporteMarkdown": "Um reservatório comunitário armazenou **75.408** litros de água da chuva durante o período chuvoso. Em sala, a professora apresentou quatro expressões polinomiais no quadro:\n\n- **I.** 7 × 10.000 + 5 × 1.000 + 4 × 100 + 8 × 1\n- **II.** 75 × 1.000 + 40 × 10 + 8 × 1\n- **III.** 7 × 10.000 + 54 × 100 + 8 × 1\n- **IV.** 75 × 1.000 + 4 × 10 + 8 × 1",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quais dessas expressões representam exatamente o número **75.408**?",
+      "resolucaoComentada": "Calculando o resultado de cada expressão:\n- I: 70.000 + 5.000 + 400 + 8 = 75.408 (correta).\n- II: 75.000 + 400 + 8 = 75.408 (correta, pois 40 × 10 = 400).\n- III: 70.000 + 5.400 + 8 = 75.408 (correta, pois 54 × 100 = 5.400).\n- IV: 75.000 + 40 + 8 = 75.048 (incorreta, pois 4 × 10 = 40 e não 400).\nPortanto, apenas as expressões I, II e III representam o número 75.408.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 262,
+      "aParam": 1.45,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D16", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Apenas I.",
+          "ehGabarito": false,
+          "categoriaErro": "Reconhecimento exclusivo da forma polinomial canônica",
+          "diagnosticoPedagogico": "A expressão I está correta, mas um mesmo número pode ser escrito de outras formas polinomiais equivalentes: tanto II (75.000 + 400 + 8) quanto III (70.000 + 5.400 + 8) também somam 75.408.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "B",
+          "texto": "Apenas I e II.",
+          "ehGabarito": false,
+          "categoriaErro": "Não reconhecimento de reagrupamento em centenas",
+          "diagnosticoPedagogico": "As expressões I e II estão corretas, mas III também equivale a 75.408, porque 54 × 100 = 5.400 e 70.000 + 5.400 + 8 = 75.408.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "C",
+          "texto": "Apenas I, II e IV.",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no valor da parcela 4 × 10",
+          "diagnosticoPedagogico": "Na expressão IV, 4 × 10 vale 40, então o resultado é 75.048. Já a expressão III soma 70.000 + 5.400 + 8 = 75.408.",
+          "habilidadeRevisarCodigo": "D16"
+        },
+        {
+          "letra": "D",
+          "texto": "Apenas I, II e III.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    }
+  ]
+}

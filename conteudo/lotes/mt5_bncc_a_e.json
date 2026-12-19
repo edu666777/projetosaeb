@@ -1,0 +1,1769 @@
+{
+  "versaoContrato": "1.0",
+  "itens": [
+    {
+      "codigoExterno": "SAEB-MT5-BNCCA-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Sequência figural em etapas",
+      "suporteMarkdown": "Beatriz está montando um painel com azulejos quadrados seguindo um padrão em etapas, como mostra a figura abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "SEQUENCIA_FIGURAS",
+        "descricaoAlt": "Sequência de quatro etapas formadas por azulejos quadrados: Etapa 1 com 2 quadrados (2 colunas por 1 linha), Etapa 2 com 4 quadrados (2 por 2), Etapa 3 com 6 quadrados (2 por 3) e Etapa 4 com 8 quadrados (2 por 4).",
+        "forma": "QUADRADO",
+        "estagios": [
+          { "rotulo": "Etapa 1", "colunas": 2, "linhas": 1, "total": 2 },
+          { "rotulo": "Etapa 2", "colunas": 2, "linhas": 2, "total": 4 },
+          { "rotulo": "Etapa 3", "colunas": 2, "linhas": 3, "total": 6 },
+          { "rotulo": "Etapa 4", "colunas": 2, "linhas": 4, "total": 8 }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Mantendo esse mesmo padrão, quantos azulejos quadrados Beatriz usará na **Etapa 5**?",
+      "resolucaoComentada": "Observando as etapas, notamos que a quantidade de quadrados aumenta de 2 em 2 (uma nova linha com 2 azulejos em cada etapa): 2, 4, 6, 8. Somando mais 2 azulejos à Etapa 4, obtemos 8 + 2 = 10 azulejos na Etapa 5.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 195,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-A", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "9 azulejos",
+          "ehGabarito": false,
+          "categoriaErro": "Acréscimo unitário incorreto",
+          "diagnosticoPedagogico": "Você somou apenas 1 azulejo à Etapa 4, mas cada nova etapa acrescenta uma fileira inteira de 2 azulejos.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "B",
+          "texto": "10 azulejos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "12 azulejos",
+          "ehGabarito": false,
+          "categoriaErro": "Salto de etapa na sequência",
+          "diagnosticoPedagogico": "12 azulejos correspondem à Etapa 6 (somando 2 duas vezes). Para a Etapa 5, basta somar 2 aos 8 azulejos da Etapa 4.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "D",
+          "texto": "16 azulejos",
+          "ehGabarito": false,
+          "categoriaErro": "Duplicação indevida do termo anterior",
+          "diagnosticoPedagogico": "Você dobrou os 8 azulejos da Etapa 4, mas o padrão não dobra a cada passo — ele soma sempre 2 azulejos.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCA-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Balança de dois pratos em equilíbrio",
+      "suporteMarkdown": "Na mercearia do bairro, uma balança de dois pratos está em perfeito equilíbrio. No prato esquerdo há uma caixa de massa desconhecida (**☐**) junto com um peso de **5 kg**, e no prato direito há um peso de **13 kg**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "INSTRUMENTO_MEDIDA",
+        "descricaoAlt": "Balança de dois pratos em equilíbrio mostrando '☐ + 5 kg' no prato esquerdo e '13 kg' no prato direito.",
+        "instrumento": "BALANCA",
+        "ladoEsquerdo": "☐ + 5 kg",
+        "ladoDireito": "13 kg"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a massa da caixa representada por **☐**?",
+      "resolucaoComentada": "Como a balança está em equilíbrio, retirando 5 kg dos dois pratos ela continua equilibrada. Assim, no prato esquerdo fica apenas a caixa (☐) e no prato direito ficam 13 - 5 = 8 kg. Logo, a caixa tem 8 kg.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 202,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-A", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura direta de dado do prato",
+          "diagnosticoPedagogico": "5 kg é o peso conhecido que acompanha a caixa no prato esquerdo, e não a massa da caixa.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "B",
+          "texto": "7 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de cálculo na subtração",
+          "diagnosticoPedagogico": "Confira a conta: se a caixa tivesse 7 kg, teríamos 7 + 5 = 12 kg, que ainda é menor que 13 kg.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "C",
+          "texto": "8 kg",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "18 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Aplicação da operação inversa à necessária",
+          "diagnosticoPedagogico": "Você somou 13 + 5 = 18 por ver o sinal de mais, mas para manter o equilíbrio devemos retirar 5 kg de ambos os pratos (13 - 5 = 8).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCA-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema com sequência numérica",
+      "suporteMarkdown": "Para cumprir uma meta de leitura, Rafael registra em um caderno o total acumulado de páginas lidas ao fim de cada dia. Nos quatro primeiros dias, ele anotou os seguintes números seguindo sempre a mesma regra:\n\n**6 — 13 — 20 — 27 — ...**",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Mantendo essa mesma regra, qual número Rafael anotará no **5º dia**?",
+      "resolucaoComentada": "Verificamos a diferença entre termos consecutivos: 13 - 6 = 7, 20 - 13 = 7 e 27 - 20 = 7. A regra da sequência é somar 7 a cada dia. Portanto, no 5º dia Rafael anotará 27 + 7 = 34.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 210,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-A", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "34",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "33",
+          "ehGabarito": false,
+          "categoriaErro": "Identificação incorreta da razão da sequência",
+          "diagnosticoPedagogico": "Você somou 6 ao número 27 por olhar para o primeiro termo da sequência, mas a diferença entre um dia e outro é 7 (13 - 6 = 7).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "C",
+          "texto": "35",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de adição no último passo",
+          "diagnosticoPedagogico": "A regra correta é somar 7 a cada dia. Confira a adição: 27 + 7 resulta em 34, e não em 35.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "D",
+          "texto": "41",
+          "ehGabarito": false,
+          "categoriaErro": "Cálculo de termo posterior ao pedido",
+          "diagnosticoPedagogico": "41 será o número do 6º dia (34 + 7). Para o 5º dia, basta somar 7 uma única vez ao número 27.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCA-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Balança de dois pratos em equilíbrio",
+      "suporteMarkdown": "Na aula de Matemática, a professora representou uma igualdade usando uma balança de dois pratos em equilíbrio.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "INSTRUMENTO_MEDIDA",
+        "descricaoAlt": "Balança de dois pratos em equilíbrio com a expressão '15 + 9' no prato esquerdo e '☐ + 10' no prato direito.",
+        "instrumento": "BALANCA",
+        "ladoEsquerdo": "15 + 9",
+        "ladoDireito": "☐ + 10"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual número deve substituir o quadradinho **☐** para que a balança continue em equilíbrio?",
+      "resolucaoComentada": "No prato esquerdo temos 15 + 9 = 24. Para que a balança fique em equilíbrio, o prato direito também precisa totalizar 24. Como já temos 10 no prato direito, fazemos 24 - 10 = 14. Conferindo: 14 + 10 = 24 = 15 + 9.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 224,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-A", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "6",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração dos termos do primeiro membro",
+          "diagnosticoPedagogico": "Você calculou 15 - 9 = 6, mas o sinal no prato esquerdo é de adição (15 + 9 = 24).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "B",
+          "texto": "24",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária na leitura do sinal de igual",
+          "diagnosticoPedagogico": "24 é o total do prato esquerdo (15 + 9), mas o prato direito já tem 10 somado ao quadradinho. Se colocarmos 24 em ☐, o prato direito ficará com 34.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "C",
+          "texto": "34",
+          "ehGabarito": false,
+          "categoriaErro": "Soma de todos os números visíveis",
+          "diagnosticoPedagogico": "Você somou todos os números da balança (15 + 9 + 10 = 34), mas os dois pratos devem ter o mesmo valor total (24 em cada lado).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "D",
+          "texto": "14",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCA-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de partilha proporcional",
+      "suporteMarkdown": "Dona Lúcia preparou **24 brigadeiros** para dividir entre seus dois filhos, Lucas e Nina, de modo que Nina ficasse com o **dobro** da quantidade de brigadeiros de Lucas.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos brigadeiros **Lucas** recebeu?",
+      "resolucaoComentada": "Representando a parte de Lucas como 1 parte igual e a de Nina como o dobro (2 partes iguais), os 24 brigadeiros foram divididos em 1 + 2 = 3 partes iguais. Cada parte vale 24 ÷ 3 = 8 brigadeiros. Assim, Lucas recebeu 8 brigadeiros e Nina recebeu 2 × 8 = 16 brigadeiros (8 + 16 = 24).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 234,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-A", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "6 brigadeiros",
+          "ehGabarito": false,
+          "categoriaErro": "Divisão por número incorreto de partes",
+          "diagnosticoPedagogico": "Você dividiu 24 por 4, mas quando uma pessoa recebe o dobro da outra o total se divide em 3 partes iguais (1 parte + 2 partes).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "B",
+          "texto": "8 brigadeiros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "12 brigadeiros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico da partilha proporcional (divisão por 2)",
+          "diagnosticoPedagogico": "Você dividiu 24 por 2 por causa da palavra 'dobro', mas se Lucas recebesse 12, Nina precisaria receber 24, somando 36 brigadeiros no total.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "D",
+          "texto": "16 brigadeiros",
+          "ehGabarito": false,
+          "categoriaErro": "Troca da parte solicitada no comando",
+          "diagnosticoPedagogico": "Você encontrou corretamente as duas quantidades (8 e 16), mas 16 é a quantidade que Nina recebeu (o dobro). A pergunta pede a parte de Lucas.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCA-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Sequência figural em etapas",
+      "suporteMarkdown": "Para enfeitar o mural da sala de aula, os alunos colaram círculos coloridos obedecendo a uma sequência regular, como representado abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "SEQUENCIA_FIGURAS",
+        "descricaoAlt": "Sequência de quatro figuras formadas por círculos em 3 colunas: Figura 1 com 3 círculos (3 por 1), Figura 2 com 6 círculos (3 por 2), Figura 3 com 9 círculos (3 por 3) e Figura 4 com 12 círculos (3 por 4).",
+        "forma": "CIRCULO",
+        "estagios": [
+          { "rotulo": "Figura 1", "colunas": 3, "linhas": 1, "total": 3 },
+          { "rotulo": "Figura 2", "colunas": 3, "linhas": 2, "total": 6 },
+          { "rotulo": "Figura 3", "colunas": 3, "linhas": 3, "total": 9 },
+          { "rotulo": "Figura 4", "colunas": 3, "linhas": 4, "total": 12 }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Seguindo esse mesmo padrão, quantos círculos formarão a **Figura 5**?",
+      "resolucaoComentada": "A cada nova figura é acrescentada 1 linha com 3 círculos: Figura 1 tem 3, Figura 2 tem 6, Figura 3 tem 9 e Figura 4 tem 12. Assim, a Figura 5 terá 12 + 3 = 15 círculos (5 linhas de 3 círculos).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 212,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-A", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "15 círculos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "13 círculos",
+          "ehGabarito": false,
+          "categoriaErro": "Acréscimo unitário em vez da razão",
+          "diagnosticoPedagogico": "Você somou apenas 1 círculo à Figura 4, mas cada nova figura recebe uma linha completa de 3 círculos.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "C",
+          "texto": "16 círculos",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre acréscimo de linha e coluna",
+          "diagnosticoPedagogico": "Você somou 4 à Figura 4, mas observe que todas as figuras mantêm exatamente 3 colunas, aumentando sempre de 3 em 3.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "D",
+          "texto": "18 círculos",
+          "ehGabarito": false,
+          "categoriaErro": "Cálculo da posição seguinte à pedida",
+          "diagnosticoPedagogico": "18 círculos pertencem à Figura 6 (6 × 3). Para a Figura 5, somamos 3 apenas uma vez a partir dos 12 círculos da Figura 4.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCA-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Balança de dois pratos em equilíbrio",
+      "suporteMarkdown": "No laboratório de Ciências da escola, **3 potes idênticos** cheios de areia equilibram exatamente um peso de **18 kg**, como mostra a balança abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "INSTRUMENTO_MEDIDA",
+        "descricaoAlt": "Balança de dois pratos em equilíbrio com '3 potes' no prato esquerdo e '18 kg' no prato direito.",
+        "instrumento": "BALANCA",
+        "ladoEsquerdo": "3 potes",
+        "ladoDireito": "18 kg"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a massa de **1 pote** de areia?",
+      "resolucaoComentada": "Pela propriedade da igualdade, podemos dividir ambos os pratos por 3 sem perder o equilíbrio. Dividindo 3 potes por 3 obtemos 1 pote, e dividindo 18 kg por 3 obtemos 18 ÷ 3 = 6 kg.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 220,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-A", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura da quantidade de objetos como massa",
+          "diagnosticoPedagogico": "3 é a quantidade de potes no prato esquerdo, e não a massa de cada pote. Para descobrir a massa de 1 pote, divida 18 por 3.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "B",
+          "texto": "9 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Divisão pela metade em vez da quantidade de objetos",
+          "diagnosticoPedagogico": "Você dividiu 18 por 2, encontrando 9 kg, mas há 3 potes iguais no prato esquerdo, não 2.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "C",
+          "texto": "6 kg",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "15 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração no lugar da divisão",
+          "diagnosticoPedagogico": "Você subtraiu 18 - 3 = 15, mas os 3 potes repartem igualmente os 18 kg, exigindo a divisão 18 ÷ 3 = 6.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCA-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Sequência figural em etapas",
+      "suporteMarkdown": "Em uma oficina de mosaicos, André construiu quadrados cada vez maiores usando peças quadradas iguais, conforme a sequência abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "SEQUENCIA_FIGURAS",
+        "descricaoAlt": "Sequência de quatro etapas formando quadrados maiores: Etapa 1 com 1 quadrado (1 por 1), Etapa 2 com 4 quadrados (2 por 2), Etapa 3 com 9 quadrados (3 por 3) e Etapa 4 com 16 quadrados (4 por 4).",
+        "forma": "QUADRADO",
+        "estagios": [
+          { "rotulo": "Etapa 1", "colunas": 1, "linhas": 1, "total": 1 },
+          { "rotulo": "Etapa 2", "colunas": 2, "linhas": 2, "total": 4 },
+          { "rotulo": "Etapa 3", "colunas": 3, "linhas": 3, "total": 9 },
+          { "rotulo": "Etapa 4", "colunas": 4, "linhas": 4, "total": 16 }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Mantendo o mesmo padrão de crescimento, quantas peças quadradas André usará na **Etapa 5**?",
+      "resolucaoComentada": "Cada etapa forma um quadrado cujo lado corresponde ao número da etapa: Etapa 1 tem 1 × 1 = 1, Etapa 2 tem 2 × 2 = 4, Etapa 3 tem 3 × 3 = 9 e Etapa 4 tem 4 × 4 = 16. Também podemos ver os acréscimos (+3, +5, +7, +9). Assim, a Etapa 5 terá 5 × 5 = 25 peças (ou 16 + 9 = 25).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 238,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-A", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "20 peças",
+          "ehGabarito": false,
+          "categoriaErro": "Aumento em apenas uma dimensão",
+          "diagnosticoPedagogico": "Você somou apenas 4 peças à Etapa 4 (16 + 4 = 20), mas na Etapa 5 aumentam tanto as colunas quanto as linhas, formando um quadrado de 5 por 5.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "B",
+          "texto": "21 peças",
+          "ehGabarito": false,
+          "categoriaErro": "Soma do número da etapa ao termo anterior",
+          "diagnosticoPedagogico": "Você fez 16 + 5 = 21, mas observe que o aumento entre as etapas cresce em números ímpares (+3, +5, +7, +9), chegando a 16 + 9 = 25.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "C",
+          "texto": "23 peças",
+          "ehGabarito": false,
+          "categoriaErro": "Repetição do último acréscimo como constante",
+          "diagnosticoPedagogico": "Da Etapa 3 para a Etapa 4 aumentaram 7 peças (9 + 7 = 16), mas o acréscimo não é fixo: da Etapa 4 para a 5 aumentam 9 peças (16 + 9 = 25).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "D",
+          "texto": "25 peças",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCA-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Balança de dois pratos em equilíbrio",
+      "suporteMarkdown": "A balança abaixo está em equilíbrio. Os **2 sacos de arroz** colocados no prato esquerdo têm exatamente a mesma massa e estão acompanhados de um peso de **4 kg**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "INSTRUMENTO_MEDIDA",
+        "descricaoAlt": "Balança de dois pratos em equilíbrio mostrando '2 sacos+4 kg' no prato esquerdo e '18 kg' no prato direito.",
+        "instrumento": "BALANCA",
+        "ladoEsquerdo": "2 sacos+4 kg",
+        "ladoDireito": "18 kg"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a massa de **cada saco** de arroz?",
+      "resolucaoComentada": "Retirando 4 kg dos dois pratos, a balança permanece equilibrada: no prato esquerdo ficam apenas os 2 sacos e no prato direito ficam 18 - 4 = 14 kg. Como os 2 sacos têm massas iguais, cada saco tem 14 ÷ 2 = 7 kg. Conferindo: 7 + 7 + 4 = 18 kg.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 248,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-A", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "7 kg",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "9 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração de termo aditivo no equilíbrio",
+          "diagnosticoPedagogico": "Você dividiu 18 kg por 2 sacos diretamente, esquecendo de retirar antes o peso de 4 kg que está junto com os sacos no prato esquerdo.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "C",
+          "texto": "11 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Adição em vez de subtração ao equilibrar a balança",
+          "diagnosticoPedagogico": "Você somou 18 + 4 = 22 e dividiu por 2, mas para isolar os 2 sacos precisamos retirar 4 kg dos dois lados (18 - 4 = 14).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "D",
+          "texto": "14 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária na resolução",
+          "diagnosticoPedagogico": "14 kg é a massa dos 2 sacos juntos (18 - 4). Como a pergunta pede a massa de cada saco, ainda falta dividir 14 por 2.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCA-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de partilha proporcional",
+      "suporteMarkdown": "Para decorar a festa junina da escola, **45 bandeirinhas** foram repartidas entre a barraca da Pescaria e a barraca das Argolas, de modo que a barraca da **Pescaria** recebeu o **dobro** de bandeirinhas da barraca das Argolas.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas bandeirinhas a barraca da **Pescaria** recebeu?",
+      "resolucaoComentada": "Se a barraca das Argolas recebe 1 parte igual e a da Pescaria recebe o dobro (2 partes iguais), o total de 45 bandeirinhas corresponde a 1 + 2 = 3 partes iguais. Cada parte vale 45 ÷ 3 = 15 bandeirinhas (Argolas). Portanto, a Pescaria recebeu 2 × 15 = 30 bandeirinhas. Conferindo: 15 + 30 = 45.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 254,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-A", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "15 bandeirinhas",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária / troca da parte pedida",
+          "diagnosticoPedagogico": "Você dividiu corretamente 45 ÷ 3 = 15, encontrando a quantidade da barraca das Argolas. Falta multiplicar por 2 para obter a parte da Pescaria.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "B",
+          "texto": "30 bandeirinhas",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "22 bandeirinhas",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico da partilha proporcional (divisão por 2)",
+          "diagnosticoPedagogico": "Você tentou dividir 45 ao meio por causa da palavra 'dobro', mas nessa partilha desigual o total é repartido em 3 partes iguais (1 + 2).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "D",
+          "texto": "90 bandeirinhas",
+          "ehGabarito": false,
+          "categoriaErro": "Armadilha da palavra-chave 'dobro'",
+          "diagnosticoPedagogico": "Você multiplicou 45 × 2 = 90 ao ler 'dobro', mas uma barraca não pode receber mais bandeirinhas do que o total disponível (45).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCA-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Sequência figural em etapas",
+      "suporteMarkdown": "Camila está desenhando cartões decorados com triângulos organizados em fileiras iguais. Observe as três primeiras etapas da sequência criada por ela.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "SEQUENCIA_FIGURAS",
+        "descricaoAlt": "Sequência de três etapas com triângulos organizados em 4 colunas: Etapa 1 com 4 triângulos (4 por 1), Etapa 2 com 8 triângulos (4 por 2) e Etapa 3 com 12 triângulos (4 por 3).",
+        "forma": "TRIANGULO",
+        "estagios": [
+          { "rotulo": "Etapa 1", "colunas": 4, "linhas": 1, "total": 4 },
+          { "rotulo": "Etapa 2", "colunas": 4, "linhas": 2, "total": 8 },
+          { "rotulo": "Etapa 3", "colunas": 4, "linhas": 3, "total": 12 }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Seguindo exatamente essa regra, quantos triângulos Camila desenhará na **Etapa 6**?",
+      "resolucaoComentada": "Em cada etapa, acrescenta-se uma fileira com 4 triângulos: Etapa 1 = 4, Etapa 2 = 8, Etapa 3 = 12, Etapa 4 = 16, Etapa 5 = 20 e Etapa 6 = 24. Também podemos calcular diretamente multiplicando o número da etapa por 4: 6 × 4 = 24 triângulos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 260,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-A", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "16 triângulos",
+          "ehGabarito": false,
+          "categoriaErro": "Resposta do termo imediatamente seguinte",
+          "diagnosticoPedagogico": "16 triângulos correspondem à Etapa 4 (12 + 4), mas o enunciado pediu a quantidade da Etapa 6.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "B",
+          "texto": "20 triângulos",
+          "ehGabarito": false,
+          "categoriaErro": "Contagem insuficiente de etapas",
+          "diagnosticoPedagogico": "20 triângulos correspondem à Etapa 5 (5 × 4). Para chegar à Etapa 6, falta somar mais uma fileira de 4 triângulos.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "C",
+          "texto": "24 triângulos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "28 triângulos",
+          "ehGabarito": false,
+          "categoriaErro": "Excesso de uma etapa na contagem",
+          "diagnosticoPedagogico": "28 triângulos pertencem à Etapa 7 (7 × 4). Confira: 6 fileiras de 4 triângulos somam 24.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCA-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de partilha desigual",
+      "suporteMarkdown": "Em uma campanha escolar de reciclagem, Mateus e Clara arrecadaram juntos **50 garrafas plásticas**. Sabendo que Clara arrecadou **8 garrafas a mais** do que Mateus, analise a partilha.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas garrafas plásticas **Mateus** arrecadou?",
+      "resolucaoComentada": "Separando primeiro as 8 garrafas que Clara tem a mais, restam 50 - 8 = 42 garrafas para dividir igualmente entre os dois. Assim, 42 ÷ 2 = 21 garrafas para cada um. Logo, Mateus arrecadou 21 garrafas e Clara arrecadou 21 + 8 = 29 garrafas. Conferindo: 21 + 29 = 50 e 29 - 21 = 8.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 268,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-A", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "17 garrafas",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração da diferença a partir da metade",
+          "diagnosticoPedagogico": "Você dividiu 50 por 2 (25) e subtraiu 8 (25 - 8 = 17), mas se Mateus tivesse 17, Clara teria 25 e a soma seria 42, não 50.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "B",
+          "texto": "25 garrafas",
+          "ehGabarito": false,
+          "categoriaErro": "Partilha igualitária ignorando a diferença",
+          "diagnosticoPedagogico": "25 seria a quantidade se os dois tivessem arrecadado o mesmo valor, mas Clara arrecadou 8 garrafas a mais que Mateus.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "C",
+          "texto": "29 garrafas",
+          "ehGabarito": false,
+          "categoriaErro": "Troca da pessoa pedida no comando",
+          "diagnosticoPedagogico": "29 garrafas é a quantidade arrecadada por Clara (quem coletou mais). A pergunta pede a quantidade de Mateus.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "D",
+          "texto": "21 garrafas",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCA-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Balança de dois pratos e propriedade da igualdade",
+      "suporteMarkdown": "A balança abaixo representa uma igualdade verdadeira: no prato esquerdo há **12 + 8** e no prato direito há **20**. A professora vai **multiplicar por 3** o total do prato esquerdo e, em seguida, **somar 5** ao resultado obtido nesse mesmo prato.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "INSTRUMENTO_MEDIDA",
+        "descricaoAlt": "Balança de dois pratos em equilíbrio mostrando '12 + 8' no prato esquerdo e '20' no prato direito.",
+        "instrumento": "BALANCA",
+        "ladoEsquerdo": "12 + 8",
+        "ladoDireito": "20"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Para que a balança continue em equilíbrio, qual valor deverá ficar no **prato direito** após essas duas alterações?",
+      "resolucaoComentada": "Pela propriedade da igualdade, todas as operações feitas no prato esquerdo devem ser feitas na mesma ordem no prato direito. Como o total inicial é 20, primeiro multiplicamos por 3: 20 × 3 = 60. Em seguida, somamos 5: 60 + 5 = 65. Logo, o prato direito deverá ficar com 65.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 282,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-A", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "65",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "75",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão da ordem das operações na igualdade",
+          "diagnosticoPedagogico": "Você somou 5 primeiro (20 + 5 = 25) e depois multiplicou por 3 (75), mas a ordem descrita foi primeiro multiplicar por 3 e depois somar 5.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "C",
+          "texto": "28",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de multiplicação por adição",
+          "diagnosticoPedagogico": "Você somou 3 e depois somou 5 ao 20 (20 + 3 + 5 = 28), mas a primeira operação foi multiplicar por 3, não somar 3.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "D",
+          "texto": "60",
+          "ehGabarito": false,
+          "categoriaErro": "Aplicação parcial das transformações na igualdade",
+          "diagnosticoPedagogico": "Você multiplicou 20 × 3 = 60 corretamente, mas esqueceu de somar 5 ao prato direito para acompanhar a segunda alteração feita no prato esquerdo.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCA-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de partilha em razão dada",
+      "suporteMarkdown": "Para comprar tintas e pincéis, a diretora dividiu **R$ 75,00** entre duas oficinas de arte — **Desenho** e **Cerâmica** — na razão de **2 para 3**, ou seja, a cada **2 reais** destinados à oficina de Desenho, **3 reais** eram destinados à oficina de Cerâmica.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos reais a oficina de **Cerâmica** recebeu?",
+      "resolucaoComentada": "Na razão de 2 para 3, o valor total é dividido em 2 + 3 = 5 partes iguais. Cada parte vale 75 ÷ 5 = 15 reais. A oficina de Desenho recebe 2 partes (2 × 15 = R$ 30,00) e a oficina de Cerâmica recebe 3 partes (3 × 15 = R$ 45,00). Conferindo: 30 + 45 = 75 reais.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 292,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-A", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 15,00",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária no valor unitário da parte",
+          "diagnosticoPedagogico": "R$ 15,00 é o valor de apenas 1 parte (75 ÷ 5). Como a oficina de Cerâmica fica com 3 partes, é preciso multiplicar 3 × 15 = R$ 45,00.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 25,00",
+          "ehGabarito": false,
+          "categoriaErro": "Divisão pelo termo da razão em vez da soma das partes",
+          "diagnosticoPedagogico": "Você dividiu 75 por 3 por olhar apenas o número da Cerâmica, mas o total de R$ 75,00 precisa ser dividido pelas 5 partes juntas (2 + 3).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 45,00",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 30,00",
+          "ehGabarito": false,
+          "categoriaErro": "Troca da parte proporcional pedida",
+          "diagnosticoPedagogico": "Você calculou corretamente as partes (R$ 30,00 e R$ 45,00), mas R$ 30,00 é o valor da oficina de Desenho (2 partes), e não da Cerâmica (3 partes).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-A"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCE-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de espaço amostral",
+      "suporteMarkdown": "Em um jogo de tabuleiro na aula de Matemática, Helena lança uma vez um **dado comum de 6 faces** numeradas de 1 a 6 e observa o número que fica voltado para cima.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual conjunto apresenta **todos os resultados possíveis** (espaço amostral) desse lançamento?",
+      "resolucaoComentada": "Como o dado comum tem 6 faces numeradas de 1 a 6, qualquer um desses seis números pode aparecer voltado para cima. Portanto, o espaço amostral completo é {1, 2, 3, 4, 5, 6}.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 195,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-E", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "{1, 2, 3, 4, 5}",
+          "ehGabarito": false,
+          "categoriaErro": "Espaço amostral incompleto",
+          "diagnosticoPedagogico": "Faltou incluir o número 6, que também é uma das seis faces do dado comum.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "B",
+          "texto": "{0, 1, 2, 3, 4, 5}",
+          "ehGabarito": false,
+          "categoriaErro": "Inclusão de resultado impossível no espaço amostral",
+          "diagnosticoPedagogico": "Um dado comum não tem a face 0; suas seis faces são numeradas de 1 até 6.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "C",
+          "texto": "{1, 2, 3, 4, 5, 6}",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "{2, 4, 6}",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre evento e espaço amostral",
+          "diagnosticoPedagogico": "{2, 4, 6} mostra apenas os números pares do dado, mas o espaço amostral precisa reunir todos os resultados possíveis, incluindo os ímpares.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCE-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Roleta de setores iguais",
+      "suporteMarkdown": "A figura abaixo representa uma roleta de brincadeira dividida em **8 setores iguais**. Os **3 setores pintados** garantem um brinde ao jogador, enquanto os **5 setores em branco** não dão brinde.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Roleta circular dividida em 8 setores iguais, sendo 3 setores pintados e 5 setores em branco.",
+        "formato": "PIZZA",
+        "figuras": [
+          { "denominador": 8, "numerador": 3, "legenda": "Roleta do brinde" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Ao girar essa roleta uma vez, qual fração representa a probabilidade de o ponteiro parar em um **setor pintado**?",
+      "resolucaoComentada": "A roleta possui 8 setores iguais no total (denominador = 8), e 3 deles são pintados (numerador = 3). Logo, a probabilidade de o ponteiro parar em um setor pintado é 3/8.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 203,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-E", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3/8",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "3/5",
+          "ehGabarito": false,
+          "categoriaErro": "Razão favoráveis sobre desfavoráveis",
+          "diagnosticoPedagogico": "Você colocou os 5 setores em branco no denominador, mas em probabilidade o denominador deve ser sempre o total de setores da roleta (3 + 5 = 8).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "C",
+          "texto": "5/8",
+          "ehGabarito": false,
+          "categoriaErro": "Cálculo do evento complementar",
+          "diagnosticoPedagogico": "5/8 representa a probabilidade de parar em um setor em branco (sem brinde), e não em um dos 3 setores pintados.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "D",
+          "texto": "1/8",
+          "ehGabarito": false,
+          "categoriaErro": "Uso de 1 no numerador por ser um giro único",
+          "diagnosticoPedagogico": "Apesar de girar a roleta apenas uma vez, existem 3 setores pintados que dão vitória, então o numerador deve ser 3, resultando em 3/8.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCE-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Gráfico de colunas de distribuição de objetos",
+      "suporteMarkdown": "O gráfico abaixo mostra a quantidade de bombons de cada sabor guardados dentro de uma caixa fechada. Todos os bombons têm o mesmo formato e embrulho igual.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_COLUNAS",
+        "descricaoAlt": "Gráfico de colunas mostrando bombons na caixa: Morango com 2, Coco com 7, Chocolate com 5 e Limão com 1.",
+        "titulo": "Bombons na caixa por sabor",
+        "eixoY": "Quantidade",
+        "categorias": ["Morango", "Coco", "Chocolate", "Limão"],
+        "series": [
+          { "nome": "Bombons", "valores": [2, 7, 5, 1] }
+        ],
+        "valorMax": 8
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Se uma criança pegar um bombom da caixa sem olhar, qual sabor é **mais provável** de ser retirado?",
+      "resolucaoComentada": "O sabor com maior chance de ser sorteado é aquele que aparece em maior quantidade na caixa. Comparando as barras do gráfico (Morango = 2, Coco = 7, Chocolate = 5 e Limão = 1), o maior valor é 7, que corresponde ao sabor Coco.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 210,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-E", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Limão",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre mais provável e menos provável",
+          "diagnosticoPedagogico": "Limão tem apenas 1 bombom na caixa, sendo o sabor menos provável — e não o mais provável — de ser retirado.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "B",
+          "texto": "Morango",
+          "ehGabarito": false,
+          "categoriaErro": "Escolha da primeira categoria do gráfico",
+          "diagnosticoPedagogico": "Morango aparece primeiro no gráfico, mas possui apenas 2 bombons, bem menos do que os 7 bombons de Coco.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "C",
+          "texto": "Chocolate",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura da segunda maior barra",
+          "diagnosticoPedagogico": "Chocolate tem 5 bombons, uma boa quantidade, porém Coco tem uma barra mais alta com 7 bombons.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "D",
+          "texto": "Coco",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCE-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de comparação de chances",
+      "suporteMarkdown": "Um saquinho de pano não transparente contém **6 fichas verdes** e **6 fichas brancas**, todas do mesmo tamanho e peso. Uma ficha será retirada ao acaso.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Comparando a chance de sair uma ficha verde com a chance de sair uma ficha branca, podemos afirmar que sortear uma ficha verde é",
+      "resolucaoComentada": "Há 6 fichas verdes e 6 fichas brancas no total de 12 fichas. Como ambas as cores têm exatamente a mesma quantidade (6/12 cada), sortear uma ficha verde é igualmente provável a sortear uma ficha branca.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 224,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-E", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "mais provável do que sair uma ficha branca.",
+          "ehGabarito": false,
+          "categoriaErro": "Comparação incorreta de quantidades iguais",
+          "diagnosticoPedagogico": "Para ser mais provável, seria necessário haver mais fichas verdes do que brancas, mas há 6 de cada cor.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "B",
+          "texto": "igualmente provável a sair uma ficha branca.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "um evento certo de acontecer.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre evento provável e evento certo",
+          "diagnosticoPedagogico": "Um evento só é certo quando todas as fichas são verdes. Como também há 6 fichas brancas, pode sair uma ficha branca.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "D",
+          "texto": "um evento impossível de acontecer.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão conceitual de evento impossível",
+          "diagnosticoPedagogico": "Um evento impossível tem chance zero. Como existem 6 fichas verdes no saquinho, é perfeitamente possível sortear uma delas.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCE-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema com dado comum",
+      "suporteMarkdown": "Pedro lançou um dado comum de 6 faces numeradas de **1 a 6**. Todas as faces têm a mesma chance de ficar voltadas para cima.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual fração representa a probabilidade de sair um **número par** nesse lançamento?",
+      "resolucaoComentada": "No espaço amostral {1, 2, 3, 4, 5, 6}, há 6 resultados possíveis no total. Os números pares são 2, 4 e 6, formando 3 resultados favoráveis. Portanto, a probabilidade de sair um número par é 3/6.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 234,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-E", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1/6",
+          "ehGabarito": false,
+          "categoriaErro": "Contagem de apenas um resultado favorável",
+          "diagnosticoPedagogico": "1/6 é a chance de sair um número específico, mas existem três números pares no dado (2, 4 e 6).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "B",
+          "texto": "2/6",
+          "ehGabarito": false,
+          "categoriaErro": "Subcontagem de casos favoráveis",
+          "diagnosticoPedagogico": "Você contou apenas dois números pares, mas no dado de 1 a 6 os pares são 2, 4 e 6 (3 casos favoráveis).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "C",
+          "texto": "3/6",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "3/3",
+          "ehGabarito": false,
+          "categoriaErro": "Razão favoráveis sobre desfavoráveis",
+          "diagnosticoPedagogico": "Você colocou os 3 números ímpares no denominador em vez do total de faces do dado (6). Lembre: 3/3 = 1 representaria um evento certo.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCE-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de classificação de eventos",
+      "suporteMarkdown": "Para organizar a ordem de apresentação dos trabalhos, a professora colocou em uma caixa **10 cartões** numerados de **1 a 10**, sem repetição. Um aluno vai retirar um cartão sem olhar.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual dos eventos abaixo é **impossível** de acontecer nesse sorteio?",
+      "resolucaoComentada": "O espaço amostral contém apenas os números de 1 a 10. O número 12 não está presente em nenhum cartão da caixa; portanto, sortear o número 12 tem probabilidade zero e é um evento impossível.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 212,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-E", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Sortear o cartão de número 1.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre pouco provável e impossível",
+          "diagnosticoPedagogico": "Embora a chance seja pequena (1/10), o cartão de número 1 existe na caixa, então esse evento é possível.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "B",
+          "texto": "Sortear o cartão de número 12.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "Sortear um número menor que 11.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre evento certo e evento impossível",
+          "diagnosticoPedagogico": "Todos os cartões de 1 a 10 são menores que 11; logo, esse evento é certo (vai acontecer com certeza), e não impossível.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "D",
+          "texto": "Sortear um número ímpar.",
+          "ehGabarito": false,
+          "categoriaErro": "Desconhecimento de casos favoráveis no conjunto",
+          "diagnosticoPedagogico": "Entre 1 e 10 existem cinco números ímpares (1, 3, 5, 7 e 9), então esse evento é possível e tem metade das chances (5/10).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCE-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Comparação de roletas de setores iguais",
+      "suporteMarkdown": "Na barraca de jogos da escola, existem três roletas divididas em **6 setores iguais**, como ilustrado abaixo. Ganha um prêmio o estudante que girar a roleta e o ponteiro parar em um **setor pintado**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Três roletas circulares divididas em 6 setores iguais: Roleta 1 com 2 setores pintados, Roleta 2 com 4 setores pintados e Roleta 3 com 1 setor pintado.",
+        "formato": "PIZZA",
+        "figuras": [
+          { "denominador": 6, "numerador": 2, "legenda": "Roleta 1" },
+          { "denominador": 6, "numerador": 4, "legenda": "Roleta 2" },
+          { "denominador": 6, "numerador": 1, "legenda": "Roleta 3" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Em qual roleta a chance de ganhar o prêmio é **maior**?",
+      "resolucaoComentada": "Todas as três roletas têm 6 setores iguais. A Roleta 1 tem probabilidade 2/6, a Roleta 2 tem probabilidade 4/6 e a Roleta 3 tem probabilidade 1/6. Como 4/6 é a maior fração, a Roleta 2 oferece a maior chance de ganhar.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 220,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-E", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Roleta 1",
+          "ehGabarito": false,
+          "categoriaErro": "Comparação incorreta de setores pintados",
+          "diagnosticoPedagogico": "A Roleta 1 tem apenas 2 setores pintados em 6 (2/6), enquanto a Roleta 2 tem 4 setores pintados em 6 (4/6).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "B",
+          "texto": "Roleta 3",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão entre maior e menor chance",
+          "diagnosticoPedagogico": "A Roleta 3 tem apenas 1 setor pintado em 6 (1/6), sendo a que oferece a menor chance de ganhar o prêmio.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "C",
+          "texto": "Todas oferecem a mesma chance",
+          "ehGabarito": false,
+          "categoriaErro": "Foco exclusivo no total de setores",
+          "diagnosticoPedagogico": "Embora as três roletas tenham 6 setores no total, a quantidade de setores pintados é diferente em cada uma, mudando a chance de ganhar.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "D",
+          "texto": "Roleta 2",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCE-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela de distribuição de bilhetes",
+      "suporteMarkdown": "Para sortear um kit de desenho, a turma do 5º ano colocou bilhetes coloridos de mesmo tamanho dentro de uma urna, conforme a tabela abaixo:\n\n| Cor do bilhete | Quantidade |\n| :--- | :---: |\n| Amarelo | 4 |\n| Azul | 6 |\n| Verde | 5 |\n| Rosa | 5 |\n\nUm único bilhete será sorteado sem olhar.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual fração representa a probabilidade de o bilhete sorteado ser da cor **azul**?",
+      "resolucaoComentada": "Primeiro somamos todas as cores para achar o total de bilhetes na urna: 4 + 6 + 5 + 5 = 20 bilhetes. Como há 6 bilhetes azuis (casos favoráveis), a probabilidade de sortear um bilhete azul é 6/20.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 236,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-E", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "6/20",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "6/14",
+          "ehGabarito": false,
+          "categoriaErro": "Razão favoráveis sobre desfavoráveis",
+          "diagnosticoPedagogico": "Você colocou no denominador apenas os bilhetes de outras cores (4 + 5 + 5 = 14), mas é preciso incluir também os 6 azuis no total (20).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "C",
+          "texto": "1/6",
+          "ehGabarito": false,
+          "categoriaErro": "Troca do total pela quantidade da cor escolhida",
+          "diagnosticoPedagogico": "Você colocou 1 por retirar um bilhete e 6 no denominador, mas 6 é o número de casos favoráveis (numerador) e 20 é o total da urna (denominador).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "D",
+          "texto": "14/20",
+          "ehGabarito": false,
+          "categoriaErro": "Cálculo da probabilidade complementar",
+          "diagnosticoPedagogico": "14/20 é a probabilidade de sortear um bilhete que NÃO seja azul. Para a cor azul, usamos 6 no numerador.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCE-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema com moeda honesta",
+      "suporteMarkdown": "Gabriel lançou uma moeda honesta (com uma face **cara** e outra face **coroa**) quatro vezes seguidas, e em todas as quatro vezes o resultado foi **cara**. Agora, ele vai lançar a mesma moeda uma **5ª vez**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Sobre o resultado desse **5º lançamento**, qual afirmação está correta?",
+      "resolucaoComentada": "Uma moeda honesta não guarda memória dos lançamentos anteriores. Em cada novo lançamento, existem exatamente 2 resultados equiprováveis (cara ou coroa), portanto a chance de sair cara continua igual à chance de sair coroa (1/2 para cada face).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 244,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-E", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "É certo que sairá coroa, porque já saiu cara quatro vezes seguidas.",
+          "ehGabarito": false,
+          "categoriaErro": "Falácia do apostador (compensação)",
+          "diagnosticoPedagogico": "A moeda não 'compensa' resultados anteriores. Mesmo depois de quatro caras seguidas, a chance de sair cara ou coroa no 5º lançamento continua meio a meio.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "B",
+          "texto": "É mais provável sair cara novamente, pois a moeda está caindo sempre desse lado.",
+          "ehGabarito": false,
+          "categoriaErro": "Falácia da repetição de sequência",
+          "diagnosticoPedagogico": "Como o enunciado informa que a moeda é honesta, os resultados passados não aumentam a chance de sair cara no próximo lançamento.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "C",
+          "texto": "A chance de sair cara continua igual à chance de sair coroa (1/2 cada).",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "É impossível sair cara pela quinta vez seguida.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre baixa frequência e evento impossível",
+          "diagnosticoPedagogico": "Obter cinco caras seguidas é incomum antes de começar, mas no 5º lançamento isolado a face cara continua perfeitamente possível com chance 1/2.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCE-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Gráfico de colunas de cartões em urna",
+      "suporteMarkdown": "Na aula de Artes, a professora colocou cartões iguais em uma urna, cada um com um desenho diferente. O gráfico abaixo indica quantos cartões de cada desenho há na urna.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_COLUNAS",
+        "descricaoAlt": "Gráfico de colunas mostrando a quantidade de cartões na urna: Estrela com 5, Lua com 3, Sol com 4 e Nuvem com 4.",
+        "titulo": "Cartões na urna por desenho",
+        "eixoY": "Quantidade",
+        "categorias": ["Estrela", "Lua", "Sol", "Nuvem"],
+        "series": [
+          { "nome": "Cartões", "valores": [5, 3, 4, 4] }
+        ],
+        "valorMax": 8
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Retirando um cartão da urna sem olhar, qual fração representa a probabilidade de ele ter o desenho de **Estrela**?",
+      "resolucaoComentada": "Somando as quantidades mostradas no gráfico, temos o total de cartões na urna: 5 + 3 + 4 + 4 = 16 cartões. Como há 5 cartões com o desenho de Estrela, a probabilidade é 5/16.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 250,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-E", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5/11",
+          "ehGabarito": false,
+          "categoriaErro": "Razão favoráveis sobre desfavoráveis",
+          "diagnosticoPedagogico": "Você somou apenas os outros desenhos (3 + 4 + 4 = 11) no denominador, esquecendo de incluir os 5 cartões de Estrela no total de 16 cartões.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "B",
+          "texto": "5/16",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "1/16",
+          "ehGabarito": false,
+          "categoriaErro": "Uso de 1 no numerador por ser sorteio único",
+          "diagnosticoPedagogico": "Você achou o total correto (16), mas como há 5 cartões com desenho de Estrela, são 5 chances em 16, e não apenas 1 em 16.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "D",
+          "texto": "5/12",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão de categoria na soma do total",
+          "diagnosticoPedagogico": "Confira a soma de todas as barras do gráfico: 5 + 3 + 4 + 4 resulta em 16 cartões no total, e não 12.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCE-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Barra de sorteio dividida em partes iguais",
+      "suporteMarkdown": "A figura abaixo representa uma cartela de sorteio dividida em **12 casas iguais**. As **3 casas pintadas** contêm prêmios e as demais estão vazias. Uma casa será sorteada ao acaso.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Barra horizontal dividida em 12 casas iguais, com 3 casas pintadas e 9 casas em branco.",
+        "formato": "BARRA",
+        "figuras": [
+          { "denominador": 12, "numerador": 3, "legenda": "Cartela de 12 casas iguais" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual fração simplificada representa a probabilidade de sortear uma casa **com prêmio**?",
+      "resolucaoComentada": "Há 3 casas premiadas em um total de 12 casas iguais, o que dá a fração 3/12. Dividindo o numerador e o denominador por 3 (pois 12 casas podem ser agrupadas em 4 grupos de 3), obtemos a fração equivalente simplificada 1/4.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 258,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-E", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1/3",
+          "ehGabarito": false,
+          "categoriaErro": "Simplificação da razão favoráveis sobre desfavoráveis",
+          "diagnosticoPedagogico": "Você relacionou as 3 casas pintadas às 9 casas vazias (3/9 = 1/3), mas a probabilidade compara as 3 casas premiadas com o total de 12 casas (3/12 = 1/4).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "B",
+          "texto": "3/4",
+          "ehGabarito": false,
+          "categoriaErro": "Simplificação do evento complementar",
+          "diagnosticoPedagogico": "3/4 equivale a 9/12, que é a probabilidade de sortear uma casa vazia (sem prêmio), e não uma casa premiada.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "C",
+          "texto": "1/12",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração da quantidade de casas premiadas",
+          "diagnosticoPedagogico": "1/12 seria a chance se apenas 1 casa fosse premiada, mas a cartela tem 3 casas pintadas com prêmio (3/12 = 1/4).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "D",
+          "texto": "1/4",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCE-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de espaço amostral composto",
+      "suporteMarkdown": "Para decidir quem começa uma partida de dama, Davi e Júlia lançam **duas moedas diferentes** ao mesmo tempo: uma moeda de **50 centavos** e outra de **1 real**. Em cada moeda pode sair **Cara** ou **Coroa**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos resultados diferentes compõem o **espaço amostral** desse lançamento das duas moedas?",
+      "resolucaoComentada": "Listando todos os pares possíveis na ordem (moeda de 50 centavos, moeda de 1 real), temos: 1) (Cara, Cara); 2) (Cara, Coroa); 3) (Coroa, Cara); 4) (Coroa, Coroa). Portanto, o espaço amostral tem 4 resultados diferentes.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 264,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-E", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4 resultados",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "2 resultados",
+          "ehGabarito": false,
+          "categoriaErro": "Espaço amostral de apenas uma moeda",
+          "diagnosticoPedagogico": "2 resultados (Cara ou Coroa) correspondem ao lançamento de apenas 1 moeda. Com duas moedas diferentes, combinamos as possibilidades de ambas (2 × 2 = 4).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "C",
+          "texto": "3 resultados",
+          "ehGabarito": false,
+          "categoriaErro": "Agrupamento indevido de pares distintos",
+          "diagnosticoPedagogico": "Como as moedas são diferentes (50 centavos e 1 real), sair Cara na de 50 centavos e Coroa na de 1 real é diferente do inverso. Assim, são 4 resultados no total.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "D",
+          "texto": "6 resultados",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão com o espaço amostral de um dado",
+          "diagnosticoPedagogico": "6 resultados pertencem ao lançamento de um dado de 6 faces. Ao lançar duas moedas de 2 faces cada, temos 2 × 2 = 4 resultados possíveis.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCE-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema com sorteio numérico",
+      "suporteMarkdown": "Em uma caixa fechada existem **15 fichas** numeradas de **1 a 15**, sem repetição e todas do mesmo tamanho. Uma ficha será sorteada ao acaso.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual fração simplificada representa a probabilidade de o número sorteado ser **maior que 10**?",
+      "resolucaoComentada": "No espaço amostral de 1 a 15, os números estritamente maiores que 10 são: 11, 12, 13, 14 e 15. São 5 casos favoráveis em 15 resultados possíveis. Assim, a probabilidade é 5/15. Dividindo numerador e denominador por 5, obtemos 1/3.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 272,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-E", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2/5",
+          "ehGabarito": false,
+          "categoriaErro": "Inclusão do limite 10 na contagem",
+          "diagnosticoPedagogico": "2/5 equivale a 6/15, obtido quando se inclui o número 10. Porém, 'maior que 10' considera apenas 11, 12, 13, 14 e 15 (5 fichas em 15 = 1/3).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "B",
+          "texto": "1/2",
+          "ehGabarito": false,
+          "categoriaErro": "Razão favoráveis sobre desfavoráveis simplificada",
+          "diagnosticoPedagogico": "Você dividiu as 5 fichas favoráveis pelas 10 fichas restantes (5/10 = 1/2), mas o denominador deve ser o total de 15 fichas (5/15 = 1/3).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "C",
+          "texto": "1/3",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "2/3",
+          "ehGabarito": false,
+          "categoriaErro": "Cálculo da probabilidade complementar",
+          "diagnosticoPedagogico": "2/3 equivale a 10/15, que é a probabilidade de sair um número menor ou igual a 10, e não maior que 10.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCE-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela comparativa de duas urnas",
+      "suporteMarkdown": "Na gincana de Matemática, há duas caixas fechadas com fichas **douradas** (premiadas) e fichas **brancas** (sem prêmio), conforme mostra a tabela abaixo:\n\n| Caixa | Fichas douradas | Fichas brancas |\n| :--- | :---: | :---: |\n| Caixa A | 3 | 3 |\n| Caixa B | 4 | 8 |\n\nCada participante deve escolher apenas uma caixa e retirar uma ficha sem olhar. Ganha quem retirar uma ficha **dourada**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Comparando as duas caixas, qual afirmação descreve corretamente a chance de ganhar?",
+      "resolucaoComentada": "Na Caixa A há 3 + 3 = 6 fichas no total, logo a probabilidade de tirar uma ficha dourada é 3/6 = 1/2 (metade das fichas). Na Caixa B há 4 + 8 = 12 fichas no total, logo a probabilidade de tirar uma ficha dourada é 4/12 = 1/3. Como 1/2 é maior que 1/3, a Caixa A oferece maior chance de ganhar.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 278,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-E", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A Caixa B dá maior chance, pois possui 4 fichas douradas, enquanto a Caixa A possui apenas 3.",
+          "ehGabarito": false,
+          "categoriaErro": "Comparação absoluta ignorando o espaço amostral",
+          "diagnosticoPedagogico": "Não basta comparar apenas a quantidade de fichas douradas: na Caixa B também há muito mais fichas brancas (8), o que reduz a chance para 4/12 = 1/3.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "B",
+          "texto": "A Caixa A dá maior chance, pois metade de suas fichas (3/6 = 1/2) é dourada, enquanto na Caixa B apenas 4/12 (1/3) são douradas.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "As duas caixas oferecem a mesma chance, pois a Caixa B tem o dobro do total de fichas da Caixa A.",
+          "ehGabarito": false,
+          "categoriaErro": "Erro na equivalência de frações",
+          "diagnosticoPedagogico": "A Caixa B realmente tem o dobro do total de fichas (12 contra 6), mas para manter a mesma chance ela precisaria ter 6 fichas douradas, e tem apenas 4.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        },
+        {
+          "letra": "D",
+          "texto": "A Caixa B dá maior chance, pois contém 12 fichas no total, oferecendo mais opções de sorteio.",
+          "ehGabarito": false,
+          "categoriaErro": "Associação incorreta entre maior total e maior probabilidade",
+          "diagnosticoPedagogico": "Ter mais fichas no total não garante maior chance de ganhar; o que importa é a fração de fichas douradas em relação ao total da caixa.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-E"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,980 @@
+{
+  "versaoContrato": "1.0",
+  "itens": [
+    {
+      "codigoExterno": "SAEB-MT5-D9-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Relógio analógico",
+      "suporteMarkdown": "O relógio abaixo marca o horário em que começa o recreio da turma do 5º ano pela manhã. Sabendo que o recreio tem duração de **20 minutos**, observe os ponteiros.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "RELOGIO_ANALOGICO",
+        "descricaoAlt": "Relógio analógico indicando 9 horas e 30 minutos, com legenda Início do recreio.",
+        "relogios": [
+          { "hora": 9, "minuto": 30, "legenda": "Início do recreio" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "A que horas termina o recreio dessa turma?",
+      "resolucaoComentada": "No relógio, o ponteiro menor está entre o 9 e o 10 e o ponteiro maior aponta para o 6, indicando 9h30. Somando os 20 minutos de duração: 30 + 20 = 50 minutos. Portanto, o recreio termina às 9h50.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 168,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "9h20", "ehGabarito": false, "categoriaErro": "Confusão entre duração e horário final", "diagnosticoPedagogico": "Você colocou os 20 minutos de duração diretamente nos minutos do horário, sem somá-los aos 30 minutos já marcados no relógio.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "B", "texto": "9h50", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null },
+        { "letra": "C", "texto": "10h00", "ehGabarito": false, "categoriaErro": "Erro na soma de minutos", "diagnosticoPedagogico": "Para chegar às 10h00 a partir das 9h30 seriam necessários 30 minutos, mas o recreio dura apenas 20 minutos (30 + 20 = 50).", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "D", "texto": "10h50", "ehGabarito": false, "categoriaErro": "Leitura incorreta do ponteiro das horas", "diagnosticoPedagogico": "Quando o ponteiro das horas está entre o 9 e o 10, ainda são 9 horas, e não 10 horas. Assim, 9h30 + 20 min = 9h50.", "habilidadeRevisarCodigo": "D9" }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D9-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Relógios analógicos",
+      "suporteMarkdown": "Os relógios abaixo mostram os horários de início e de término do treino de futebol da escola, realizado na mesma tarde.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "RELOGIO_ANALOGICO",
+        "descricaoAlt": "Dois relógios analógicos: o primeiro marca 2 horas em ponto com legenda Início (tarde), seguido por seta para o segundo relógio marcando 3 horas e 30 minutos com legenda Término (tarde).",
+        "relogios": [
+          { "hora": 14, "minuto": 0, "legenda": "Início (tarde)" },
+          { "hora": 15, "minuto": 30, "legenda": "Término (tarde)" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual foi a duração total desse treino de futebol?",
+      "resolucaoComentada": "O primeiro relógio indica 14h00 (2h da tarde) e o segundo indica 15h30 (3h30 da tarde). Das 14h00 às 15h00 passa-se 1 hora, e das 15h00 às 15h30 passam-se mais 30 minutos. Logo, o treino durou 1 hora e 30 minutos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 176,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "30 minutos", "ehGabarito": false, "categoriaErro": "Leitura parcial do intervalo", "diagnosticoPedagogico": "Você observou apenas os 30 minutos extras do segundo relógio e esqueceu de contar a hora inteira entre 14h e 15h.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "B", "texto": "1 hora", "ehGabarito": false, "categoriaErro": "Desconsideração dos minutos", "diagnosticoPedagogico": "Você calculou apenas a diferença entre as horas inteiras (15 - 14 = 1 hora), esquecendo os 30 minutos indicados pelo ponteiro maior no 6.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "C", "texto": "1 hora e 6 minutos", "ehGabarito": false, "categoriaErro": "Leitura direta do número no mostrador como minutos", "diagnosticoPedagogico": "No relógio analógico, cada número do mostrador vale 5 minutos para o ponteiro maior. Apontando para o 6, ele indica 6 × 5 = 30 minutos, e não 6 minutos.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "D", "texto": "1 hora e 30 minutos", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D9-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Relógio analógico",
+      "suporteMarkdown": "O relógio abaixo indica o horário da manhã em que começou um episódio de desenho animado na televisão. Esse episódio tem duração de **45 minutos**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "RELOGIO_ANALOGICO",
+        "descricaoAlt": "Relógio analógico indicando 10 horas e 15 minutos, com legenda Início (manhã).",
+        "relogios": [
+          { "hora": 10, "minuto": 15, "legenda": "Início (manhã)" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "A que horas termina esse episódio do desenho animado?",
+      "resolucaoComentada": "O relógio mostra 10h15 (ponteiro menor após o 10 e ponteiro maior no 3, que corresponde a 15 minutos). Somando 45 minutos: 15 + 45 = 60 minutos, o que equivale a 1 hora completa. Assim, 10h + 1h = 11h00.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 184,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "10h30", "ehGabarito": false, "categoriaErro": "Subtração de minutos em vez de adição", "diagnosticoPedagogico": "Em vez de somar 15 + 45, você subtraiu 45 - 15 = 30. Como queremos o horário de término, devemos somar a duração ao horário de início.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "B", "texto": "10h45", "ehGabarito": false, "categoriaErro": "Confusão entre duração e horário final", "diagnosticoPedagogico": "Você usou os 45 minutos da duração como se fossem os minutos do relógio final, esquecendo os 15 minutos iniciais.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "C", "texto": "10h50", "ehGabarito": false, "categoriaErro": "Erro aritmético na adição de minutos", "diagnosticoPedagogico": "Confira a soma dos minutos: 15 + 45 dá 60 minutos (1 hora inteira), e não 50 minutos.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "D", "texto": "11h00", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D9-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Relógios analógicos",
+      "suporteMarkdown": "No domingo à tarde, João assistiu a um filme no cinema. Os relógios abaixo mostram os horários exatos de início e de término da sessão.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "RELOGIO_ANALOGICO",
+        "descricaoAlt": "Dois relógios analógicos: o primeiro marca 3 horas e 20 minutos com legenda Início (tarde), seguido por seta para o segundo marcando 5 horas e 5 minutos com legenda Término (tarde).",
+        "relogios": [
+          { "hora": 15, "minuto": 20, "legenda": "Início (tarde)" },
+          { "hora": 17, "minuto": 5, "legenda": "Término (tarde)" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quanto tempo durou esse filme?",
+      "resolucaoComentada": "O filme começou às 15h20 e terminou às 17h05. Das 15h20 até as 16h00 passam-se 40 minutos. Das 16h00 até as 17h05 passa-se 1 hora e 5 minutos. Somando os dois trechos: 1h05min + 40min = 1 hora e 45 minutos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 196,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "1 hora e 5 minutos", "ehGabarito": false, "categoriaErro": "Omissão do trecho até a hora cheia", "diagnosticoPedagogico": "Você contou apenas das 16h00 até as 17h05, esquecendo os 40 minutos entre 15h20 e 16h00.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "B", "texto": "1 hora e 15 minutos", "ehGabarito": false, "categoriaErro": "Erro na subtração de minutos na passagem de hora", "diagnosticoPedagogico": "Ao reduzir 1 hora, você fez 20 - 5 = 15 minutos, mas o certo é emprestar 60 minutos: (60 + 5) - 20 = 45 minutos.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "C", "texto": "1 hora e 45 minutos", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null },
+        { "letra": "D", "texto": "2 horas e 15 minutos", "ehGabarito": false, "categoriaErro": "Subtração independente de horas e minutos", "diagnosticoPedagogico": "Você subtraiu as horas (17 - 15 = 2) e fez o maior minuto menos o menor (20 - 5 = 15), sem considerar que 17h05 não completou 2 horas após 15h20.", "habilidadeRevisarCodigo": "D9" }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D9-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Sofia colocou um bolo de cenoura no forno quando o relógio digital do fogão marcava **16h35**. Segundo a receita, o bolo precisa ficar assando por exatamente **40 minutos**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Que horário o relógio digital do fogão marcará no momento em que Sofia deverá retirar o bolo do forno?",
+      "resolucaoComentada": "Das 16h35 até as 17h00 faltam 25 minutos (60 - 35 = 25). Como o bolo assa por 40 minutos, ainda restam 40 - 25 = 15 minutos após as 17h00. Portanto, o relógio marcará 17h15. Conferindo: 35 + 40 = 75 minutos = 1h15min; 16h + 1h15min = 17h15.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 208,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "17h15", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null },
+        { "letra": "B", "texto": "17h25", "ehGabarito": false, "categoriaErro": "Confusão com o complemento até a hora cheia", "diagnosticoPedagogico": "25 minutos é o tempo que faltava das 16h35 até as 17h00; depois disso sobram apenas 40 - 25 = 15 minutos, dando 17h15.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "C", "texto": "17h35", "ehGabarito": false, "categoriaErro": "Acréscimo de uma hora inteira", "diagnosticoPedagogico": "Você somou 1 hora completa (60 minutos) em vez de 40 minutos. Como 40 minutos é menos que 1 hora, o bolo fica pronto antes das 17h35.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "D", "texto": "17h40", "ehGabarito": false, "categoriaErro": "Confusão entre duração e minutos finais", "diagnosticoPedagogico": "Você avançou para as 17 horas e repetiu os 40 minutos da receita, sem descontar os 25 minutos gastos entre 16h35 e 17h00.", "habilidadeRevisarCodigo": "D9" }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D9-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Relógio analógico",
+      "suporteMarkdown": "O relógio abaixo marca o horário da manhã em que Pedro chegou ao consultório do dentista. Ele aguardou na sala de espera por **25 minutos** até ser chamado para o atendimento.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "RELOGIO_ANALOGICO",
+        "descricaoAlt": "Relógio analógico indicando 8 horas e 10 minutos, com legenda Chegada (manhã).",
+        "relogios": [
+          { "hora": 8, "minuto": 10, "legenda": "Chegada (manhã)" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "A que horas Pedro começou a ser atendido pelo dentista?",
+      "resolucaoComentada": "O ponteiro menor aponta para o 8 e o ponteiro maior aponta para o 2, indicando 8h10 (pois 2 × 5 = 10 minutos). Somando os 25 minutos de espera: 10 + 25 = 35 minutos. Logo, Pedro começou a ser atendido às 8h35.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 182,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "8h15", "ehGabarito": false, "categoriaErro": "Subtração em vez de adição", "diagnosticoPedagogico": "Você subtraiu 25 - 10 = 15 em vez de somar o tempo de espera ao horário de chegada.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "B", "texto": "8h25", "ehGabarito": false, "categoriaErro": "Confusão entre duração e horário final", "diagnosticoPedagogico": "Você colocou os 25 minutos da espera como minutos finais, esquecendo que Pedro já chegou às 8h10.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "C", "texto": "8h27", "ehGabarito": false, "categoriaErro": "Leitura direta do número no mostrador como minutos", "diagnosticoPedagogico": "Quando o ponteiro maior aponta para o 2, ele marca 10 minutos (2 × 5), e não 2 minutos. Assim, 10 + 25 = 35 minutos.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "D", "texto": "8h35", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D9-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Relógio analógico",
+      "suporteMarkdown": "A aula de natação de Camila teve duração de **50 minutos** e terminou no horário da tarde indicado pelo relógio abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "RELOGIO_ANALOGICO",
+        "descricaoAlt": "Relógio analógico indicando 4 horas e 15 minutos, com legenda Término (tarde).",
+        "relogios": [
+          { "hora": 16, "minuto": 15, "legenda": "Término (tarde)" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "A que horas começou a aula de natação de Camila?",
+      "resolucaoComentada": "O relógio marca 16h15 (4h15 da tarde). Para descobrir o início, voltamos 50 minutos: voltando 15 minutos chegamos às 16h00; ainda faltam voltar 50 - 15 = 35 minutos. Como 1 hora tem 60 minutos, fazemos 60 - 35 = 25 minutos antes das 16h00, ou seja, 15h25.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 198,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "15h15", "ehGabarito": false, "categoriaErro": "Subtração de uma hora inteira", "diagnosticoPedagogico": "Você voltou 1 hora completa (60 minutos) em vez de 50 minutos. Como 50 minutos são 10 minutos a menos que 1 hora, o início foi às 15h25.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "B", "texto": "15h25", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null },
+        { "letra": "C", "texto": "15h35", "ehGabarito": false, "categoriaErro": "Erro no recuo abaixo da hora cheia", "diagnosticoPedagogico": "Você encontrou que ainda faltavam recuar 35 minutos antes das 16h00, mas usou 35 como os minutos do horário em vez de fazer 60 - 35 = 25.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "D", "texto": "17h05", "ehGabarito": false, "categoriaErro": "Inversão de operação (somou em vez de subtrair)", "diagnosticoPedagogico": "O relógio mostra o horário de término, não o de início. Para encontrar quando a aula começou, é preciso voltar 50 minutos, e não avançar.", "habilidadeRevisarCodigo": "D9" }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D9-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Relógios analógicos",
+      "suporteMarkdown": "No sábado de manhã, Marcos saiu para passear de bicicleta no parque. Os relógios abaixo mostram os horários em que ele saiu e voltou para casa.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "RELOGIO_ANALOGICO",
+        "descricaoAlt": "Dois relógios analógicos: o primeiro marca 7 horas e 40 minutos com legenda Saída (manhã), seguido por seta para o segundo marcando 9 horas e 15 minutos com legenda Volta (manhã).",
+        "relogios": [
+          { "hora": 7, "minuto": 40, "legenda": "Saída (manhã)" },
+          { "hora": 9, "minuto": 15, "legenda": "Volta (manhã)" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual foi a duração total do passeio de bicicleta de Marcos?",
+      "resolucaoComentada": "Marcos saiu às 7h40 e voltou às 9h15. Das 7h40 até as 8h00 passam-se 20 minutos. Das 8h00 até as 9h15 passa-se 1 hora e 15 minutos. Somando os dois intervalos: 1h15min + 20min = 1 hora e 35 minutos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 206,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "1 hora e 15 minutos", "ehGabarito": false, "categoriaErro": "Omissão do trecho até a hora cheia", "diagnosticoPedagogico": "Você contou apenas das 8h00 até as 9h15, deixando de somar os 20 minutos entre 7h40 e 8h00.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "B", "texto": "1 hora e 25 minutos", "ehGabarito": false, "categoriaErro": "Erro na subtração de minutos na passagem de hora", "diagnosticoPedagogico": "Ao reduzir 1 hora, você subtraiu 40 - 15 = 25 minutos em vez de emprestar 60 minutos: (60 + 15) - 40 = 35 minutos.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "C", "texto": "1 hora e 35 minutos", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null },
+        { "letra": "D", "texto": "2 horas e 25 minutos", "ehGabarito": false, "categoriaErro": "Subtração independente de horas e minutos", "diagnosticoPedagogico": "Você subtraiu as horas (9 - 7 = 2) e o maior minuto pelo menor (40 - 15 = 25), sem perceber que ainda faltam 25 minutos para completar 2 horas.", "habilidadeRevisarCodigo": "D9" }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D9-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Para uma excursão ao museu, o ônibus escolar da turma de Rafael saiu da escola às **07h50**. O trajeto de ida durou **35 minutos** e, assim que chegaram, os alunos iniciaram uma visita guiada que durou **2 horas e 20 minutos**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "A que horas a turma encerrou a visita guiada no museu?",
+      "resolucaoComentada": "Primeiro calculamos o horário de chegada ao museu: 07h50 + 35 minutos = 08h25 (10 minutos até 08h00 e mais 25 minutos). Depois somamos a duração da visita guiada: 08h25 + 2h20min = 10h45. Conferindo pelos minutos totais: 50 + 35 + 20 = 105 minutos = 1h45min; 7h + 2h + 1h45min = 10h45.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 214,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "10h05", "ehGabarito": false, "categoriaErro": "Conversão de minutos na base 100", "diagnosticoPedagogico": "Você somou os minutos corretamente (50 + 35 + 20 = 105), mas converteu 105 minutos como 1h05min usando base 100. Como 1 hora tem 60 minutos, 105 min = 1h45min, resultando em 10h45.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "B", "texto": "10h10", "ehGabarito": false, "categoriaErro": "Omissão de uma etapa do evento", "diagnosticoPedagogico": "Você somou apenas as 2h20min da visita ao horário de saída (07h50), esquecendo de incluir os 35 minutos gastos no trajeto de ônibus.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "C", "texto": "10h25", "ehGabarito": false, "categoriaErro": "Desconsideração dos minutos da segunda etapa", "diagnosticoPedagogico": "Você encontrou corretamente a chegada às 08h25, mas acrescentou apenas as 2 horas inteiras da visita, esquecendo os 20 minutos.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "D", "texto": "10h45", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D9-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Relógios analógicos",
+      "suporteMarkdown": "Os relógios abaixo registram o horário de partida e o horário de chegada de uma viagem de ônibus feita pela manhã entre duas cidades.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "RELOGIO_ANALOGICO",
+        "descricaoAlt": "Dois relógios analógicos: o primeiro marca 6 horas e 50 minutos com legenda Partida (manhã), seguido por seta para o segundo marcando 10 horas e 25 minutos com legenda Chegada (manhã).",
+        "relogios": [
+          { "hora": 6, "minuto": 50, "legenda": "Partida (manhã)" },
+          { "hora": 10, "minuto": 25, "legenda": "Chegada (manhã)" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual foi a duração total dessa viagem de ônibus?",
+      "resolucaoComentada": "No primeiro relógio, o ponteiro das horas está próximo do 7 (ainda são 6 horas) e o dos minutos está no 10, marcando 6h50. No segundo, o relógio marca 10h25. Das 6h50 às 7h00 são 10 minutos; das 7h00 às 10h25 são 3 horas e 25 minutos. Somando: 3h25min + 10min = 3 horas e 35 minutos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 222,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "3 horas e 25 minutos", "ehGabarito": false, "categoriaErro": "Leitura incorreta do ponteiro das horas próximo à hora cheia", "diagnosticoPedagogico": "Como o ponteiro das horas estava perto do 7, você leu o início como 7h00 e esqueceu os 10 minutos entre 6h50 e 7h00.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "B", "texto": "3 horas e 35 minutos", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null },
+        { "letra": "C", "texto": "4 horas e 15 minutos", "ehGabarito": false, "categoriaErro": "Leitura direta do número no mostrador como minutos", "diagnosticoPedagogico": "No primeiro relógio, o ponteiro maior no 10 representa 50 minutos (10 × 5), e não 10 minutos. Por isso o início foi 6h50, e não 6h10.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "D", "texto": "4 horas e 25 minutos", "ehGabarito": false, "categoriaErro": "Subtração independente de horas e minutos", "diagnosticoPedagogico": "Você subtraiu 10 - 6 = 4 horas e 50 - 25 = 25 minutos, sem notar que 10h25 tem menos minutos que 6h50 e exige emprestar 1 hora (60 minutos).", "habilidadeRevisarCodigo": "D9" }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D9-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Relógio analógico",
+      "suporteMarkdown": "Uma partida de vôlei escolar começou pela manhã no horário indicado pelo relógio abaixo. O jogo foi disputado sem pausas em três sets: o 1º set durou **25 minutos**, o 2º set durou **35 minutos** e o 3º set durou **15 minutos**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "RELOGIO_ANALOGICO",
+        "descricaoAlt": "Relógio analógico indicando 8 horas e 40 minutos, com legenda Início do jogo (manhã).",
+        "relogios": [
+          { "hora": 8, "minuto": 40, "legenda": "Início do jogo (manhã)" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "A que horas terminou essa partida de vôlei?",
+      "resolucaoComentada": "O relógio indica 8h40 (ponteiro menor entre 8 e 9, ponteiro maior no 8 = 40 minutos). A duração total dos três sets foi 25 + 35 + 15 = 75 minutos, ou seja, 1 hora e 15 minutos. Somando ao início: 8h40 + 1h15min = 9h55.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 230,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "9h15", "ehGabarito": false, "categoriaErro": "Conversão de minutos na base 100", "diagnosticoPedagogico": "Você somou 40 + 75 = 115 minutos e converteu como 1h15min na base 100. Como 1 hora vale 60 minutos, 115 minutos equivalem a 1h55min, dando 8h + 1h55min = 9h55.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "B", "texto": "9h55", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null },
+        { "letra": "C", "texto": "10h15", "ehGabarito": false, "categoriaErro": "Arredondamento indevido do horário inicial", "diagnosticoPedagogico": "Você leu o horário inicial como 9h00 e somou 1h15min. Observe que às 8h40 ainda faltam 20 minutos para chegar às 9h00.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "D", "texto": "10h55", "ehGabarito": false, "categoriaErro": "Leitura incorreta do ponteiro das horas", "diagnosticoPedagogico": "Como o ponteiro menor está perto do 9, você leu o início como 9h40 em vez de 8h40. Enquanto o ponteiro maior não chega ao 12, ainda são 8 horas.", "habilidadeRevisarCodigo": "D9" }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D9-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Relógios analógicos",
+      "suporteMarkdown": "Os relógios abaixo mostram os horários de início e de término de um festival de música na escola, realizado no período da tarde. No meio do evento, houve um **intervalo de 20 minutos** para a troca dos instrumentos no palco.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "RELOGIO_ANALOGICO",
+        "descricaoAlt": "Dois relógios analógicos: o primeiro marca 2 horas e 25 minutos com legenda Início (tarde), seguido por seta para o segundo marcando 4 horas e 10 minutos com legenda Término (tarde).",
+        "relogios": [
+          { "hora": 14, "minuto": 25, "legenda": "Início (tarde)" },
+          { "hora": 16, "minuto": 10, "legenda": "Término (tarde)" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Descontando o intervalo, quanto tempo duraram, ao todo, apenas as apresentações musicais?",
+      "resolucaoComentada": "O festival começou às 14h25 e terminou às 16h10. Das 14h25 às 15h00 são 35 minutos; das 15h00 às 16h10 são 1 hora e 10 minutos. O evento inteiro durou 1h10min + 35min = 1h45min. Descontando os 20 minutos de intervalo: 1h45min - 20min = 1 hora e 25 minutos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 240,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "1 hora e 25 minutos", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null },
+        { "letra": "B", "texto": "1 hora e 45 minutos", "ehGabarito": false, "categoriaErro": "Esquecimento do desconto do intervalo", "diagnosticoPedagogico": "Você calculou corretamente a duração total do festival (1h45min), mas esqueceu de subtrair os 20 minutos de intervalo pedidos na pergunta.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "C", "texto": "2 horas e 5 minutos", "ehGabarito": false, "categoriaErro": "Adição do intervalo em vez de subtração", "diagnosticoPedagogico": "Você somou os 20 minutos do intervalo à duração total (1h45min + 20min = 2h05min), mas o intervalo já ocorreu dentro do evento e deve ser descontado.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "D", "texto": "2 horas e 15 minutos", "ehGabarito": false, "categoriaErro": "Subtração independente de horas e minutos", "diagnosticoPedagogico": "Você subtraiu 16 - 14 = 2 horas e 25 - 10 = 15 minutos sem fazer o empréstimo de 60 minutos nem descontar o intervalo.", "habilidadeRevisarCodigo": "D9" }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D9-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Um ônibus de viagem partiu da rodoviária às **22h40** de sexta-feira e chegou ao destino às **03h15** da madrugada de sábado.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual foi a duração total dessa viagem?",
+      "resolucaoComentada": "Como a viagem atravessa a meia-noite (24h00), dividimos o cálculo em duas partes. Na sexta-feira: das 22h40 às 23h00 passam-se 20 minutos, e das 23h00 às 24h00 passa-se 1 hora, totalizando 1h20min. No sábado: das 00h00 às 03h15 passam-se 3h15min. Somando as duas partes: 1h20min + 3h15min = 4 horas e 35 minutos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 248,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "3 horas e 15 minutos", "ehGabarito": false, "categoriaErro": "Desconsideração do trecho antes da meia-noite", "diagnosticoPedagogico": "3h15min corresponde apenas ao tempo viajado depois da meia-noite. Faltou somar 1h20min percorridos na sexta-feira.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "B", "texto": "3 horas e 35 minutos", "ehGabarito": false, "categoriaErro": "Erro na contagem das horas até a meia-noite", "diagnosticoPedagogico": "Você somou os 20 minutos até 23h00 com as 3h15min de sábado, mas esqueceu de contar a hora inteira entre 23h00 e 24h00 (meia-noite).", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "C", "texto": "4 horas e 35 minutos", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null },
+        { "letra": "D", "texto": "19 horas e 25 minutos", "ehGabarito": false, "categoriaErro": "Subtração direta sem considerar a virada do dia", "diagnosticoPedagogico": "Você subtraiu 22h40 - 03h15 diretamente, mas a viagem passa pela meia-noite: primeiro conte quanto falta de 22h40 até 24h00 (1h20min) e depois some 3h15min.", "habilidadeRevisarCodigo": "D9" }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D9-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Relógio analógico",
+      "suporteMarkdown": "No sábado de manhã, Ana quer chegar à casa da avó exatamente no horário indicado pelo relógio abaixo. Antes de chegar lá, ela precisará de **35 minutos** para se arrumar, **20 minutos** para tomar café da manhã e **40 minutos** no trajeto de carro.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "RELOGIO_ANALOGICO",
+        "descricaoAlt": "Relógio analógico indicando 11 horas e 20 minutos, com legenda Horário de chegada (manhã).",
+        "relogios": [
+          { "hora": 11, "minuto": 20, "legenda": "Horário de chegada (manhã)" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No máximo, a que horas Ana deve começar a se arrumar para chegar pontualmente à casa da avó?",
+      "resolucaoComentada": "O relógio marca 11h20. Somando todas as etapas necessárias: 35 + 20 + 40 = 95 minutos, que equivalem a 1 hora e 35 minutos. Agora voltamos 1h35min a partir de 11h20: voltando 1 hora chegamos às 10h20; voltando 20 minutos chegamos às 10h00; voltando os 15 minutos restantes (35 - 20 = 15), chegamos às 9h45.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 254,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D9", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "9h45", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null },
+        { "letra": "B", "texto": "10h05", "ehGabarito": false, "categoriaErro": "Omissão de uma etapa no planejamento reverso", "diagnosticoPedagogico": "Você descontou apenas 75 minutos (35 + 40), esquecendo os 20 minutos do café da manhã. Voltando mais 20 minutos a partir de 10h05, chega-se às 9h45.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "C", "texto": "10h25", "ehGabarito": false, "categoriaErro": "Omissão do tempo de deslocamento", "diagnosticoPedagogico": "Você descontou apenas os 55 minutos em casa (35 + 20) e esqueceu os 40 minutos do trajeto de carro.", "habilidadeRevisarCodigo": "D9" },
+        { "letra": "D", "texto": "12h55", "ehGabarito": false, "categoriaErro": "Inversão de operação (somou em vez de voltar no tempo)", "diagnosticoPedagogico": "Você somou 1h35min ao horário de chegada (11h20). Como 11h20 é o horário em que Ana precisa chegar, devemos subtrair 1h35min para descobrir a que horas começar.", "habilidadeRevisarCodigo": "D9" }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D10-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cédulas e moedas",
+      "suporteMarkdown": "Na cantina da escola, Beatriz quer trocar a cédula abaixo apenas por cédulas de **R$ 5,00**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CEDULAS_MOEDAS",
+        "descricaoAlt": "Uma cédula de 10 reais.",
+        "itens": [
+          { "valor": 10, "quantidade": 1, "tipo": "CEDULA" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas cédulas de **R$ 5,00** Beatriz vai receber nessa troca?",
+      "resolucaoComentada": "Como 5 + 5 = 10 (ou 10 ÷ 5 = 2), uma cédula de R$ 10,00 equivale exatamente a 2 cédulas de R$ 5,00.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 148,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "2 cédulas", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null },
+        { "letra": "B", "texto": "5 cédulas", "ehGabarito": false, "categoriaErro": "Confusão entre valor da cédula e quantidade", "diagnosticoPedagogico": "5 reais é o valor de cada cédula desejada, não a quantidade. Com 5 cédulas de R$ 5,00 teríamos R$ 25,00.", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "C", "texto": "10 cédulas", "ehGabarito": false, "categoriaErro": "Equivalência por unidade (R$ 1,00)", "diagnosticoPedagogico": "10 seria a quantidade de moedas de R$ 1,00 para formar R$ 10,00, mas Beatriz está trocando por cédulas de R$ 5,00.", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "D", "texto": "15 cédulas", "ehGabarito": false, "categoriaErro": "Adição dos valores em vez de divisão", "diagnosticoPedagogico": "Você somou 10 + 5 = 15, mas para trocar uma cédula maior por cédulas menores iguais devemos dividir o valor total (10 ÷ 5 = 2).", "habilidadeRevisarCodigo": "D10" }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D10-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cédulas e moedas",
+      "suporteMarkdown": "Ao abrir seu cofrinho, Mariana separou as moedas mostradas abaixo para trocá-las na padaria apenas por cédulas de **R$ 2,00**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CEDULAS_MOEDAS",
+        "descricaoAlt": "Conjunto com 4 moedas de 1 real e 4 moedas de 50 centavos.",
+        "itens": [
+          { "valor": 1, "quantidade": 4, "tipo": "MOEDA" },
+          { "valor": 0.5, "quantidade": 4, "tipo": "MOEDA" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas cédulas de **R$ 2,00** Mariana receberá ao trocar exatamente todas essas moedas?",
+      "resolucaoComentada": "Primeiro calculamos o valor total das moedas: 4 moedas de R$ 1,00 = R$ 4,00 e 4 moedas de R$ 0,50 = R$ 2,00. Somando: 4,00 + 2,00 = R$ 6,00. Trocando R$ 6,00 por cédulas de R$ 2,00: 6 ÷ 2 = 3 cédulas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 156,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "2 cédulas", "ehGabarito": false, "categoriaErro": "Desconsideração das moedas de centavos", "diagnosticoPedagogico": "Você considerou apenas as 4 moedas de R$ 1,00 (R$ 4,00 = 2 cédulas de R$ 2,00) e esqueceu as 4 moedas de R$ 0,50, que formam mais R$ 2,00.", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "B", "texto": "3 cédulas", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null },
+        { "letra": "C", "texto": "4 cédulas", "ehGabarito": false, "categoriaErro": "Contagem de moedas sem considerar o valor facial", "diagnosticoPedagogico": "Você contou 8 moedas como se todas valessem R$ 1,00 (8 ÷ 2 = 4), mas duas moedas de 50 centavos é que formam R$ 1,00.", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "D", "texto": "6 cédulas", "ehGabarito": false, "categoriaErro": "Confusão entre valor total e quantidade de cédulas", "diagnosticoPedagogico": "R$ 6,00 é o valor total em dinheiro, mas como cada cédula vale R$ 2,00, é preciso dividir 6 por 2, obtendo 3 cédulas.", "habilidadeRevisarCodigo": "D10" }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D10-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cédulas e moedas",
+      "suporteMarkdown": "Para comprar um álbum de figurinhas na banca, Tiago levou as cédulas e a moeda representadas abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CEDULAS_MOEDAS",
+        "descricaoAlt": "Conjunto com 1 cédula de 10 reais, 1 cédula de 5 reais, 2 cédulas de 2 reais e 1 moeda de 1 real.",
+        "itens": [
+          { "valor": 10, "quantidade": 1, "tipo": "CEDULA" },
+          { "valor": 5, "quantidade": 1, "tipo": "CEDULA" },
+          { "valor": 2, "quantidade": 2, "tipo": "CEDULA" },
+          { "valor": 1, "quantidade": 1, "tipo": "MOEDA" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Tiago pode trocar exatamente todo esse dinheiro por uma única cédula de qual valor?",
+      "resolucaoComentada": "Somando cada grupo: R$ 10,00 + R$ 5,00 + (2 × R$ 2,00) + R$ 1,00 = 10 + 5 + 4 + 1 = R$ 20,00. Portanto, ele pode trocar toda a quantia por uma única cédula de R$ 20,00.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 164,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "R$ 5,00", "ehGabarito": false, "categoriaErro": "Contagem da quantidade de peças em vez do valor", "diagnosticoPedagogico": "Você contou quantas peças existem (1 + 1 + 2 + 1 = 5), mas cada cédula tem seu próprio valor. Somando todos os valores, obtemos R$ 20,00.", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "B", "texto": "R$ 10,00", "ehGabarito": false, "categoriaErro": "Leitura parcial (apenas maior cédula)", "diagnosticoPedagogico": "R$ 10,00 é apenas o valor da maior cédula mostrada; faltou somar as cédulas de R$ 5,00 e R$ 2,00 e a moeda de R$ 1,00.", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "C", "texto": "R$ 20,00", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null },
+        { "letra": "D", "texto": "R$ 50,00", "ehGabarito": false, "categoriaErro": "Superestimação da composição monetária", "diagnosticoPedagogico": "Somando cuidadosamente 10 + 5 + 4 + 1 chegamos a R$ 20,00, um valor bem menor que R$ 50,00.", "habilidadeRevisarCodigo": "D10" }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D10-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cédulas e moedas",
+      "suporteMarkdown": "Na feira do bairro, Dona Lúcia reuniu as moedas abaixo para trocar no caixa da barraca de frutas por uma única cédula.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CEDULAS_MOEDAS",
+        "descricaoAlt": "Conjunto com 5 moedas de 50 centavos, 6 moedas de 25 centavos e 10 moedas de 10 centavos.",
+        "itens": [
+          { "valor": 0.5, "quantidade": 5, "tipo": "MOEDA" },
+          { "valor": 0.25, "quantidade": 6, "tipo": "MOEDA" },
+          { "valor": 0.1, "quantidade": 10, "tipo": "MOEDA" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o valor total que Dona Lúcia reuniu nessas moedas?",
+      "resolucaoComentada": "Calculamos o valor de cada tipo de moeda: 5 × R$ 0,50 = R$ 2,50; 6 × R$ 0,25 = R$ 1,50; 10 × R$ 0,10 = R$ 1,00. Somando os três subtotais: 2,50 + 1,50 + 1,00 = R$ 5,00.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 174,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "R$ 3,50", "ehGabarito": false, "categoriaErro": "Omissão de um grupo de moedas", "diagnosticoPedagogico": "Você somou R$ 2,50 (moedas de 50¢) com R$ 1,00 (moedas de 10¢), esquecendo as 6 moedas de 25 centavos, que valem R$ 1,50.", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "B", "texto": "R$ 4,00", "ehGabarito": false, "categoriaErro": "Omissão das moedas de 10 centavos", "diagnosticoPedagogico": "Você somou corretamente R$ 2,50 + R$ 1,50 = R$ 4,00, mas esqueceu de incluir as 10 moedas de 10 centavos, que equivalem a R$ 1,00.", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "C", "texto": "R$ 4,50", "ehGabarito": false, "categoriaErro": "Erro no cálculo de moedas de 25 centavos", "diagnosticoPedagogico": "Lembre-se de que 4 moedas de 25 centavos formam R$ 1,00, logo 6 moedas formam R$ 1,50 (e não R$ 1,00). Assim, 2,50 + 1,50 + 1,00 = R$ 5,00.", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "D", "texto": "R$ 5,00", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D10-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Carlos precisa trocar uma cédula de **R$ 50,00** por cédulas menores no caixa do supermercado.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual das combinações abaixo tem **exatamente** o mesmo valor da cédula de **R$ 50,00**?",
+      "resolucaoComentada": "Conferimos cada opção: A) 2 × 20 + 5 = R$ 45,00; B) 20 + 2 × 10 + 2 × 5 = 20 + 20 + 10 = R$ 50,00; C) 2 × 20 + 10 + 5 = R$ 55,00; D) 4 × 10 + 4 × 2 = R$ 48,00. Apenas a opção B totaliza R$ 50,00.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 182,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "2 cédulas de R$ 20,00 e 1 cédula de R$ 5,00", "ehGabarito": false, "categoriaErro": "Subestimação na soma de cédulas", "diagnosticoPedagogico": "Essa combinação soma 40 + 5 = R$ 45,00, faltando R$ 5,00 para completar R$ 50,00.", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "B", "texto": "1 cédula de R$ 20,00, 2 cédulas de R$ 10,00 e 2 cédulas de R$ 5,00", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null },
+        { "letra": "C", "texto": "2 cédulas de R$ 20,00, 1 cédula de R$ 10,00 e 1 cédula de R$ 5,00", "ehGabarito": false, "categoriaErro": "Excesso na composição do valor", "diagnosticoPedagogico": "Essa combinação soma 40 + 10 + 5 = R$ 55,00, passando R$ 5,00 do valor de R$ 50,00.", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "D", "texto": "4 cédulas de R$ 10,00 e 4 cédulas de R$ 2,00", "ehGabarito": false, "categoriaErro": "Erro na multiplicação de cédulas de R$ 2,00", "diagnosticoPedagogico": "4 cédulas de R$ 2,00 valem R$ 8,00 (e não R$ 10,00). Assim, essa combinação totaliza R$ 48,00.", "habilidadeRevisarCodigo": "D10" }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D10-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cédulas e moedas",
+      "suporteMarkdown": "Helena vendeu pulseiras artesanais na feira da escola e recebeu as cédulas e moedas mostradas abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CEDULAS_MOEDAS",
+        "descricaoAlt": "Conjunto com 3 cédulas de 5 reais, 4 cédulas de 2 reais e 2 moedas de 1 real.",
+        "itens": [
+          { "valor": 5, "quantidade": 3, "tipo": "CEDULA" },
+          { "valor": 2, "quantidade": 4, "tipo": "CEDULA" },
+          { "valor": 1, "quantidade": 2, "tipo": "MOEDA" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual foi o valor total recebido por Helena?",
+      "resolucaoComentada": "Multiplicamos o valor de cada peça pela sua quantidade: 3 × R$ 5,00 = R$ 15,00; 4 × R$ 2,00 = R$ 8,00; 2 × R$ 1,00 = R$ 2,00. Somando tudo: 15 + 8 + 2 = R$ 25,00.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 162,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "R$ 9,00", "ehGabarito": false, "categoriaErro": "Contagem de peças em vez do valor total", "diagnosticoPedagogico": "Você somou apenas a quantidade de cédulas e moedas (3 + 4 + 2 = 9), sem multiplicar cada grupo pelo seu valor em reais.", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "B", "texto": "R$ 21,00", "ehGabarito": false, "categoriaErro": "Desconsideração do valor das cédulas de R$ 2,00", "diagnosticoPedagogico": "Você contou as 4 cédulas de R$ 2,00 como se valessem R$ 1,00 cada (15 + 4 + 2 = 21). Como cada uma vale R$ 2,00, elas somam R$ 8,00.", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "C", "texto": "R$ 23,00", "ehGabarito": false, "categoriaErro": "Omissão das moedas", "diagnosticoPedagogico": "Você somou apenas as cédulas (15 + 8 = R$ 23,00) e esqueceu de adicionar as 2 moedas de R$ 1,00.", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "D", "texto": "R$ 25,00", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D10-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cédulas e moedas",
+      "suporteMarkdown": "O pai de Gustavo trocou a cédula mostrada abaixo na lotérica. O atendente entregou **3 cédulas de R$ 20,00** e completou o valor restante apenas com **cédulas de R$ 10,00**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CEDULAS_MOEDAS",
+        "descricaoAlt": "Uma cédula de 100 reais.",
+        "itens": [
+          { "valor": 100, "quantidade": 1, "tipo": "CEDULA" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas cédulas de **R$ 10,00** o atendente entregou para completar exatamente os R$ 100,00?",
+      "resolucaoComentada": "As 3 cédulas de R$ 20,00 totalizam 3 × 20 = R$ 60,00. Para completar R$ 100,00, faltam 100 - 60 = R$ 40,00. Trocando R$ 40,00 por cédulas de R$ 10,00: 40 ÷ 10 = 4 cédulas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 172,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "4 cédulas", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null },
+        { "letra": "B", "texto": "6 cédulas", "ehGabarito": false, "categoriaErro": "Conversão da parte já paga em vez da restante", "diagnosticoPedagogico": "6 cédulas de R$ 10,00 equivalem aos R$ 60,00 que já foram dados em notas de R$ 20,00. O valor que faltava era R$ 40,00, ou seja, 4 cédulas.", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "C", "texto": "7 cédulas", "ehGabarito": false, "categoriaErro": "Subtração de quantidades com valores diferentes", "diagnosticoPedagogico": "Você fez 10 - 3 = 7, tratando cada cédula de R$ 20,00 como se valesse R$ 10,00. Cada nota de R$ 20,00 equivale a 2 notas de R$ 10,00.", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "D", "texto": "10 cédulas", "ehGabarito": false, "categoriaErro": "Desconsideração das cédulas de R$ 20,00 já entregues", "diagnosticoPedagogico": "10 cédulas de R$ 10,00 formam os R$ 100,00 inteiros, sem descontar os R$ 60,00 já recebidos em cédulas de R$ 20,00.", "habilidadeRevisarCodigo": "D10" }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D10-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cédulas e moedas",
+      "suporteMarkdown": "Na bilheteria de um parque de diversões, cada ficha de brinquedo custa **R$ 2,50**. Bruna levou todas as moedas representadas abaixo para trocar por fichas.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CEDULAS_MOEDAS",
+        "descricaoAlt": "Conjunto com 3 moedas de 1 real, 5 moedas de 50 centavos e 8 moedas de 25 centavos.",
+        "itens": [
+          { "valor": 1, "quantidade": 3, "tipo": "MOEDA" },
+          { "valor": 0.5, "quantidade": 5, "tipo": "MOEDA" },
+          { "valor": 0.25, "quantidade": 8, "tipo": "MOEDA" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas fichas de **R$ 2,50** Bruna consegue comprar usando exatamente todo esse dinheiro?",
+      "resolucaoComentada": "Somamos os valores das moedas: 3 × R$ 1,00 = R$ 3,00; 5 × R$ 0,50 = R$ 2,50; 8 × R$ 0,25 = R$ 2,00. Total: 3,00 + 2,50 + 2,00 = R$ 7,50. Como cada ficha custa R$ 2,50, fazemos 2,50 + 2,50 + 2,50 = 7,50 (ou 7,50 ÷ 2,50 = 3). Bruna consegue comprar 3 fichas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 180,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "2 fichas", "ehGabarito": false, "categoriaErro": "Omissão de um grupo de moedas", "diagnosticoPedagogico": "Com 2 fichas gastam-se apenas R$ 5,00. Confira a soma de todas as moedas: 3,00 + 2,50 + 2,00 = R$ 7,50, o que permite comprar 3 fichas.", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "B", "texto": "3 fichas", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null },
+        { "letra": "C", "texto": "4 fichas", "ehGabarito": false, "categoriaErro": "Erro no valor das moedas de 50 centavos", "diagnosticoPedagogico": "Você contou as 5 moedas de R$ 0,50 como R$ 5,00, obtendo R$ 10,00 (4 fichas). Na verdade, 5 moedas de 50 centavos valem R$ 2,50.", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "D", "texto": "7 fichas", "ehGabarito": false, "categoriaErro": "Confusão entre valor em reais e quantidade de fichas", "diagnosticoPedagogico": "Você encontrou R$ 7,50 e usou a parte inteira (7) como quantidade de fichas, mas cada ficha custa R$ 2,50, e não R$ 1,00.", "habilidadeRevisarCodigo": "D10" }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D10-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cédulas e moedas",
+      "suporteMarkdown": "Para facilitar o troco em sua mercearia, Seu João levou ao banco as cédulas mostradas abaixo e pediu para trocá-las inteiramente por **moedas de R$ 0,25**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CEDULAS_MOEDAS",
+        "descricaoAlt": "Conjunto com 1 cédula de 5 reais e 2 cédulas de 2 reais.",
+        "itens": [
+          { "valor": 5, "quantidade": 1, "tipo": "CEDULA" },
+          { "valor": 2, "quantidade": 2, "tipo": "CEDULA" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas moedas de **R$ 0,25** Seu João deverá receber nessa troca?",
+      "resolucaoComentada": "O valor total das cédulas é R$ 5,00 + (2 × R$ 2,00) = 5 + 4 = R$ 9,00. Como cada R$ 1,00 equivale a 4 moedas de R$ 0,25 (4 × 0,25 = 1,00), para R$ 9,00 são necessárias 9 × 4 = 36 moedas de R$ 0,25.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 188,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "18 moedas", "ehGabarito": false, "categoriaErro": "Confusão entre equivalência de R$ 0,25 e R$ 0,50", "diagnosticoPedagogico": "Você multiplicou R$ 9,00 por 2, como se fossem moedas de R$ 0,50. Para moedas de R$ 0,25, cada R$ 1,00 corresponde a 4 moedas (9 × 4 = 36).", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "B", "texto": "28 moedas", "ehGabarito": false, "categoriaErro": "Omissão de uma cédula na contagem", "diagnosticoPedagogico": "Você considerou apenas R$ 7,00 (5 + 2 = 7; 7 × 4 = 28), esquecendo que há duas cédulas de R$ 2,00 (selo ×2), totalizando R$ 9,00.", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "C", "texto": "36 moedas", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null },
+        { "letra": "D", "texto": "45 moedas", "ehGabarito": false, "categoriaErro": "Erro na equivalência de centavos por real", "diagnosticoPedagogico": "Você multiplicou 9 por 5, mas 5 moedas de 25 centavos formam R$ 1,25. Cada R$ 1,00 equivale a 4 moedas de 25 centavos.", "habilidadeRevisarCodigo": "D10" }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D10-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cédulas e moedas",
+      "suporteMarkdown": "Na papelaria, Clara comprou um caderno e um estojo e pagou o valor exato da compra, sem precisar de troco, usando todas as cédulas e moedas abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CEDULAS_MOEDAS",
+        "descricaoAlt": "Conjunto com 1 cédula de 20 reais, 2 cédulas de 5 reais, 3 cédulas de 2 reais, 3 moedas de 50 centavos, 2 moedas de 25 centavos, 4 moedas de 10 centavos e 2 moedas de 5 centavos.",
+        "itens": [
+          { "valor": 20, "quantidade": 1, "tipo": "CEDULA" },
+          { "valor": 5, "quantidade": 2, "tipo": "CEDULA" },
+          { "valor": 2, "quantidade": 3, "tipo": "CEDULA" },
+          { "valor": 0.5, "quantidade": 3, "tipo": "MOEDA" },
+          { "valor": 0.25, "quantidade": 2, "tipo": "MOEDA" },
+          { "valor": 0.1, "quantidade": 4, "tipo": "MOEDA" },
+          { "valor": 0.05, "quantidade": 2, "tipo": "MOEDA" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual foi o valor total pago por Clara na papelaria?",
+      "resolucaoComentada": "Somamos primeiro as cédulas: R$ 20,00 + (2 × R$ 5,00) + (3 × R$ 2,00) = 20 + 10 + 6 = R$ 36,00. Agora somamos as moedas: 3 × 0,50 = R$ 1,50; 2 × 0,25 = R$ 0,50; 4 × 0,10 = R$ 0,40; 2 × 0,05 = R$ 0,10. Total das moedas: 1,50 + 0,50 + 0,40 + 0,10 = R$ 2,50. Juntando cédulas e moedas: 36,00 + 2,50 = R$ 38,50.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 195,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "R$ 37,50", "ehGabarito": false, "categoriaErro": "Omissão de vários grupos de centavos", "diagnosticoPedagogico": "Você somou R$ 36,00 das cédulas com apenas R$ 1,50 das moedas de 50 centavos, deixando de fora as moedas de 25¢, 10¢ e 5¢ (que juntas valem mais R$ 1,00).", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "B", "texto": "R$ 38,00", "ehGabarito": false, "categoriaErro": "Omissão das moedas de 10 e 5 centavos", "diagnosticoPedagogico": "Você somou as cédulas e as moedas de 50¢ e 25¢ (R$ 38,00), mas esqueceu as 4 moedas de 10¢ e as 2 moedas de 5¢, que completam mais R$ 0,50.", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "C", "texto": "R$ 38,50", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null },
+        { "letra": "D", "texto": "R$ 47,00", "ehGabarito": false, "categoriaErro": "Contagem de moedas como unidades de R$ 1,00", "diagnosticoPedagogico": "Você somou R$ 36,00 das cédulas e contou cada uma das 11 moedas como se valesse R$ 1,00 (36 + 11 = 47), em vez de somar seus valores em centavos.", "habilidadeRevisarCodigo": "D10" }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D10-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Para pagar um jogo de tabuleiro que custa **R$ 77,00** sem usar moedas, a mãe de Lucas quer entregar ao caixa a **menor quantidade possível de cédulas** reais do sistema monetário brasileiro.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual opção apresenta o pagamento exato de **R$ 77,00** com a menor quantidade possível de cédulas reais?",
+      "resolucaoComentada": "As cédulas do real são de R$ 2, R$ 5, R$ 10, R$ 20, R$ 50, R$ 100 e R$ 200. Para formar R$ 77,00 com o menor número de cédulas, escolhemos sempre a maior cédula que não ultrapassa o valor restante: R$ 50,00 (faltam R$ 27,00), R$ 20,00 (faltam R$ 7,00), R$ 5,00 (faltam R$ 2,00) e R$ 2,00. Total: 4 cédulas (50 + 20 + 5 + 2 = 77). Não existe cédula de R$ 7,00.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 202,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "1 cédula de R$ 50,00, 1 de R$ 20,00, 1 de R$ 5,00 e 1 de R$ 2,00", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null },
+        { "letra": "B", "texto": "1 cédula de R$ 50,00, 2 de R$ 10,00, 1 de R$ 5,00 e 1 de R$ 2,00", "ehGabarito": false, "categoriaErro": "Composição correta, porém não mínima", "diagnosticoPedagogico": "Essa opção também soma R$ 77,00, mas usa 5 cédulas. As 2 cédulas de R$ 10,00 podem ser trocadas por apenas 1 cédula de R$ 20,00, reduzindo para 4 cédulas.", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "C", "texto": "3 cédulas de R$ 20,00, 1 de R$ 10,00, 1 de R$ 5,00 e 1 de R$ 2,00", "ehGabarito": false, "categoriaErro": "Composição não otimizada", "diagnosticoPedagogico": "Essa opção soma R$ 77,00 usando 6 cédulas. Podemos trocar R$ 70,00 (3×20 + 10) por apenas 2 cédulas: 1 de R$ 50,00 e 1 de R$ 20,00.", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "D", "texto": "1 cédula de R$ 50,00, 1 de R$ 20,00 e 1 de R$ 7,00", "ehGabarito": false, "categoriaErro": "Uso de cédula inexistente no sistema monetário", "diagnosticoPedagogico": "Atenção! Não existe cédula de R$ 7,00 no sistema monetário brasileiro; para formar R$ 7,00 em cédulas reais precisamos de 1 de R$ 5,00 e 1 de R$ 2,00.", "habilidadeRevisarCodigo": "D10" }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D10-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cédulas e moedas",
+      "suporteMarkdown": "A turma do 5º ano arrecadou a quantia abaixo em um brechó solidário da escola. Para facilitar a guarda do dinheiro, a professora trocou toda essa quantia no banco apenas por **cédulas de R$ 20,00**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CEDULAS_MOEDAS",
+        "descricaoAlt": "Conjunto com 7 cédulas de 10 reais, 6 cédulas de 5 reais, 8 cédulas de 2 reais, 6 moedas de 50 centavos e 4 moedas de 25 centavos.",
+        "itens": [
+          { "valor": 10, "quantidade": 7, "tipo": "CEDULA" },
+          { "valor": 5, "quantidade": 6, "tipo": "CEDULA" },
+          { "valor": 2, "quantidade": 8, "tipo": "CEDULA" },
+          { "valor": 0.5, "quantidade": 6, "tipo": "MOEDA" },
+          { "valor": 0.25, "quantidade": 4, "tipo": "MOEDA" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas cédulas de **R$ 20,00** a professora recebeu ao trocar exatamente toda essa arrecadação?",
+      "resolucaoComentada": "Calculamos cada grupo: 7 × R$ 10,00 = R$ 70,00; 6 × R$ 5,00 = R$ 30,00; 8 × R$ 2,00 = R$ 16,00; 6 × R$ 0,50 = R$ 3,00; 4 × R$ 0,25 = R$ 1,00. Somando tudo: 70 + 30 + 16 + 3 + 1 = R$ 120,00. Trocando R$ 120,00 por cédulas de R$ 20,00: 120 ÷ 20 = 6 cédulas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 210,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "5 cédulas", "ehGabarito": false, "categoriaErro": "Soma parcial dos grupos", "diagnosticoPedagogico": "Você somou apenas as cédulas de R$ 10,00 e R$ 5,00 (70 + 30 = R$ 100,00 -> 5 cédulas), esquecendo as notas de R$ 2,00 e as moedas, que formam mais R$ 20,00.", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "B", "texto": "6 cédulas", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null },
+        { "letra": "C", "texto": "12 cédulas", "ehGabarito": false, "categoriaErro": "Troca por cédula de valor errado", "diagnosticoPedagogico": "Você encontrou corretamente o total de R$ 120,00, mas dividiu por R$ 10,00 (12 cédulas) em vez de dividir por R$ 20,00 (6 cédulas).", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "D", "texto": "31 cédulas", "ehGabarito": false, "categoriaErro": "Contagem total de peças", "diagnosticoPedagogico": "Você somou apenas a quantidade de peças (7 + 6 + 8 + 6 + 4 = 31) sem calcular o valor em reais nem efetuar a troca por notas de R$ 20,00.", "habilidadeRevisarCodigo": "D10" }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D10-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cédulas e moedas",
+      "suporteMarkdown": "Uma livraria recebeu de um cliente exatamente o conjunto de cédulas e moedas abaixo. Ao organizar o caixa, o atendente trocou todo esse valor por **1 cédula de R$ 50,00**, **2 cédulas de R$ 10,00** e completou o restante apenas com **moedas de R$ 0,50**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CEDULAS_MOEDAS",
+        "descricaoAlt": "Conjunto com 3 cédulas de 20 reais, 2 cédulas de 5 reais, 2 cédulas de 2 reais, 1 moeda de 1 real, 6 moedas de 25 centavos e 5 moedas de 10 centavos.",
+        "itens": [
+          { "valor": 20, "quantidade": 3, "tipo": "CEDULA" },
+          { "valor": 5, "quantidade": 2, "tipo": "CEDULA" },
+          { "valor": 2, "quantidade": 2, "tipo": "CEDULA" },
+          { "valor": 1, "quantidade": 1, "tipo": "MOEDA" },
+          { "valor": 0.25, "quantidade": 6, "tipo": "MOEDA" },
+          { "valor": 0.1, "quantidade": 5, "tipo": "MOEDA" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas moedas de **R$ 0,50** foram necessárias para completar exatamente essa troca?",
+      "resolucaoComentada": "Calculamos o valor total recebido: 3 × 20 = R$ 60,00; 2 × 5 = R$ 10,00; 2 × 2 = R$ 4,00; 1 × 1 = R$ 1,00; 6 × 0,25 = R$ 1,50; 5 × 0,10 = R$ 0,50. Total: 60 + 10 + 4 + 1 + 1,50 + 0,50 = R$ 77,00. As cédulas da troca somam 50 + (2 × 10) = R$ 70,00. Falta completar 77 - 70 = R$ 7,00 em moedas de R$ 0,50. Como cada R$ 1,00 precisa de 2 moedas de R$ 0,50, temos 7 × 2 = 14 moedas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 218,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "7 moedas", "ehGabarito": false, "categoriaErro": "Confusão entre valor restante em reais e quantidade de moedas de 50¢", "diagnosticoPedagogico": "Você descobriu corretamente que faltavam R$ 7,00, mas contou 1 moeda por real. Como cada moeda vale R$ 0,50, são necessárias 2 moedas para cada real (7 × 2 = 14).", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "B", "texto": "10 moedas", "ehGabarito": false, "categoriaErro": "Desconsideração das moedas de centavos na soma inicial", "diagnosticoPedagogico": "Você esqueceu de somar as moedas de 25¢ e 10¢ (que juntas valem R$ 2,00), achando que o total era R$ 75,00 e que faltavam apenas R$ 5,00 (10 moedas).", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "C", "texto": "14 moedas", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null },
+        { "letra": "D", "texto": "28 moedas", "ehGabarito": false, "categoriaErro": "Confusão entre moedas de R$ 0,50 e R$ 0,25", "diagnosticoPedagogico": "28 seria a quantidade de moedas de R$ 0,25 para formar R$ 7,00 (7 × 4). Para moedas de R$ 0,50, multiplicamos por 2: 7 × 2 = 14 moedas.", "habilidadeRevisarCodigo": "D10" }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D10-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "No caixa de uma sorveteria, um comerciante pediu para trocar uma cédula de **R$ 200,00** da seguinte maneira: receber **2 cédulas de R$ 50,00**, **3 cédulas de R$ 20,00**, **5 cédulas de R$ 5,00** e todo o valor restante em **moedas de R$ 0,25**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas moedas de **R$ 0,25** o comerciante deverá receber para completar exatamente a troca dos **R$ 200,00**?",
+      "resolucaoComentada": "Primeiro somamos as cédulas recebidas na troca: 2 × R$ 50,00 = R$ 100,00; 3 × R$ 20,00 = R$ 60,00; 5 × R$ 5,00 = R$ 25,00. Subtotal em cédulas: 100 + 60 + 25 = R$ 185,00. Para completar R$ 200,00, faltam 200 - 185 = R$ 15,00. Como cada R$ 1,00 equivale a 4 moedas de R$ 0,25, em R$ 15,00 há 15 × 4 = 60 moedas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 224,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D10", "ehPrincipal": true }],
+      "alternativas": [
+        { "letra": "A", "texto": "15 moedas", "ehGabarito": false, "categoriaErro": "Confusão entre valor restante em reais e quantidade de moedas de 25¢", "diagnosticoPedagogico": "R$ 15,00 é o valor que falta em reais, não a quantidade de moedas de R$ 0,25. Como 4 moedas de 25¢ formam R$ 1,00, são 15 × 4 = 60 moedas.", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "B", "texto": "30 moedas", "ehGabarito": false, "categoriaErro": "Confusão entre moedas de R$ 0,25 e R$ 0,50", "diagnosticoPedagogico": "30 moedas formariam R$ 15,00 apenas se fossem de R$ 0,50 (15 × 2). Como são moedas de R$ 0,25, multiplicamos por 4: 15 × 4 = 60 moedas.", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "C", "texto": "40 moedas", "ehGabarito": false, "categoriaErro": "Erro no cálculo do valor das cédulas já trocadas", "diagnosticoPedagogico": "Confira a soma das cédulas: 100 + 60 + 25 = R$ 185,00 (e não R$ 190,00). Assim faltam R$ 15,00, o que corresponde a 60 moedas de R$ 0,25.", "habilidadeRevisarCodigo": "D10" },
+        { "letra": "D", "texto": "60 moedas", "ehGabarito": true, "categoriaErro": null, "diagnosticoPedagogico": null, "habilidadeRevisarCodigo": null }
+      ]
+    }
+  ]
+}

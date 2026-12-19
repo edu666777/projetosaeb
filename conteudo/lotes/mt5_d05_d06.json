@@ -1,0 +1,1852 @@
+{
+  "versaoContrato": "1.0",
+  "itens": [
+    {
+      "codigoExterno": "SAEB-MT5-D5-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Polígonos em malha quadriculada",
+      "suporteMarkdown": "Na aula de Artes, Pedro desenhou o quadrado **1** na malha quadriculada e, em seguida, fez o quadrado **2** ampliando a figura original.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 10 por 6 com o quadrado 1 de 2 por 2 quadradinhos à esquerda e o quadrado 2 de 4 por 4 quadradinhos à direita.",
+        "colunas": 10,
+        "linhas": 6,
+        "escalaTexto": "Cada quadradinho tem lado de 1 unidade",
+        "poligonos": [
+          {
+            "vertices": [[1, 2], [3, 2], [3, 4], [1, 4]],
+            "cor": "primaria",
+            "rotulo": "1"
+          },
+          {
+            "vertices": [[5, 1], [9, 1], [9, 5], [5, 5]],
+            "cor": "secundaria",
+            "rotulo": "2"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Comparando o quadrado **2** com o quadrado **1**, o que aconteceu com a medida de cada lado?",
+      "resolucaoComentada": "Contando os lados dos quadradinhos na malha, cada lado do quadrado 1 mede 2 unidades e cada lado do quadrado 2 mede 4 unidades. Como 4 = 2 × 2, a medida de cada lado dobrou.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 205,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Continuou igual, medindo 2 unidades.",
+          "ehGabarito": false,
+          "categoriaErro": "Não reconhecimento da modificação dos lados",
+          "diagnosticoPedagogico": "Observe na malha que o quadrado 2 ocupa 4 quadradinhos em cada lado, enquanto o quadrado 1 ocupa apenas 2.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "B",
+          "texto": "Dobrou, passando de 2 para 4 unidades.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "Triplicou, passando de 2 para 6 unidades.",
+          "ehGabarito": false,
+          "categoriaErro": "Erro na contagem de lados na malha",
+          "diagnosticoPedagogico": "Conte novamente os segmentos que formam um lado do quadrado 2: são 4 unidades, e não 6.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "D",
+          "texto": "Diminuiu pela metade, passando de 2 para 1 unidade.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre ampliação e redução",
+          "diagnosticoPedagogico": "O quadrado 2 é maior do que o quadrado 1, portanto houve ampliação, e não redução.",
+          "habilidadeRevisarCodigo": "D5"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D5-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Polígonos em malha quadriculada",
+      "suporteMarkdown": "Uma gráfica reduziu o cartão retangular **A** para produzir o cartão **B**, conforme representado na malha quadriculada abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 12 por 6 mostrando o retângulo A com 6 cm de largura por 4 cm de altura à esquerda e o retângulo B com 3 cm de largura por 2 cm de altura à direita.",
+        "colunas": 12,
+        "linhas": 6,
+        "escalaTexto": "Lado de cada quadradinho = 1 cm",
+        "poligonos": [
+          {
+            "vertices": [[1, 1], [7, 1], [7, 5], [1, 5]],
+            "cor": "primaria",
+            "rotulo": "A"
+          },
+          {
+            "vertices": [[8, 2], [11, 2], [11, 4], [8, 4]],
+            "cor": "secundaria",
+            "rotulo": "B"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Na redução do cartão **A** para o cartão **B**, as medidas da largura e da altura foram divididas por quanto?",
+      "resolucaoComentada": "O cartão A mede 6 cm de largura por 4 cm de altura. O cartão B mede 3 cm de largura por 2 cm de altura. Como 6 ÷ 2 = 3 e 4 ÷ 2 = 2, cada lado foi dividido por 2 (passou a medir a metade).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 210,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Por 4, pois a área ficou 4 vezes menor.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre razão da área e razão dos lados",
+          "diagnosticoPedagogico": "A área realmente diminuiu 4 vezes (de 24 cm² para 6 cm²), mas a pergunta é sobre os lados: 6 cm virou 3 cm e 4 cm virou 2 cm, ou seja, divisão por 2.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "B",
+          "texto": "Por 3, pois o maior lado do cartão B mede 3 cm.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre medida final e fator de redução",
+          "diagnosticoPedagogico": "3 cm é a nova medida da largura de B, e não o divisor usado para reduzir 6 cm para 3 cm.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "C",
+          "texto": "Por 6, pois o maior lado do cartão A mede 6 cm.",
+          "ehGabarito": false,
+          "categoriaErro": "Uso da medida original como fator de redução",
+          "diagnosticoPedagogico": "Se dividíssemos 6 cm por 6, o novo lado mediria apenas 1 cm, mas na malha ele mede 3 cm.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "D",
+          "texto": "Por 2, pois cada lado passou a medir a metade do original.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D5-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Polígonos em malha quadriculada",
+      "suporteMarkdown": "Bianca ampliou o molde triangular **I** para criar a bandeirinha **II**, mantendo a mesma forma, conforme mostrado na malha quadriculada.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha de 11 por 6 com o triângulo retângulo I de base 2 e altura 2 à esquerda e sua ampliação, o triângulo retângulo II de base 4 e altura 4, à direita.",
+        "colunas": 11,
+        "linhas": 6,
+        "escalaTexto": "Malha de quadradinhos iguais",
+        "poligonos": [
+          {
+            "vertices": [[1, 4], [3, 4], [1, 2]],
+            "cor": "primaria",
+            "rotulo": "I"
+          },
+          {
+            "vertices": [[5, 5], [9, 5], [5, 1]],
+            "cor": "secundaria",
+            "rotulo": "II"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Ao ampliar o triângulo **I** para obter o triângulo **II**, o que **se conservou** (permaneceu igual)?",
+      "resolucaoComentada": "Na ampliação proporcional de uma figura poligonal, os lados, o perímetro e a área aumentam, mas a forma e as medidas dos ângulos internos permanecem exatamente iguais (o ângulo reto de 90° e os dois ângulos de 45° não mudam).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 218,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "As medidas dos ângulos internos do triângulo.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "A medida do perímetro do triângulo.",
+          "ehGabarito": false,
+          "categoriaErro": "Desconhecimento da alteração do perímetro",
+          "diagnosticoPedagogico": "Quando todos os lados dobram de tamanho, o contorno inteiro (perímetro) também dobra e não permanece igual.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "C",
+          "texto": "A quantidade de quadradinhos da área.",
+          "ehGabarito": false,
+          "categoriaErro": "Desconhecimento da alteração da área",
+          "diagnosticoPedagogico": "O triângulo II ocupa uma superfície 4 vezes maior na malha do que o triângulo I.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "D",
+          "texto": "O comprimento dos lados do triângulo.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre ampliação e congruência",
+          "diagnosticoPedagogico": "Na ampliação, a base passou de 2 para 4 unidades e a altura passou de 2 para 4 unidades; os lados mudaram de tamanho.",
+          "habilidadeRevisarCodigo": "D5"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D5-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Polígonos em malha quadriculada",
+      "suporteMarkdown": "A malha abaixo mostra o projeto de um canteiro retangular (**P**) e sua ampliação (**Q**), obtida dobrando todos os lados do projeto original.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha de 12 por 6 com o retângulo P de 3 m por 1 m à esquerda e o retângulo ampliado Q de 6 m por 2 m à direita.",
+        "colunas": 12,
+        "linhas": 6,
+        "escalaTexto": "Cada quadradinho tem lado de 1 m",
+        "poligonos": [
+          {
+            "vertices": [[1, 2], [4, 2], [4, 3], [1, 3]],
+            "cor": "primaria",
+            "rotulo": "P"
+          },
+          {
+            "vertices": [[5, 2], [11, 2], [11, 4], [5, 4]],
+            "cor": "secundaria",
+            "rotulo": "Q"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o **perímetro** do canteiro ampliado **Q**?",
+      "resolucaoComentada": "O canteiro P tem lados de 3 m e 1 m, com perímetro 3 + 1 + 3 + 1 = 8 m. No canteiro ampliado Q, os lados dobraram para 6 m e 2 m. Somando os quatro lados de Q, temos 6 + 2 + 6 + 2 = 16 m (o dobro de 8 m).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 230,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "8 m",
+          "ehGabarito": false,
+          "categoriaErro": "Cálculo do perímetro da figura original",
+          "diagnosticoPedagogico": "8 m é o perímetro do canteiro menor P (3 + 1 + 3 + 1), e não do canteiro ampliado Q.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "B",
+          "texto": "12 m",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre perímetro e área",
+          "diagnosticoPedagogico": "12 é a área do canteiro Q em metros quadrados (6 × 2 = 12). Para achar o perímetro, some todos os quatro lados do contorno.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "C",
+          "texto": "16 m",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "32 m",
+          "ehGabarito": false,
+          "categoriaErro": "Aplicação da regra da área ao perímetro",
+          "diagnosticoPedagogico": "Ao dobrar os lados, a área quadruplica, mas o perímetro apenas dobra: 8 × 2 = 16 m, e não 8 × 4 = 32 m.",
+          "habilidadeRevisarCodigo": "D5"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D5-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Polígonos em malha quadriculada",
+      "suporteMarkdown": "Uma loja de revestimentos vende um azulejo pequeno (**M**) e um azulejo grande (**G**), obtido dobrando a medida dos lados do azulejo **M**, como mostra a malha.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 10 por 6 com o quadrado M de 2 por 2 quadradinhos e o quadrado G de 4 por 4 quadradinhos.",
+        "colunas": 10,
+        "linhas": 6,
+        "escalaTexto": "Cada quadradinho representa 1 unidade de área",
+        "poligonos": [
+          {
+            "vertices": [[1, 2], [3, 2], [3, 4], [1, 4]],
+            "cor": "primaria",
+            "rotulo": "M"
+          },
+          {
+            "vertices": [[5, 1], [9, 1], [9, 5], [5, 5]],
+            "cor": "secundaria",
+            "rotulo": "G"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas vezes a **área** do azulejo **G** é maior do que a área do azulejo **M**?",
+      "resolucaoComentada": "O azulejo M ocupa 2 × 2 = 4 quadradinhos de área. O azulejo G ocupa 4 × 4 = 16 quadradinhos de área. Dividindo 16 por 4, concluímos que a área de G é 4 vezes maior que a área de M (ao dobrar os lados, a área quadruplica).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 238,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2 vezes maior.",
+          "ehGabarito": false,
+          "categoriaErro": "Assumir que dobrar os lados apenas dobra a área",
+          "diagnosticoPedagogico": "Esse é um erro bem comum! Dobrar os lados dobra o perímetro, mas a área cresce nas duas dimensões (2 × 2 = 4 vezes): cabem 4 azulejos M dentro de G.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "B",
+          "texto": "4 vezes maior.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "8 vezes maior.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre razão e perímetro",
+          "diagnosticoPedagogico": "8 é o perímetro do azulejo M, mas para saber quantas vezes a área de G é maior, dividimos 16 por 4, obtendo 4.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "D",
+          "texto": "16 vezes maior.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre área total e razão entre áreas",
+          "diagnosticoPedagogico": "16 quadradinhos é a área total do azulejo G. Como M já tem 4 quadradinhos, G é 16 ÷ 4 = 4 vezes maior que M.",
+          "habilidadeRevisarCodigo": "D5"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D5-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Comparação de polígonos em malha quadriculada",
+      "suporteMarkdown": "O retângulo **O** (de 2 por 1 quadradinhos) serve de modelo para um adesivo. Três estudantes tentaram ampliá-lo na malha abaixo, desenhando as figuras **1**, **2** e **3**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha de 12 por 7 com quatro retângulos: modelo O (2 por 1), figura 1 (4 por 2), figura 2 (4 por 1) e figura 3 (2 por 3).",
+        "colunas": 12,
+        "linhas": 7,
+        "escalaTexto": "Cada quadradinho tem lado de 1 unidade",
+        "poligonos": [
+          {
+            "vertices": [[1, 1], [3, 1], [3, 2], [1, 2]],
+            "cor": "primaria",
+            "rotulo": "O"
+          },
+          {
+            "vertices": [[1, 4], [5, 4], [5, 6], [1, 6]],
+            "cor": "secundaria",
+            "rotulo": "1"
+          },
+          {
+            "vertices": [[6, 1], [10, 1], [10, 2], [6, 2]],
+            "cor": "destaque",
+            "rotulo": "2"
+          },
+          {
+            "vertices": [[8, 3], [10, 3], [10, 6], [8, 6]],
+            "cor": "neutra",
+            "rotulo": "3"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual das figuras desenhadas representa uma **ampliação correta** (mantendo a forma) do retângulo **O**?",
+      "resolucaoComentada": "Para ampliar o retângulo O (largura 2 e altura 1) mantendo a forma, é preciso multiplicar tanto a largura quanto a altura pelo mesmo número. Na figura 1, ambas as medidas foram dobradas (4 por 2). Nas figuras 2 e 3, apenas uma das dimensões foi alterada, deformando o retângulo.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 220,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Apenas a figura 1.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "Apenas a figura 2.",
+          "ehGabarito": false,
+          "categoriaErro": "Ampliação em apenas uma dimensão",
+          "diagnosticoPedagogico": "A figura 2 dobrou apenas a largura (de 2 para 4), mantendo a altura igual a 1; isso estica a figura e muda sua forma.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "C",
+          "texto": "Apenas a figura 3.",
+          "ehGabarito": false,
+          "categoriaErro": "Ampliação em apenas uma dimensão",
+          "diagnosticoPedagogico": "A figura 3 aumentou apenas a altura (de 1 para 3) e manteve a largura em 2, alterando a forma original.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "D",
+          "texto": "As figuras 1 e 2.",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração da proporcionalidade nas duas dimensões",
+          "diagnosticoPedagogico": "Somente a figura 1 multiplicou largura e altura pelo mesmo fator (×2); a figura 2 esticou apenas na horizontal.",
+          "habilidadeRevisarCodigo": "D5"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D5-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Polígonos em malha quadriculada",
+      "suporteMarkdown": "Em uma oficina de dobradura, a professora representou na malha um quadrado grande (**1**) e sua redução pela metade (**2**).",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha de 12 por 8 mostrando o quadrado 1 de lado 6 cm à esquerda e o quadrado reduzido 2 de lado 3 cm à direita.",
+        "colunas": 12,
+        "linhas": 8,
+        "escalaTexto": "Cada quadradinho tem lado de 1 cm",
+        "poligonos": [
+          {
+            "vertices": [[1, 1], [7, 1], [7, 7], [1, 7]],
+            "cor": "primaria",
+            "rotulo": "1"
+          },
+          {
+            "vertices": [[8, 4], [11, 4], [11, 7], [8, 7]],
+            "cor": "secundaria",
+            "rotulo": "2"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o **perímetro** do quadrado reduzido (**2**)?",
+      "resolucaoComentada": "O quadrado 1 tem lado de 6 cm e perímetro de 6 × 4 = 24 cm. Ao reduzir os lados pela metade, cada lado do quadrado 2 passa a medir 3 cm. Assim, seu perímetro é 3 + 3 + 3 + 3 = 12 cm (exatamente a metade de 24 cm).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 228,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "6 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura parcial do contorno",
+          "diagnosticoPedagogico": "6 cm corresponde à soma de apenas dois lados do quadrado 2 (ou a um lado do quadrado 1). Um quadrado tem 4 lados iguais.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "B",
+          "texto": "9 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre área e perímetro",
+          "diagnosticoPedagogico": "9 é a área do quadrado 2 em cm² (3 × 3 = 9). Para o perímetro, somamos os 4 lados: 3 + 3 + 3 + 3 = 12 cm.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "C",
+          "texto": "12 cm",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "24 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Cálculo do perímetro da figura original",
+          "diagnosticoPedagogico": "24 cm é o perímetro do quadrado grande (1). Como o quadrado 2 teve os lados reduzidos pela metade, seu perímetro também caiu pela metade.",
+          "habilidadeRevisarCodigo": "D5"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D5-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Polígono em malha quadriculada",
+      "suporteMarkdown": "Um chaveiro tem o formato do retângulo desenhado na malha quadriculada abaixo. Uma loja vai produzir uma placa retangular semelhante, **triplicando** todas as medidas dos lados desse desenho.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha de 8 por 6 mostrando um retângulo chamado Chaveiro com 4 cm de largura por 2 cm de altura.",
+        "colunas": 8,
+        "linhas": 6,
+        "escalaTexto": "Cada quadradinho tem lado de 1 cm",
+        "poligonos": [
+          {
+            "vertices": [[2, 2], [6, 2], [6, 4], [2, 4]],
+            "cor": "primaria",
+            "rotulo": "Chaveiro"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual será o **perímetro** da nova placa ampliada?",
+      "resolucaoComentada": "Na malha, o chaveiro tem 4 cm de largura e 2 cm de altura, com perímetro igual a 4 + 2 + 4 + 2 = 12 cm. Triplicando todos os lados, a nova placa terá 4 × 3 = 12 cm de largura e 2 × 3 = 6 cm de altura. Logo, seu perímetro será 12 + 6 + 12 + 6 = 36 cm (3 × 12 cm).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 242,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "12 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Cálculo sem aplicar a ampliação",
+          "diagnosticoPedagogico": "12 cm é o perímetro do chaveiro original antes de triplicar as medidas dos lados.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "B",
+          "texto": "24 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Ampliação aditiva em vez de multiplicativa",
+          "diagnosticoPedagogico": "Triplicar significa multiplicar cada lado por 3 (e não somar 3 cm a cada lado nem dobrar o perímetro).",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "C",
+          "texto": "28 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Ampliação em apenas uma dimensão",
+          "diagnosticoPedagogico": "Você triplicou apenas a largura (de 4 cm para 12 cm) e manteve a altura em 2 cm (12 + 2 + 12 + 2 = 28). A altura também precisa ser triplicada para 6 cm.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "D",
+          "texto": "36 cm",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D5-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Polígonos em malha quadriculada",
+      "suporteMarkdown": "Lucas desenhou uma figura em formato de **L** à esquerda da malha quadriculada e, à direita, fez uma **redução** dividindo todos os lados pela metade.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha de 12 por 8 com uma figura em formato de L maior à esquerda (altura 6, base 4, área de 16 quadradinhos e perímetro de 20 unidades) e sua redução pela metade à direita (altura 3, base 2, área de 4 quadradinhos e perímetro de 10 unidades).",
+        "colunas": 12,
+        "linhas": 8,
+        "escalaTexto": "Lado de cada quadradinho = 1 unidade",
+        "poligonos": [
+          {
+            "vertices": [[1, 1], [3, 1], [3, 5], [5, 5], [5, 7], [1, 7]],
+            "cor": "primaria"
+          },
+          {
+            "vertices": [[8, 4], [9, 4], [9, 6], [10, 6], [10, 7], [8, 7]],
+            "cor": "secundaria"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Em relação à figura maior (à esquerda), o **perímetro** e a **área** da figura reduzida (à direita) passaram a ser, respectivamente:",
+      "resolucaoComentada": "Na figura maior, os lados medem 2, 4, 2, 2, 4 e 6 unidades (perímetro = 20 unidades) e a área é de 16 quadradinhos. Na figura reduzida, os lados medem 1, 2, 1, 1, 2 e 3 unidades (perímetro = 10 unidades, metade de 20) e a área é de 4 quadradinhos (quarta parte de 16).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 248,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "metade do perímetro e metade da área.",
+          "ehGabarito": false,
+          "categoriaErro": "Assumir mesma razão para perímetro e área",
+          "diagnosticoPedagogico": "O perímetro realmente caiu pela metade (de 20 para 10), mas conte os quadradinhos internos: a área passou de 16 para 4, que é a quarta parte.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "B",
+          "texto": "metade do perímetro e a quarta parte da área.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "a quarta parte do perímetro e a quarta parte da área.",
+          "ehGabarito": false,
+          "categoriaErro": "Aplicação da razão da área ao perímetro",
+          "diagnosticoPedagogico": "A área reduziu para a quarta parte (16 ÷ 4 = 4), mas o perímetro caiu pela metade (20 ÷ 2 = 10).",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "D",
+          "texto": "a quarta parte do perímetro e metade da área.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão dos efeitos sobre perímetro e área",
+          "diagnosticoPedagogico": "Você inverteu as relações: na redução dos lados pela metade, o perímetro fica pela metade e a área fica reduzida à quarta parte.",
+          "habilidadeRevisarCodigo": "D5"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D5-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Polígono em malha quadriculada",
+      "suporteMarkdown": "Uma flâmula tem a forma do triângulo retângulo **T** desenhado na malha abaixo. A escola encomendou uma flâmula maior para o pátio, **dobrando** todas as medidas dos lados de **T**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha de 8 por 6 com um triângulo retângulo T de base 5 cm e altura 2 cm.",
+        "colunas": 8,
+        "linhas": 6,
+        "escalaTexto": "Cada quadradinho tem lado de 1 cm e área de 1 cm²",
+        "poligonos": [
+          {
+            "vertices": [[1, 4], [6, 4], [1, 2]],
+            "cor": "primaria",
+            "rotulo": "T"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual será a **área** da nova flâmula ampliada?",
+      "resolucaoComentada": "O triângulo T tem base 5 cm e altura 2 cm, logo sua área é (5 × 2) ÷ 2 = 5 cm². Dobrando todos os lados, a nova flâmula terá base 10 cm e altura 4 cm. Sua área será (10 × 4) ÷ 2 = 20 cm² (ou seja, 4 vezes a área original).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 252,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "20 cm²",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "10 cm²",
+          "ehGabarito": false,
+          "categoriaErro": "Assumir que dobrar os lados apenas dobra a área",
+          "diagnosticoPedagogico": "Você dobrou a área original (5 × 2 = 10), mas ao dobrar base e altura, a área quadruplica: 5 × 4 = 20 cm².",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "C",
+          "texto": "40 cm²",
+          "ehGabarito": false,
+          "categoriaErro": "Cálculo da área do retângulo em vez do triângulo",
+          "diagnosticoPedagogico": "Você ampliou corretamente base (10 cm) e altura (4 cm), mas fez 10 × 4 = 40 sem dividir por 2, pois a figura é um triângulo.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "D",
+          "texto": "5 cm²",
+          "ehGabarito": false,
+          "categoriaErro": "Cálculo apenas da área original",
+          "diagnosticoPedagogico": "5 cm² é a área da flâmula pequena T antes da ampliação.",
+          "habilidadeRevisarCodigo": "D5"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D5-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de ampliação geométrica",
+      "suporteMarkdown": "Na aula de Geometria, a professora desenhou um quadrado no quadro e pediu aos estudantes que desenhassem no caderno uma ampliação desse quadrado, **dobrando** o comprimento de todos os seus lados.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Comparando o quadrado ampliado com o quadrado original, qual afirmação está **correta**?",
+      "resolucaoComentada": "Na ampliação de um quadrado dobrando os lados, a forma não muda, portanto os ângulos internos continuam medindo 90°. O perímetro multiplica-se por 2 (dobra) e a área multiplica-se por 2 × 2 = 4 (quadruplica).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 258,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Os ângulos internos do quadrado também dobram, passando de 90° para 180°.",
+          "ehGabarito": false,
+          "categoriaErro": "Achar que os ângulos aumentam na ampliação",
+          "diagnosticoPedagogico": "Em qualquer ampliação ou redução proporcional, os ângulos internos se conservam; um quadrado sempre tem quatro ângulos retos de 90°.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "B",
+          "texto": "O perímetro do quadrado dobra e a sua área também dobra.",
+          "ehGabarito": false,
+          "categoriaErro": "Assumir que dobrar os lados apenas dobra a área",
+          "diagnosticoPedagogico": "O perímetro dobra, mas a área depende da multiplicação da base pela altura; dobrando as duas medidas, a área fica 2 × 2 = 4 vezes maior.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "C",
+          "texto": "Os ângulos internos permanecem de 90°, o perímetro dobra e a área quadruplica.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "Os ângulos internos permanecem de 90°, mas tanto o perímetro quanto a área quadruplicam.",
+          "ehGabarito": false,
+          "categoriaErro": "Aplicação da razão da área ao perímetro",
+          "diagnosticoPedagogico": "Apenas a área quadruplica. Como o perímetro é a soma dos lados, dobrar cada lado faz o perímetro dobrar.",
+          "habilidadeRevisarCodigo": "D5"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D5-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Polígono em malha quadriculada",
+      "suporteMarkdown": "A malha quadriculada abaixo representa o molde em formato de trapézio (**Figura A**). Para confeccionar uma miniatura, Clara reduziu todas as medidas da **Figura A** à **metade**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha de 10 por 6 com o trapézio A de base maior 8 cm, base menor 4 cm e altura 4 cm.",
+        "colunas": 10,
+        "linhas": 6,
+        "escalaTexto": "Cada quadradinho tem área de 1 cm²",
+        "poligonos": [
+          {
+            "vertices": [[1, 5], [9, 5], [7, 1], [3, 1]],
+            "cor": "primaria",
+            "rotulo": "A"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual será a **área** da miniatura feita por Clara?",
+      "resolucaoComentada": "Na malha, o trapézio A é formado por um retângulo central de 4 × 4 = 16 cm² mais dois triângulos laterais de base 2 cm e altura 4 cm (4 cm² cada), totalizando 16 + 4 + 4 = 24 cm². Reduzindo todos os lados pela metade, a área fica reduzida à quarta parte: 24 ÷ 4 = 6 cm² (base maior 4 cm, base menor 2 cm e altura 2 cm).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 262,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "24 cm²",
+          "ehGabarito": false,
+          "categoriaErro": "Cálculo apenas da área original",
+          "diagnosticoPedagogico": "24 cm² é a área do molde original A antes de fazer a redução à metade.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "B",
+          "texto": "12 cm²",
+          "ehGabarito": false,
+          "categoriaErro": "Dividir a área apenas por 2 na redução à metade",
+          "diagnosticoPedagogico": "Quando todos os lados são reduzidos à metade, a área diminui nas duas dimensões (metade da metade), ou seja, divide-se por 4: 24 ÷ 4 = 6 cm².",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "C",
+          "texto": "8 cm²",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre medida de lado e área",
+          "diagnosticoPedagogico": "8 cm é apenas a medida da base maior da Figura A. Calcule a área total (24 cm²) e divida por 4.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "D",
+          "texto": "6 cm²",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D5-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Planta em malha quadriculada",
+      "suporteMarkdown": "Na malha quadriculada abaixo está desenhada a planta de uma varanda retangular (**V**). Em uma reforma, um arquiteto projetou um salão semelhante, **triplicando** tanto o comprimento quanto a largura da varanda **V**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha de 8 por 6 com o retângulo V representando uma varanda de 5 m de comprimento por 2 m de largura.",
+        "colunas": 8,
+        "linhas": 6,
+        "escalaTexto": "Cada quadradinho representa 1 m² (lado = 1 m)",
+        "poligonos": [
+          {
+            "vertices": [[1, 2], [6, 2], [6, 4], [1, 4]],
+            "cor": "primaria",
+            "rotulo": "V"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual será a **área** do novo salão projetado pelo arquiteto?",
+      "resolucaoComentada": "A varanda V mede 5 m por 2 m, tendo área de 5 × 2 = 10 m². Triplicando ambas as dimensões, o novo salão terá 5 × 3 = 15 m de comprimento e 2 × 3 = 6 m de largura. A nova área será 15 × 6 = 90 m² (ao triplicar os lados, a área fica 3 × 3 = 9 vezes maior).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 280,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "30 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Assumir que triplicar os lados apenas triplica a área",
+          "diagnosticoPedagogico": "Multiplicar a área original por 3 (10 × 3 = 30) ignora que o comprimento e a largura foram triplicados juntos; a área fica 3 × 3 = 9 vezes maior.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "B",
+          "texto": "90 m²",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "42 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Cálculo do perímetro ampliado em vez da área",
+          "diagnosticoPedagogico": "Você ampliou os lados corretamente para 15 m e 6 m, mas calculou o perímetro (15 + 6 + 15 + 6 = 42 m) em vez da área (15 × 6 = 90 m²).",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "D",
+          "texto": "60 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Soma dos fatores em vez de multiplicação",
+          "diagnosticoPedagogico": "Ao triplicar as duas dimensões, multiplicamos os fatores (3 × 3 = 9), e não somamos (3 + 3 = 6). Por isso, 10 × 9 = 90 m².",
+          "habilidadeRevisarCodigo": "D5"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D5-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de ampliação proporcional",
+      "suporteMarkdown": "Um adesivo quadrado tem lado de **3 cm**, perímetro de **12 cm** e área de **9 cm²**. Uma gráfica produziu um cartaz quadrado semelhante a esse adesivo, ficando com área igual a **81 cm²**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o **perímetro** do cartaz produzido pela gráfica?",
+      "resolucaoComentada": "Para o cartaz quadrado ter área de 81 cm², cada lado deve medir 9 cm, pois 9 × 9 = 81. Também podemos notar que a área ficou 9 vezes maior (81 ÷ 9 = 9 = 3 × 3), logo os lados e o perímetro triplicaram. Portanto, o perímetro do cartaz é 9 × 4 = 36 cm (ou 12 × 3 = 36 cm).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 292,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D5", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "9 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Cálculo apenas da medida do lado",
+          "diagnosticoPedagogico": "Você descobriu corretamente que cada lado do cartaz mede 9 cm (9 × 9 = 81), mas faltou somar os 4 lados para encontrar o perímetro: 9 × 4 = 36 cm.",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "B",
+          "texto": "24 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Assumir fator de ampliação igual a 2",
+          "diagnosticoPedagogico": "Se o perímetro tivesse dobrado (12 × 2 = 24), o lado seria 6 cm e a área seria apenas 36 cm², e não 81 cm².",
+          "habilidadeRevisarCodigo": "D5"
+        },
+        {
+          "letra": "C",
+          "texto": "36 cm",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "108 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Aplicação da razão da área diretamente ao perímetro",
+          "diagnosticoPedagogico": "A área realmente ficou 9 vezes maior (81 ÷ 9 = 9), mas isso significa que o lado e o perímetro aumentaram 3 vezes (12 × 3 = 36 cm), e não 9 vezes.",
+          "habilidadeRevisarCodigo": "D5"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D6-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de escolha de unidade",
+      "suporteMarkdown": "Ao arrumar a mochila para o passeio escolar, Sofia encheu sua garrafa reutilizável com água para beber durante a tarde.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual unidade de medida é a mais adequada para expressar a **capacidade** (quantidade de água) que cabe nessa garrafa?",
+      "resolucaoComentada": "Para medir a capacidade de recipientes que armazenam líquidos, utilizamos unidades como o litro (L) e o mililitro (mL). Quilograma mede massa; metro e quilômetro medem comprimento.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 148,
+      "aParam": 1.05,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Quilograma",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre massa e capacidade",
+          "diagnosticoPedagogico": "Quilograma é usado para medir massa (peso), e não a capacidade de líquido dentro de uma garrafa.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "B",
+          "texto": "Metro",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre comprimento e capacidade",
+          "diagnosticoPedagogico": "Metro é usado para medir comprimentos ou alturas, e não a quantidade de líquido que cabe em um recipiente.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "C",
+          "texto": "Litro",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "Quilômetro",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre distância e capacidade",
+          "diagnosticoPedagogico": "Quilômetro serve para medir grandes distâncias, como caminhos entre cidades, e não a capacidade de uma garrafa.",
+          "habilidadeRevisarCodigo": "D6"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D6-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Instrumento de medida (régua)",
+      "suporteMarkdown": "Rafael alinhou um lápis de cor ao lado de uma régua graduada em centímetros, começando na marca do zero, como mostra a ilustração.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "INSTRUMENTO_MEDIDA",
+        "descricaoAlt": "Régua numerada de 0 a 15 cm com um lápis posicionado desde a marca 0 até a marca 11 cm.",
+        "instrumento": "REGUA",
+        "inicio": 0,
+        "fim": 15,
+        "valor": 11,
+        "unidade": "cm",
+        "rotuloObjeto": "Lápis"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o comprimento aproximado desse lápis?",
+      "resolucaoComentada": "Como a ponta esquerda do lápis está alinhada ao 0 cm e a outra extremidade chega exatamente à marca do 11 cm, o lápis mede 11 cm de comprimento.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 155,
+      "aParam": 1.05,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "11 cm",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "10 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Subcontagem na leitura da régua",
+          "diagnosticoPedagogico": "Acompanhe a linha tracejada até a régua: o lápis ultrapassa a marca de 10 cm e termina exatamente em 11 cm.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "C",
+          "texto": "12 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Sobrecontagem na leitura da régua",
+          "diagnosticoPedagogico": "O lápis termina antes do 12 cm; observe a marcação logo abaixo da linha tracejada, que é 11 cm.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "D",
+          "texto": "15 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura do comprimento total da régua",
+          "diagnosticoPedagogico": "15 cm é o tamanho total da régua desenhada, mas o lápis é menor e termina na marca de 11 cm.",
+          "habilidadeRevisarCodigo": "D6"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D6-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de estimativa",
+      "suporteMarkdown": "Durante uma consulta veterinária, a médica precisou registrar na ficha a massa aproximada de um **gato doméstico adulto** saudável.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual medida representa uma estimativa realista para a massa desse gato adulto?",
+      "resolucaoComentada": "Um gato doméstico adulto costuma ter massa entre 3 kg e 5 kg. Portanto, 4 quilogramas é a única estimativa realista; 4 gramas equivale a uma folha de papel, enquanto litro e metro não medem massa.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 162,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4 gramas",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de ordem de grandeza",
+          "diagnosticoPedagogico": "4 gramas é muito leve — equivale aproximadamente à massa de uma folha de papel ou de uma moeda, muito abaixo de um gato adulto.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "B",
+          "texto": "4 litros",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre massa e capacidade",
+          "diagnosticoPedagogico": "Litro é unidade de capacidade para líquidos, e não de massa de animais.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "C",
+          "texto": "4 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre massa e comprimento",
+          "diagnosticoPedagogico": "Metro mede comprimento ou altura, e não a massa de um gato.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "D",
+          "texto": "4 quilogramas",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D6-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Instrumento de medida (balança)",
+      "suporteMarkdown": "Na feira do bairro, o feirante colocou **1 abacaxi** em um prato da balança e pesos padronizados no outro prato até equilibrá-la, como mostra a figura.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "INSTRUMENTO_MEDIDA",
+        "descricaoAlt": "Balança de dois pratos em equilíbrio mostrando 1 abacaxi no prato esquerdo e os pesos 1 kg + 500 g no prato direito.",
+        "instrumento": "BALANCA",
+        "ladoEsquerdo": "1 abacaxi",
+        "ladoDireito": "1 kg + 500 g"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "De acordo com a balança em equilíbrio, qual é a massa aproximada desse abacaxi?",
+      "resolucaoComentada": "Como 500 gramas correspondem a meio quilograma (0,5 kg), somando 1 kg com 0,5 kg obtemos 1,5 quilograma (1.500 gramas).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 174,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "501 gramas",
+          "ehGabarito": false,
+          "categoriaErro": "Soma de números sem considerar as unidades",
+          "diagnosticoPedagogico": "Você somou 1 + 500 diretamente, mas 1 kg equivale a 1.000 g; juntando com 500 g temos 1.500 g, ou seja, 1,5 quilograma.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "B",
+          "texto": "1,5 quilograma",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "6 quilogramas",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de ordem de grandeza entre g e kg",
+          "diagnosticoPedagogico": "500 g equivalem a meio quilograma (0,5 kg), e não a 5 kg. Somando com 1 kg obtemos 1,5 kg.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "D",
+          "texto": "15 quilogramas",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de ordem de grandeza",
+          "diagnosticoPedagogico": "Um abacaxi não pesa 15 kg; lembre-se de que 1 kg + 500 g é um quilograma e meio (1,5 kg).",
+          "habilidadeRevisarCodigo": "D6"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D6-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema com unidade não convencional",
+      "suporteMarkdown": "Sem uma régua por perto, Gabriel mediu a largura da sua carteira escolar usando o próprio **palmo** e verificou que ela mede exatamente **4 palmos**. O palmo de Gabriel mede cerca de **15 centímetros**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a estimativa mais adequada para a largura dessa carteira escolar?",
+      "resolucaoComentada": "Como cada palmo de Gabriel mede aproximadamente 15 cm e a largura da carteira equivale a 4 palmos, calculamos 4 × 15 cm = 60 cm.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 182,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "19 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Adição em vez de multiplicação",
+          "diagnosticoPedagogico": "Você somou 15 + 4 = 19, mas os 15 cm se repetem 4 vezes (15 + 15 + 15 + 15 = 60 cm).",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "B",
+          "texto": "45 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Multiplicação com quantidade incorreta de unidades",
+          "diagnosticoPedagogico": "45 cm corresponde a apenas 3 palmos (3 × 15 = 45). Com 4 palmos, chegamos a 60 cm.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "C",
+          "texto": "60 cm",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "60 m",
+          "ehGabarito": false,
+          "categoriaErro": "Troca da unidade de medida",
+          "diagnosticoPedagogico": "Você acertou a conta (4 × 15 = 60), mas o palmo foi medido em centímetros, e não em metros (60 m seria maior que um campo de futebol escolar).",
+          "habilidadeRevisarCodigo": "D6"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D6-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de escolha de unidade",
+      "suporteMarkdown": "Nas férias de julho, a família de Marina vai viajar de ônibus de **Fortaleza** até **Sobral**, cidades localizadas no estado do Ceará.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual unidade de medida é a mais adequada para indicar a **distância** pela rodovia entre essas duas cidades?",
+      "resolucaoComentada": "Para expressar grandes distâncias percorridas em rodovias entre cidades, a unidade convencional mais adequada é o quilômetro (km).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 162,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Milímetro",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de ordem de grandeza",
+          "diagnosticoPedagogico": "Milímetro é usado para medidas muito pequenas, como a espessura de uma moeda ou de um fio.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "B",
+          "texto": "Centímetro",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de ordem de grandeza",
+          "diagnosticoPedagogico": "Centímetro é adequado para objetos escolares, como cadernos e lápis, não para viagens entre cidades.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "C",
+          "texto": "Litro",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre comprimento e capacidade",
+          "diagnosticoPedagogico": "Litro mede capacidade de líquidos, e não distância percorrida em uma estrada.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "D",
+          "texto": "Quilômetro",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D6-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Instrumento de medida (régua quebrada)",
+      "suporteMarkdown": "A régua de Ana quebrou na ponta, mas ainda pode ser usada porque começa na marca de **3 cm**. Ela posicionou sua borracha encostada na marca de **3 cm**, como mostra a figura.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "INSTRUMENTO_MEDIDA",
+        "descricaoAlt": "Pedaço de régua numerado de 3 cm a 15 cm com uma borracha posicionada desde a marca 3 cm até a marca 8 cm.",
+        "instrumento": "REGUA",
+        "inicio": 3,
+        "fim": 15,
+        "valor": 8,
+        "unidade": "cm",
+        "rotuloObjeto": "Borracha"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o comprimento da borracha de Ana?",
+      "resolucaoComentada": "A borracha começa na marca de 3 cm e termina na marca de 8 cm. Para encontrar o comprimento real, descontamos o ponto inicial: 8 − 3 = 5 cm.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 175,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura apenas da marca inicial",
+          "diagnosticoPedagogico": "3 cm é apenas onde a borracha começou a ser encostada na régua; conte os intervalos de 3 até 8.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "B",
+          "texto": "5 cm",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "8 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura da marca final sem descontar o início",
+          "diagnosticoPedagogico": "Como a borracha não começou no 0 cm, e sim no 3 cm, precisamos fazer 8 − 3 = 5 cm.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "D",
+          "texto": "11 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Adição das marcas inicial e final",
+          "diagnosticoPedagogico": "Você somou 3 + 8 = 11 em vez de calcular a diferença entre a marca final e a inicial (8 − 3 = 5 cm).",
+          "habilidadeRevisarCodigo": "D6"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D6-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de estimativa",
+      "suporteMarkdown": "Na hora do recreio, a merendeira serviu suco de acerola em copos comuns usados pelos estudantes do 5º ano.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual medida representa uma estimativa realista para a capacidade de **um copo comum** de suco?",
+      "resolucaoComentada": "Um copo comum comporta cerca de 200 mililitros (um quinto de litro). 200 litros equivaleria a um grande tambor de água, 2 mililitros é menor que uma colher de chá e gramas mede massa.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 180,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "200 mililitros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "200 litros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de ordem de grandeza",
+          "diagnosticoPedagogico": "200 litros é uma quantidade enorme de líquido (como um tambor grande), muito maior do que cabe em um copo.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "C",
+          "texto": "200 gramas",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre massa e capacidade",
+          "diagnosticoPedagogico": "Grama é unidade de massa; para estimar a capacidade de um copo de suco usamos mililitro.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "D",
+          "texto": "2 mililitros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de ordem de grandeza",
+          "diagnosticoPedagogico": "2 mililitros correspondem a apenas algumas gotas (menos de meia colher de chá), muito pouco para um copo inteiro.",
+          "habilidadeRevisarCodigo": "D6"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D6-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Instrumento de medida (termômetro)",
+      "suporteMarkdown": "O termômetro abaixo registra a temperatura medida em um ambiente do cotidiano.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "INSTRUMENTO_MEDIDA",
+        "descricaoAlt": "Termômetro graduado de 0 °C a 60 °C indicando a temperatura de 4 °C.",
+        "instrumento": "TERMOMETRO",
+        "inicio": 0,
+        "fim": 60,
+        "valor": 4,
+        "unidade": "°C"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual situação abaixo possui uma temperatura estimada **compatível** com a indicada no termômetro?",
+      "resolucaoComentada": "O termômetro marca 4 °C, uma temperatura bem fria, próxima ao ponto de congelamento da água (0 °C). Essa faixa (entre 2 °C e 6 °C) corresponde ao interior de uma geladeira funcionando normalmente.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 186,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Água fervendo em uma panela no fogão.",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de ordem de grandeza em temperatura",
+          "diagnosticoPedagogico": "A água ferve a cerca de 100 °C, muito acima dos 4 °C marcados no termômetro.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "B",
+          "texto": "Uma tarde ensolarada e quente de verão.",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de referência térmica",
+          "diagnosticoPedagogico": "Uma tarde quente de verão costuma registrar temperaturas acima de 30 °C, enquanto 4 °C indica bastante frio.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "C",
+          "texto": "O interior de uma geladeira funcionando normalmente.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "O corpo de uma criança com febre alta.",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de referência térmica",
+          "diagnosticoPedagogico": "Uma pessoa com febre alta apresenta cerca de 39 °C, muito longe dos 4 °C mostrados.",
+          "habilidadeRevisarCodigo": "D6"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D6-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema com unidade não convencional",
+      "suporteMarkdown": "Para estimar o comprimento da lateral da quadra de esportes, Pedro caminhou de uma ponta à outra dando passos regulares e contou exatamente **40 passos**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Sabendo que cada passo de Pedro mede cerca de **meio metro** (50 cm), qual é a estimativa mais realista para o comprimento da lateral dessa quadra?",
+      "resolucaoComentada": "Se cada passo mede meio metro, são necessários 2 passos para percorrer 1 metro. Assim, em 40 passos, Pedro percorreu 40 ÷ 2 = 20 metros (ou 40 × 50 cm = 2.000 cm = 20 m).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 192,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de ordem de grandeza",
+          "diagnosticoPedagogico": "2 metros correspondem a apenas 4 passos de meio metro, muito menor que o comprimento de uma quadra escolar.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "B",
+          "texto": "40 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração do tamanho da unidade não convencional",
+          "diagnosticoPedagogico": "40 metros seria a distância se cada passo medisse 1 metro inteiro; como cada passo mede meio metro, a distância é a metade: 20 metros.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "C",
+          "texto": "90 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Adição de grandezas incompatíveis",
+          "diagnosticoPedagogico": "Você somou 40 + 50 = 90 sem considerar as unidades. Lembre-se: 2 passos de 50 cm formam 1 metro, logo 40 passos formam 20 metros.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "D",
+          "texto": "20 metros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D6-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de estimativa",
+      "suporteMarkdown": "Durante uma atividade sobre o trânsito do bairro, os estudantes observaram um **carro de passeio comum** estacionado em frente à escola e anotaram estimativas para o comprimento total do veículo (da frente até a traseira).",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual das estimativas abaixo é a mais realista para o comprimento de um carro de passeio comum?",
+      "resolucaoComentada": "Um carro de passeio comum mede em torno de 4 metros de comprimento (aproximadamente duas vezes a altura de uma pessoa alta ou de uma porta).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 198,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4 metros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "40 centímetros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de ordem de grandeza",
+          "diagnosticoPedagogico": "40 centímetros é menor do que a largura de uma carteira escolar; seria o tamanho de um carro de brinquedo, não de um carro real.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "C",
+          "texto": "40 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de ordem de grandeza",
+          "diagnosticoPedagogico": "40 metros equivale ao comprimento de cerca de dez carros estacionados um atrás do outro.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "D",
+          "texto": "4 quilogramas",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre comprimento e massa",
+          "diagnosticoPedagogico": "Quilograma mede massa (peso), e não o comprimento de um veículo.",
+          "habilidadeRevisarCodigo": "D6"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D6-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Instrumento de medida (régua) e unidade não convencional",
+      "suporteMarkdown": "Camila mediu o comprimento de **1 clipe metálico** usando sua régua, como mostra a ilustração. Depois, ela enfileirou **7 clipes iguais** a esse, encostados ponta com ponta, para igualar exatamente o comprimento de um pincel.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "INSTRUMENTO_MEDIDA",
+        "descricaoAlt": "Régua numerada de 0 a 10 cm com um clipe posicionado da marca 0 até a marca 3 cm.",
+        "instrumento": "REGUA",
+        "inicio": 0,
+        "fim": 10,
+        "valor": 3,
+        "unidade": "cm",
+        "rotuloObjeto": "Clipe"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o comprimento estimado desse pincel?",
+      "resolucaoComentada": "Observando a régua, 1 clipe mede 3 cm (de 0 até 3). Como o pincel equivale a 7 clipes enfileirados ponta com ponta, seu comprimento estimado é 7 × 3 cm = 21 cm.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 208,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Adição em vez de multiplicação ou leitura do fim da régua",
+          "diagnosticoPedagogico": "Você somou 7 + 3 = 10 (ou leu o tamanho total da régua), mas como há 7 clipes de 3 cm cada um, devemos multiplicar: 7 × 3 = 21 cm.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "B",
+          "texto": "21 cm",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "28 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura incorreta da régua",
+          "diagnosticoPedagogico": "Você calculou 7 × 4 = 28 cm, mas observe na régua que o clipe termina exatamente na marca de 3 cm, e não de 4 cm.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "D",
+          "texto": "70 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Uso do comprimento total da régua na multiplicação",
+          "diagnosticoPedagogico": "Você multiplicou 7 pelo tamanho da régua inteira (10 cm), mas cada clipe mede apenas 3 cm.",
+          "habilidadeRevisarCodigo": "D6"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D6-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Instrumento de medida (balança)",
+      "suporteMarkdown": "Em uma barraca de frutas, **4 mangas** de tamanhos parecidos equilibram exatamente **1 kg** na balança de dois pratos, como mostra a ilustração.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "INSTRUMENTO_MEDIDA",
+        "descricaoAlt": "Balança de dois pratos em equilíbrio mostrando 4 mangas no prato esquerdo e 1 kg no prato direito.",
+        "instrumento": "BALANCA",
+        "ladoEsquerdo": "4 mangas",
+        "ladoDireito": "1 kg"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a massa estimada de **cada manga**?",
+      "resolucaoComentada": "Como 1 quilograma equivale a 1.000 gramas e há 4 mangas equilibrando essa massa, dividimos 1.000 g por 4: a metade de 1.000 g é 500 g, e a metade de 500 g é 250 g. Portanto, cada manga pesa cerca de 250 gramas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 215,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "250 gramas",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "400 gramas",
+          "ehGabarito": false,
+          "categoriaErro": "Associação direta do número de objetos à massa",
+          "diagnosticoPedagogico": "Se cada manga pesasse 400 g, as 4 juntas pesariam 1.600 g (mais de 1 kg). Para 4 mangas somarem 1.000 g, cada uma mede cerca de 250 g.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "C",
+          "texto": "500 gramas",
+          "ehGabarito": false,
+          "categoriaErro": "Divisão por 2 em vez de 4",
+          "diagnosticoPedagogico": "500 gramas é a massa de 2 mangas juntas (metade de 1 kg). Para encontrar a massa de 1 manga, divida 500 g novamente ao meio: 250 g.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "D",
+          "texto": "4 quilogramas",
+          "ehGabarito": false,
+          "categoriaErro": "Multiplicação em vez de divisão",
+          "diagnosticoPedagogico": "Você multiplicou 4 × 1 kg, mas as 4 mangas juntas já pesam apenas 1 kg; cada fruta sozinha pesa bem menos de 1 kg.",
+          "habilidadeRevisarCodigo": "D6"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D6-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema com unidade não convencional de capacidade",
+      "suporteMarkdown": "Para servir refresco na festa junina da escola, dona Marta notou que uma garrafa de **2 litros** enche exatamente **8 copos iguais**. Usando esses mesmos copos, ela verificou que **1 jarra cheia** enche **6 copos**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a capacidade estimada dessa jarra?",
+      "resolucaoComentada": "Se 8 copos correspondem a 2 litros, então 4 copos correspondem a 1 litro e 2 copos correspondem a 0,5 litro (meio litro). Como a jarra enche 6 copos (4 + 2 copos), sua capacidade estimada é 1 + 0,5 = 1,5 litro.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 222,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D6", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,5 litro",
+          "ehGabarito": false,
+          "categoriaErro": "Cálculo apenas da diferença entre os recipientes",
+          "diagnosticoPedagogico": "0,5 litro (2 copos) é a diferença entre a garrafa e a jarra, e não a capacidade total dos 6 copos da jarra.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "B",
+          "texto": "1 litro",
+          "ehGabarito": false,
+          "categoriaErro": "Estimativa apenas da metade da garrafa",
+          "diagnosticoPedagogico": "1 litro enche apenas 4 copos. Como a jarra enche 6 copos (4 + 2 copos), cabem 1,5 litro.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "C",
+          "texto": "2 litros",
+          "ehGabarito": false,
+          "categoriaErro": "Equiparação da jarra ao recipiente de referência",
+          "diagnosticoPedagogico": "2 litros enchem 8 copos, mas a jarra enche menos (6 copos), logo sua capacidade é menor que 2 litros.",
+          "habilidadeRevisarCodigo": "D6"
+        },
+        {
+          "letra": "D",
+          "texto": "1,5 litro",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    }
+  ]
+}

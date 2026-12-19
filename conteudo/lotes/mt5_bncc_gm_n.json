@@ -1,0 +1,1876 @@
+{
+  "versaoContrato": "1.0",
+  "itens": [
+    {
+      "codigoExterno": "SAEB-MT5-BNCCGM-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Plano cartesiano no 1º quadrante",
+      "suporteMarkdown": "O mapa de um parque foi desenhado no 1º quadrante do plano cartesiano abaixo. O ponto **P** indica o parquinho e o ponto **L** indica a lanchonete.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "PLANO_CARTESIANO",
+        "descricaoAlt": "Primeiro quadrante do plano cartesiano com eixo x de 0 a 6 e eixo y de 0 a 5, mostrando o ponto P em (4, 2) e o ponto L em (2, 4).",
+        "xMin": 0,
+        "xMax": 6,
+        "yMin": 0,
+        "yMax": 5,
+        "passo": 1,
+        "pontos": [
+          { "x": 4, "y": 2, "rotulo": "P" },
+          { "x": 2, "y": 4, "rotulo": "L" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual par ordenado indica a localização do ponto **P** (parquinho)?",
+      "resolucaoComentada": "No par ordenado (x, y), lemos primeiro o valor no eixo horizontal (x) e depois no eixo vertical (y). Seguindo a linha pontilhada do ponto P até o eixo x, encontramos 4; seguindo até o eixo y, encontramos 2. Portanto, o ponto P está em (4, 2).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 182,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-GM", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "(2, 4)",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão das coordenadas (y, x)",
+          "diagnosticoPedagogico": "Você leu primeiro o eixo vertical (y) e depois o horizontal (x), encontrando o ponto L em vez de P. Lembre-se: sempre começamos pelo eixo horizontal x.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "B",
+          "texto": "(4, 2)",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "(4, 0)",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da coordenada vertical",
+          "diagnosticoPedagogico": "Você acertou o valor 4 no eixo horizontal, mas esqueceu de observar que o ponto P está na altura 2 do eixo vertical.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "D",
+          "texto": "(5, 2)",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de leitura no eixo horizontal",
+          "diagnosticoPedagogico": "Você acertou a altura 2 no eixo y, mas a linha tracejada do ponto P desce até o número 4 no eixo x, e não até o 5.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCGM-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Termômetro em graus Celsius",
+      "suporteMarkdown": "O termômetro abaixo mostra a temperatura registrada no pátio da escola às 7 horas da manhã. Até o meio-dia, a temperatura **subiu 9 °C**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "INSTRUMENTO_MEDIDA",
+        "descricaoAlt": "Termômetro com escala de 0 °C a 36 °C marcando 18 °C.",
+        "instrumento": "TERMOMETRO",
+        "inicio": 0,
+        "fim": 36,
+        "valor": 18,
+        "unidade": "°C"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual foi a temperatura registrada no pátio ao meio-dia?",
+      "resolucaoComentada": "Às 7 horas da manhã, o termômetro marcava 18 °C. Como a temperatura subiu 9 °C até o meio-dia, somamos: 18 + 9 = 27 °C.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 188,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-GM", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "9 °C",
+          "ehGabarito": false,
+          "categoriaErro": "Operação inversa na variação térmica",
+          "diagnosticoPedagogico": "Você subtraiu 9 °C de 18 °C, mas o enunciado informa que a temperatura subiu, então precisamos somar 18 + 9.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "B",
+          "texto": "18 °C",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura sem aplicar a variação",
+          "diagnosticoPedagogico": "18 °C era a temperatura às 7 horas da manhã. Ainda falta acrescentar os 9 °C que a temperatura subiu até o meio-dia.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "C",
+          "texto": "27 °C",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "36 °C",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura do topo da escala",
+          "diagnosticoPedagogico": "36 °C é o maior valor marcado na escala do termômetro, e não o resultado do aumento de 9 °C a partir de 18 °C.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCGM-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Empilhamento de cubos unitários",
+      "suporteMarkdown": "Caio montou um bloco retangular maciço usando cubos de madeira de **1 cm³**, organizados em **2 camadas** iguais, sem espaços vazios por dentro, como mostra a figura.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "SOLIDO_PLANIFICACAO",
+        "descricaoAlt": "Bloco retangular formado por 2 camadas iguais de cubos unitários, cada camada com 3 cubos de comprimento por 2 de largura.",
+        "solido": "PILHA_CUBOS",
+        "mostrarPlanificacao": false,
+        "camadasCubos": [
+          [3, 2],
+          [3, 2]
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o volume total, em cm³, do bloco montado por Caio?",
+      "resolucaoComentada": "Cada camada do bloco tem 3 cubos no comprimento e 2 na largura, totalizando 3 × 2 = 6 cubos por camada. Como são 2 camadas iguais, o bloco possui 2 × 6 = 12 cubos de 1 cm³, ou seja, 12 cm³.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 195,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-GM", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "12 cm³",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "6 cm³",
+          "ehGabarito": false,
+          "categoriaErro": "Contagem de apenas uma camada",
+          "diagnosticoPedagogico": "Você contou os 6 cubos da camada superior (3 × 2 = 6), mas esqueceu de contar também os 6 cubos da camada de baixo.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "C",
+          "texto": "7 cm³",
+          "ehGabarito": false,
+          "categoriaErro": "Soma das dimensões em vez de multiplicação",
+          "diagnosticoPedagogico": "Somar comprimento, largura e altura (3 + 2 + 2 = 7) não dá o volume. Conte quantos cubos cabem em cada camada (3 × 2 = 6) e multiplique pelas 2 camadas.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "D",
+          "texto": "10 cm³",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração de cubos ocultos",
+          "diagnosticoPedagogico": "Você contou apenas os 10 cubos que aparecem visíveis no desenho, esquecendo os 2 cubos escondidos na parte de trás da camada de baixo.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCGM-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Plano cartesiano no 1º quadrante",
+      "suporteMarkdown": "Em um jogo de caça ao tesouro, quatro locais foram marcados pelos pontos **A**, **B**, **C** e **D** no plano cartesiano abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "PLANO_CARTESIANO",
+        "descricaoAlt": "Primeiro quadrante do plano cartesiano de 0 a 7 em x e de 0 a 6 em y, com pontos A em (2, 5), B em (5, 2), C em (3, 5) e D em (5, 3).",
+        "xMin": 0,
+        "xMax": 7,
+        "yMin": 0,
+        "yMax": 6,
+        "passo": 1,
+        "pontos": [
+          { "x": 2, "y": 5, "rotulo": "A" },
+          { "x": 5, "y": 2, "rotulo": "B" },
+          { "x": 3, "y": 5, "rotulo": "C" },
+          { "x": 5, "y": 3, "rotulo": "D" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "A pista secreta do jogo está localizada no par ordenado **(5, 3)**. Qual ponto representa a pista secreta?",
+      "resolucaoComentada": "Para encontrar o ponto (5, 3), avançamos até o número 5 no eixo horizontal (x) e subimos até o número 3 no eixo vertical (y). O ponto marcado exatamente nesse cruzamento é o ponto D.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 208,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-GM", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Ponto A",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura incorreta dos eixos",
+          "diagnosticoPedagogico": "O ponto A está em (2, 5). Para achar (5, 3), procure primeiro o 5 no eixo horizontal x e depois suba até o 3 no eixo vertical y.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "B",
+          "texto": "Ponto B",
+          "ehGabarito": false,
+          "categoriaErro": "Deslocamento no eixo vertical",
+          "diagnosticoPedagogico": "Você acertou x = 5, mas parou no ponto B, que tem altura y = 2. Suba mais uma unidade para chegar a y = 3.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "C",
+          "texto": "Ponto C",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão das coordenadas (y, x)",
+          "diagnosticoPedagogico": "O ponto C está em (3, 5). Você trocou a ordem das coordenadas: no par (5, 3), o 5 pertence ao eixo horizontal x e o 3 ao eixo vertical y.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "D",
+          "texto": "Ponto D",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCGM-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Empilhamento de cubos unitários",
+      "suporteMarkdown": "Marina montou uma construção em **2 camadas** com cubos de **1 cm³**, como mostra a figura. Todos os cubos da camada de cima estão apoiados sobre outros cubos, sem nenhum espaço vazio por baixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "SOLIDO_PLANIFICACAO",
+        "descricaoAlt": "Pilha de cubos em duas camadas: camada inferior com 3 cubos de comprimento por 2 de profundidade e camada superior com 2 cubos por 2 apoiados sobre a base.",
+        "solido": "PILHA_CUBOS",
+        "mostrarPlanificacao": false,
+        "camadasCubos": [
+          [3, 2],
+          [2, 2]
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos cubos de 1 cm³ Marina usou ao todo nessa construção?",
+      "resolucaoComentada": "Contando por camadas: a camada de baixo (base) tem 3 × 2 = 6 cubos (incluindo os cubos ocultos que sustentam a parte superior). A camada de cima tem 2 × 2 = 4 cubos. No total, Marina usou 6 + 4 = 10 cubos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 218,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-GM", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "8 cubos",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração de cubos ocultos",
+          "diagnosticoPedagogico": "Você contou apenas os 8 cubos visíveis na figura e esqueceu os 2 cubos escondidos na base que sustentam a parte de trás da segunda camada.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "B",
+          "texto": "10 cubos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "6 cubos",
+          "ehGabarito": false,
+          "categoriaErro": "Contagem apenas das faces superiores",
+          "diagnosticoPedagogico": "Você contou apenas os 6 quadrados vistos por cima (4 no segundo andar e 2 na base), sem incluir os cubos que ficam embaixo da camada superior.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "D",
+          "texto": "12 cubos",
+          "ehGabarito": false,
+          "categoriaErro": "Suposição de camadas idênticas",
+          "diagnosticoPedagogico": "Você calculou 6 + 6 = 12 como se a camada de cima também tivesse 3 × 2 cubos, mas o segundo andar tem apenas 2 × 2 = 4 cubos.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCGM-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Plano cartesiano no 1º quadrante",
+      "suporteMarkdown": "A professora marcou três locais do bairro no 1º quadrante do plano cartesiano abaixo: **E** (Escola), **M** (Mercado) e **P** (Posto de Saúde).",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "PLANO_CARTESIANO",
+        "descricaoAlt": "Primeiro quadrante do plano cartesiano com x de 0 a 7 e y de 0 a 5, mostrando os pontos E em (1, 4), M em (3, 2) e P em (6, 3).",
+        "xMin": 0,
+        "xMax": 7,
+        "yMin": 0,
+        "yMax": 5,
+        "passo": 1,
+        "pontos": [
+          { "x": 1, "y": 4, "rotulo": "E" },
+          { "x": 3, "y": 2, "rotulo": "M" },
+          { "x": 6, "y": 3, "rotulo": "P" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual par ordenado representa a localização do **Posto de Saúde (P)**?",
+      "resolucaoComentada": "Observando o ponto P no plano cartesiano, sua projeção no eixo horizontal (x) cai no número 6 e sua projeção no eixo vertical (y) vai até o número 3. Logo, o par ordenado do ponto P é (6, 3).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 198,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-GM", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "(6, 3)",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "(3, 6)",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão das coordenadas (y, x)",
+          "diagnosticoPedagogico": "Você inverteu a ordem do par ordenado. No plano cartesiano, escrevemos primeiro a coordenada do eixo horizontal x (6) e depois a do eixo vertical y (3).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "C",
+          "texto": "(3, 2)",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura do ponto errado",
+          "diagnosticoPedagogico": "(3, 2) é a localização do ponto M (Mercado), e não do ponto P (Posto de Saúde).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "D",
+          "texto": "(5, 3)",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de leitura no eixo horizontal",
+          "diagnosticoPedagogico": "Você acertou a altura y = 3, mas a linha tracejada do ponto P chega no número 6 do eixo horizontal, uma unidade à direita do 5.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCGM-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Termômetro clínico em graus Celsius",
+      "suporteMarkdown": "Pedro estava com febre e o termômetro marcou a temperatura indicada na figura abaixo. Depois de tomar um remédio e descansar, sua temperatura **baixou 2 °C**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "INSTRUMENTO_MEDIDA",
+        "descricaoAlt": "Termômetro clínico com escala de 35 °C a 41 °C marcando 39 °C.",
+        "instrumento": "TERMOMETRO",
+        "inicio": 35,
+        "fim": 41,
+        "valor": 39,
+        "unidade": "°C"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual passou a ser a temperatura corporal de Pedro após o remédio?",
+      "resolucaoComentada": "O termômetro indicava inicialmente 39 °C. Como a temperatura baixou 2 °C, fazemos a subtração: 39 - 2 = 37 °C.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 205,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-GM", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "35 °C",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura da base da escala",
+          "diagnosticoPedagogico": "35 °C é apenas o menor número da escala do termômetro. A temperatura de Pedro era 39 °C e baixou 2 °C, chegando a 37 °C.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "B",
+          "texto": "38 °C",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração parcial",
+          "diagnosticoPedagogico": "Você diminuiu apenas 1 °C de 39 °C. Como a temperatura baixou 2 °C, o valor correto é 37 °C.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "C",
+          "texto": "41 °C",
+          "ehGabarito": false,
+          "categoriaErro": "Operação inversa na variação térmica",
+          "diagnosticoPedagogico": "Você somou 39 + 2 = 41 °C, mas a temperatura de Pedro baixou depois do remédio, então é preciso subtrair.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "D",
+          "texto": "37 °C",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCGM-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Empilhamento de cubos unitários",
+      "suporteMarkdown": "Em uma oficina de arte, sabonetes em formato de cubo de **1 cm³** foram empilhados formando um bloco retangular maciço de **3 camadas** iguais, sem espaços vazios no interior, conforme a figura.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "SOLIDO_PLANIFICACAO",
+        "descricaoAlt": "Bloco retangular formado por 3 camadas iguais de cubos unitários, cada camada com 3 cubos de comprimento e 2 de largura.",
+        "solido": "PILHA_CUBOS",
+        "mostrarPlanificacao": false,
+        "camadasCubos": [
+          [3, 2],
+          [3, 2],
+          [3, 2]
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o volume total, em cm³, desse bloco de sabonetes?",
+      "resolucaoComentada": "Cada camada tem 3 cubos no comprimento e 2 na largura, ou seja, 3 × 2 = 6 cubos por camada. Como há 3 camadas iguais, o volume total é 3 × 6 = 18 cubos de 1 cm³, isto é, 18 cm³.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 222,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-GM", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "8 cm³",
+          "ehGabarito": false,
+          "categoriaErro": "Soma das dimensões em vez de multiplicação",
+          "diagnosticoPedagogico": "Você somou as medidas (3 + 2 + 3 = 8). Para calcular o volume de um bloco retangular, multiplique a quantidade de cubos de uma camada (3 × 2 = 6) pelo número de camadas (3).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "B",
+          "texto": "12 cm³",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão de uma camada",
+          "diagnosticoPedagogico": "12 cm³ equivale a apenas 2 camadas (2 × 6 = 12). Observe que a pilha tem 3 andares de altura, totalizando 18 cm³.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "C",
+          "texto": "18 cm³",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "14 cm³",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração de cubos ocultos",
+          "diagnosticoPedagogico": "Você contou apenas os 14 cubos que têm alguma face visível na figura, esquecendo os 4 cubos escondidos atrás nas duas camadas inferiores.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCGM-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Plano cartesiano no 1º quadrante",
+      "suporteMarkdown": "No plano cartesiano abaixo, o ponto **R** indica a posição inicial de um robô educativo. Seguindo um comando programado pelos alunos, o robô se desloca **3 unidades para a direita** e, em seguida, **4 unidades para cima**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "PLANO_CARTESIANO",
+        "descricaoAlt": "Primeiro quadrante do plano cartesiano com x de 0 a 7 e y de 0 a 6, mostrando o ponto R em (2, 1).",
+        "xMin": 0,
+        "xMax": 7,
+        "yMin": 0,
+        "yMax": 6,
+        "passo": 1,
+        "pontos": [
+          { "x": 2, "y": 1, "rotulo": "R" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Em qual par ordenado o robô vai parar ao final desse deslocamento?",
+      "resolucaoComentada": "O ponto inicial R está em (2, 1). Deslocar 3 unidades para a direita soma 3 ao eixo x: 2 + 3 = 5. Deslocar 4 unidades para cima soma 4 ao eixo y: 1 + 4 = 5. Portanto, o robô para no par ordenado (5, 5).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 230,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-GM", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "(3, 4)",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre deslocamento e posição final",
+          "diagnosticoPedagogico": "Você usou apenas os valores do movimento (3 para a direita e 4 para cima), como se o robô tivesse saído de (0, 0), mas ele partiu do ponto R em (2, 1).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "B",
+          "texto": "(5, 5)",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "(6, 4)",
+          "ehGabarito": false,
+          "categoriaErro": "Troca dos deslocamentos entre os eixos",
+          "diagnosticoPedagogico": "Você somou 4 no eixo horizontal (2 + 4 = 6) e 3 no vertical (1 + 3 = 4). Lembre-se: direita aumenta x (+3) e cima aumenta y (+4).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "D",
+          "texto": "(5, 4)",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da coordenada vertical inicial",
+          "diagnosticoPedagogico": "Você somou corretamente 2 + 3 = 5 no eixo x, mas esqueceu que o robô já começou em y = 1; ao subir 4 unidades, ele chega em 1 + 4 = 5.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCGM-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela de temperaturas",
+      "suporteMarkdown": "A tabela mostra as temperaturas mínima e máxima registradas em um mesmo dia de outono em quatro cidades brasileiras:\n\n| Cidade | Mínima (°C) | Máxima (°C) |\n|---|---:|---:|\n| Curitiba | 11 °C | 24 °C |\n| Goiânia | 19 °C | 31 °C |\n| Recife | 24 °C | 30 °C |\n| São Paulo | 14 °C | 25 °C |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual dessas cidades apresentou a **maior variação de temperatura** (diferença entre a máxima e a mínima) nesse dia?",
+      "resolucaoComentada": "Calculando a diferença entre a temperatura máxima e a mínima de cada cidade: Curitiba: 24 - 11 = 13 °C; Goiânia: 31 - 19 = 12 °C; Recife: 30 - 24 = 6 °C; São Paulo: 25 - 14 = 11 °C. A maior variação foi em Curitiba (13 °C).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 235,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-GM", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Curitiba",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "Goiânia",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre temperatura máxima e variação",
+          "diagnosticoPedagogico": "Goiânia teve a maior temperatura máxima (31 °C), mas sua variação foi 31 - 19 = 12 °C, menor que a de Curitiba (24 - 11 = 13 °C).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "C",
+          "texto": "Recife",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre temperatura mínima alta e variação",
+          "diagnosticoPedagogico": "Recife teve a temperatura mínima mais quente (24 °C), mas variou apenas 30 - 24 = 6 °C ao longo do dia.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "D",
+          "texto": "São Paulo",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no cálculo da diferença térmica",
+          "diagnosticoPedagogico": "Em São Paulo, a variação foi 25 - 14 = 11 °C, que é menor do que a variação de 13 °C registrada em Curitiba.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCGM-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Termômetro em graus Celsius",
+      "suporteMarkdown": "Na horta da escola, o termômetro da estufa marcava às 8h a temperatura mostrada abaixo. Até as 14h, a temperatura **subiu 11 °C**. Depois, com a chegada de uma chuva forte, a temperatura **caiu 7 °C**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "INSTRUMENTO_MEDIDA",
+        "descricaoAlt": "Termômetro com escala de 10 °C a 40 °C marcando 22 °C.",
+        "instrumento": "TERMOMETRO",
+        "inicio": 10,
+        "fim": 40,
+        "valor": 22,
+        "unidade": "°C"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual temperatura o termômetro passou a marcar depois da chuva?",
+      "resolucaoComentada": "Às 8h, o termômetro marcava 22 °C. Subindo 11 °C até as 14h, chegou a 22 + 11 = 33 °C. Com a queda de 7 °C causada pela chuva, passou para 33 - 7 = 26 °C.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 242,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-GM", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "18 °C",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão do sentido da variação",
+          "diagnosticoPedagogico": "Você diminuiu 4 °C de 22 °C em vez de aumentar. Como a temperatura subiu 11 °C e caiu apenas 7 °C, o resultado final fica 4 °C acima de 22 °C.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "B",
+          "texto": "33 °C",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "33 °C era a temperatura às 14h (22 + 11), antes da chuva. Ainda falta subtrair a queda de 7 °C.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "C",
+          "texto": "26 °C",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "40 °C",
+          "ehGabarito": false,
+          "categoriaErro": "Adição de queda como aumento",
+          "diagnosticoPedagogico": "Você somou todos os números (22 + 11 + 7 = 40), mas o enunciado diz que a temperatura caiu 7 °C com a chuva, exigindo subtração.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCGM-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de preenchimento com cubos unitários",
+      "suporteMarkdown": "Uma caixa de acrílico tem espaço exato para guardar **4 cubos** no comprimento, **3 cubos** na largura e **2 camadas** de altura, usando cubos de **1 cm³**. Lucas já organizou **16 cubos** dentro dessa caixa.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos cubos de 1 cm³ ainda **faltam** para encher completamente essa caixa?",
+      "resolucaoComentada": "Cada camada da caixa comporta 4 × 3 = 12 cubos. Como a caixa tem 2 camadas de altura, sua capacidade total é 2 × 12 = 24 cubos. Como Lucas já colocou 16 cubos, faltam 24 - 16 = 8 cubos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 248,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-GM", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4 cubos",
+          "ehGabarito": false,
+          "categoriaErro": "Consideração de apenas uma camada",
+          "diagnosticoPedagogico": "Você comparou os 16 cubos com apenas uma camada (4 × 3 = 12), esquecendo que a caixa tem 2 camadas de altura (24 cubos no total).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "B",
+          "texto": "8 cubos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "12 cubos",
+          "ehGabarito": false,
+          "categoriaErro": "Cálculo apenas da base",
+          "diagnosticoPedagogico": "12 cubos é o volume de uma camada da caixa (4 × 3 = 12), e não a quantidade que falta após colocar 16 cubos na caixa de 24 cubos.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "D",
+          "texto": "24 cubos",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária no volume total",
+          "diagnosticoPedagogico": "Você calculou corretamente a capacidade total da caixa (4 × 3 × 2 = 24), mas esqueceu de descontar os 16 cubos que Lucas já colocou.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCGM-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Plano cartesiano no 1º quadrante",
+      "suporteMarkdown": "Para planejar um canteiro retangular, uma jardineira marcou três de seus vértices (**A**, **B** e **C**) no 1º quadrante do plano cartesiano abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "PLANO_CARTESIANO",
+        "descricaoAlt": "Primeiro quadrante do plano cartesiano de 0 a 7 em x e de 0 a 6 em y, mostrando os pontos A em (1, 2), B em (6, 2) e C em (6, 5).",
+        "xMin": 0,
+        "xMax": 7,
+        "yMin": 0,
+        "yMax": 6,
+        "passo": 1,
+        "pontos": [
+          { "x": 1, "y": 2, "rotulo": "A" },
+          { "x": 6, "y": 2, "rotulo": "B" },
+          { "x": 6, "y": 5, "rotulo": "C" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Para completar o retângulo **ABCD**, qual deve ser o par ordenado do quarto vértice **D**?",
+      "resolucaoComentada": "O lado AB está na linha horizontal y = 2, indo de x = 1 até x = 6. O lado BC sobe na linha vertical x = 6 até y = 5. Para formar um retângulo, o vértice D precisa estar alinhado verticalmente com A (x = 1) e horizontalmente com C (y = 5). Logo, D = (1, 5).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 268,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-GM", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "(5, 1)",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão das coordenadas (y, x)",
+          "diagnosticoPedagogico": "Você descobriu corretamente os valores 1 e 5, mas inverteu a ordem do par ordenado: no ponto D, x = 1 (alinhado com A) e y = 5 (alinhado com C).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "B",
+          "texto": "(2, 5)",
+          "ehGabarito": false,
+          "categoriaErro": "Uso da coordenada y no lugar de x",
+          "diagnosticoPedagogico": "Você usou a altura y = 2 do ponto A no eixo horizontal. Para ficar reto acima de A(1, 2), o ponto D precisa ter x = 1.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "C",
+          "texto": "(1, 5)",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "(1, 6)",
+          "ehGabarito": false,
+          "categoriaErro": "Uso da coordenada x de C como altura y",
+          "diagnosticoPedagogico": "Você acertou x = 1, mas usou o valor 6 (que é o x de C) na altura. O ponto C está na altura y = 5, então D deve ser (1, 5).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCGM-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Empilhamento de cubos unitários em camadas",
+      "suporteMarkdown": "Os alunos do 5º ano montaram a pilha abaixo usando cubos de **1 cm³** em **3 camadas** apoiadas sem espaços vazios por baixo: a base tem 3 × 2 cubos, a 2ª camada tem 2 × 2 cubos e a 3ª camada tem 2 × 1 cubos. Agora, eles querem encaixar novos cubos até transformar essa pilha em um **bloco retangular fechado** com 3 cubos de comprimento, 2 de largura e 3 de altura.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "SOLIDO_PLANIFICACAO",
+        "descricaoAlt": "Pilha de cubos em 3 camadas: base com 3 por 2 cubos, camada do meio com 2 por 2 cubos e camada do topo com 2 por 1 cubos.",
+        "solido": "PILHA_CUBOS",
+        "mostrarPlanificacao": false,
+        "camadasCubos": [
+          [3, 2],
+          [2, 2],
+          [2, 1]
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos cubos de 1 cm³ ainda **faltam** para completar esse bloco retangular?",
+      "resolucaoComentada": "Primeiro calculamos o volume da pilha já montada: base (3 × 2 = 6) + 2ª camada (2 × 2 = 4) + 3ª camada (2 × 1 = 2) = 12 cubos. O bloco retangular completo de 3 × 2 × 3 tem 3 × 2 × 3 = 18 cubos. Assim, faltam 18 - 12 = 6 cubos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 278,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-GM", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4 cubos",
+          "ehGabarito": false,
+          "categoriaErro": "Análise apenas da última camada",
+          "diagnosticoPedagogico": "4 cubos é o que falta apenas na 3ª camada (6 - 2 = 4). Ainda faltam também 2 cubos para completar a 2ª camada (6 - 4 = 2), somando 6 cubos.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "B",
+          "texto": "9 cubos",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração de cubos ocultos na pilha",
+          "diagnosticoPedagogico": "Você contou apenas os 9 cubos visíveis no desenho (esquecendo os 3 cubos ocultos que sustentam a pilha) e subtraiu 18 - 9 = 9.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "C",
+          "texto": "12 cubos",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária no volume atual",
+          "diagnosticoPedagogico": "12 é o total de cubos que já estão na pilha (6 + 4 + 2). Para achar quantos faltam, subtraia 12 do total do bloco completo (18 - 12 = 6).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-GM"
+        },
+        {
+          "letra": "D",
+          "texto": "6 cubos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCN-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz promocional de papelaria",
+      "suporteMarkdown": "Observe os preços no cartaz da papelaria abaixo. Sofia comprou **3 cadernos brochura**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz da Papelaria Estrela com preços: Caderno brochura R$ 4,50, Caixa de lápis de cor R$ 12,00 e Borracha branca R$ 1,25.",
+        "selo": "VOLTA ÀS AULAS",
+        "titulo": "PAPELARIA ESTRELA",
+        "subtitulo": "Preços por unidade",
+        "destaques": [
+          "Caderno brochura: R$ 4,50",
+          "Caixa de lápis de cor: R$ 12,00",
+          "Borracha branca: R$ 1,25"
+        ],
+        "rodape": "Ofertas válidas enquanto durar o estoque"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quanto Sofia pagou pelos 3 cadernos brochura?",
+      "resolucaoComentada": "Multiplicamos o valor de 1 caderno por 3: 3 × R$ 4,50. Podemos fazer por partes: 3 × R$ 4,00 = R$ 12,00 e 3 × R$ 0,50 = R$ 1,50. Somando, temos R$ 12,00 + R$ 1,50 = R$ 13,50.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 198,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-N", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 13,50",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 12,50",
+          "ehGabarito": false,
+          "categoriaErro": "Multiplicação apenas da parte inteira",
+          "diagnosticoPedagogico": "Você multiplicou apenas os reais (3 × 4 = 12) e repetiu os 50 centavos. Lembre-se de multiplicar os centavos também: 3 × 0,50 = R$ 1,50.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 7,50",
+          "ehGabarito": false,
+          "categoriaErro": "Adição em vez de multiplicação",
+          "diagnosticoPedagogico": "Você somou 3 + 4,50 = 7,50. Como são 3 cadernos de R$ 4,50 cada um, devemos multiplicar 3 × 4,50.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 12,15",
+          "ehGabarito": false,
+          "categoriaErro": "Falta de reagrupamento dos décimos",
+          "diagnosticoPedagogico": "Você fez 3 × 4 = 12 e 3 × 5 = 15, escrevendo 12,15. Porém, 3 × 50 centavos dá 150 centavos, que vale R$ 1,50, elevando o total para R$ 13,50.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCN-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Representação visual de frações em barras",
+      "suporteMarkdown": "Lucas e Bia ganharam duas barras de chocolate do mesmo tamanho. A parte azul mostra exatamente o pedaço que cada um comeu.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Duas barras do mesmo tamanho: Barra de Lucas dividida em 2 partes com 1 pintada e Barra de Bia dividida em 8 partes com 4 pintadas, ocupando a mesma extensão.",
+        "formato": "BARRA",
+        "figuras": [
+          { "denominador": 2, "numerador": 1, "legenda": "Barra de Lucas" },
+          { "denominador": 8, "numerador": 4, "legenda": "Barra de Bia" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "As barras mostram que a fração **1/2** é equivalente a qual fração?",
+      "resolucaoComentada": "Na barra de Bia, o chocolate inteiro foi dividido em 8 partes iguais e 4 delas estão pintadas, formando a fração 4/8. Multiplicando numerador e denominador de 1/2 por 4, confirmamos que 1/2 = 4/8.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 204,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-N", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1/8",
+          "ehGabarito": false,
+          "categoriaErro": "Alteração apenas do denominador",
+          "diagnosticoPedagogico": "Você trocou o denominador para 8, mas manteve o numerador 1. Na barra de Bia, há 4 pedaços pintados de um total de 8 (4/8).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "B",
+          "texto": "4/4",
+          "ehGabarito": false,
+          "categoriaErro": "Relação parte pintada por parte branca",
+          "diagnosticoPedagogico": "Você colocou as 4 partes pintadas sobre as 4 partes em branco. O denominador deve representar o total de partes da barra inteira (8).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "C",
+          "texto": "2/8",
+          "ehGabarito": false,
+          "categoriaErro": "Fator de equivalência desigual",
+          "diagnosticoPedagogico": "Para 8 partes, a metade corresponde a 4 partes pintadas, e não 2. Conte os quadradinhos azuis na Barra de Bia: são 4 de 8.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "D",
+          "texto": "4/8",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCN-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Representação visual de fração maior que um inteiro",
+      "suporteMarkdown": "Em uma pizzaria, cada pizza inteira é cortada em **4 fatias iguais**. A parte azul na figura mostra todas as fatias servidas em uma mesa.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Duas pizzas divididas em 4 fatias iguais cada uma: a Pizza 1 tem todas as 4 fatias pintadas e a Pizza 2 tem 1 fatia pintada.",
+        "formato": "PIZZA",
+        "figuras": [
+          { "denominador": 4, "numerador": 4, "legenda": "Pizza 1" },
+          { "denominador": 4, "numerador": 1, "legenda": "Pizza 2" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual fração representa a quantidade total de pizza servida nessa mesa?",
+      "resolucaoComentada": "Cada pizza inteira está dividida em 4 fatias iguais, portanto o denominador é 4. Contando todas as fatias pintadas nas duas pizzas, temos 4 + 1 = 5 fatias. Logo, a fração total é 5/4.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 212,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-N", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5/8",
+          "ehGabarito": false,
+          "categoriaErro": "Soma dos denominadores dos inteiros",
+          "diagnosticoPedagogico": "Cuidado com esse erro muito comum! O denominador indica em quantas partes UM inteiro (uma pizza) foi dividido (4), e não a soma das fatias das duas pizzas (8).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "B",
+          "texto": "5/4",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "4/5",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de numerador e denominador",
+          "diagnosticoPedagogico": "Você inverteu os termos da fração. Quando temos mais de uma pizza inteira, o numerador (5 fatias servidas) fica maior que o denominador (4 fatias por pizza).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "D",
+          "texto": "1/4",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração da parte inteira",
+          "diagnosticoPedagogico": "1/4 representa apenas a parte servida da Pizza 2. Precisamos incluir também as 4 fatias da Pizza 1, totalizando 5/4.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCN-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Representação visual de frações equivalentes",
+      "suporteMarkdown": "Na aula de Arte, a professora pintou partes equivalentes de duas tiras de papel de mesmo comprimento, como mostra a figura.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Duas tiras retangulares de mesmo comprimento: Tira 1 dividida em 3 partes com 2 pintadas e Tira 2 dividida em 6 partes com 4 pintadas.",
+        "formato": "BARRA",
+        "figuras": [
+          { "denominador": 3, "numerador": 2, "legenda": "Tira 1" },
+          { "denominador": 6, "numerador": 4, "legenda": "Tira 2" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Observando as duas tiras, a fração **2/3** é equivalente a qual fração?",
+      "resolucaoComentada": "A Tira 2 foi dividida em 6 partes iguais e 4 delas estão coloridas, formando a fração 4/6. Conferindo numericamente, multiplicamos numerador e denominador de 2/3 por 2: (2 × 2)/(3 × 2) = 4/6.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 224,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-N", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2/6",
+          "ehGabarito": false,
+          "categoriaErro": "Multiplicação apenas do denominador",
+          "diagnosticoPedagogico": "Você dobrou o denominador (de 3 para 6), mas esqueceu de dobrar também o numerador (2 × 2 = 4).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "B",
+          "texto": "4/3",
+          "ehGabarito": false,
+          "categoriaErro": "Multiplicação apenas do numerador",
+          "diagnosticoPedagogico": "Você dobrou o numerador (de 2 para 4), mas manteve o denominador 3. Na Tira 2, o inteiro foi dividido em 6 partes iguais.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "C",
+          "texto": "4/6",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "4/2",
+          "ehGabarito": false,
+          "categoriaErro": "Uso das partes brancas como denominador",
+          "diagnosticoPedagogico": "Você colocou as 2 partes sem pintar no denominador. O denominador sempre indica o total de partes iguais da tira inteira (6).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCN-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema com medidas decimais",
+      "suporteMarkdown": "Uma costureira comprou uma fita de cetim com **7,2 metros** de comprimento e a cortou em **3 pedaços** exatamente iguais para fazer laços.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o comprimento de cada pedaço de fita?",
+      "resolucaoComentada": "Dividimos 7,2 por 3. Pensando em décimos, 7,2 m equivale a 72 décimos de metro; dividindo 72 por 3, obtemos 24 décimos, isto é, 2,4 metros. Conferindo: 3 × 2,4 = 7,2 m.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 232,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-N", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2,4 m",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "2,1 m",
+          "ehGabarito": false,
+          "categoriaErro": "Uso direto do resto após a vírgula",
+          "diagnosticoPedagogico": "Você fez 7 ÷ 3 = 2 com resto 1 e colocou o resto 1 após a vírgula. É preciso transformar esse 1 inteiro em 10 décimos, somar aos 2 décimos (12 décimos) e dividir por 3, obtendo 4 décimos (2,4).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "C",
+          "texto": "2,2 m",
+          "ehGabarito": false,
+          "categoriaErro": "Repetição da casa decimal sem dividir o resto",
+          "diagnosticoPedagogico": "Você dividiu apenas a parte inteira (7 ÷ 3 = 2) e repetiu o algarismo 2 depois da vírgula, sem dividir o resto 1,2 por 3.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "D",
+          "texto": "24 m",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da vírgula no quociente",
+          "diagnosticoPedagogico": "Você acertou a conta 72 ÷ 3 = 24, mas esqueceu de colocar a vírgula dos décimos. Cada pedaço não pode ser maior que a fita inteira de 7,2 m.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCN-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Representação visual de frações equivalentes em círculos",
+      "suporteMarkdown": "Duas tortas salgadas do mesmo tamanho foram cortadas em fatias iguais na padaria: a de frango em 4 fatias e a de queijo em 8 fatias. As partes pintadas de azul mostram o que já foi vendido de cada torta.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Duas tortas circulares iguais: Torta de frango dividida em 4 fatias com 3 pintadas e Torta de queijo dividida em 8 fatias com 6 pintadas.",
+        "formato": "PIZZA",
+        "figuras": [
+          { "denominador": 4, "numerador": 3, "legenda": "Torta de frango" },
+          { "denominador": 8, "numerador": 6, "legenda": "Torta de queijo" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "As duas tortas tiveram a mesma fração vendida. Qual fração equivalente a **3/4** representa a parte vendida da torta de queijo?",
+      "resolucaoComentada": "Na torta de queijo, o inteiro foi cortado em 8 fatias iguais e 6 delas foram pintadas, correspondendo à fração 6/8. Multiplicando numerador e denominador de 3/4 por 2, comprovamos que 3/4 = 6/8.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 212,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-N", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3/8",
+          "ehGabarito": false,
+          "categoriaErro": "Multiplicação apenas do denominador",
+          "diagnosticoPedagogico": "Você dobrou apenas o número total de fatias (4 para 8), mas esqueceu de dobrar também as fatias vendidas (3 para 6).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "B",
+          "texto": "6/4",
+          "ehGabarito": false,
+          "categoriaErro": "Multiplicação apenas do numerador",
+          "diagnosticoPedagogico": "Você contou corretamente as 6 fatias vendidas, mas manteve o denominador 4 da primeira torta em vez das 8 fatias da torta de queijo.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "C",
+          "texto": "2/8",
+          "ehGabarito": false,
+          "categoriaErro": "Contagem da parte complementar",
+          "diagnosticoPedagogico": "2/8 representa as 2 fatias que sobraram sem vender na torta de queijo. A pergunta pede a parte vendida (pintada), que é 6/8.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "D",
+          "texto": "6/8",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCN-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de feira livre",
+      "suporteMarkdown": "Observe as massas das embalagens vendidas na feira do bairro. Dona Helena comprou **4 sacos de laranjas** para fazer suco para a família.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz do Sacolão do Bairro com embalagens: Saco de laranjas 1,5 kg, Bandeja de morangos 0,5 kg e Caixa de tomates 2,5 kg.",
+        "selo": "FEIRA DA PRAÇA",
+        "titulo": "SACOLÃO DO BAIRRO",
+        "subtitulo": "Peso de cada embalagem",
+        "destaques": [
+          "Saco de laranjas: 1,5 kg",
+          "Bandeja de morangos: 0,5 kg",
+          "Caixa de tomates: 2,5 kg"
+        ],
+        "rodape": "Frutas frescas colhidas hoje"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos quilogramas de laranjas Dona Helena comprou ao todo?",
+      "resolucaoComentada": "Multiplicamos a massa de 1 saco por 4: 4 × 1,5 kg. Fazendo por partes: 4 × 1 kg = 4 kg e 4 × 0,5 kg = 2 kg. Somando, obtemos 4 + 2 = 6 kg.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 220,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-N", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4,5 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Multiplicação apenas da parte inteira",
+          "diagnosticoPedagogico": "Você multiplicou apenas o 1 kg por 4 e manteve o 0,5 kg. Lembre-se de multiplicar o meio quilo também: 4 × 0,5 kg = 2 kg.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "B",
+          "texto": "6 kg",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "5,5 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Adição em vez de multiplicação",
+          "diagnosticoPedagogico": "Você somou 4 + 1,5 = 5,5. Como são 4 sacos iguais de 1,5 kg cada, precisamos multiplicar 4 × 1,5.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "D",
+          "texto": "60 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da vírgula no produto",
+          "diagnosticoPedagogico": "Você multiplicou 4 × 15 = 60, mas esqueceu de reposicionar a vírgula de uma casa decimal, obtendo 6,0 kg.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCN-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Representação visual de fração imprópria",
+      "suporteMarkdown": "Para preparar vários bolos de cenoura, Rafael usou barras de manteiga idênticas, cada uma dividida em **3 partes iguais**. A figura mostra em azul toda a quantidade de manteiga utilizada.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Três barras iguais divididas em 3 partes cada: Barra 1 com 3 partes pintadas, Barra 2 com 3 partes pintadas e Barra 3 com 1 parte pintada.",
+        "formato": "BARRA",
+        "figuras": [
+          { "denominador": 3, "numerador": 3, "legenda": "Barra 1" },
+          { "denominador": 3, "numerador": 3, "legenda": "Barra 2" },
+          { "denominador": 3, "numerador": 1, "legenda": "Barra 3" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual fração representa o total de manteiga utilizado por Rafael?",
+      "resolucaoComentada": "Cada barra inteira está dividida em 3 partes iguais, logo o denominador é 3. Somando todas as partes pintadas nas três barras, temos 3 + 3 + 1 = 7 partes. A fração total é 7/3.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 235,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-N", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "7/9",
+          "ehGabarito": false,
+          "categoriaErro": "Soma dos denominadores dos inteiros",
+          "diagnosticoPedagogico": "Você somou todas as divisões das 3 barras (3 + 3 + 3 = 9) no denominador. Lembre-se de que o denominador mostra em quantas partes apenas UMA barra inteira foi dividida (3).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "B",
+          "texto": "3/7",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de numerador e denominador",
+          "diagnosticoPedagogico": "Você inverteu o numerador e o denominador. Como foram usadas mais de duas barras inteiras, o numerador (7) é maior que o denominador (3).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "C",
+          "texto": "7/3",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "1/3",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração das barras inteiras",
+          "diagnosticoPedagogico": "1/3 corresponde apenas à fração da Barra 3. É necessário somar também as 6 partes das duas primeiras barras inteiras (7/3).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCN-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema sobre equivalência de frações",
+      "suporteMarkdown": "Em uma votação no 5º ano, **3/5** dos estudantes escolheram vôlei como esporte favorito. A professora pediu à turma que escrevesse uma fração equivalente a **3/5** com denominador igual a **20**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual número deve ficar no **numerador** dessa fração equivalente?",
+      "resolucaoComentada": "Para transformar o denominador 5 em 20, multiplicamos por 4 (pois 5 × 4 = 20). Para manter a fração equivalente, devemos multiplicar o numerador pelo mesmo número: 3 × 4 = 12. Assim, 3/5 = 12/20.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 244,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-N", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "12",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "18",
+          "ehGabarito": false,
+          "categoriaErro": "Estratégia aditiva na equivalência",
+          "diagnosticoPedagogico": "Você somou 15 ao 5 para chegar a 20 e somou 15 ao 3 (3 + 15 = 18). Frações equivalentes são obtidas multiplicando (ou dividindo) numerador e denominador pelo mesmo número, e não somando.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "C",
+          "texto": "7",
+          "ehGabarito": false,
+          "categoriaErro": "Soma do fator multiplicativo ao numerador",
+          "diagnosticoPedagogico": "Você percebeu que 5 × 4 = 20, mas somou 4 ao numerador (3 + 4 = 7) em vez de multiplicar (3 × 4 = 12).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "D",
+          "texto": "15",
+          "ehGabarito": false,
+          "categoriaErro": "Multiplicação pelo denominador original",
+          "diagnosticoPedagogico": "Você multiplicou 3 × 5 = 15. O fator que transforma 5 em 20 é 4, então o cálculo correto é 3 × 4 = 12.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCN-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de divisão com quociente decimal",
+      "suporteMarkdown": "Para o piquenique da escola, foram preparados **15 litros** de suco de caju, que serão distribuídos igualmente em **4 garrafas** térmicas.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos litros de suco ficarão em cada garrafa?",
+      "resolucaoComentada": "Dividimos 15 por 4: 12 ÷ 4 = 3 litros inteiros para cada garrafa, sobrando 3 litros. Dividindo esses 3 litros restantes por 4 (3,00 ÷ 4 = 0,75), cada garrafa recebe mais 0,75 L. Ao todo, cada garrafa terá 3 + 0,75 = 3,75 L.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 250,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-N", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3,3 L",
+          "ehGabarito": false,
+          "categoriaErro": "Colocação direta do resto após a vírgula",
+          "diagnosticoPedagogico": "Você fez 15 ÷ 4 = 3 com resto 3 e colocou o resto 3 direto após a vírgula. É preciso dividir os 3 litros restantes por 4: 3 ÷ 4 = 0,75, resultando em 3,75 L.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "B",
+          "texto": "3,5 L",
+          "ehGabarito": false,
+          "categoriaErro": "Associação automática de resto a 0,5",
+          "diagnosticoPedagogico": "3,5 L corresponderia a um resto de 2 litros dividido por 4 (2 ÷ 4 = 0,5). Como sobraram 3 litros, 3 ÷ 4 = 0,75 L.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "C",
+          "texto": "3,25 L",
+          "ehGabarito": false,
+          "categoriaErro": "Divisão de apenas 1 unidade do resto",
+          "diagnosticoPedagogico": "0,25 L é o resultado de 1 ÷ 4, mas na divisão de 15 por 4 sobram 3 litros (e não 1), dando 3 × 0,25 = 0,75 L.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "D",
+          "texto": "3,75 L",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCN-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Representação visual de número misto",
+      "suporteMarkdown": "Na festa junina da escola, cada bolo redondo de fubá foi cortado em **6 fatias iguais**. A parte azul mostra toda a quantidade de bolo vendida na primeira hora da festa, que corresponde à fração **11/6**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Dois bolos redondos divididos em 6 fatias iguais cada: Bolo 1 com todas as 6 fatias pintadas e Bolo 2 com 5 fatias pintadas.",
+        "formato": "PIZZA",
+        "figuras": [
+          { "denominador": 6, "numerador": 6, "legenda": "Bolo 1" },
+          { "denominador": 6, "numerador": 5, "legenda": "Bolo 2" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Como podemos escrever a quantidade **11/6** na forma de **número misto**?",
+      "resolucaoComentada": "Na figura, vemos 1 bolo inteiro pintado (6/6) e mais 5 fatias de 6 no segundo bolo (5/6). Também podemos dividir 11 por 6: dá 1 inteiro e sobram 5 sextos. Portanto, 11/6 equivale a 1 inteiro e 5/6.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 258,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-N", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1 inteiro e 1/6",
+          "ehGabarito": false,
+          "categoriaErro": "Contagem da parte não vendida",
+          "diagnosticoPedagogico": "1/6 representa a fatia que sobrou em branco no Bolo 2. Como foram vendidas 5 fatias do segundo bolo, a resposta é 1 inteiro e 5/6.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "B",
+          "texto": "1 inteiro e 5/6",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "2 inteiros e 5/6",
+          "ehGabarito": false,
+          "categoriaErro": "Contagem da figura parcial como inteira",
+          "diagnosticoPedagogico": "Embora existam 2 bolos desenhados, apenas 1 bolo foi vendido inteiro; do segundo bolo, foram vendidas 5 das 6 fatias.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "D",
+          "texto": "1 inteiro e 5/12",
+          "ehGabarito": false,
+          "categoriaErro": "Soma dos denominadores dos dois bolos",
+          "diagnosticoPedagogico": "Você somou as fatias dos dois bolos (6 + 6 = 12) no denominador. Cada bolo inteiro tem 6 fatias, então a fração é 5/6.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCN-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Lista de frações em situação-problema",
+      "suporteMarkdown": "Quatro estudantes do 5º ano estão lendo o mesmo livro de aventuras. Veja a fração do livro que cada um já leu nesta semana:\n\n- **Ana:** 2/3 do livro\n- **Bruno:** 4/6 do livro\n- **Carla:** 3/6 do livro\n- **Diego:** 2/6 do livro",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quais dois estudantes leram **exatamente a mesma quantidade** do livro?",
+      "resolucaoComentada": "Para comparar 2/3 com as frações de denominador 6, multiplicamos numerador e denominador de 2/3 por 2: (2 × 2)/(3 × 2) = 4/6. Assim, Ana (2/3) e Bruno (4/6) leram exatamente a mesma fração do livro.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 264,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-N", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Ana e Bruno",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "Ana e Diego",
+          "ehGabarito": false,
+          "categoriaErro": "Comparação apenas pelos numeradores",
+          "diagnosticoPedagogico": "Apesar de 2/3 e 2/6 terem o mesmo numerador 2, seus denominadores são diferentes: 2/3 equivale a 4/6, que é o dobro de 2/6.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "C",
+          "texto": "Ana e Carla",
+          "ehGabarito": false,
+          "categoriaErro": "Equivalência incorreta de 2/3",
+          "diagnosticoPedagogico": "3/6 corresponde à metade (1/2) do livro, enquanto 2/3 equivale a 4/6, que é mais da metade.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "D",
+          "texto": "Bruno e Carla",
+          "ehGabarito": false,
+          "categoriaErro": "Associação por denominador igual",
+          "diagnosticoPedagogico": "Bruno (4/6) e Carla (3/6) têm o mesmo denominador, mas numeradores diferentes, logo não leram a mesma quantidade.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCN-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de cardápio escolar",
+      "suporteMarkdown": "Observe os preços no cartaz da cantina da escola. Para comemorar o encerramento de um trabalho em grupo, **5 colegas** compraram juntos **6 sucos naturais** e dividiram o valor total igualmente entre eles.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz da Cantina Escolar com preços por unidade: Suco natural R$ 3,75, Sanduíche natural R$ 6,50 e Salada de frutas R$ 5,25.",
+        "selo": "CARDÁPIO DO DIA",
+        "titulo": "CANTINA ESCOLAR",
+        "subtitulo": "Preços por unidade",
+        "destaques": [
+          "Suco natural: R$ 3,75",
+          "Sanduíche natural: R$ 6,50",
+          "Salada de frutas: R$ 5,25"
+        ],
+        "rodape": "Alimentação saudável todos os dias"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quanto cada um dos 5 colegas pagou nessa compra?",
+      "resolucaoComentada": "Primeiro, calculamos o custo dos 6 sucos naturais: 6 × R$ 3,75. Fazendo por partes: 6 × R$ 3,00 = R$ 18,00 e 6 × R$ 0,75 = R$ 4,50; logo, o total foi R$ 18,00 + R$ 4,50 = R$ 22,50. Depois, dividimos R$ 22,50 igualmente entre 5 colegas: R$ 20,00 ÷ 5 = R$ 4,00 e R$ 2,50 ÷ 5 = R$ 0,50, totalizando R$ 4,50 para cada colega.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 282,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-N", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 4,25",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no resto da divisão decimal",
+          "diagnosticoPedagogico": "Você acertou a parte inteira (20 ÷ 5 = 4), mas errou ao dividir o restante (R$ 2,50 ÷ 5 = R$ 0,50, e não R$ 0,25).",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 3,75",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura do valor unitário sem operar",
+          "diagnosticoPedagogico": "R$ 3,75 é o preço de apenas 1 suco. Como os 5 colegas compraram 6 sucos juntos, cada um pagou um pouco mais que o preço de 1 suco.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 4,50",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 22,50",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária antes da divisão",
+          "diagnosticoPedagogico": "Você calculou corretamente o valor total dos 6 sucos (6 × 3,75 = R$ 22,50), mas ainda faltou dividir esse total igualmente entre os 5 colegas.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-BNCCN-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Representação visual de fração imprópria e equivalência",
+      "suporteMarkdown": "A figura abaixo mostra três barras do mesmo tamanho, cada uma dividida em **4 partes iguais**. A parte pintada de azul representa ao todo a fração **10/4**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Três barras iguais divididas em 4 partes cada: Barra 1 com 4 partes pintadas, Barra 2 com 4 partes pintadas e Barra 3 com 2 partes pintadas.",
+        "formato": "BARRA",
+        "figuras": [
+          { "denominador": 4, "numerador": 4, "legenda": "Barra 1" },
+          { "denominador": 4, "numerador": 4, "legenda": "Barra 2" },
+          { "denominador": 4, "numerador": 2, "legenda": "Barra 3" }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual das frações abaixo é **equivalente** à fração **10/4** representada na figura?",
+      "resolucaoComentada": "Para encontrar uma fração equivalente a 10/4, podemos dividir o numerador e o denominador por 2: (10 ÷ 2)/(4 ÷ 2) = 5/2. Observando a figura, também vemos 2 barras inteiras (4 metades) mais metade da terceira barra (1 metade), somando 5 metades, ou seja, 5/2.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 292,
+      "aParam": 1.4,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-MT5-N", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10/12",
+          "ehGabarito": false,
+          "categoriaErro": "Soma dos denominadores das figuras",
+          "diagnosticoPedagogico": "10/12 é menor que 1 inteiro, enquanto a figura mostra mais de 2 barras inteiras! Não some os denominadores das três barras: cada inteiro tem 4 partes.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "B",
+          "texto": "5/4",
+          "ehGabarito": false,
+          "categoriaErro": "Simplificação apenas do numerador",
+          "diagnosticoPedagogico": "Você dividiu apenas o numerador 10 por 2, obtendo 5, mas esqueceu de dividir o denominador 4 também por 2.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "C",
+          "texto": "10/2",
+          "ehGabarito": false,
+          "categoriaErro": "Simplificação apenas do denominador",
+          "diagnosticoPedagogico": "Você dividiu o denominador 4 por 2, mas manteve o numerador 10. Lembre-se de aplicar a mesma divisão em cima e embaixo: 10 ÷ 2 = 5 e 4 ÷ 2 = 2.",
+          "habilidadeRevisarCodigo": "BNCC-MT5-N"
+        },
+        {
+          "letra": "D",
+          "texto": "5/2",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    }
+  ]
+}

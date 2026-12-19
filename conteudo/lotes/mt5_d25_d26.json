@@ -1,0 +1,1751 @@
+{
+  "versaoContrato": "1.0",
+  "itens": [
+    {
+      "codigoExterno": "SAEB-MT5-D25-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Ilustração de instrumento de medida (régua)",
+      "suporteMarkdown": "Na aula de Artes, Ana mediu uma fita vermelha usando a régua abaixo. Em seguida, ela colou na ponta dessa fita outra fita amarela medindo **4,3 cm**, sem sobrepor as pontas.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "INSTRUMENTO_MEDIDA",
+        "descricaoAlt": "Régua numerada de 0 a 15 centímetros mostrando uma fita vermelha alinhada do 0 até a marca de 8,5 cm.",
+        "instrumento": "REGUA",
+        "inicio": 0,
+        "fim": 15,
+        "valor": 8.5,
+        "unidade": "cm",
+        "rotuloObjeto": "Fita (8,5 cm)"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual passou a ser o comprimento total da fita montada por Ana?",
+      "resolucaoComentada": "Para encontrar o comprimento total, somamos as medidas das duas fitas alinhando vírgula sob vírgula: 8,5 + 4,3. Nos décimos, 5 + 3 = 8; nas unidades, 8 + 4 = 12. Logo, o comprimento total é 12,8 cm.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 180,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D25", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4,2 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Operação inversa",
+          "diagnosticoPedagogico": "Você subtraiu as medidas (8,5 - 4,3 = 4,2), mas como as fitas foram coladas uma na ponta da outra, precisamos somar os comprimentos.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "B",
+          "texto": "12,8 cm",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "13,8 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Reagrupamento indevido",
+          "diagnosticoPedagogico": "A soma dos décimos (5 + 3 = 8) não chegou a 10, portanto não devemos acrescentar 1 unidade à soma 8 + 4 = 12.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "D",
+          "texto": "128 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da vírgula",
+          "diagnosticoPedagogico": "Você somou os algarismos corretamente (85 + 43 = 128), mas esqueceu de manter a vírgula separando a casa dos décimos: 12,8 cm.",
+          "habilidadeRevisarCodigo": "D25"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D25-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "No sábado de manhã, Pedro pedalou **3,6 km** de sua casa até o parque e depois pedalou mais **2,7 km** do parque até a casa de sua avó.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos quilômetros Pedro pedalou ao todo nesse percurso?",
+      "resolucaoComentada": "Alinhando vírgula sob vírgula, calculamos 3,6 + 2,7. Nos décimos, 6 + 7 = 13 décimos, que equivalem a 1 unidade e 3 décimos (fica 3 e vai 1). Nas unidades, 3 + 2 + 1 = 6. Portanto, Pedro pedalou 6,3 km.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 190,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D25", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "6,3 km",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "5,13 km",
+          "ehGabarito": false,
+          "categoriaErro": "Ausência de reagrupamento decimal",
+          "diagnosticoPedagogico": "Você somou 3 + 2 = 5 e escreveu 6 + 7 = 13 depois da vírgula. Lembre-se de que 10 décimos formam 1 unidade inteira, então 5 + 1,3 = 6,3 km.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "C",
+          "texto": "5,3 km",
+          "ehGabarito": false,
+          "categoriaErro": "Esquecimento do reagrupamento",
+          "diagnosticoPedagogico": "Ao somar 6 + 7 = 13 décimos, você deixou o 3 nos décimos, mas esqueceu de somar 1 unidade inteira ao 3 + 2.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "D",
+          "texto": "0,9 km",
+          "ehGabarito": false,
+          "categoriaErro": "Operação inversa",
+          "diagnosticoPedagogico": "Você calculou a diferença entre os dois trechos (3,6 - 2,7 = 0,9), mas o problema pede o total percorrido ao juntar os dois trajetos.",
+          "habilidadeRevisarCodigo": "D25"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D25-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de placar esportivo",
+      "suporteMarkdown": "Observe o placar com as três melhores marcas da prova de salto em distância da gincana escolar.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Placar da Gincana Escolar de Salto em Distância do 5º ano: 1º lugar Cauã com 3,85 m, 2º lugar Sofia com 3,42 m e 3º lugar Bruno com 3,10 m.",
+        "selo": "GINCANA ESCOLAR",
+        "titulo": "SALTO EM DISTÂNCIA — 5º ANO",
+        "subtitulo": "Melhores marcas registradas",
+        "destaques": [
+          "1º lugar — Cauã: 3,85 m",
+          "2º lugar — Sofia: 3,42 m",
+          "3º lugar — Bruno: 3,10 m"
+        ],
+        "rodape": "Quadra Poliesportiva"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos metros **Cauã** saltou a mais que **Sofia**?",
+      "resolucaoComentada": "Para saber quanto Cauã saltou a mais que Sofia, calculamos a diferença entre as duas marcas alinhando vírgula sob vírgula: 3,85 - 3,42. Nos centésimos, 5 - 2 = 3; nos décimos, 8 - 4 = 4; nas unidades, 3 - 3 = 0. A diferença é 0,43 m.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 198,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D25", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "7,27 m",
+          "ehGabarito": false,
+          "categoriaErro": "Operação inversa",
+          "diagnosticoPedagogico": "Você somou as marcas de Cauã e Sofia (3,85 + 3,42 = 7,27), mas a expressão 'a mais que' indica uma comparação por subtração.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "B",
+          "texto": "0,75 m",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura de dado errado",
+          "diagnosticoPedagogico": "Você calculou a diferença entre Cauã e Bruno (3,85 - 3,10 = 0,75), mas a pergunta compara Cauã com Sofia (3,42 m).",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "C",
+          "texto": "0,32 m",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura de dado errado",
+          "diagnosticoPedagogico": "Você comparou as marcas de Sofia e Bruno (3,42 - 3,10 = 0,32), em vez de comparar Cauã (3,85 m) com Sofia (3,42 m).",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "D",
+          "texto": "0,43 m",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D25-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Ilustração de instrumento de medida (termômetro)",
+      "suporteMarkdown": "Quando chegou ao posto de saúde, Mariana estava com febre, conforme indica o termômetro abaixo. Depois de tomar um remédio e descansar, sua temperatura baixou **1,65 °C**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "INSTRUMENTO_MEDIDA",
+        "descricaoAlt": "Termômetro clínico com escala de 34 °C a 40 °C indicando a temperatura de 38,4 °C.",
+        "instrumento": "TERMOMETRO",
+        "inicio": 34,
+        "fim": 40,
+        "valor": 38.4,
+        "unidade": "°C"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual foi a temperatura de Mariana depois que a febre baixou?",
+      "resolucaoComentada": "Igualamos o número de casas decimais escrevendo 38,4 como 38,40 e subtraímos 1,65 alinhando vírgula sob vírgula: 38,40 - 1,65. Nos centésimos, trocamos 1 décimo por 10 centésimos: 10 - 5 = 5 (o 4 vira 3). Nos décimos, trocamos 1 unidade por 10 décimos: 13 - 6 = 7 (o 8 vira 7). Nas unidades, 7 - 1 = 6; nas dezenas, 3. A temperatura passou a ser 36,75 °C.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 210,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D25", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "40,05 °C",
+          "ehGabarito": false,
+          "categoriaErro": "Operação inversa",
+          "diagnosticoPedagogico": "Você somou 38,40 + 1,65 = 40,05, mas o enunciado diz que a temperatura baixou, então é preciso subtrair.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "B",
+          "texto": "36,85 °C",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no reagrupamento dos décimos",
+          "diagnosticoPedagogico": "Você completou com zero e fez 10 - 5 = 5, mas esqueceu de diminuir o 4 para 3 nos décimos, calculando 14 - 6 = 8.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "C",
+          "texto": "36,75 °C",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "37,25 °C",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão dos algarismos na subtração",
+          "diagnosticoPedagogico": "Você subtraiu o algarismo menor do maior em cada coluna (6 - 4 = 2 e desceu o 5) em vez de completar 38,40 e fazer as trocas.",
+          "habilidadeRevisarCodigo": "D25"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D25-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Para preparar o lanche da turma, a merendeira colocou **2,5 litros** de água e **0,75 litro** de polpa de maracujá em uma jarra grande.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos litros de suco havia na jarra ao todo?",
+      "resolucaoComentada": "Igualamos as casas decimais escrevendo 2,5 como 2,50 e somamos alinhando vírgula sob vírgula: 2,50 + 0,75. Nos centésimos, 0 + 5 = 5; nos décimos, 5 + 7 = 12 (fica 2 e vai 1); nas unidades, 2 + 0 + 1 = 3. Portanto, havia 3,25 litros de suco.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 220,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D25", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3,25 litros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "1,00 litro",
+          "ehGabarito": false,
+          "categoriaErro": "Alinhamento pela direita",
+          "diagnosticoPedagogico": "Você alinhou os números pela direita (somando 25 + 75 = 100) em vez de alinhar vírgula sob vírgula: 2,50 + 0,75 = 3,25.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "C",
+          "texto": "2,25 litros",
+          "ehGabarito": false,
+          "categoriaErro": "Esquecimento do reagrupamento",
+          "diagnosticoPedagogico": "Ao somar 5 + 7 = 12 décimos, você deixou o 2 nos décimos, mas esqueceu de somar 1 unidade inteira ao 2.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "D",
+          "texto": "1,75 litro",
+          "ehGabarito": false,
+          "categoriaErro": "Operação inversa",
+          "diagnosticoPedagogico": "Você subtraiu 2,50 - 0,75 = 1,75 em vez de somar a água e a polpa colocadas na jarra.",
+          "habilidadeRevisarCodigo": "D25"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D25-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela de medidas",
+      "suporteMarkdown": "Os alunos do 5º ano mediram a altura de três mudas de ipê plantadas no jardim da escola e registraram os resultados na tabela abaixo.\n\n| Muda | Altura (m) |\n|---|---|\n| Ipê-amarelo | 1,45 |\n| Ipê-roxo | 1,28 |\n| Ipê-branco | 1,62 |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a soma das alturas das mudas de **ipê-amarelo** e **ipê-branco**?",
+      "resolucaoComentada": "Lendo os valores da tabela, o ipê-amarelo mede 1,45 m e o ipê-branco mede 1,62 m. Somando vírgula sob vírgula: 1,45 + 1,62. Nos centésimos, 5 + 2 = 7; nos décimos, 4 + 6 = 10 (fica 0 e vai 1); nas unidades, 1 + 1 + 1 = 3. A soma das alturas é 3,07 m.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 196,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D25", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2,73 m",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura de linha errada na tabela",
+          "diagnosticoPedagogico": "Você somou as alturas do ipê-amarelo e do ipê-roxo (1,45 + 1,28 = 2,73), mas o enunciado pediu ipê-amarelo e ipê-branco.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "B",
+          "texto": "2,07 m",
+          "ehGabarito": false,
+          "categoriaErro": "Esquecimento do reagrupamento",
+          "diagnosticoPedagogico": "Na casa dos décimos, 4 + 6 = 10 forma 1 unidade inteira que precisa ser somada a 1 + 1, resultando em 3,07 m.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "C",
+          "texto": "3,07 m",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "2,90 m",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura de linha errada na tabela",
+          "diagnosticoPedagogico": "Você somou o ipê-roxo e o ipê-branco (1,28 + 1,62 = 2,90), em vez do ipê-amarelo (1,45 m) com o ipê-branco.",
+          "habilidadeRevisarCodigo": "D25"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D25-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Ilustração de instrumento de medida (balança)",
+      "suporteMarkdown": "A balança de dois pratos abaixo está em perfeito equilíbrio. No prato esquerdo há um saco de feijão de **1,5 kg** junto com uma abóbora (representada por **?**), e no prato direito há um peso total de **4,2 kg**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "INSTRUMENTO_MEDIDA",
+        "descricaoAlt": "Balança de dois pratos em equilíbrio com 1,5 kg + ? no prato esquerdo e 4,2 kg no prato direito.",
+        "instrumento": "BALANCA",
+        "ladoEsquerdo": "1,5 kg + ?",
+        "ladoDireito": "4,2 kg"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos quilogramas pesa a abóbora?",
+      "resolucaoComentada": "Como a balança está em equilíbrio, a massa do prato esquerdo é igual à do prato direito: 1,5 + massa da abóbora = 4,2. Fazemos a subtração 4,2 - 1,5. Trocando 1 unidade por 10 décimos, temos 12 - 5 = 7 décimos, e 3 - 1 = 2 unidades. A abóbora pesa 2,7 kg.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 205,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D25", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5,7 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Operação inversa",
+          "diagnosticoPedagogico": "Você somou 4,2 + 1,5 = 5,7, mas 4,2 kg já é o peso total do feijão junto com a abóbora; para descobrir o peso só da abóbora, devemos subtrair.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "B",
+          "texto": "2,7 kg",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "3,3 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão dos algarismos na subtração",
+          "diagnosticoPedagogico": "Nos décimos, você fez 5 - 2 = 3 em vez de trocar 1 unidade de 4 por 10 décimos para fazer 12 - 5 = 7.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "D",
+          "texto": "3,7 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no reagrupamento das unidades",
+          "diagnosticoPedagogico": "Você acertou 12 - 5 = 7 nos décimos, mas esqueceu de diminuir o 4 para 3 nas unidades antes de subtrair 1.",
+          "habilidadeRevisarCodigo": "D25"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D25-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Dona Clara levou **R$ 20,00** para a padaria e comprou uma torta de frango que custou **R$ 13,65**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quanto Dona Clara recebeu de troco?",
+      "resolucaoComentada": "Para calcular o troco, fazemos 20,00 - 13,65. Reagrupando a partir das dezenas: 20,00 equivale a 19 inteiros, 9 décimos e 10 centésimos. Subtraindo: 10 - 5 = 5 centésimos; 9 - 6 = 3 décimos; 19 - 13 = 6 reais. Conferindo: 13,65 + 6,35 = 20,00. Ela recebeu R$ 6,35 de troco.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 222,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D25", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 7,65",
+          "ehGabarito": false,
+          "categoriaErro": "Descer algarismos sem reagrupar zeros",
+          "diagnosticoPedagogico": "Você subtraiu apenas os reais (20 - 13 = 7) e repetiu os 65 centavos, mas os 65 centavos também precisam ser descontados dos R$ 20,00.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 7,35",
+          "ehGabarito": false,
+          "categoriaErro": "Esquecimento do empréstimo na parte inteira",
+          "diagnosticoPedagogico": "Você calculou corretamente os centavos (100 - 65 = 35), mas esqueceu que foi preciso emprestar R$ 1,00 dos R$ 20,00, restando 19 - 13 = 6 reais.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 6,45",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no reagrupamento em zeros consecutivos",
+          "diagnosticoPedagogico": "Ao emprestar para os centésimos, o zero dos décimos vira 9 (e não 10), por isso nos décimos temos 9 - 6 = 3.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 6,35",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D25-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Treinando para uma corrida estudantil, Mateus correu **1,8 km** na segunda-feira, **2,35 km** na quarta-feira e **1,4 km** na sexta-feira.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual foi a distância total percorrida por Mateus nesses três dias?",
+      "resolucaoComentada": "Igualamos todas as medidas com duas casas decimais: 1,80 + 2,35 + 1,40. Nos centésimos, 0 + 5 + 0 = 5. Nos décimos, 8 + 3 + 4 = 15 (fica 5 e vai 1). Nas unidades, 1 + 1 + 2 + 1 = 5. Mateus percorreu ao todo 5,55 km.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 232,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D25", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5,55 km",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "4,55 km",
+          "ehGabarito": false,
+          "categoriaErro": "Esquecimento do reagrupamento",
+          "diagnosticoPedagogico": "Você somou 8 + 3 + 4 = 15 décimos, mas esqueceu de somar a 1 unidade inteira reagrupada com 1 + 2 + 1.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "C",
+          "texto": "2,67 km",
+          "ehGabarito": false,
+          "categoriaErro": "Alinhamento pela direita",
+          "diagnosticoPedagogico": "Você alinhou os números pela última casa à direita (como 0,18 + 2,35 + 0,14) em vez de alinhar vírgula sob vírgula.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "D",
+          "texto": "4,15 km",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão de parcela",
+          "diagnosticoPedagogico": "Você somou apenas segunda-feira e quarta-feira (1,80 + 2,35 = 4,15), esquecendo de incluir os 1,4 km de sexta-feira.",
+          "habilidadeRevisarCodigo": "D25"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D25-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de placar esportivo",
+      "suporteMarkdown": "O placar abaixo mostra os tempos oficiais dos três primeiros colocados na final dos 100 metros rasos dos Jogos Estudantis.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Placar da Final dos 100 metros rasos dos Jogos Estudantis: 1º lugar Rafael com 13,48 s, 2º lugar Lucas com 13,9 s e 3º lugar Tiago com 14,15 s.",
+        "selo": "JOGOS ESTUDANTIS",
+        "titulo": "FINAL DOS 100 METROS RASOS",
+        "subtitulo": "Tempos oficiais da bateria",
+        "destaques": [
+          "1º lugar — Rafael: 13,48 s",
+          "2º lugar — Lucas: 13,9 s",
+          "3º lugar — Tiago: 14,15 s"
+        ],
+        "rodape": "Pista de Atletismo Municipal"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual foi a diferença, em segundos, entre o tempo de **Lucas** e o tempo de **Rafael**?",
+      "resolucaoComentada": "Igualamos as casas decimais escrevendo o tempo de Lucas (13,9 s) como 13,90 s e subtraímos o tempo de Rafael (13,48 s): 13,90 - 13,48. Nos centésimos, 10 - 8 = 2 (o 9 vira 8); nos décimos, 8 - 4 = 4; nas unidades, 13 - 13 = 0. A diferença foi de 0,42 s.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 242,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D25", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,58 s",
+          "ehGabarito": false,
+          "categoriaErro": "Descer algarismo sem completar zero",
+          "diagnosticoPedagogico": "Você não completou 13,9 com zero na casa dos centésimos e apenas desceu o 8, fazendo 9 - 4 = 5. O correto é calcular 13,90 - 13,48 = 0,42 s.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "B",
+          "texto": "0,42 s",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "0,52 s",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no reagrupamento dos décimos",
+          "diagnosticoPedagogico": "Você acertou 10 - 8 = 2 nos centésimos, mas esqueceu de diminuir o 9 para 8 nos décimos antes de subtrair 4.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "D",
+          "texto": "0,67 s",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura de dado errado",
+          "diagnosticoPedagogico": "Você calculou a diferença entre Tiago e Rafael (14,15 - 13,48 = 0,67), mas o comando pediu a diferença entre Lucas e Rafael.",
+          "habilidadeRevisarCodigo": "D25"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D25-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "No início do ano letivo, a altura de Beatriz era **1,38 m**. Durante o ano, ela cresceu **0,09 m**, mas ainda é **0,15 m** mais baixa do que seu irmão mais velho, Gabriel.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a altura de Gabriel?",
+      "resolucaoComentada": "Primeiro descobrimos a altura atual de Beatriz: 1,38 + 0,09 = 1,47 m. Como Beatriz é 0,15 m mais baixa que Gabriel, isso significa que Gabriel é 0,15 m mais alto que ela. Somamos: 1,47 + 0,15 = 1,62 m.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 248,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D25", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1,32 m",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de relação comparativa",
+          "diagnosticoPedagogico": "Você encontrou a altura atual de Beatriz (1,47 m), mas subtraiu 0,15 m por ler 'mais baixa'. Se Beatriz é mais baixa que Gabriel, então Gabriel é mais alto!",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "B",
+          "texto": "1,47 m",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "1,47 m é a altura atual de Beatriz (1,38 + 0,09). Faltou somar 0,15 m para encontrar a altura de Gabriel.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "C",
+          "texto": "1,62 m",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "1,53 m",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão de etapa",
+          "diagnosticoPedagogico": "Você somou 1,38 + 0,15 = 1,53 m, mas esqueceu de considerar os 0,09 m que Beatriz cresceu ao longo do ano.",
+          "habilidadeRevisarCodigo": "D25"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D25-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Ilustração de instrumento de medida (balança)",
+      "suporteMarkdown": "Em uma mercearia, uma balança de dois pratos está em equilíbrio. No prato esquerdo há um pacote de café artesanal (representado por **?**) junto com um peso de **0,375 kg**, equilibrando um peso de **1,2 kg** no prato direito.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "INSTRUMENTO_MEDIDA",
+        "descricaoAlt": "Balança de dois pratos em equilíbrio com ? + 0,375 kg no prato esquerdo e 1,2 kg no prato direito.",
+        "instrumento": "BALANCA",
+        "ladoEsquerdo": "? + 0,375 kg",
+        "ladoDireito": "1,2 kg"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos quilogramas pesa o pacote de café artesanal?",
+      "resolucaoComentada": "Para achar a massa do pacote de café, fazemos 1,2 - 0,375. Igualamos para três casas decimais: 1,200 - 0,375. Reagrupando: nos milésimos, 10 - 5 = 5; nos centésimos, 9 - 7 = 2; nos décimos, 11 - 3 = 8; nas unidades, 0 - 0 = 0. Conferindo: 0,825 + 0,375 = 1,200. O pacote de café pesa 0,825 kg.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 260,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D25", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1,575 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Operação inversa",
+          "diagnosticoPedagogico": "Você somou as duas massas (1,200 + 0,375 = 1,575), mas como o café e o peso de 0,375 kg juntos somam 1,2 kg, devemos subtrair.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "B",
+          "texto": "0,975 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Descer algarismos sem completar zeros",
+          "diagnosticoPedagogico": "Você fez 1,2 - 0,3 = 0,9 e apenas desceu os algarismos 7 e 5 sem completar 1,200 para fazer o reagrupamento.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "C",
+          "texto": "0,925 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no reagrupamento dos décimos",
+          "diagnosticoPedagogico": "Você acertou a subtração nos centésimos e milésimos, mas esqueceu de descontar 1 décimo emprestado, fazendo 12 - 3 = 9 em vez de 11 - 3 = 8.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "D",
+          "texto": "0,825 kg",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D25-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "O tanque de combustível de um carro tem capacidade total de **45 litros**. Antes de viajar, havia **12,75 litros** no tanque. O motorista parou em um posto e abasteceu mais **24,8 litros**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos litros de combustível ainda faltam para o tanque ficar completamente cheio?",
+      "resolucaoComentada": "Etapa 1: Somamos o combustível que já havia com o abastecido, igualando as casas decimais: 12,75 + 24,80 = 37,55 litros. Etapa 2: Subtraímos esse total da capacidade do tanque (45,00 litros): 45,00 - 37,55 = 7,45 litros. Conferindo: 37,55 + 7,45 = 45,00. Ainda faltam 7,45 litros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 270,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D25", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "7,45 litros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "37,55 litros",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "37,55 litros é a quantidade de combustível que passou a existir no tanque; faltou subtrair esse valor de 45 litros para saber quanto falta para encher.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "C",
+          "texto": "8,45 litros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no reagrupamento da parte inteira",
+          "diagnosticoPedagogico": "Ao calcular 45,00 - 37,55, você acertou a parte decimal (0,45), mas esqueceu de diminuir 45 para 44 antes de subtrair 37 (44 - 37 = 7).",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "D",
+          "texto": "8,55 litros",
+          "ehGabarito": false,
+          "categoriaErro": "Descer parte decimal sem completar zeros",
+          "diagnosticoPedagogico": "Você subtraiu apenas as partes inteiras (45 - 37 = 8) e repetiu a parte decimal (0,55), sem completar 45,00 para subtrair 37,55.",
+          "habilidadeRevisarCodigo": "D25"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D25-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela de ingredientes",
+      "suporteMarkdown": "Para fazer uma massa de pão caseiro, um padeiro juntou em uma bacia os ingredientes da tabela abaixo.\n\n| Ingrediente | Massa (kg) |\n|---|---|\n| Farinha de trigo | 1,5 |\n| Água morna | 0,825 |\n| Açúcar e sal | 0,175 |\n| Fermento e azeite | 0,12 |\n\nDepois de sovar toda a massa, ele retirou **0,65 kg** para assar pãezinhos pequenos e reservou o restante para fazer um pão grande.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos quilogramas de massa ficaram reservados para fazer o pão grande?",
+      "resolucaoComentada": "Etapa 1: Somamos todas as massas igualando para três casas decimais: 1,500 + 0,825 + 0,175 + 0,120. Note que 0,825 + 0,175 = 1,000 kg; somando 1,500 + 1,000 + 0,120 obtemos 2,620 kg (ou 2,62 kg). Etapa 2: Subtraímos a parte retirada: 2,62 - 0,65 = 1,97 kg. Conferindo: 1,97 + 0,65 = 2,62 kg. Ficaram reservados 1,97 kg de massa.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 278,
+      "aParam": 1.4,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D25", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2,62 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "2,62 kg é o peso total da massa com todos os ingredientes; faltou subtrair os 0,65 kg retirados para os pãezinhos pequenos.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "B",
+          "texto": "1,97 kg",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "2,03 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão dos algarismos na subtração",
+          "diagnosticoPedagogico": "Na conta 2,62 - 0,65, você fez 5 - 2 = 3 nos centésimos e 6 - 6 = 0 nos décimos sem fazer o reagrupamento.",
+          "habilidadeRevisarCodigo": "D25"
+        },
+        {
+          "letra": "D",
+          "texto": "3,27 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Operação inversa na segunda etapa",
+          "diagnosticoPedagogico": "Você somou 2,62 + 0,65 = 3,27 kg, mas os 0,65 kg foram retirados da massa, exigindo uma subtração.",
+          "habilidadeRevisarCodigo": "D25"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D26-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Representação visual de fração",
+      "suporteMarkdown": "A barra abaixo representa **100%** de uma parede do pátio da escola. A parte colorida mostra o trecho que os alunos já pintaram durante um mutirão.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Barra retangular dividida em 4 partes iguais, com 1 parte colorida e 3 partes em branco, com legenda Parte pintada da parede.",
+        "formato": "BARRA",
+        "figuras": [
+          {
+            "denominador": 4,
+            "numerador": 1,
+            "legenda": "Parte pintada da parede"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Que porcentagem da parede já foi pintada?",
+      "resolucaoComentada": "A barra inteira (100%) foi dividida em 4 partes iguais, portanto cada parte vale 100% ÷ 4 = 25%. Como apenas 1 parte está colorida (1/4), já foram pintados 25% da parede.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 195,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D26", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10%",
+          "ehGabarito": false,
+          "categoriaErro": "Associação incorreta de 1 parte a 10%",
+          "diagnosticoPedagogico": "Uma parte só vale 10% quando o inteiro é dividido em 10 partes iguais. Aqui a barra tem 4 partes iguais, logo cada parte vale 25%.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "B",
+          "texto": "20%",
+          "ehGabarito": false,
+          "categoriaErro": "Erro na divisão de 100% pelo denominador",
+          "diagnosticoPedagogico": "20% corresponde a dividir 100% em 5 partes iguais (1/5). Como a barra tem 4 partes iguais, devemos fazer 100% ÷ 4 = 25%.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "C",
+          "texto": "25%",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "50%",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre um quarto e metade",
+          "diagnosticoPedagogico": "50% representa a metade da barra (2 das 4 partes). Na figura, apenas 1 das 4 partes está colorida, o que equivale a 25%.",
+          "habilidadeRevisarCodigo": "D26"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D26-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Uma estante da biblioteca da escola tem **80 livros** de histórias em quadrinhos. Durante a semana da leitura, **50%** desses livros foram emprestados aos alunos.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos livros de histórias em quadrinhos foram emprestados?",
+      "resolucaoComentada": "50% corresponde exatamente à metade do total (÷ 2). Calculando metade de 80: 80 ÷ 2 = 40. Portanto, foram emprestados 40 livros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 205,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D26", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "40 livros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "30 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração direta do percentual",
+          "diagnosticoPedagogico": "Você fez 80 - 50 = 30, tratando 50% como se fossem 50 livros. Lembre-se de que 50% significa metade do total: 80 ÷ 2 = 40.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "C",
+          "texto": "50 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre porcentagem e quantidade absoluta",
+          "diagnosticoPedagogico": "50% só equivale a 50 unidades quando o total é 100. Como o total é 80 livros, a metade (50%) é 40 livros.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "D",
+          "texto": "20 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre 50% e 25%",
+          "diagnosticoPedagogico": "Você dividiu 80 por 4 (calculando 25%), mas 50% corresponde à metade, ou seja, dividir por 2.",
+          "habilidadeRevisarCodigo": "D26"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D26-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Gráfico de setores",
+      "suporteMarkdown": "A professora de Educação Física entrevistou **40 alunos** do 5º ano sobre o esporte preferido de cada um e representou o resultado no gráfico abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_SETORES",
+        "descricaoAlt": "Gráfico de setores intitulado Esporte preferido do 5º ano com Futebol em 50%, Vôlei em 25% e Natação em 25%.",
+        "titulo": "Esporte preferido do 5º ano",
+        "fatias": [
+          { "rotulo": "Futebol", "valor": 50, "exibirPct": true },
+          { "rotulo": "Vôlei", "valor": 25, "exibirPct": true },
+          { "rotulo": "Natação", "valor": 25, "exibirPct": true }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos alunos escolheram **Vôlei** como esporte preferido?",
+      "resolucaoComentada": "No gráfico, Vôlei corresponde a 25% dos alunos entrevistados. Como 25% equivale a um quarto (÷ 4), calculamos 40 ÷ 4 = 10. Logo, 10 alunos escolheram Vôlei.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 215,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D26", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "25 alunos",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre porcentagem e quantidade absoluta",
+          "diagnosticoPedagogico": "25% é a porcentagem marcada no gráfico, e não o número de alunos. Precisamos calcular um quarto de 40: 40 ÷ 4 = 10 alunos.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "B",
+          "texto": "20 alunos",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura de fatia errada ou confusão com 50%",
+          "diagnosticoPedagogico": "20 alunos é a metade de 40 (50%, que corresponde a Futebol). Para Vôlei (25%), calculamos um quarto: 40 ÷ 4 = 10.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "C",
+          "texto": "15 alunos",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração direta do percentual",
+          "diagnosticoPedagogico": "Você fez 40 - 25 = 15, subtraindo o valor da porcentagem diretamente do total de alunos. Como 25% é um quarto, o correto é 40 ÷ 4 = 10.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "D",
+          "texto": "10 alunos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D26-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz promocional",
+      "suporteMarkdown": "Observe o cartaz de promoção anunciado na vitrine da Livraria Saber.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz promocional Semana do Livro da Livraria Saber anunciando 50% de desconto em livros de aventura, com o livro Mistério na Ilha de R$ 68,00 à vista.",
+        "selo": "SEMANA DO LIVRO",
+        "titulo": "50% DE DESCONTO",
+        "subtitulo": "Em toda a linha de livros de aventura",
+        "destaques": [
+          "Livro Mistério na Ilha: de R$ 68,00",
+          "Desconto válido para pagamento à vista",
+          "Oferta até sexta-feira"
+        ],
+        "rodape": "Livraria Saber"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quanto pagará um cliente que comprar o livro *Mistério na Ilha* à vista nessa promoção?",
+      "resolucaoComentada": "Um desconto de 50% significa reduzir o preço pela metade (÷ 2). O desconto é 68 ÷ 2 = R$ 34,00. Subtraindo do preço original: 68,00 - 34,00 = R$ 34,00.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 225,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D26", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 18,00",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração direta do percentual",
+          "diagnosticoPedagogico": "Você subtraiu 50 diretamente do preço (68 - 50 = 18), mas 50% significa metade do valor (68 ÷ 2 = R$ 34,00), e não R$ 50,00 de desconto.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 34,00",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 50,00",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre porcentagem e preço final",
+          "diagnosticoPedagogico": "50% indica a taxa de desconto (metade do preço), e não que o livro custará R$ 50,00.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 51,00",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre 50% e 25%",
+          "diagnosticoPedagogico": "Você calculou 25% de desconto (68 ÷ 4 = 17 e 68 - 17 = 51), mas o cartaz oferece 50% de desconto (metade do preço).",
+          "habilidadeRevisarCodigo": "D26"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D26-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Lucas coleciona um álbum que possui ao todo **200 figurinhas**. Até hoje, ele já conseguiu colar **75%** das figurinhas do álbum.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas figurinhas Lucas já colou no álbum?",
+      "resolucaoComentada": "75% equivale a três quartos (3/4) do total, ou seja, 50% + 25%. Como 25% de 200 é 200 ÷ 4 = 50 figurinhas, temos que 75% corresponde a 3 × 50 = 150 figurinhas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 235,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D26", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "50 figurinhas",
+          "ehGabarito": false,
+          "categoriaErro": "Cálculo da parte complementar",
+          "diagnosticoPedagogico": "50 figurinhas corresponde a 25% (a parte que ainda falta colar). Como Lucas já colou 75% (três quartos), o total colado é 3 × 50 = 150.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "B",
+          "texto": "125 figurinhas",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração direta do percentual",
+          "diagnosticoPedagogico": "Você fez 200 - 75 = 125, tratando 75% como 75 figurinhas. Como o álbum tem 200 figurinhas, 75% (3/4) equivale a 150 figurinhas.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "C",
+          "texto": "150 figurinhas",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "75 figurinhas",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre porcentagem e quantidade absoluta",
+          "diagnosticoPedagogico": "75% só representa 75 figurinhas quando o total é 100. Como o álbum tem o dobro (200 figurinhas), 75% vale 2 × 75 = 150 figurinhas.",
+          "habilidadeRevisarCodigo": "D26"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D26-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Os alunos de uma escola organizaram uma campanha solidária com a meta de arrecadar **60 caixas de leite** para uma creche do bairro. No encerramento da campanha, eles atingiram **100%** da meta.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas caixas de leite foram arrecadadas nessa campanha?",
+      "resolucaoComentada": "100% representa o inteiro, isto é, toda a meta estabelecida. Como a meta era de 60 caixas de leite, atingir 100% significa arrecadar exatamente 60 caixas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 212,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D26", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "100 caixas",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre 100% e 100 unidades",
+          "diagnosticoPedagogico": "100% significa 'toda a quantidade da meta', e não o número 100. Como a meta era de 60 caixas, 100% da meta é 60 caixas.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "B",
+          "texto": "160 caixas",
+          "ehGabarito": false,
+          "categoriaErro": "Adição direta do percentual",
+          "diagnosticoPedagogico": "Você somou 60 + 100 = 160, mas atingir 100% da meta significa completar exatamente as 60 caixas planejadas.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "C",
+          "texto": "30 caixas",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre 100% e 50%",
+          "diagnosticoPedagogico": "30 caixas representa 50% (metade) da meta de 60 caixas, enquanto 100% corresponde à meta inteira.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "D",
+          "texto": "60 caixas",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D26-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Gráfico de setores",
+      "suporteMarkdown": "Durante o recreio, a cantina da escola vendeu exatamente **100 copos** de suco natural. O gráfico abaixo mostra a distribuição das vendas por sabor.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_SETORES",
+        "descricaoAlt": "Gráfico de setores intitulado Sucos vendidos no recreio com Laranja em 50%, Uva em 25%, Acerola em 15% e Abacaxi em 10%.",
+        "titulo": "Sucos vendidos no recreio",
+        "fatias": [
+          { "rotulo": "Laranja", "valor": 50, "exibirPct": true },
+          { "rotulo": "Uva", "valor": 25, "exibirPct": true },
+          { "rotulo": "Acerola", "valor": 15, "exibirPct": true },
+          { "rotulo": "Abacaxi", "valor": 10, "exibirPct": true }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos copos de suco de **Uva** e de **Abacaxi** foram vendidos juntos?",
+      "resolucaoComentada": "Como o total vendido foi de 100 copos, cada 1% corresponde a 1 copo. Assim, foram vendidos 25 copos de suco de Uva (25%) e 10 copos de suco de Abacaxi (10%). Somando os dois sabores: 25 + 10 = 35 copos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 220,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D26", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "35 copos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "25 copos",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão de categoria",
+          "diagnosticoPedagogico": "25 copos corresponde apenas ao suco de Uva; faltou somar os 10 copos de suco de Abacaxi.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "C",
+          "texto": "15 copos",
+          "ehGabarito": false,
+          "categoriaErro": "Operação inversa ou leitura de fatia errada",
+          "diagnosticoPedagogico": "Você subtraiu 25 - 10 = 15 (ou leu a fatia de Acerola), mas o comando pede a soma dos copos de Uva e Abacaxi.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "D",
+          "texto": "60 copos",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura de categoria errada",
+          "diagnosticoPedagogico": "Você somou Laranja (50) e Abacaxi (10), mas a pergunta pediu Uva (25) e Abacaxi (10).",
+          "habilidadeRevisarCodigo": "D26"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D26-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz promocional",
+      "suporteMarkdown": "Veja a promoção anunciada na vitrine da loja Esporte Mania.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz Oferta Relâmpago da loja Esporte Mania anunciando 25% de desconto na Bola Oficial de Futsal, cujo preço normal é R$ 80,00, no pagamento em dinheiro.",
+        "selo": "OFERTA RELÂMPAGO",
+        "titulo": "25% DE DESCONTO",
+        "subtitulo": "Bola Oficial de Futsal",
+        "destaques": [
+          "Preço normal: R$ 80,00",
+          "Desconto de 25% no pagamento em dinheiro",
+          "Estoque limitado"
+        ],
+        "rodape": "Esporte Mania"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quanto uma pessoa pagará por essa bola de futsal se aproveitar o desconto em dinheiro?",
+      "resolucaoComentada": "25% corresponde a um quarto (÷ 4). Calculamos o valor do desconto: 80 ÷ 4 = R$ 20,00. Subtraindo o desconto do preço normal, obtemos o valor final pago: 80,00 - 20,00 = R$ 60,00.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 235,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D26", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 20,00",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "Você calculou corretamente o valor do desconto (25% de 80 = R$ 20,00), mas marcou o desconto em vez do preço final a pagar (80 - 20 = R$ 60,00).",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 60,00",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 55,00",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração direta do percentual",
+          "diagnosticoPedagogico": "Você fez 80 - 25 = 55, tratando 25% como R$ 25,00. Como 25% é um quarto do preço, o desconto é R$ 20,00 e o preço final é R$ 60,00.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 40,00",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre 25% e 50%",
+          "diagnosticoPedagogico": "R$ 40,00 seria o preço com 50% de desconto (metade de R$ 80,00), mas o cartaz anuncia 25% de desconto (um quarto).",
+          "habilidadeRevisarCodigo": "D26"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D26-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Representação visual de fração",
+      "suporteMarkdown": "A figura abaixo representa uma pizza dividida em **8 fatias iguais**. As fatias coloridas indicam a parte da pizza que uma família já comeu no jantar.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Pizza circular dividida em 8 fatias iguais, com 6 fatias coloridas e 2 em branco, com legenda Fatias comidas.",
+        "formato": "PIZZA",
+        "figuras": [
+          {
+            "denominador": 8,
+            "numerador": 6,
+            "legenda": "Fatias comidas"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Que porcentagem dessa pizza já foi comida?",
+      "resolucaoComentada": "Foram comidas 6 das 8 fatias (6/8). Como cada grupo de 2 fatias representa um quarto da pizza (25%), 6 fatias correspondem a três quartos (3/4). Assim, 3 × 25% = 75% da pizza já foi comida.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 242,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D26", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "60%",
+          "ehGabarito": false,
+          "categoriaErro": "Associação direta do numerador a dezenas",
+          "diagnosticoPedagogico": "Você associou 6 fatias diretamente a 60%, o que só vale quando o inteiro tem 10 partes. Em 8 fatias, 6 equivalem a 3/4, ou seja, 75%.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "B",
+          "texto": "25%",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura da parte complementar",
+          "diagnosticoPedagogico": "25% (2 de 8 fatias) é a porcentagem que ainda sobrou da pizza. As 6 fatias comidas correspondem a 75%.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "C",
+          "texto": "50%",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre metade e três quartos",
+          "diagnosticoPedagogico": "50% corresponde à metade da pizza (4 fatias). Como foram comidas 6 fatias (metade mais um quarto), o valor correto é 75%.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "D",
+          "texto": "75%",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D26-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Para uma excursão ao museu de ciências, um ônibus escolar com **48 lugares** teve **25%** de seus assentos reservados para professores e monitores. Os demais lugares ficaram disponíveis para os estudantes.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos lugares ficaram disponíveis para os estudantes?",
+      "resolucaoComentada": "Primeiro calculamos 25% (um quarto) de 48 lugares reservados aos professores e monitores: 48 ÷ 4 = 12 lugares. Subtraindo do total de assentos: 48 - 12 = 36 lugares disponíveis para os estudantes.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 248,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D26", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "12 lugares",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "12 lugares é a quantidade reservada aos professores e monitores (25% de 48). Faltou subtrair de 48 para encontrar os lugares dos estudantes.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "B",
+          "texto": "23 lugares",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração direta do percentual",
+          "diagnosticoPedagogico": "Você calculou 48 - 25 = 23, confundindo 25% com 25 assentos. Como 25% é um quarto (12 lugares), sobram 48 - 12 = 36 lugares.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "C",
+          "texto": "36 lugares",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "24 lugares",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre 25% e 50%",
+          "diagnosticoPedagogico": "Você dividiu 48 por 2 (calculando 50%), mas os professores e monitores ocuparam 25% (12 lugares), deixando 36 lugares livres.",
+          "habilidadeRevisarCodigo": "D26"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D26-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Gráfico de setores",
+      "suporteMarkdown": "Na votação para escolher o mascote da escola, participaram **200 estudantes**. O resultado está apresentado no gráfico de setores abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_SETORES",
+        "descricaoAlt": "Gráfico de setores intitulado Votação do mascote da escola com Onça-pintada em 50%, Arara-azul em 25%, Lobo-guará em 15% e Capivara em 10%.",
+        "titulo": "Votação do mascote da escola",
+        "fatias": [
+          { "rotulo": "Onça-pintada", "valor": 50, "exibirPct": true },
+          { "rotulo": "Arara-azul", "valor": 25, "exibirPct": true },
+          { "rotulo": "Lobo-guará", "valor": 15, "exibirPct": true },
+          { "rotulo": "Capivara", "valor": 10, "exibirPct": true }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos votos a **Onça-pintada** recebeu a mais do que a **Arara-azul**?",
+      "resolucaoComentada": "Calculamos a quantidade de votos de cada animal sobre o total de 200 estudantes: Onça-pintada recebeu 50% (metade) = 200 ÷ 2 = 100 votos; Arara-azul recebeu 25% (um quarto) = 200 ÷ 4 = 50 votos. A diferença é 100 - 50 = 50 votos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 254,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D26", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "50 votos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "25 votos",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre diferença percentual e quantidade",
+          "diagnosticoPedagogico": "25% é a diferença em porcentagem (50% - 25% = 25%). Como votaram 200 estudantes, 25% de 200 equivale a 50 votos.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "C",
+          "texto": "150 votos",
+          "ehGabarito": false,
+          "categoriaErro": "Operação inversa",
+          "diagnosticoPedagogico": "Você somou os votos dos dois animais (100 + 50 = 150), mas 'a mais do que' pede a diferença entre eles.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "D",
+          "texto": "100 votos",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "100 votos é o total recebido pela Onça-pintada; faltou subtrair os 50 votos recebidos pela Arara-azul.",
+          "habilidadeRevisarCodigo": "D26"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D26-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Uma escola de natação infantil cobrava **R$ 160,00** de mensalidade no ano passado. Neste ano, a mensalidade teve um **aumento de 10%**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual passou a ser o valor da mensalidade dessa escola de natação neste ano?",
+      "resolucaoComentada": "10% corresponde a um décimo (÷ 10). O valor do aumento é 160 ÷ 10 = R$ 16,00. Somando esse aumento à mensalidade anterior: 160,00 + 16,00 = R$ 176,00.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 260,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D26", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 16,00",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "Você calculou corretamente o valor do aumento (10% de 160 = R$ 16,00), mas faltou somá-lo aos R$ 160,00 para obter a nova mensalidade.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 170,00",
+          "ehGabarito": false,
+          "categoriaErro": "Adição direta do percentual",
+          "diagnosticoPedagogico": "Você somou 160 + 10 = 170, tratando 10% como R$ 10,00. Como 10% é um décimo de 160, o aumento é R$ 16,00.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 144,00",
+          "ehGabarito": false,
+          "categoriaErro": "Operação inversa (desconto em vez de aumento)",
+          "diagnosticoPedagogico": "Você subtraiu o valor encontrado (160 - 16 = 144), como se fosse um desconto, mas o enunciado informa que houve um aumento.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 176,00",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D26-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz promocional",
+      "suporteMarkdown": "Observe o cartaz de liquidação da loja Moda Kids.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz Liquidação de Inverno da loja Moda Kids mostrando Jaqueta por R$ 160,00 com 25% de desconto e Cachecol por R$ 40,00 com 50% de desconto na compra à vista.",
+        "selo": "LIQUIDAÇÃO DE INVERNO",
+        "titulo": "DESCONTOS IMPERDÍVEIS",
+        "subtitulo": "Preços originais antes do desconto",
+        "destaques": [
+          "Jaqueta: R$ 160,00 (com 25% de desconto)",
+          "Cachecol: R$ 40,00 (com 50% de desconto)",
+          "Descontos válidos na compra à vista"
+        ],
+        "rodape": "Moda Kids"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Se a mãe de Sofia comprar **uma jaqueta e um cachecol** à vista nessa liquidação, quanto ela pagará no total?",
+      "resolucaoComentada": "Calculamos o preço promocional de cada peça separadamente. Jaqueta: 25% (um quarto) de 160 é 160 ÷ 4 = R$ 40,00 de desconto, logo custa 160 - 40 = R$ 120,00. Cachecol: 50% (metade) de 40 é 40 ÷ 2 = R$ 20,00 de desconto, logo custa 40 - 20 = R$ 20,00. Somando os dois preços com desconto: 120 + 20 = R$ 140,00.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 274,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D26", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 60,00",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "R$ 60,00 é a soma dos dois descontos (R$ 40,00 + R$ 20,00). Para saber o valor pago, precisamos subtrair esse desconto do total original: 200 - 60 = R$ 140,00.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 125,00",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração direta das porcentagens",
+          "diagnosticoPedagogico": "Você somou as porcentagens (25 + 50 = 75) e subtraiu direto do total (200 - 75 = 125). Cada porcentagem deve ser calculada sobre o preço do seu próprio produto.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 140,00",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 100,00",
+          "ehGabarito": false,
+          "categoriaErro": "Aplicação de taxa única a toda a compra",
+          "diagnosticoPedagogico": "Você aplicou 50% de desconto sobre toda a compra (200 ÷ 2 = 100), mas apenas o cachecol tem 50% de desconto; a jaqueta tem 25%.",
+          "habilidadeRevisarCodigo": "D26"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D26-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Gráfico de setores",
+      "suporteMarkdown": "Na campanha de reciclagem do trimestre, os alunos recolheram **320 kg** de materiais recicláveis, distribuídos conforme o gráfico abaixo. Em uma **primeira entrega**, a escola enviou para a cooperativa todo o **Plástico** e todo o **Vidro**; na **segunda entrega**, enviou todo o **Papel**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_SETORES",
+        "descricaoAlt": "Gráfico de setores intitulado Materiais recicláveis coletados com Papel em 50%, Plástico em 25%, Metal em 15% e Vidro em 10%.",
+        "titulo": "Materiais recicláveis coletados",
+        "fatias": [
+          { "rotulo": "Papel", "valor": 50, "exibirPct": true },
+          { "rotulo": "Plástico", "valor": 25, "exibirPct": true },
+          { "rotulo": "Metal", "valor": 15, "exibirPct": true },
+          { "rotulo": "Vidro", "valor": 10, "exibirPct": true }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos quilogramas de recicláveis foram enviados na **segunda entrega** a mais do que na **primeira entrega**?",
+      "resolucaoComentada": "Calculamos cada material sobre 320 kg: Plástico (25% = um quarto) = 320 ÷ 4 = 80 kg; Vidro (10% = um décimo) = 320 ÷ 10 = 32 kg. Logo, a primeira entrega teve 80 + 32 = 112 kg. Na segunda entrega foi enviado o Papel (50% = metade) = 320 ÷ 2 = 160 kg. A diferença entre a segunda e a primeira entrega é 160 - 112 = 48 kg.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 282,
+      "aParam": 1.4,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D26", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "112 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "112 kg é o total da primeira entrega (80 kg de plástico + 32 kg de vidro). Faltou comparar esse total com os 160 kg de papel da segunda entrega.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "B",
+          "texto": "48 kg",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "80 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão de categoria na comparação",
+          "diagnosticoPedagogico": "Você comparou apenas Papel (160 kg) com Plástico (80 kg), esquecendo de somar os 32 kg de Vidro na primeira entrega.",
+          "habilidadeRevisarCodigo": "D26"
+        },
+        {
+          "letra": "D",
+          "texto": "15 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre diferença percentual e massa",
+          "diagnosticoPedagogico": "15% é a diferença em porcentagem: 50% - (25% + 10%) = 15%. Aplicando sobre 320 kg, obtemos 48 kg, e não 15 kg.",
+          "habilidadeRevisarCodigo": "D26"
+        }
+      ]
+    }
+  ]
+}

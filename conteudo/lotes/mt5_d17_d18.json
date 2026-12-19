@@ -1,0 +1,1645 @@
+{
+  "versaoContrato": "1.0",
+  "itens": [
+    {
+      "codigoExterno": "SAEB-MT5-D17-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Operação no quadro da sala",
+      "suporteMarkdown": "Para iniciar a aula de Matemática, a professora Beatriz escreveu no quadro a adição abaixo:\n\n**347 + 238**",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o resultado dessa adição?",
+      "resolucaoComentada": "Alinhando as ordens e somando da direita para a esquerda: nas unidades, 7 + 8 = 15 (escrevemos 5 e reagrupamos 1 dezena); nas dezenas, 4 + 3 + 1 = 8; nas centenas, 3 + 2 = 5. Portanto, 347 + 238 = 585.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 148,
+      "aParam": 1.05,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D17", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "575",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da reserva na adição",
+          "diagnosticoPedagogico": "Você acertou 7 + 8 = 15 e deixou o 5 nas unidades, mas esqueceu de somar o \"vai um\" na coluna das dezenas (4 + 3 + 1 = 8).",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "B",
+          "texto": "5.715",
+          "ehGabarito": false,
+          "categoriaErro": "Não reagrupamento de unidades em dezena",
+          "diagnosticoPedagogico": "Você escreveu o resultado 15 inteiro nas unidades sem reagrupar 10 unidades em 1 dezena para somar na coluna seguinte.",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "C",
+          "texto": "585",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "685",
+          "ehGabarito": false,
+          "categoriaErro": "Reserva indevida nas centenas",
+          "diagnosticoPedagogico": "Nas dezenas, 4 + 3 + 1 = 8, que não chega a 10; portanto não sobe reserva para as centenas (3 + 2 = 5).",
+          "habilidadeRevisarCodigo": "D17"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D17-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de subtração",
+      "suporteMarkdown": "A biblioteca de uma escola municipal tinha **652** livros de literatura infantil cadastrados e emprestou **239** exemplares durante a semana da leitura.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos livros de literatura infantil permaneceram na biblioteca?",
+      "resolucaoComentada": "Calculamos 652 - 239: como 2 é menor que 9 nas unidades, reagrupamos 1 dezena das 5 dezenas (ficam 4 dezenas e 12 unidades). Assim: 12 - 9 = 3 nas unidades; 4 - 3 = 1 nas dezenas; 6 - 2 = 4 nas centenas. Permaneceram 413 livros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 156,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D17", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "413",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "423",
+          "ehGabarito": false,
+          "categoriaErro": "Esquecimento de reduzir a ordem após empréstimo",
+          "diagnosticoPedagogico": "Você reagrupou 1 dezena para fazer 12 - 9 = 3, mas esqueceu de diminuir o 5 das dezenas para 4 antes de subtrair 3.",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "C",
+          "texto": "427",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração do maior algarismo pelo menor",
+          "diagnosticoPedagogico": "Na coluna das unidades, você fez 9 - 2 = 7 em vez de reagrupar 1 dezena para calcular 12 - 9 = 3.",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "D",
+          "texto": "891",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de operação (adição em vez de subtração)",
+          "diagnosticoPedagogico": "Você somou 652 + 239, mas os livros emprestados saíram da estante; é preciso subtrair 652 - 239.",
+          "habilidadeRevisarCodigo": "D17"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D17-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de placar de campanha",
+      "suporteMarkdown": "Os estudantes do 5º ano registraram no mural o placar de mudas plantadas na campanha ambiental da escola.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz da campanha Projeto Escola Verde mostrando o placar de mudas plantadas: Turno da Manhã com 1.486 mudas e Turno da Tarde com 1.257 mudas.",
+        "selo": "PROJETO ESCOLA VERDE",
+        "titulo": "PLACAR DE PLANTIO",
+        "subtitulo": "Mudas nativas plantadas pelos turnos",
+        "destaques": [
+          "Turno da Manhã: 1.486 mudas",
+          "Turno da Tarde: 1.257 mudas"
+        ],
+        "rodape": "Mutirão comunitário do bairro"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas mudas foram plantadas ao todo pelos dois turnos?",
+      "resolucaoComentada": "Somando 1.486 + 1.257: nas unidades, 6 + 7 = 13 (fica 3, vai 1); nas dezenas, 8 + 5 + 1 = 14 (fica 4, vai 1); nas centenas, 4 + 2 + 1 = 7; nas unidades de milhar, 1 + 1 = 2. O total é 2.743 mudas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 164,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D17", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2.633",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão das reservas nas dezenas e centenas",
+          "diagnosticoPedagogico": "Você esqueceu de somar tanto a reserva que foi para as dezenas (8 + 5 + 1 = 14) quanto a reserva que foi para as centenas (4 + 2 + 1 = 7).",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "B",
+          "texto": "2.643",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da reserva nas centenas",
+          "diagnosticoPedagogico": "Você somou corretamente a reserva nas dezenas (8 + 5 + 1 = 14), mas esqueceu de levar 1 para as centenas (4 + 2 + 1 = 7).",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "C",
+          "texto": "2.733",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da reserva nas dezenas",
+          "diagnosticoPedagogico": "Nas unidades, 6 + 7 = 13 gera 1 dezena de reserva; somando nas dezenas temos 8 + 5 + 1 = 14, e não 13.",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "D",
+          "texto": "2.743",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D17-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de comparação",
+      "suporteMarkdown": "Em um jogo educativo de tabuleiro digital, Rafaela alcançou **4.325** pontos e seu irmão Bruno alcançou **1.678** pontos.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a diferença entre a pontuação de Rafaela e a pontuação de Bruno?",
+      "resolucaoComentada": "Efetuamos 4.325 - 1.678 com reagrupamentos sucessivos: nas unidades, 15 - 8 = 7 (o 2 das dezenas vira 1); nas dezenas, 11 - 7 = 4 (o 3 das centenas vira 2); nas centenas, 12 - 6 = 6 (o 4 do milhar vira 3); nas unidades de milhar, 3 - 1 = 2. A diferença é de 2.647 pontos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 176,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D17", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2.757",
+          "ehGabarito": false,
+          "categoriaErro": "Não desconto dos empréstimos nas ordens intermediárias",
+          "diagnosticoPedagogico": "Você pediu emprestado nas unidades, dezenas e centenas, mas esqueceu de diminuir 1 das dezenas (11 - 7 = 4) e 1 das centenas (12 - 6 = 6).",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "B",
+          "texto": "2.647",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "3.353",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração do maior algarismo pelo menor em cada coluna",
+          "diagnosticoPedagogico": "Você subtraiu o maior algarismo pelo menor em cada coluna (8 - 5, 7 - 2, 6 - 3, 4 - 1). Na subtração, quando o algarismo de cima é menor, é necessário reagrupar da ordem à esquerda.",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "D",
+          "texto": "3.647",
+          "ehGabarito": false,
+          "categoriaErro": "Esquecimento de reduzir a unidade de milhar",
+          "diagnosticoPedagogico": "Você reagrupou corretamente até as centenas, mas esqueceu de reduzir o 4 das unidades de milhar para 3 antes de fazer 3 - 1 = 2.",
+          "habilidadeRevisarCodigo": "D17"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D17-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Operação no caderno",
+      "suporteMarkdown": "Na atividade de revisão, Mateus resolveu em seu caderno a subtração abaixo:\n\n**5.403 − 2.168**",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o resultado correto dessa subtração?",
+      "resolucaoComentada": "Em 5.403 - 2.168, como 3 < 8 e há 0 nas dezenas, reagrupamos 1 centena (o 4 vira 3 e o 0 vira 10 dezenas) e emprestamos 1 dezena para as unidades (ficam 9 dezenas e 13 unidades). Assim: 13 - 8 = 5; 9 - 6 = 3; 3 - 1 = 2; 5 - 2 = 3. O resultado é 3.235.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 188,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D17", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3.245",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no empréstimo sobre zero intermediário",
+          "diagnosticoPedagogico": "Depois de emprestar 1 dezena para as unidades, o zero das dezenas passa a valer 9, e não 10 (9 - 6 = 3, não 10 - 6 = 4).",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "B",
+          "texto": "3.335",
+          "ehGabarito": false,
+          "categoriaErro": "Esquecimento de reduzir a centena após reagrupamento",
+          "diagnosticoPedagogico": "Você transformou o zero das dezenas em 9, mas esqueceu de diminuir o 4 das centenas para 3 após emprestar (3 - 1 = 2).",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "C",
+          "texto": "3.235",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "3.365",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração do maior algarismo pelo menor",
+          "diagnosticoPedagogico": "Você subtraiu o algarismo maior pelo menor em cada coluna (8 - 3 = 5 e 6 - 0 = 6), sem fazer o reagrupamento a partir das centenas.",
+          "habilidadeRevisarCodigo": "D17"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D17-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de adição",
+      "suporteMarkdown": "Uma cooperativa de reciclagem do bairro recolheu **2.369** garrafas plásticas em março e **874** garrafas na primeira semana de abril.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas garrafas plásticas a cooperativa recolheu ao todo nesse período?",
+      "resolucaoComentada": "Alinhando 2.369 e 874 pelas unidades: 9 + 4 = 13 (fica 3, vai 1); 6 + 7 + 1 = 14 (fica 4, vai 1); 3 + 8 + 1 = 12 (fica 2, vai 1); 2 + 1 = 3. Foram recolhidas 3.243 garrafas plásticas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 166,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D17", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3.133",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão das reservas intermediárias",
+          "diagnosticoPedagogico": "Você esqueceu de somar as reservas nas dezenas (6 + 7 + 1 = 14) e nas centenas (3 + 8 + 1 = 12).",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "B",
+          "texto": "3.243",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "2.243",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da reserva para a unidade de milhar",
+          "diagnosticoPedagogico": "Nas centenas, 3 + 8 + 1 = 12 gera 1 unidade de milhar de reserva; somando com o 2, obtemos 3, formando 3.243.",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "D",
+          "texto": "11.109",
+          "ehGabarito": false,
+          "categoriaErro": "Alinhamento incorreto das ordens à esquerda",
+          "diagnosticoPedagogico": "Você alinhou o número 874 pela esquerda, somando como se fosse 8.740. Na adição, sempre alinhamos unidade embaixo de unidade.",
+          "habilidadeRevisarCodigo": "D17"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D17-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de adição",
+      "suporteMarkdown": "Em um feriado prolongado, o parque ecológico municipal recebeu **6.785** visitantes no sábado e **4.568** visitantes no domingo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual foi o total de visitantes do parque ecológico nesses dois dias?",
+      "resolucaoComentada": "Calculando 6.785 + 4.568: unidades 5 + 8 = 13 (fica 3, vai 1); dezenas 8 + 6 + 1 = 15 (fica 5, vai 1); centenas 7 + 5 + 1 = 13 (fica 3, vai 1); unidades de milhar 6 + 4 + 1 = 11. O parque recebeu 11.353 visitantes.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 178,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D17", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "11.353",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "10.243",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão de todas as reservas",
+          "diagnosticoPedagogico": "Você somou cada coluna sem acrescentar o \"vai um\" das ordens anteriores (dezenas, centenas e unidades de milhar).",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "C",
+          "texto": "10.353",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da reserva na unidade de milhar",
+          "diagnosticoPedagogico": "Nas centenas, 7 + 5 + 1 = 13 envia 1 reserva para a unidade de milhar, fazendo 6 + 4 + 1 = 11 (e não 10).",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "D",
+          "texto": "11.253",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da reserva nas centenas",
+          "diagnosticoPedagogico": "Nas dezenas, 8 + 6 + 1 = 15 gera 1 reserva para as centenas; assim, 7 + 5 + 1 = 13, deixando 3 (e não 2) nas centenas.",
+          "habilidadeRevisarCodigo": "D17"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D17-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de comparação",
+      "suporteMarkdown": "Na gincana cultural da escola, a equipe Azul encerrou o campeonato com **6.042** pontos e a equipe Amarela encerrou com **2.385** pontos.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos pontos a equipe Azul fez a mais do que a equipe Amarela?",
+      "resolucaoComentada": "Fazemos 6.042 - 2.385: nas unidades, 12 - 5 = 7 (o 4 vira 3); nas dezenas, como 3 < 8 e há 0 nas centenas, reagrupamos 1 unidade de milhar (o 6 vira 5, o 0 vira 10 centenas e empresta 1, ficando 9 centenas e 13 dezenas). Assim: 13 - 8 = 5; 9 - 3 = 6; 5 - 2 = 3. A diferença é de 3.657 pontos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 186,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D17", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3.757",
+          "ehGabarito": false,
+          "categoriaErro": "Manutenção do 10 sobre zero intermediário",
+          "diagnosticoPedagogico": "Ao emprestar das centenas para as dezenas, o zero que havia virado 10 passa a valer 9 (9 - 3 = 6, e não 10 - 3 = 7).",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "B",
+          "texto": "4.343",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração do maior algarismo pelo menor",
+          "diagnosticoPedagogico": "Você subtraiu o algarismo maior pelo menor em cada coluna (5 - 2, 8 - 4, 3 - 0, 6 - 2), ignorando a necessidade de reagrupar.",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "C",
+          "texto": "4.657",
+          "ehGabarito": false,
+          "categoriaErro": "Esquecimento de reduzir a unidade de milhar",
+          "diagnosticoPedagogico": "Você reagrupou sobre o zero corretamente, mas esqueceu de diminuir o 6 da unidade de milhar para 5 (5 - 2 = 3).",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "D",
+          "texto": "3.657",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D17-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de controle de estoque",
+      "suporteMarkdown": "Observe o quadro de controle de vasos de flores organizado pelos vendedores da Feira da Primavera.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz intitulado Feira da Primavera com o controle de estoque: Estoque inicial de 7.002 vasos e Vendidos no evento de 2.469 vasos.",
+        "selo": "CONTROLE DE ESTOQUE",
+        "titulo": "FEIRA DA PRIMAVERA",
+        "subtitulo": "Balanço de vasos de flores",
+        "destaques": [
+          "Estoque inicial: 7.002 vasos",
+          "Vendidos no evento: 2.469 vasos"
+        ],
+        "rodape": "Fechamento do domingo"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos vasos de flores restaram no estoque após o evento?",
+      "resolucaoComentada": "Calculamos 7.002 - 2.469 fazendo o reagrupamento em cascata sobre os dois zeros: o 7 vira 6, as centenas e dezenas ficam com 9 e as unidades com 12. Assim: 12 - 9 = 3; 9 - 6 = 3; 9 - 4 = 5; 6 - 2 = 4. Restaram 4.533 vasos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 194,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D17", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4.643",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no empréstimo em cascata sobre zeros",
+          "diagnosticoPedagogico": "Você manteve 10 em vez de 9 nos dois zeros intermediários (fazendo 10 - 6 = 4 e 10 - 4 = 6). Quando o empréstimo passa pelos zeros, cada um fica valendo 9.",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "B",
+          "texto": "4.533",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "5.467",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração do maior algarismo pelo menor",
+          "diagnosticoPedagogico": "Você subtraiu o algarismo maior pelo menor em cada coluna (9 - 2, 6 - 0, 4 - 0, 7 - 2), sem fazer o reagrupamento.",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "D",
+          "texto": "5.533",
+          "ehGabarito": false,
+          "categoriaErro": "Esquecimento de reduzir a unidade de milhar",
+          "diagnosticoPedagogico": "Você reagrupou corretamente os dois zeros para 9, mas esqueceu de diminuir o 7 para 6 nas unidades de milhar (6 - 2 = 4).",
+          "habilidadeRevisarCodigo": "D17"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D17-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela de registros trimestrais",
+      "suporteMarkdown": "A tabela mostra a quantidade de livros emprestados pela biblioteca municipal durante um trimestre:\n\n| Mês | Livros emprestados |\n|---|---|\n| Abril | 1.285 |\n| Maio | 947 |\n| Junho | 1.679 |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual foi o total de livros emprestados nos três meses juntos?",
+      "resolucaoComentada": "Somamos 1.285 + 947 + 1.679 alinhando pelas unidades: nas unidades, 5 + 7 + 9 = 21 (fica 1, vão 2); nas dezenas, 8 + 4 + 7 + 2 = 21 (fica 1, vão 2); nas centenas, 2 + 9 + 6 + 2 = 19 (fica 9, vai 1); nas unidades de milhar, 1 + 1 + 1 = 3. O total foi de 3.911 livros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 202,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D17", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2.791",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão de todas as reservas",
+          "diagnosticoPedagogico": "Você somou cada coluna isoladamente sem transferir as reservas para a ordem seguinte (dezenas, centenas e unidades de milhar).",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "B",
+          "texto": "3.801",
+          "ehGabarito": false,
+          "categoriaErro": "Reserva fixa de 1 em soma maior que 20",
+          "diagnosticoPedagogico": "Ao somar três parcelas, a reserva pode ser 2! Em 5 + 7 + 9 = 21 sobem 2 dezenas (não 1), e em 8 + 4 + 7 + 2 = 21 sobem 2 centenas (não 1).",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "C",
+          "texto": "3.911",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "3.811",
+          "ehGabarito": false,
+          "categoriaErro": "Reserva de 1 em vez de 2 para as centenas",
+          "diagnosticoPedagogico": "Você somou 2 nas dezenas (8 + 4 + 7 + 2 = 21), mas levou apenas 1 (em vez de 2) para as centenas, obtendo 18 em vez de 19.",
+          "habilidadeRevisarCodigo": "D17"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D17-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de subtração com zeros",
+      "suporteMarkdown": "Um grupo de escoteiros planejou completar uma trilha ecológica de **8.000** metros em duas etapas. Na primeira etapa, eles já caminharam **3.457** metros.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos metros ainda faltam para o grupo concluir a trilha?",
+      "resolucaoComentada": "Calculando 8.000 - 3.457 com reagrupamento em cascata: o 8 vira 7, as centenas viram 9, as dezenas viram 9 e as unidades viram 10. Então: 10 - 7 = 3; 9 - 5 = 4; 9 - 4 = 5; 7 - 3 = 4. Ainda faltam 4.543 metros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 208,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D17", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4.543",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "4.653",
+          "ehGabarito": false,
+          "categoriaErro": "Manutenção do 10 nos zeros intermediários",
+          "diagnosticoPedagogico": "Apenas a casa das unidades fica com 10; as dezenas e centenas que emprestaram passam a valer 9 (9 - 5 = 4 e 9 - 4 = 5).",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "C",
+          "texto": "5.457",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração do maior algarismo pelo menor",
+          "diagnosticoPedagogico": "Você manteve os algarismos de 3.457 nas colunas onde havia zero (fazendo 7 - 0, 5 - 0, 4 - 0) e fez 8 - 3 = 5, sem reagrupar.",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "D",
+          "texto": "5.543",
+          "ehGabarito": false,
+          "categoriaErro": "Esquecimento de reduzir a unidade de milhar",
+          "diagnosticoPedagogico": "Você reagrupou corretamente os três zeros, mas esqueceu de reduzir o 8 do milhar para 7 antes de subtrair 3 (7 - 3 = 4).",
+          "habilidadeRevisarCodigo": "D17"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D17-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de campanha solidária",
+      "suporteMarkdown": "A campanha beneficente do município tem como meta arrecadar **10.000** peças de agasalho antes do inverno. Até esta semana, já foram arrecadadas **4.628** peças.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas peças de agasalho ainda faltam para alcançar a meta?",
+      "resolucaoComentada": "Efetuando 10.000 - 4.628 com empréstimo em cascata desde a dezena de milhar: ficamos com 9 unidades de milhar, 9 centenas, 9 dezenas e 10 unidades. Logo: 10 - 8 = 2; 9 - 2 = 7; 9 - 6 = 3; 9 - 4 = 5. Faltam 5.372 peças.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 216,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D17", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5.482",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no empréstimo em cascata nas dezenas e centenas",
+          "diagnosticoPedagogico": "Você reduziu a unidade de milhar para 9 (9 - 4 = 5), mas deixou 10 nas dezenas e centenas em vez de 9 (9 - 2 = 7 e 9 - 6 = 3).",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "B",
+          "texto": "6.372",
+          "ehGabarito": false,
+          "categoriaErro": "Esquecimento de reduzir o 10 na unidade de milhar",
+          "diagnosticoPedagogico": "Você fez 10 - 4 = 6 na unidade de milhar, esquecendo que ela emprestou 1 para as centenas e passou a valer 9 (9 - 4 = 5).",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "C",
+          "texto": "6.482",
+          "ehGabarito": false,
+          "categoriaErro": "Manutenção do 10 em todos os zeros",
+          "diagnosticoPedagogico": "Você considerou 10 em todas as ordens com zero (10 - 8, 10 - 2, 10 - 6 e 10 - 4). Apenas as unidades ficam com 10; as demais ficam com 9.",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "D",
+          "texto": "5.372",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D17-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Operação de desafio em sala",
+      "suporteMarkdown": "Na tarefa de casa, a turma do 5º ano precisou resolver a seguinte subtração:\n\n**20.004 − 7.689**",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o resultado correto dessa subtração?",
+      "resolucaoComentada": "Em 20.004 - 7.689, o empréstimo parte do 2 (que vira 1 dezena de milhar) e atravessa os três zeros, deixando 9 unidades de milhar, 9 centenas, 9 dezenas e 14 unidades. Calculando coluna a coluna: 14 - 9 = 5; 9 - 8 = 1; 9 - 6 = 3; 9 - 7 = 2; 1 - 0 = 1. Resultado: 12.315.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 222,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D17", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "12.425",
+          "ehGabarito": false,
+          "categoriaErro": "Manutenção do 10 nas dezenas e centenas",
+          "diagnosticoPedagogico": "Você deixou 10 em vez de 9 nas dezenas (10 - 8 = 2) e nas centenas (10 - 6 = 4). Em empréstimos em cascata, cada zero atravessado fica valendo 9.",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "B",
+          "texto": "12.315",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "13.315",
+          "ehGabarito": false,
+          "categoriaErro": "Não desconto do empréstimo na unidade de milhar",
+          "diagnosticoPedagogico": "Você fez 10 - 7 = 3 na unidade de milhar, mas essa ordem também emprestou 1 para a centena, ficando com 9 (9 - 7 = 2).",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "D",
+          "texto": "22.315",
+          "ehGabarito": false,
+          "categoriaErro": "Esquecimento de reduzir a dezena de milhar",
+          "diagnosticoPedagogico": "Você fez corretamente os cálculos sobre os zeros, mas esqueceu de diminuir o algarismo 2 da dezena de milhar para 1.",
+          "habilidadeRevisarCodigo": "D17"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D17-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema com dois zeros intercalados",
+      "suporteMarkdown": "O ginásio poliesportivo de uma capital tem capacidade para **30.102** espectadores. Em uma partida beneficente de futebol de salão, **14.568** lugares foram ocupados.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos lugares ficaram vazios nesse jogo?",
+      "resolucaoComentada": "Em 30.102 - 14.568: primeiro, 1 centena (o algarismo 1) é reagrupada para as dezenas e unidades, ficando 0 centenas, 9 dezenas e 12 unidades (12 - 8 = 4 e 9 - 6 = 3). Em seguida, para subtrair 5 das 0 centenas restantes, reagrupamos 1 dezena de milhar (o 3 vira 2, a unidade de milhar fica 9 e a centena fica 10). Assim: 10 - 5 = 5; 9 - 4 = 5; 2 - 1 = 1. Ficaram 15.534 lugares vazios.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 229,
+      "aParam": 1.4,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D17", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "15.634",
+          "ehGabarito": false,
+          "categoriaErro": "Esquecimento de reduzir a centena de 1 para 0",
+          "diagnosticoPedagogico": "O algarismo 1 das centenas virou 0 quando emprestou para as dezenas; ao receber 10 da unidade de milhar, ficou 10 - 5 = 5 (e não 11 - 5 = 6).",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "B",
+          "texto": "16.534",
+          "ehGabarito": false,
+          "categoriaErro": "Manutenção do 10 na unidade de milhar",
+          "diagnosticoPedagogico": "Ao emprestar para as centenas, o zero da unidade de milhar passa a valer 9 (9 - 4 = 5), e não 10 (10 - 4 = 6).",
+          "habilidadeRevisarCodigo": "D17"
+        },
+        {
+          "letra": "C",
+          "texto": "15.534",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "24.466",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração do maior algarismo pelo menor em cada coluna",
+          "diagnosticoPedagogico": "Você subtraiu o maior algarismo pelo menor em cada ordem (8 - 2, 6 - 0, 5 - 1, 4 - 0, 3 - 1) sem realizar os reagrupamentos.",
+          "habilidadeRevisarCodigo": "D17"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D18-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de multiplicação",
+      "suporteMarkdown": "Para decorar o pátio na festa junina, a escola encomendou **4** caixas contendo **236** bandeirinhas coloridas em cada uma.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas bandeirinhas a escola encomendou ao todo?",
+      "resolucaoComentada": "Multiplicamos 236 × 4: nas unidades, 4 × 6 = 24 (fica 4, vão 2); nas dezenas, 4 × 3 = 12, mais 2 = 14 (fica 4, vai 1); nas centenas, 4 × 2 = 8, mais 1 = 9. Ao todo, foram encomendadas 944 bandeirinhas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 166,
+      "aParam": 1.05,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D18", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "944",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "824",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão das reservas na multiplicação",
+          "diagnosticoPedagogico": "Você multiplicou cada algarismo por 4, mas esqueceu de somar as reservas nas dezenas (+2) e nas centenas (+1).",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "C",
+          "texto": "844",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da reserva nas centenas",
+          "diagnosticoPedagogico": "Você somou a reserva das unidades nas dezenas (4 × 3 + 2 = 14), mas esqueceu de somar o 1 que subiu para as centenas (4 × 2 + 1 = 9).",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "D",
+          "texto": "924",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da reserva nas dezenas",
+          "diagnosticoPedagogico": "De 4 × 6 = 24, sobem 2 dezenas; ao somá-las a 4 × 3 = 12, obtemos 14 (e não 12).",
+          "habilidadeRevisarCodigo": "D18"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D18-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de divisão exata",
+      "suporteMarkdown": "Uma livraria infantil recebeu **738** gibis novos e vai distribuí-los igualmente em **6** prateleiras.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos gibis serão colocados em cada prateleira?",
+      "resolucaoComentada": "Dividimos 738 ÷ 6: 7 ÷ 6 = 1 (sobra 1); abaixamos o 3, formando 13 ÷ 6 = 2 (sobra 1); abaixamos o 8, formando 18 ÷ 6 = 3 (sobra 0). Portanto, ficarão 123 gibis em cada prateleira.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 174,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D18", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "113",
+          "ehGabarito": false,
+          "categoriaErro": "Subestimativa na casa das dezenas",
+          "diagnosticoPedagogico": "Ao abaixar o 3 junto ao resto 1, formamos 13; na tabuada do 6, cabem 2 grupos de 6 em 13 (2 × 6 = 12), e não apenas 1.",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "B",
+          "texto": "122",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de tabuada nas unidades",
+          "diagnosticoPedagogico": "Na última etapa, formamos 18 ÷ 6 = 3 (pois 3 × 6 = 18), e não 2.",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "C",
+          "texto": "133",
+          "ehGabarito": false,
+          "categoriaErro": "Superestimativa na casa das dezenas",
+          "diagnosticoPedagogico": "Nas dezenas, 13 ÷ 6 dá 2 (2 × 6 = 12, sobra 1); usar 3 ultrapassaria 13 (3 × 6 = 18).",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "D",
+          "texto": "123",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D18-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de produção de kits escolares",
+      "suporteMarkdown": "A secretaria municipal divulgou um cartaz com os dados da produção dos cadernos de atividades para três escolas do bairro.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz intitulado Produção de Kits Escolares informando 3 escolas participantes e 1.045 folhas impressas por escola.",
+        "selo": "PLANEJAMENTO ESCOLAR",
+        "titulo": "PRODUÇÃO DE KITS",
+        "subtitulo": "Impressão de atividades do bimestre",
+        "destaques": [
+          "Escolas atendidas: 3 escolas",
+          "Quantidade por escola: 1.045 folhas"
+        ],
+        "rodape": "Entrega unificada na segunda-feira"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas folhas foram impressas ao todo para as três escolas?",
+      "resolucaoComentada": "Multiplicamos 1.045 × 3: 3 × 5 = 15 (fica 5, vai 1); 3 × 4 = 12 + 1 = 13 (fica 3, vai 1); 3 × 0 = 0 + 1 = 1; 3 × 1 = 3. Foram impressas 3.135 folhas ao todo.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 184,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D18", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3.035",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da reserva sobre o zero",
+          "diagnosticoPedagogico": "Você acertou que 3 × 0 = 0, mas esqueceu de somar o 1 que subiu das dezenas (0 + 1 = 1), obtendo 3.035 em vez de 3.135.",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "B",
+          "texto": "3.135",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "3.435",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre multiplicação por zero e adição com zero",
+          "diagnosticoPedagogico": "Qualquer número multiplicado por zero resulta em zero (3 × 0 = 0, e não 3). Somando a reserva 1, ficamos com 1 nas centenas.",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "D",
+          "texto": "3.125",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da reserva nas dezenas",
+          "diagnosticoPedagogico": "De 3 × 5 = 15 sobe 1 dezena; somando a 3 × 4 = 12, obtemos 13 (deixando 3 nas dezenas, e não 2).",
+          "habilidadeRevisarCodigo": "D18"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D18-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Operação no caderno",
+      "suporteMarkdown": "Na aula de revisão, Helena precisou calcular o resultado da multiplicação abaixo:\n\n**38 × 24**",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o resultado dessa multiplicação?",
+      "resolucaoComentada": "Calculamos em duas etapas: primeiro multiplicamos pelas unidades, 38 × 4 = 152; depois multiplicamos pelas dezenas, 38 × 20 = 760 (deslocando a segunda linha uma casa para a esquerda). Somando os produtos parciais: 152 + 760 = 912.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 196,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D18", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "228",
+          "ehGabarito": false,
+          "categoriaErro": "Ausência de deslocamento na 2ª linha da multiplicação",
+          "diagnosticoPedagogico": "Você calculou 38 × 4 = 152 e 38 × 2 = 76, mas somou 152 + 76 sem deslocar a segunda linha para as dezenas (o algarismo 2 vale 20, dando 760).",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "B",
+          "texto": "812",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da reserva na soma final",
+          "diagnosticoPedagogico": "Você encontrou corretamente 152 e 760, mas ao somar 5 + 6 = 11 nas dezenas esqueceu de levar 1 para as centenas (1 + 7 + 1 = 9).",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "C",
+          "texto": "912",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "902",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de reserva no primeiro produto parcial",
+          "diagnosticoPedagogico": "Ao fazer 38 × 4, lembre-se de somar a reserva 3 das unidades (4 × 8 = 32; 4 × 3 + 3 = 15), obtendo 152 + 760 = 912.",
+          "habilidadeRevisarCodigo": "D18"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D18-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de divisão com zero no quociente",
+      "suporteMarkdown": "Uma padaria artesanal assou **2.418** pães de queijo em um sábado e distribuiu toda a produção igualmente em **6** bandejas grandes.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos pães de queijo foram colocados em cada bandeja?",
+      "resolucaoComentada": "Dividimos 2.418 ÷ 6: 24 ÷ 6 = 4 (sobra 0); abaixamos o 1, e como 1 é menor que 6, colocamos 0 no quociente e abaixamos o 8; por fim, 18 ÷ 6 = 3 (sobra 0). Portanto, cada bandeja recebeu 403 pães de queijo.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 208,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D18", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "403",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "43",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão do zero intercalado no quociente",
+          "diagnosticoPedagogico": "Quando abaixamos o algarismo 1 e percebemos que 1 < 6, precisamos registrar o zero nas dezenas do quociente antes de abaixar o 8.",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "C",
+          "texto": "430",
+          "ehGabarito": false,
+          "categoriaErro": "Deslocamento incorreto do zero para o final do quociente",
+          "diagnosticoPedagogico": "O zero pertence à casa das dezenas (403), pois foi ao dividir a dezena 1 por 6 que obtivemos zero, e não nas unidades.",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "D",
+          "texto": "413",
+          "ehGabarito": false,
+          "categoriaErro": "Registro indevido do dividendo parcial no quociente",
+          "diagnosticoPedagogico": "Ao abaixar o 1, como 1 não contém nenhum grupo de 6, o algarismo do quociente nas dezenas deve ser 0, e não 1.",
+          "habilidadeRevisarCodigo": "D18"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D18-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de multiplicação",
+      "suporteMarkdown": "Durante a colheita de laranjas, um sítio carregou **6** caminhões, colocando exatamente **1.375** quilogramas da fruta em cada veículo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos quilogramas de laranjas foram carregados ao todo nos 6 caminhões?",
+      "resolucaoComentada": "Multiplicamos 1.375 × 6: 6 × 5 = 30 (fica 0, vão 3); 6 × 7 = 42 + 3 = 45 (fica 5, vão 4); 6 × 3 = 18 + 4 = 22 (fica 2, vão 2); 6 × 1 = 6 + 2 = 8. Foram carregados 8.250 quilogramas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 182,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D18", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "6.820",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão de todas as reservas na multiplicação",
+          "diagnosticoPedagogico": "Você multiplicou cada algarismo por 6 sem somar as reservas que subiram das ordens anteriores (+3, +4 e +2).",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "B",
+          "texto": "7.250",
+          "ehGabarito": false,
+          "categoriaErro": "Reserva incorreta para a unidade de milhar",
+          "diagnosticoPedagogico": "Nas centenas, 6 × 3 + 4 = 22 envia 2 (e não 1) para a unidade de milhar; assim, 6 × 1 + 2 = 8.",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "C",
+          "texto": "8.150",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de reserva das dezenas para as centenas",
+          "diagnosticoPedagogico": "Nas dezenas, 6 × 7 + 3 = 45 envia 4 de reserva para as centenas; somando a 6 × 3 = 18, temos 22 (e não 21).",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "D",
+          "texto": "8.250",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D18-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Operação no quadro da sala",
+      "suporteMarkdown": "O professor de Matemática escreveu a seguinte divisão no quadro para a turma resolver:\n\n**2.628 ÷ 4**",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o resultado dessa divisão?",
+      "resolucaoComentada": "Efetuando 2.628 ÷ 4: 26 ÷ 4 = 6 (sobra 2); abaixamos o 2, formando 22 ÷ 4 = 5 (sobra 2); abaixamos o 8, formando 28 ÷ 4 = 7 (sobra 0). O quociente é 657.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 192,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D18", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "647",
+          "ehGabarito": false,
+          "categoriaErro": "Subestimativa na divisão das dezenas",
+          "diagnosticoPedagogico": "Ao formar 22 nas dezenas, 22 ÷ 4 resulta em 5 (pois 5 × 4 = 20, restam 2), e não em 4.",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "B",
+          "texto": "652",
+          "ehGabarito": false,
+          "categoriaErro": "Erro na divisão final das unidades",
+          "diagnosticoPedagogico": "Na última etapa, juntando o resto 2 com o 8, temos 28 ÷ 4 = 7 (pois 7 × 4 = 28), e não 2.",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "C",
+          "texto": "657",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "1.314",
+          "ehGabarito": false,
+          "categoriaErro": "Divisão por 2 em vez de 4",
+          "diagnosticoPedagogico": "Você calculou a metade de 2.628 (dividiu por 2). Para dividir por 4, é preciso dividir pela metade mais uma vez: 1.314 ÷ 2 = 657.",
+          "habilidadeRevisarCodigo": "D18"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D18-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de multiplicação por dezena exata",
+      "suporteMarkdown": "A cozinha de uma escola de tempo integral prepara **247** refeições por dia letivo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas refeições serão preparadas em **30** dias letivos?",
+      "resolucaoComentada": "Para calcular 247 × 30, multiplicamos 247 × 3 e acrescentamos um zero ao final: 3 × 7 = 21 (fica 1, vão 2); 3 × 4 = 12 + 2 = 14 (fica 4, vai 1); 3 × 2 = 6 + 1 = 7, obtendo 741. Multiplicando por 10, chegamos a 7.410 refeições.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 204,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D18", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "7.410",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "741",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão do zero final da multiplicação por múltiplo de 10",
+          "diagnosticoPedagogico": "Você multiplicou corretamente por 3 (247 × 3 = 741), mas esqueceu de acrescentar o zero referente ao fator 30 (7.410).",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "C",
+          "texto": "6.210",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão das reservas ao multiplicar por 3",
+          "diagnosticoPedagogico": "Você lembrou do zero final, mas esqueceu de somar as reservas em 247 × 3 (3 × 4 + 2 = 14 e 3 × 2 + 1 = 7).",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "D",
+          "texto": "7.401",
+          "ehGabarito": false,
+          "categoriaErro": "Posicionamento incorreto do zero do fator 30",
+          "diagnosticoPedagogico": "Ao multiplicar por 30, o zero ocupa a ordem das unidades no final do número (7.410), e não a ordem das dezenas.",
+          "habilidadeRevisarCodigo": "D18"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D18-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de multiplicação por 2 algarismos",
+      "suporteMarkdown": "Uma papelaria embalou **25** pacotes de folhas recicladas para um projeto de artes, colocando **146** folhas em cada pacote.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas folhas recicladas foram embaladas ao todo?",
+      "resolucaoComentada": "Multiplicamos 146 × 25: primeiro 146 × 5 = 730; depois 146 × 20 = 2.920 (deslocando a segunda linha para as dezenas). Somando os resultados: 730 + 2.920 = 3.650 folhas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 214,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D18", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1.022",
+          "ehGabarito": false,
+          "categoriaErro": "Ausência de deslocamento da 2ª linha na multiplicação",
+          "diagnosticoPedagogico": "Você somou 730 + 292 sem deslocar a segunda linha para as dezenas. Como multiplicamos por 20, o segundo produto parcial é 2.920.",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "B",
+          "texto": "3.650",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "2.650",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da reserva na adição dos produtos parciais",
+          "diagnosticoPedagogico": "Você acertou 730 e 2.920, mas ao somar 7 + 9 = 16 nas centenas esqueceu de levar 1 para as unidades de milhar (2 + 1 = 3).",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "D",
+          "texto": "3.550",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão de reserva na multiplicação pelas dezenas",
+          "diagnosticoPedagogico": "Ao calcular 146 × 2, lembre-se da reserva de 2 × 6 = 12 (2 × 4 + 1 = 9), obtendo 2.920 em vez de 2.820.",
+          "habilidadeRevisarCodigo": "D18"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D18-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de colheita agrícola",
+      "suporteMarkdown": "A cooperativa de agricultores familiares publicou um cartaz com o resumo da entrega de tangerinas da semana.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz da Cooperativa do Bairro informando colheita semanal de 5.635 tangerinas distribuídas igualmente entre 7 feiras livres.",
+        "selo": "COOPERATIVA DO BAIRRO",
+        "titulo": "COLHEITA DA SEMANA",
+        "subtitulo": "Distribuição de tangerinas frescas",
+        "destaques": [
+          "Total colhido: 5.635 tangerinas",
+          "Divisão igual entre: 7 feiras livres"
+        ],
+        "rodape": "Agricultura familiar local"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas tangerinas cada feira livre recebeu?",
+      "resolucaoComentada": "Calculamos 5.635 ÷ 7: 56 ÷ 7 = 8 (sobra 0); abaixamos o 3 e, como 3 < 7, escrevemos 0 no quociente e abaixamos o 5; em seguida, 35 ÷ 7 = 5 (sobra 0). Cada feira recebeu 805 tangerinas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 224,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D18", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "85",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão do zero intercalado no quociente",
+          "diagnosticoPedagogico": "Você esqueceu de escrever o zero no quociente quando abaixou o 3 e viu que ele não podia ser dividido por 7 (85 × 7 = 595, bem menor que 5.635).",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "B",
+          "texto": "850",
+          "ehGabarito": false,
+          "categoriaErro": "Deslocamento do zero para o final do quociente",
+          "diagnosticoPedagogico": "Você omitiu o zero nas dezenas e o colocou no final; porém, 35 ÷ 7 = 5 ocupa as unidades, formando 805.",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "C",
+          "texto": "815",
+          "ehGabarito": false,
+          "categoriaErro": "Substituição do zero intercalado por 1",
+          "diagnosticoPedagogico": "Como 3 é menor que 7, não cabe nenhum grupo de 7 nas dezenas; o algarismo correto nessa ordem é 0, formando 805.",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "D",
+          "texto": "805",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D18-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Operação de divisão com resto",
+      "suporteMarkdown": "Em um exercício de Matemática, Pedro efetuou a divisão não exata abaixo utilizando o algoritmo convencional:\n\n**437 ÷ 8**",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quais são o **quociente** e o **resto** corretos dessa divisão?",
+      "resolucaoComentada": "Em 437 ÷ 8: primeiro, 43 ÷ 8 = 5 (pois 5 × 8 = 40, sobram 3); abaixamos o 7, formando 37; depois, 37 ÷ 8 = 4 (pois 4 × 8 = 32, sobram 5). Conferindo pela prova real: 54 × 8 + 5 = 432 + 5 = 437. Portanto, o quociente é 54 e o resto é 5.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 234,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D18", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Quociente 54 e resto 3",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre resto parcial e resto final",
+          "diagnosticoPedagogico": "Você acertou o quociente 54, mas indicou o resto da primeira etapa (43 - 40 = 3) em vez do resto final (37 - 32 = 5).",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "B",
+          "texto": "Quociente 55 e resto 3",
+          "ehGabarito": false,
+          "categoriaErro": "Superestimativa do quociente ultrapassando o dividendo",
+          "diagnosticoPedagogico": "Multiplicando 55 × 8 obtemos 440, que passa de 437. Na divisão, o produto deve ser menor ou igual ao dividendo (54 × 8 = 432, restando 5).",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "C",
+          "texto": "Quociente 54 e resto 5",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "Quociente 45 e resto 5",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão dos algarismos do quociente",
+          "diagnosticoPedagogico": "Você inverteu as dezenas e unidades do quociente: 43 ÷ 8 = 5 (dezenas) e 37 ÷ 8 = 4 (unidades), formando 54.",
+          "habilidadeRevisarCodigo": "D18"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D18-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de multiplicação com zero intercalado",
+      "suporteMarkdown": "Uma máquina de uma fábrica de brinquedos produz **308** peças de montar por hora de trabalho.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas peças essa máquina produzirá em **26** horas de funcionamento?",
+      "resolucaoComentada": "Calculamos 308 × 26: primeiro, 308 × 6 = 1.848 (6 × 8 = 48, vão 4; 6 × 0 + 4 = 4; 6 × 3 = 18); depois, 308 × 20 = 6.160 (2 × 8 = 16, vai 1; 2 × 0 + 1 = 1; 2 × 3 = 6, deslocando uma casa para as dezenas). Somando: 1.848 + 6.160 = 8.008 peças.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 244,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D18", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "8.008",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "2.464",
+          "ehGabarito": false,
+          "categoriaErro": "Ausência de deslocamento na 2ª linha da multiplicação",
+          "diagnosticoPedagogico": "Você somou 1.848 + 616 sem deslocar o segundo produto para as dezenas. Como o algarismo 2 vale 20, o segundo produto é 6.160.",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "C",
+          "texto": "7.808",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão das reservas sobre o algarismo zero",
+          "diagnosticoPedagogico": "Você deixou zero nas dezenas ao multiplicar por 6 e por 2, esquecendo de somar as reservas que vieram das unidades (1.848 + 6.160 = 8.008).",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "D",
+          "texto": "7.008",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da reserva na soma final",
+          "diagnosticoPedagogico": "Ao somar 1.848 + 6.160, nas centenas temos 8 + 1 + 1 = 10, que envia 1 reserva para a unidade de milhar (1 + 6 + 1 = 8).",
+          "habilidadeRevisarCodigo": "D18"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D18-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de divisão por 2 algarismos",
+      "suporteMarkdown": "Uma distribuidora de frutas embalou **2.340** maçãs em caixas pequenas, colocando **15** maçãs em cada caixa.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas caixas completas de maçãs foram montadas?",
+      "resolucaoComentada": "Efetuamos 2.340 ÷ 15: 23 ÷ 15 = 1 (sobram 8); abaixamos o 4, formando 84 ÷ 15 = 5 (5 × 15 = 75, sobram 9); abaixamos o 0, formando 90 ÷ 15 = 6 (6 × 15 = 90, sobra 0). Foram montadas 156 caixas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 254,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D18", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "146",
+          "ehGabarito": false,
+          "categoriaErro": "Subestimativa na divisão por dois algarismos",
+          "diagnosticoPedagogico": "Na etapa 84 ÷ 15, cabem 5 grupos de 15 (5 × 15 = 75, sobram 9), e não apenas 4 (4 × 15 = 60, sobrariam 24, que é maior que 15).",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "B",
+          "texto": "156",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "166",
+          "ehGabarito": false,
+          "categoriaErro": "Superestimativa nas dezenas do quociente",
+          "diagnosticoPedagogico": "Em 84 ÷ 15, o algarismo 6 ultrapassa 84 (6 × 15 = 90); o algarismo correto nas dezenas é 5.",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "D",
+          "texto": "150",
+          "ehGabarito": false,
+          "categoriaErro": "Interrupção da divisão antes de dividir o resto com zero",
+          "diagnosticoPedagogico": "Ao abaixar o zero junto ao resto 9, formamos 90, que ainda deve ser dividido por 15 (90 ÷ 15 = 6), obtendo 156.",
+          "habilidadeRevisarCodigo": "D18"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D18-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Desafio escolar de divisão",
+      "suporteMarkdown": "Na etapa final da olimpíada de cálculo da escola, os participantes precisavam encontrar o quociente exato da divisão abaixo:\n\n**2.508 ÷ 12**",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o resultado correto dessa divisão?",
+      "resolucaoComentada": "Dividimos 2.508 ÷ 12: primeiro, 25 ÷ 12 = 2 (2 × 12 = 24, sobra 1); abaixamos o 0, formando 10. Como 10 é menor que 12, registramos 0 nas dezenas do quociente e abaixamos o 8, formando 108. Por fim, 108 ÷ 12 = 9 (9 × 12 = 108, sobra 0). O resultado é 209.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 263,
+      "aParam": 1.4,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D18", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "29",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão do zero intercalado no quociente",
+          "diagnosticoPedagogico": "Quando abaixamos o 0 e formamos 10 (que é menor que 12), é obrigatório colocar 0 no quociente antes de abaixar o 8 (29 × 12 = 348, muito menor que 2.508).",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "B",
+          "texto": "290",
+          "ehGabarito": false,
+          "categoriaErro": "Deslocamento do zero para o final do quociente",
+          "diagnosticoPedagogico": "O zero pertence às dezenas (209), pois foi nessa ordem que 10 não pôde ser dividido por 12; já 108 ÷ 12 = 9 ocupa as unidades.",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "C",
+          "texto": "219",
+          "ehGabarito": false,
+          "categoriaErro": "Registro de 1 em vez de 0 no quociente",
+          "diagnosticoPedagogico": "Como 10 é menor que 12, não cabe nenhum grupo de 12 nas dezenas; logo o algarismo das dezenas do quociente é 0, e não 1.",
+          "habilidadeRevisarCodigo": "D18"
+        },
+        {
+          "letra": "D",
+          "texto": "209",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    }
+  ]
+}

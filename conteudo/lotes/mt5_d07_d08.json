@@ -1,0 +1,1673 @@
+{
+  "versaoContrato": "1.0",
+  "itens": [
+    {
+      "codigoExterno": "SAEB-MT5-D7-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Ilustração de régua",
+      "suporteMarkdown": "Rafael mediu o comprimento de seu lápis encostando uma das pontas na marca do **0 cm** de uma régua, como mostra a figura.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "INSTRUMENTO_MEDIDA",
+        "descricaoAlt": "Régua numerada de 0 a 15 centímetros com um lápis posicionado do 0 até a marca de 8 centímetros.",
+        "instrumento": "REGUA",
+        "inicio": 0,
+        "fim": 15,
+        "valor": 8,
+        "unidade": "cm",
+        "rotuloObjeto": "Lápis"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o comprimento desse lápis, em **milímetros (mm)**?",
+      "resolucaoComentada": "Pela régua, o lápis vai de 0 cm até 8 cm, portanto mede 8 cm. Como 1 cm equivale a 10 mm, multiplicamos: 8 × 10 = 80 mm.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 180,
+      "aParam": 1.05,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "8 mm",
+          "ehGabarito": false,
+          "categoriaErro": "Ausência de conversão de unidade",
+          "diagnosticoPedagogico": "Você leu corretamente a marca 8 na régua, mas ela está em centímetros. Para passar para milímetros, multiplique por 10.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "B",
+          "texto": "18 mm",
+          "ehGabarito": false,
+          "categoriaErro": "Adição em vez de multiplicação na conversão",
+          "diagnosticoPedagogico": "Em vez de multiplicar 8 por 10, você somou 8 + 10. Lembre-se de que cada 1 cm contém 10 mm.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "C",
+          "texto": "80 mm",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "800 mm",
+          "ehGabarito": false,
+          "categoriaErro": "Fator de conversão incorreto (×100)",
+          "diagnosticoPedagogico": "Você multiplicou por 100, que é o fator de metro para centímetro. De centímetro para milímetro, multiplicamos por 10.",
+          "habilidadeRevisarCodigo": "D7"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D7-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Para chegar à escola, Beatriz caminha todos os dias uma distância de **2 quilômetros (km)** pela calçada da avenida principal.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos **metros** Beatriz caminha nesse trajeto?",
+      "resolucaoComentada": "Sabemos que 1 quilômetro equivale a 1.000 metros. Portanto, 2 quilômetros equivalem a 2 × 1.000 = 2.000 metros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 185,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2.000 metros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "200 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Fator de conversão incorreto (1 km = 100 m)",
+          "diagnosticoPedagogico": "Um quilômetro tem 1.000 metros, e não 100 metros. Por isso, 2 km correspondem a 2 × 1.000 = 2.000 metros.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "C",
+          "texto": "20 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Fator de conversão incorreto (1 km = 10 m)",
+          "diagnosticoPedagogico": "Você multiplicou 2 por 10. O prefixo 'quilo' indica mil, então 1 km = 1.000 m.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "D",
+          "texto": "1.002 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Adição em vez de multiplicação na conversão",
+          "diagnosticoPedagogico": "Você lembrou que 1 km = 1.000 m, mas somou 1.000 + 2 em vez de multiplicar 2 × 1.000.",
+          "habilidadeRevisarCodigo": "D7"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D7-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Na feira do bairro, o pai de Caio comprou um pacote de **3 kg** de arroz para a semana.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a massa desse pacote de arroz, em **gramas**?",
+      "resolucaoComentada": "Como 1 quilograma (kg) equivale a 1.000 gramas (g), um pacote de 3 kg tem 3 × 1.000 = 3.000 gramas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 192,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "30 gramas",
+          "ehGabarito": false,
+          "categoriaErro": "Fator de conversão incorreto (1 kg = 10 g)",
+          "diagnosticoPedagogico": "Você multiplicou por 10, mas 1 quilograma corresponde a 1.000 gramas.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "B",
+          "texto": "300 gramas",
+          "ehGabarito": false,
+          "categoriaErro": "Fator de conversão incorreto (1 kg = 100 g)",
+          "diagnosticoPedagogico": "Atenção ao fator de conversão: 1 kg equivale a 1.000 g, e não a 100 g. Assim, 3 kg = 3.000 g.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "C",
+          "texto": "1.003 gramas",
+          "ehGabarito": false,
+          "categoriaErro": "Adição em vez de multiplicação na conversão",
+          "diagnosticoPedagogico": "Em vez de multiplicar 3 por 1.000, você somou 1.000 + 3. Para 3 kg, repetimos 1.000 g três vezes.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "D",
+          "texto": "3.000 gramas",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D7-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Ilustração de balança em equilíbrio",
+      "suporteMarkdown": "Na barraca de frutas, uma balança de dois pratos está em equilíbrio. No prato esquerdo há um melão junto com um peso de **300 g**; no prato direito há um peso de **2 kg**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "INSTRUMENTO_MEDIDA",
+        "descricaoAlt": "Balança de dois pratos em equilíbrio com 'Melão + 300 g' no prato esquerdo e '2 kg' no prato direito.",
+        "instrumento": "BALANCA",
+        "ladoEsquerdo": "Melão + 300 g",
+        "ladoDireito": "2 kg"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a massa desse melão, em **gramas**?",
+      "resolucaoComentada": "Primeiro convertemos 2 kg para gramas: 2 × 1.000 = 2.000 g. Como a balança está em equilíbrio, Melão + 300 g = 2.000 g. Subtraindo 300 g de 2.000 g, encontramos: 2.000 - 300 = 1.700 g.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 208,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "298 g",
+          "ehGabarito": false,
+          "categoriaErro": "Operação entre unidades diferentes sem converter",
+          "diagnosticoPedagogico": "Você fez 300 - 2 sem transformar 2 kg em gramas antes. Converta primeiro 2 kg para 2.000 g e depois subtraia 300 g.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "B",
+          "texto": "1.700 g",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "2.300 g",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão da operação no equilíbrio",
+          "diagnosticoPedagogico": "Você converteu corretamente 2 kg para 2.000 g, mas somou 2.000 + 300. Como os 300 g estão no mesmo prato do melão, precisamos subtrair.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "D",
+          "texto": "700 g",
+          "ehGabarito": false,
+          "categoriaErro": "Conversão parcial da massa (1 kg em vez de 2 kg)",
+          "diagnosticoPedagogico": "Você calculou 1.000 - 300 = 700 g, considerando apenas 1 kg no prato direito, mas o peso é de 2 kg (2.000 g).",
+          "habilidadeRevisarCodigo": "D7"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D7-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Para regar as plantas da horta escolar, Mariana colocou **1 litro** de água em um balde e depois acrescentou mais **650 mL** usando um regador.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos **mililitros (mL)** de água ficaram no balde ao todo?",
+      "resolucaoComentada": "Como 1 litro equivale a 1.000 mL, somamos os dois volumes na mesma unidade: 1.000 mL + 650 mL = 1.650 mL.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 220,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "651 mL",
+          "ehGabarito": false,
+          "categoriaErro": "Soma de unidades diferentes sem converter",
+          "diagnosticoPedagogico": "Você somou 1 + 650 diretamente sem converter 1 litro para mililitros. Antes de somar, transforme 1 L em 1.000 mL.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "B",
+          "texto": "750 mL",
+          "ehGabarito": false,
+          "categoriaErro": "Fator de conversão incorreto (1 L = 100 mL)",
+          "diagnosticoPedagogico": "Você considerou 1 litro como 100 mL (100 + 650 = 750). Na verdade, 1 litro corresponde a 1.000 mL.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "C",
+          "texto": "1.650 mL",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "350 mL",
+          "ehGabarito": false,
+          "categoriaErro": "Escolha incorreta da operação (subtração em vez de adição)",
+          "diagnosticoPedagogico": "Você converteu 1 L para 1.000 mL, mas fez 1.000 - 650. Como Mariana acrescentou mais água ao balde, devemos somar.",
+          "habilidadeRevisarCodigo": "D7"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D7-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Na consulta pediátrica, a enfermeira mediu Pedro e anotou que a altura dele é **1 metro e 42 centímetros**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a altura de Pedro expressa apenas em **centímetros**?",
+      "resolucaoComentada": "Sabemos que 1 metro equivale a 100 centímetros. Somando os 42 centímetros restantes: 100 cm + 42 cm = 142 cm.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 195,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "142 cm",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "43 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Soma de unidades diferentes sem converter",
+          "diagnosticoPedagogico": "Você somou 1 + 42 sem transformar 1 metro em centímetros. Lembre-se de que 1 metro vale 100 centímetros.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "C",
+          "texto": "1.042 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Fator de conversão incorreto (1 m = 1.000 cm)",
+          "diagnosticoPedagogico": "Você usou 1.000 em vez de 100 para converter metro em centímetro. O termo 'centímetro' indica a centésima parte do metro: 1 m = 100 cm.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "D",
+          "texto": "52 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Fator de conversão incorreto (1 m = 10 cm)",
+          "diagnosticoPedagogico": "Você considerou 1 m = 10 cm e fez 10 + 42 = 52 cm. Como 1 metro tem 100 cm, o correto é 100 + 42 = 142 cm.",
+          "habilidadeRevisarCodigo": "D7"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D7-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Ilustração de balança em equilíbrio",
+      "suporteMarkdown": "No sacolão, uma abóbora equilibrou perfeitamente a balança com dois pesos no prato direito: um de **1 kg** e outro de **450 g**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "INSTRUMENTO_MEDIDA",
+        "descricaoAlt": "Balança de dois pratos em equilíbrio com 'Abóbora' no prato esquerdo e '1 kg + 450 g' no prato direito.",
+        "instrumento": "BALANCA",
+        "ladoEsquerdo": "Abóbora",
+        "ladoDireito": "1 kg + 450 g"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a massa dessa abóbora, em **gramas**?",
+      "resolucaoComentada": "Convertendo 1 kg para gramas, temos 1.000 g. Somando com os outros 450 g do mesmo prato: 1.000 g + 450 g = 1.450 g.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 205,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "451 g",
+          "ehGabarito": false,
+          "categoriaErro": "Soma de unidades diferentes sem converter",
+          "diagnosticoPedagogico": "Você somou 1 + 450 sem converter 1 kg em 1.000 g antes de realizar a adição.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "B",
+          "texto": "550 g",
+          "ehGabarito": false,
+          "categoriaErro": "Fator de conversão incorreto ou subtração indevida",
+          "diagnosticoPedagogico": "Você usou 1 kg = 100 g (100 + 450 = 550) ou subtraiu 1.000 - 450. Os dois pesos estão juntos no prato direito, então devemos somar 1.000 + 450.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "C",
+          "texto": "1.045 g",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de valor posicional ao compor o número",
+          "diagnosticoPedagogico": "Ao somar 1.000 g com 450 g, o algarismo 4 ocupa a casa das centenas, formando 1.450 g, e não 1.045 g.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "D",
+          "texto": "1.450 g",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D7-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Ilustração de régua",
+      "suporteMarkdown": "Para fazer um marcador de páginas, Sofia mediu um pedaço de fita de cetim na régua, começando no **0 cm**, conforme mostra a imagem. Depois, ela cortou e descartou **35 mm** da ponta dessa fita.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "INSTRUMENTO_MEDIDA",
+        "descricaoAlt": "Régua numerada de 0 a 15 centímetros com uma fita posicionada do 0 até a marca de 12 centímetros.",
+        "instrumento": "REGUA",
+        "inicio": 0,
+        "fim": 15,
+        "valor": 12,
+        "unidade": "cm",
+        "rotuloObjeto": "Fita"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Com quantos **milímetros** de comprimento a fita ficou após o corte?",
+      "resolucaoComentada": "Na régua, a fita mede 12 cm. Convertendo para milímetros (1 cm = 10 mm): 12 × 10 = 120 mm. Retirando os 35 mm cortados: 120 - 35 = 85 mm.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 222,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "23 mm",
+          "ehGabarito": false,
+          "categoriaErro": "Operação entre unidades diferentes sem converter",
+          "diagnosticoPedagogico": "Você fez 35 - 12 operando milímetros com centímetros diretamente. Primeiro converta 12 cm para 120 mm e depois subtraia 35 mm.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "B",
+          "texto": "85 mm",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "155 mm",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão da operação (adição em vez de subtração)",
+          "diagnosticoPedagogico": "Você converteu corretamente 12 cm para 120 mm, mas somou 120 + 35 em vez de subtrair a parte que foi cortada.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "D",
+          "texto": "1.165 mm",
+          "ehGabarito": false,
+          "categoriaErro": "Fator de conversão incorreto (×100)",
+          "diagnosticoPedagogico": "Você multiplicou 12 por 100 (obtendo 1.200 mm) em vez de multiplicar por 10. Lembre-se de que 1 cm = 10 mm.",
+          "habilidadeRevisarCodigo": "D7"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D7-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Em uma corrida ecológica no parque, o percurso completo tem **5 km**. Até o posto de hidratação, Tiago já correu **3.250 metros**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos **metros** ainda faltam para Tiago completar a corrida?",
+      "resolucaoComentada": "Convertendo o percurso total para metros: 5 km = 5 × 1.000 = 5.000 m. Subtraindo a distância já percorrida: 5.000 - 3.250 = 1.750 metros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 230,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3.245 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Operação entre unidades diferentes sem converter",
+          "diagnosticoPedagogico": "Você subtraiu 3.250 - 5 sem converter 5 km para metros. Transforme primeiro 5 km em 5.000 m.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "B",
+          "texto": "2.250 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no reagrupamento da subtração",
+          "diagnosticoPedagogico": "Você converteu corretamente 5 km = 5.000 m, mas houve erro ao emprestar na subtração. Confira somando: 3.250 + 1.750 = 5.000.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "C",
+          "texto": "1.750 metros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "8.250 metros",
+          "ehGabarito": false,
+          "categoriaErro": "Escolha incorreta da operação (adição em vez de subtração)",
+          "diagnosticoPedagogico": "Você converteu 5 km para 5.000 m, mas somou 5.000 + 3.250. Para descobrir quanto falta, é preciso subtrair.",
+          "habilidadeRevisarCodigo": "D7"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D7-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela de compras a granel",
+      "suporteMarkdown": "Dona Lúcia comprou ingredientes a granel no mercado natural. Veja na tabela a massa de cada pacote comprado:\n\n| Ingrediente | Massa |\n| :--- | :---: |\n| Aveia em flocos | 750 g |\n| Castanha de caju | 400 g |\n| Granola | 850 g |\n| Uva-passa | 500 g |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual foi a massa total comprada por Dona Lúcia, em **quilogramas (kg)**?",
+      "resolucaoComentada": "Somando todas as massas em gramas: 750 + 400 + 850 + 500 = 2.500 g. Como 1 kg = 1.000 g, dividimos por 1.000: 2.500 ÷ 1.000 = 2,5 kg.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 238,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2,5 kg",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "25 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Fator de conversão incorreto (÷100)",
+          "diagnosticoPedagogico": "Você somou corretamente 2.500 g, mas dividiu por 100 em vez de 1.000. Como 1 kg = 1.000 g, 2.500 g equivalem a 2,5 kg.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "C",
+          "texto": "2,0 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão de uma parcela na soma",
+          "diagnosticoPedagogico": "Faltou incluir um dos pacotes na soma (como os 500 g de uva-passa). Somando os quatro itens, o total é 2.500 g = 2,5 kg.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "D",
+          "texto": "250 kg",
+          "ehGabarito": false,
+          "categoriaErro": "Fator de conversão incorreto (÷10)",
+          "diagnosticoPedagogico": "Você dividiu 2.500 g por 10 em vez de 1.000. Lembre-se de que 1.000 g formam 1 kg.",
+          "habilidadeRevisarCodigo": "D7"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D7-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Para uma caminhada ecológica, um grupo de **4 estudantes** levou uma garrafinha com **500 mL** de água para cada um. Além dessas garrafinhas, o professor carregou um galão reserva com **2,5 litros** de água.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos **litros** de água o grupo levou ao todo?",
+      "resolucaoComentada": "As 4 garrafinhas juntas têm 4 × 500 mL = 2.000 mL. Como 1.000 mL = 1 L, temos 2.000 mL = 2 litros. Somando com o galão do professor: 2 + 2,5 = 4,5 litros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 245,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3,0 litros",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão do multiplicador de garrafinhas",
+          "diagnosticoPedagogico": "Você somou apenas 1 garrafinha (0,5 L) com o galão de 2,5 L, esquecendo que são 4 estudantes levando 500 mL cada um.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "B",
+          "texto": "2,5 litros",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura parcial dos dados",
+          "diagnosticoPedagogico": "2,5 litros é apenas a água do galão do professor. É preciso somar também os 2 litros das 4 garrafinhas.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "C",
+          "texto": "22,5 litros",
+          "ehGabarito": false,
+          "categoriaErro": "Fator de conversão incorreto (mL para L)",
+          "diagnosticoPedagogico": "Você transformou 2.000 mL em 20 litros dividindo por 100 em vez de 1.000. Como 1 L = 1.000 mL, 2.000 mL = 2 litros.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "D",
+          "texto": "4,5 litros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D7-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Ilustração de balança em equilíbrio",
+      "suporteMarkdown": "Em uma loja de doces caseiros, **3 potes idênticos** de doce de leite foram colocados no prato esquerdo de uma balança junto com um peso de **600 g**. Para equilibrar a balança, foi colocado um peso de **3 kg** no prato direito.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "INSTRUMENTO_MEDIDA",
+        "descricaoAlt": "Balança de dois pratos em equilíbrio com '3 potes + 600g' no prato esquerdo e '3 kg' no prato direito.",
+        "instrumento": "BALANCA",
+        "ladoEsquerdo": "3 potes + 600g",
+        "ladoDireito": "3 kg"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a massa de **cada** pote de doce de leite, em **gramas**?",
+      "resolucaoComentada": "Primeiro convertemos 3 kg para gramas: 3 × 1.000 = 3.000 g. Retirando o peso de 600 g que acompanha os potes: 3.000 - 600 = 2.400 g para os 3 potes juntos. Dividindo igualmente pelos 3 potes: 2.400 ÷ 3 = 800 g.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 256,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1.000 g",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão do peso extra no prato esquerdo",
+          "diagnosticoPedagogico": "Você dividiu 3.000 g por 3 diretamente, mas esqueceu de descontar antes o peso de 600 g que também está no prato esquerdo.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "B",
+          "texto": "1.200 g",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão da operação no equilíbrio",
+          "diagnosticoPedagogico": "Você somou 3.000 + 600 = 3.600 g e dividiu por 3. Como os 600 g estão junto com os potes, devemos subtrair 600 g de 3.000 g.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "C",
+          "texto": "800 g",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "2.400 g",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária (massa dos 3 potes)",
+          "diagnosticoPedagogico": "Você encontrou corretamente que os 3 potes juntos pesam 2.400 g, mas faltou dividir por 3 para achar a massa de apenas um pote.",
+          "habilidadeRevisarCodigo": "D7"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D7-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Cada comprimido de vitamina C contém **500 mg** dessa vitamina. Seguindo a orientação médica, dona Carla vai tomar **1 comprimido por dia** durante **12 dias**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Ao final dos 12 dias, quantos **gramas (g)** de vitamina C dona Carla terá ingerido ao todo?",
+      "resolucaoComentada": "Em 12 dias, ela ingerirá 12 × 500 mg = 6.000 mg de vitamina C. Como 1 grama equivale a 1.000 miligramas, dividimos por 1.000: 6.000 ÷ 1.000 = 6 gramas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 265,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "6 g",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "60 g",
+          "ehGabarito": false,
+          "categoriaErro": "Fator de conversão incorreto (1 g = 100 mg)",
+          "diagnosticoPedagogico": "Você calculou corretamente 6.000 mg, mas dividiu por 100 em vez de 1.000. Lembre-se de que 1 g = 1.000 mg.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "C",
+          "texto": "600 g",
+          "ehGabarito": false,
+          "categoriaErro": "Fator de conversão incorreto (1 g = 10 mg)",
+          "diagnosticoPedagogico": "Você dividiu 6.000 mg por 10. O prefixo 'mili' significa milésimo, então 1.000 mg formam 1 g.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "D",
+          "texto": "6.000 g",
+          "ehGabarito": false,
+          "categoriaErro": "Ausência de conversão de mg para g",
+          "diagnosticoPedagogico": "6.000 é a quantidade em miligramas (mg), não em gramas. Para converter para gramas, divida 6.000 por 1.000.",
+          "habilidadeRevisarCodigo": "D7"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D7-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Um artesão comprou um rolo com **4 metros** de cordão colorido para fazer pulseiras. Em cada pulseira, ele utiliza exatamente **25 centímetros** de cordão. Após confeccionar **11 pulseiras**, ele guardou o restante do cordão.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos **centímetros** de cordão sobraram no rolo?",
+      "resolucaoComentada": "Convertendo o comprimento inicial do rolo para centímetros: 4 m = 4 × 100 = 400 cm. Nas 11 pulseiras foram gastos 11 × 25 = 275 cm. Subtraindo do total: 400 - 275 = 125 cm.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 274,
+      "aParam": 1.4,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D7", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "275 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária (total gasto em vez da sobra)",
+          "diagnosticoPedagogico": "275 cm foi a quantidade de cordão gasta nas 11 pulseiras. Falta subtrair esse valor dos 400 cm iniciais para descobrir quanto sobrou.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "B",
+          "texto": "125 cm",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "364 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Adição em vez de multiplicação",
+          "diagnosticoPedagogico": "Você somou 25 + 11 = 36 cm e subtraiu de 400 cm. Como cada uma das 11 pulseiras usa 25 cm, é preciso multiplicar 11 × 25 = 275 cm.",
+          "habilidadeRevisarCodigo": "D7"
+        },
+        {
+          "letra": "D",
+          "texto": "225 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no reagrupamento da subtração",
+          "diagnosticoPedagogico": "Você montou corretamente 400 - 275, mas esqueceu o empréstimo nas centenas. Confira pela soma: 275 + 125 = 400 cm.",
+          "habilidadeRevisarCodigo": "D7"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D8-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "As férias de julho na escola de Gustavo terão duração de **3 semanas** completas.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos **dias** durarão essas férias?",
+      "resolucaoComentada": "Cada semana completa possui 7 dias. Logo, 3 semanas correspondem a 3 × 7 = 21 dias.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 162,
+      "aParam": 1.05,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10 dias",
+          "ehGabarito": false,
+          "categoriaErro": "Adição em vez de multiplicação",
+          "diagnosticoPedagogico": "Você somou 3 + 7 = 10 em vez de multiplicar. Cada uma das 3 semanas tem 7 dias, totalizando 3 × 7 = 21 dias.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "B",
+          "texto": "21 dias",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "15 dias",
+          "ehGabarito": false,
+          "categoriaErro": "Contagem apenas dos dias úteis",
+          "diagnosticoPedagogico": "Você multiplicou 3 × 5 considerando apenas os dias de aula, mas uma semana completa tem 7 dias (incluindo sábado e domingo).",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "D",
+          "texto": "30 dias",
+          "ehGabarito": false,
+          "categoriaErro": "Associação de 3 semanas a 1 mês ou base 10",
+          "diagnosticoPedagogico": "30 dias correspondem a 1 mês comercial, ou a 3 × 10. Uma semana tem 7 dias, então 3 semanas são 21 dias.",
+          "habilidadeRevisarCodigo": "D8"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D8-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Na aula de Educação Física, o professor cronometrou **4 minutos** para o aquecimento da turma.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Esse tempo de aquecimento corresponde a quantos **segundos**?",
+      "resolucaoComentada": "Sabemos que 1 minuto tem 60 segundos. Assim, 4 minutos equivalem a 4 × 60 = 240 segundos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 170,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "64 segundos",
+          "ehGabarito": false,
+          "categoriaErro": "Adição em vez de multiplicação",
+          "diagnosticoPedagogico": "Você somou 60 + 4 = 64 em vez de multiplicar. Como cada minuto tem 60 segundos, fazemos 4 × 60 = 240 segundos.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "B",
+          "texto": "120 segundos",
+          "ehGabarito": false,
+          "categoriaErro": "Multiplicação parcial (2 minutos em vez de 4)",
+          "diagnosticoPedagogico": "120 segundos equivalem a apenas 2 minutos. Para 4 minutos, precisamos dobrar esse valor: 4 × 60 = 240 segundos.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "C",
+          "texto": "400 segundos",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico de base 100 no tempo",
+          "diagnosticoPedagogico": "Você considerou que 1 minuto tem 100 segundos (4 × 100 = 400). O tempo funciona na base 60: 1 minuto = 60 segundos.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "D",
+          "texto": "240 segundos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D8-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Para chegar de ônibus até a cidade onde mora sua avó, a família de Lara viajou durante **2 dias** inteiros.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas **horas** durou essa viagem?",
+      "resolucaoComentada": "Um dia inteiro tem 24 horas. Portanto, 2 dias correspondem a 2 × 24 = 48 horas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 178,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "48 horas",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "24 horas",
+          "ehGabarito": false,
+          "categoriaErro": "Conversão de apenas 1 dia",
+          "diagnosticoPedagogico": "24 horas correspondem a apenas 1 dia. Como a viagem durou 2 dias, devemos multiplicar 2 × 24 = 48 horas.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "C",
+          "texto": "26 horas",
+          "ehGabarito": false,
+          "categoriaErro": "Adição em vez de multiplicação",
+          "diagnosticoPedagogico": "Você somou 24 + 2 = 26 em vez de multiplicar 24 por 2.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "D",
+          "texto": "120 horas",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre horas do dia e minutos da hora",
+          "diagnosticoPedagogico": "Você multiplicou 2 × 60 = 120, usando a relação de minutos em uma hora. Um dia tem 24 horas, não 60.",
+          "habilidadeRevisarCodigo": "D8"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D8-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz informativo escolar",
+      "suporteMarkdown": "Observe o cartaz afixado no mural da escola sobre a nova oficina de robótica.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz com título 'Oficina de Robótica Escolar', informando duração total de 1 semestre, aulas às quartas-feiras e material gratuito.",
+        "selo": "INSCRIÇÕES ABERTAS",
+        "titulo": "OFICINA DE ROBÓTICA ESCOLAR",
+        "subtitulo": "Para estudantes do 5º ano",
+        "destaques": [
+          "Duração total: 1 semestre",
+          "Aulas todas as quartas-feiras",
+          "Material gratuito na biblioteca"
+        ],
+        "rodape": "Secretaria Municipal de Educação"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "De acordo com o cartaz, quantos **meses** durará essa oficina?",
+      "resolucaoComentada": "Um ano possui 12 meses, e 1 semestre corresponde à metade de um ano, ou seja, 6 meses.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 192,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2 meses",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre semestre e bimestre",
+          "diagnosticoPedagogico": "2 meses formam um bimestre. Um semestre corresponde a 6 meses.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "B",
+          "texto": "3 meses",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre semestre e trimestre",
+          "diagnosticoPedagogico": "3 meses formam um trimestre. Já um semestre tem 6 meses.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "C",
+          "texto": "6 meses",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "12 meses",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre semestre e ano completo",
+          "diagnosticoPedagogico": "12 meses correspondem a 1 ano inteiro (dois semestres). Um único semestre dura 6 meses.",
+          "habilidadeRevisarCodigo": "D8"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D8-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Ao recitar um poema na mostra cultural da escola, Bruna levou exatamente **150 segundos**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quanto tempo durou a apresentação de Bruna, em **minutos e segundos**?",
+      "resolucaoComentada": "Como cada minuto tem 60 segundos, 2 minutos equivalem a 2 × 60 = 120 segundos. Subtraindo: 150 - 120 = 30 segundos. Logo, 150 segundos equivalem a 2 minutos e 30 segundos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 204,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1 minuto e 50 segundos",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico de base 100 no tempo",
+          "diagnosticoPedagogico": "Você separou 150 em 100 + 50, como se 1 minuto tivesse 100 segundos. Como 1 minuto = 60 segundos, em 150 segundos cabem 2 minutos (120 s) e sobram 30 s.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "B",
+          "texto": "2 minutos e 30 segundos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "2 minutos e 50 segundos",
+          "ehGabarito": false,
+          "categoriaErro": "Manutenção indevida dos algarismos das dezenas",
+          "diagnosticoPedagogico": "Você encontrou corretamente 2 minutos (120 s), mas manteve 50 como resto em vez de calcular 150 - 120 = 30 segundos.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "D",
+          "texto": "3 minutos",
+          "ehGabarito": false,
+          "categoriaErro": "Estimativa incorreta de múltiplos de 60",
+          "diagnosticoPedagogico": "3 minutos equivalem a 3 × 60 = 180 segundos, que é mais do que 150 segundos.",
+          "habilidadeRevisarCodigo": "D8"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D8-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Um projeto de reflorestamento no parque da cidade foi planejado para durar **2 anos e meio**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos **meses** durará esse projeto ao todo?",
+      "resolucaoComentada": "Cada ano tem 12 meses, então 2 anos correspondem a 2 × 12 = 24 meses. Meio ano corresponde a 12 ÷ 2 = 6 meses. Somando: 24 + 6 = 30 meses.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 176,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "18 meses",
+          "ehGabarito": false,
+          "categoriaErro": "Conversão de apenas 1 ano e meio",
+          "diagnosticoPedagogico": "18 meses equivalem a 1 ano e meio (12 + 6). Para 2 anos e meio, somamos 24 + 6 = 30 meses.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "B",
+          "texto": "24 meses",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária (omissão do meio ano)",
+          "diagnosticoPedagogico": "Você converteu corretamente 2 anos em 24 meses, mas esqueceu de acrescentar mais 6 meses referentes ao meio ano.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "C",
+          "texto": "25 meses",
+          "ehGabarito": false,
+          "categoriaErro": "Uso de base 10 para meses no ano",
+          "diagnosticoPedagogico": "Você tratou o ano como se tivesse 10 meses (2,5 × 10 = 25). Como 1 ano tem 12 meses, 2 anos e meio equivalem a 30 meses.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "D",
+          "texto": "30 meses",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D8-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz cultural",
+      "suporteMarkdown": "Leia as informações do cartaz sobre a exposição de dinossauros que chegou ao museu da cidade.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz da exposição 'Dinossauros do Brasil' no Museu de Ciências Naturais, com temporada de 4 semanas e 5 dias.",
+        "selo": "EXPOSIÇÃO TEMPORÁRIA",
+        "titulo": "DINOSSAUROS DO BRASIL",
+        "subtitulo": "Museu de Ciências Naturais",
+        "destaques": [
+          "Temporada: 4 semanas e 5 dias",
+          "Visitação de terça a domingo",
+          "Entrada gratuita para escolas"
+        ],
+        "rodape": "Agende a visita da sua turma"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos **dias** no total essa exposição ficará em cartaz?",
+      "resolucaoComentada": "Como 1 semana tem 7 dias, 4 semanas equivalem a 4 × 7 = 28 dias. Somando os 5 dias adicionais: 28 + 5 = 33 dias.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 192,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "33 dias",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "28 dias",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária (omissão dos 5 dias)",
+          "diagnosticoPedagogico": "Você converteu corretamente 4 semanas em 28 dias, mas esqueceu de somar os 5 dias restantes informados no cartaz.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "C",
+          "texto": "45 dias",
+          "ehGabarito": false,
+          "categoriaErro": "Uso de base 10 para dias na semana",
+          "diagnosticoPedagogico": "Você juntou os algarismos 4 e 5 como se cada semana tivesse 10 dias. Cada semana tem 7 dias, logo 4 × 7 + 5 = 33 dias.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "D",
+          "texto": "25 dias",
+          "ehGabarito": false,
+          "categoriaErro": "Consideração de 5 dias por semana",
+          "diagnosticoPedagogico": "Você calculou 4 × 5 + 5 = 25 dias, considerando apenas 5 dias por semana. Uma semana completa tem 7 dias.",
+          "habilidadeRevisarCodigo": "D8"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D8-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "No calendário letivo de uma escola, o campeonato de xadrez aconteceu durante **3 bimestres**, enquanto o clube de leitura funcionou durante **2 trimestres**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Comparando a duração dessas duas atividades em meses, conclui-se que",
+      "resolucaoComentada": "Cada bimestre tem 2 meses, então 3 bimestres equivalem a 3 × 2 = 6 meses. Cada trimestre tem 3 meses, então 2 trimestres equivalem a 2 × 3 = 6 meses. Portanto, ambas as atividades duraram exatamente 6 meses.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 200,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o campeonato de xadrez durou 1 mês a mais que o clube de leitura.",
+          "ehGabarito": false,
+          "categoriaErro": "Comparação direta sem converter unidades",
+          "diagnosticoPedagogico": "Você comparou apenas os números 3 e 2 sem transformar bimestres e trimestres em meses. Em meses, 3 × 2 e 2 × 3 resultam ambos em 6.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "B",
+          "texto": "o clube de leitura durou 2 meses a mais que o campeonato de xadrez.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão no valor do trimestre (4 meses)",
+          "diagnosticoPedagogico": "Um trimestre tem 3 meses (e não 4). Por isso, 2 trimestres somam 6 meses, a mesma duração de 3 bimestres.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "C",
+          "texto": "as duas atividades tiveram a mesma duração, de 6 meses cada uma.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "o campeonato de xadrez durou 9 meses e o clube de leitura durou 4 meses.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão dos significados de bimestre e trimestre",
+          "diagnosticoPedagogico": "Você trocou as definições: 'bi' significa 2 (bimestre = 2 meses) e 'tri' significa 3 (trimestre = 3 meses).",
+          "habilidadeRevisarCodigo": "D8"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D8-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "A biblioteca pública do município completou **4 décadas e 7 anos** de fundação neste mês.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos **anos** de existência essa biblioteca completou?",
+      "resolucaoComentada": "Cada década equivale a 10 anos. Assim, 4 décadas correspondem a 4 × 10 = 40 anos. Somando os 7 anos restantes: 40 + 7 = 47 anos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 208,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "11 anos",
+          "ehGabarito": false,
+          "categoriaErro": "Soma de unidades diferentes sem converter",
+          "diagnosticoPedagogico": "Você somou 4 + 7 sem transformar décadas em anos. Lembre-se de que 1 década equivale a 10 anos.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "B",
+          "texto": "47 anos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "407 anos",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre década e século",
+          "diagnosticoPedagogico": "100 anos formam um século. Uma década tem 10 anos, portanto 4 décadas e 7 anos equivalem a 47 anos.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "D",
+          "texto": "55 anos",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão com o fator 12 (meses do ano)",
+          "diagnosticoPedagogico": "Você multiplicou 4 × 12 + 7 = 55. O fator 12 vale para meses no ano; já 1 década equivale a 10 anos.",
+          "habilidadeRevisarCodigo": "D8"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D8-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela de rotina",
+      "suporteMarkdown": "No sábado, Henrique organizou seu tempo de estudo e lazer em quatro blocos, conforme a tabela:\n\n| Atividade | Duração |\n| :--- | :---: |\n| Leitura | 30 minutos |\n| Tarefa de Matemática | 50 minutos |\n| Jogo de tabuleiro | 45 minutos |\n| Desenho | 30 minutos |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual foi o tempo total dedicado por Henrique a essas quatro atividades, em **horas e minutos**?",
+      "resolucaoComentada": "Somamos os tempos em minutos: 30 + 50 + 45 + 30 = 155 minutos. Como 2 horas correspondem a 2 × 60 = 120 minutos, sobram 155 - 120 = 35 minutos. Logo, o total foi de 2 horas e 35 minutos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 215,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1 hora e 55 minutos",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico de base 100 no tempo",
+          "diagnosticoPedagogico": "Você somou corretamente 155 minutos, mas separou 100 minutos como 1 hora. Como 1 hora tem 60 minutos, em 155 minutos cabem 2 horas (120 min) e sobram 35 min.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "B",
+          "texto": "2 horas e 15 minutos",
+          "ehGabarito": false,
+          "categoriaErro": "Erro na subtração dos minutos restantes",
+          "diagnosticoPedagogico": "Verifique a soma (155 minutos) e a subtração: 155 - 120 = 35 minutos, e não 15 minutos.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "C",
+          "texto": "2 horas e 55 minutos",
+          "ehGabarito": false,
+          "categoriaErro": "Manutenção indevida dos últimos algarismos",
+          "diagnosticoPedagogico": "Você descobriu que cabem 2 horas em 155 minutos, mas conservou o 55 como resto. Descontando 120 minutos de 155, sobram 35 minutos.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "D",
+          "texto": "2 horas e 35 minutos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D8-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Um sensor de temperatura instalado na estação meteorológica da escola registrou medições durante **3 dias e 8 horas** sem interrupção.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Durante quantas **horas** ao todo esse sensor registrou medições?",
+      "resolucaoComentada": "Como 1 dia tem 24 horas, 3 dias equivalem a 3 × 24 = 72 horas. Somando as 8 horas restantes: 72 + 8 = 80 horas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 222,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "38 horas",
+          "ehGabarito": false,
+          "categoriaErro": "Uso de base 10 para horas no dia",
+          "diagnosticoPedagogico": "Você juntou os algarismos 3 e 8 como se 1 dia tivesse 10 horas. Cada dia possui 24 horas, logo 3 × 24 + 8 = 80 horas.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "B",
+          "texto": "80 horas",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "72 horas",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária (omissão das 8 horas)",
+          "diagnosticoPedagogico": "Você converteu corretamente 3 dias em 72 horas, mas esqueceu de somar as 8 horas adicionais.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "D",
+          "texto": "44 horas",
+          "ehGabarito": false,
+          "categoriaErro": "Consideração de 12 horas por dia",
+          "diagnosticoPedagogico": "Você usou 12 horas para cada dia (3 × 12 + 8 = 44), mas um dia inteiro tem 24 horas.",
+          "habilidadeRevisarCodigo": "D8"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D8-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Um torneio escolar de handebol teve duração total de **3 horas e 40 minutos** de jogos seguidos, sem intervalos. Cada partida durou exatamente **20 minutos**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas partidas foram disputadas nesse torneio?",
+      "resolucaoComentada": "Convertendo a duração total para minutos: 3 horas = 3 × 60 = 180 minutos. Somando os 40 minutos restantes: 180 + 40 = 220 minutos. Dividindo pela duração de cada partida: 220 ÷ 20 = 11 partidas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 230,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "8 partidas",
+          "ehGabarito": false,
+          "categoriaErro": "Erro na conversão de 3 horas para minutos",
+          "diagnosticoPedagogico": "Verifique a conversão das horas: 3 horas equivalem a 180 minutos (e não 120). Somando 40 minutos, temos 220 ÷ 20 = 11 partidas.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "B",
+          "texto": "9 partidas",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão dos 40 minutos",
+          "diagnosticoPedagogico": "Você dividiu apenas os 180 minutos das 3 horas por 20 (180 ÷ 20 = 9), esquecendo de incluir os 40 minutos extras, que rendem mais 2 partidas.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "C",
+          "texto": "11 partidas",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "17 partidas",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico de base 100 no tempo",
+          "diagnosticoPedagogico": "Você transformou 3 horas e 40 minutos em 340 minutos (como se 1 hora tivesse 100 minutos) e fez 340 ÷ 20 = 17. Na base 60, são 220 minutos.",
+          "habilidadeRevisarCodigo": "D8"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D8-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de curso",
+      "suporteMarkdown": "Observe no cartaz a duração de cada módulo do curso completo de violão.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz da Escola de Música para o Curso Completo de Violão em 3 módulos: Básico (1 semestre), Intermediário (3 bimestres) e Avançado (2 trimestres).",
+        "selo": "ESCOLA DE MÚSICA",
+        "titulo": "CURSO COMPLETO DE VIOLÃO",
+        "subtitulo": "Trilha em 3 módulos sequenciais",
+        "destaques": [
+          "Módulo Básico: 1 semestre",
+          "Módulo Intermediário: 3 bimestres",
+          "Módulo Avançado: 2 trimestres"
+        ],
+        "rodape": "Certificado ao concluir os 3 módulos"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Um estudante que concluir os três módulos sem pausas terá estudado durante quanto tempo, em **anos e meses**?",
+      "resolucaoComentada": "Convertendo cada módulo para meses: 1 semestre = 6 meses; 3 bimestres = 3 × 2 = 6 meses; 2 trimestres = 2 × 3 = 6 meses. Total = 6 + 6 + 6 = 18 meses. Como 1 ano = 12 meses, temos 18 - 12 = 6 meses, ou seja, 1 ano e 6 meses.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 238,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1 ano e 6 meses",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "1 ano e 8 meses",
+          "ehGabarito": false,
+          "categoriaErro": "Uso de base 10 ao converter meses em anos",
+          "diagnosticoPedagogico": "Você encontrou corretamente o total de 18 meses, mas separou 10 meses como 1 ano e 8 meses. Como 1 ano tem 12 meses, sobram 18 - 12 = 6 meses.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "C",
+          "texto": "1 ano e 3 meses",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre semestre e trimestre",
+          "diagnosticoPedagogico": "Você considerou 1 semestre como 3 meses, obtendo 3 + 6 + 6 = 15 meses (1 ano e 3 meses). Um semestre equivale a 6 meses.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "D",
+          "texto": "2 anos",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre semestre e ano inteiro",
+          "diagnosticoPedagogico": "Você considerou 1 semestre como 12 meses, somando 12 + 6 + 6 = 24 meses (2 anos). Lembre-se de que 1 semestre tem 6 meses.",
+          "habilidadeRevisarCodigo": "D8"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D8-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema",
+      "suporteMarkdown": "Uma atleta treinou corrida durante **5 dias** seguidos. Em cada dia, ela correu por **40 minutos** pela manhã e por **30 minutos** à tarde.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual foi o tempo total de treino dessa atleta ao final dos 5 dias, em **horas e minutos**?",
+      "resolucaoComentada": "Em cada dia, a atleta treinou 40 + 30 = 70 minutos. Ao longo dos 5 dias, o total foi de 5 × 70 = 350 minutos. Como 5 horas equivalem a 5 × 60 = 300 minutos, sobram 350 - 300 = 50 minutos. Portanto, ela treinou durante 5 horas e 50 minutos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 245,
+      "aParam": 1.4,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D8", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1 hora e 10 minutos",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária (tempo de apenas 1 dia)",
+          "diagnosticoPedagogico": "Você converteu corretamente os 70 minutos de um único dia em 1 hora e 10 minutos, mas faltou multiplicar pelos 5 dias de treino.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "B",
+          "texto": "3 horas e 20 minutos",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão do turno da tarde",
+          "diagnosticoPedagogico": "Você considerou apenas os treinos da manhã (5 × 40 = 200 minutos = 3 h 20 min), esquecendo os 30 minutos diários do turno da tarde.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "C",
+          "texto": "3 horas e 50 minutos",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico de base 100 no tempo",
+          "diagnosticoPedagogico": "Você calculou corretamente o total de 350 minutos, mas converteu usando base 100 (300 + 50 como 3 h 50 min). Como 1 hora = 60 minutos, 300 minutos já valem 5 horas.",
+          "habilidadeRevisarCodigo": "D8"
+        },
+        {
+          "letra": "D",
+          "texto": "5 horas e 50 minutos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1688 @@
+{
+  "versaoContrato": "1.0",
+  "itens": [
+    {
+      "codigoExterno": "SAEB-MT5-D19-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema cotidiana",
+      "suporteMarkdown": "Em uma feira do livro realizada no sábado, a barraca de literatura infantojuvenil vendeu **185** livros de histórias em quadrinhos e **147** livros de aventuras.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos livros essa barraca vendeu ao todo no sábado?",
+      "resolucaoComentada": "Para descobrir o total de livros vendidos, devemos juntar as duas quantidades por meio da adição: 185 + 147. Nas unidades: 5 + 7 = 12 (fica 2 e sobe 1 dezena). Nas dezenas: 8 + 4 + 1 = 13 (fica 3 e sobe 1 centena). Nas centenas: 1 + 1 + 1 = 3. Portanto, foram vendidos 332 livros ao todo.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 165,
+      "aParam": 1.05,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D19", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "38 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Troca da operação (subtração em vez de adição)",
+          "diagnosticoPedagogico": "Você calculou a diferença 185 - 147 = 38. Como o problema pergunta quantos livros foram vendidos ao todo, é preciso juntar (somar) as duas quantidades.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "B",
+          "texto": "332 livros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "322 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da reserva nas dezenas",
+          "diagnosticoPedagogico": "Você acertou ao escolher a adição 185 + 147, mas esqueceu de somar a 1 dezena reagrupada de 5 + 7 = 12 na coluna das dezenas.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "D",
+          "texto": "232 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da reserva nas centenas",
+          "diagnosticoPedagogico": "Você reagrupou corretamente das unidades para as dezenas (8 + 4 + 1 = 13), mas esqueceu de levar 1 centena para somar com 1 + 1.",
+          "habilidadeRevisarCodigo": "D19"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D19-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema cotidiana",
+      "suporteMarkdown": "Logo pela manhã, a padaria do seu Antônio assou **250** pães de queijo. Até o meio-dia, já haviam sido vendidos **126** desses pães de queijo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos pães de queijo ainda restavam na padaria ao meio-dia?",
+      "resolucaoComentada": "Como houve uma diminuição da quantidade inicial, subtraímos o que foi vendido do total assado: 250 - 126. Nas unidades, reagrupamos 1 dezena das 5 dezenas (ficam 4 dezenas e 10 unidades): 10 - 6 = 4. Nas dezenas: 4 - 2 = 2. Nas centenas: 2 - 1 = 1. Ainda restavam 124 pães de queijo.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 174,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D19", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "134 pães de queijo",
+          "ehGabarito": false,
+          "categoriaErro": "Esquecimento do desconto do empréstimo",
+          "diagnosticoPedagogico": "Você identificou corretamente a subtração 250 - 126, mas esqueceu de diminuir 1 da casa das dezenas depois de emprestar para as unidades (ficam 4 - 2 = 2).",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "B",
+          "texto": "136 pães de queijo",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração do maior pelo menor sem reagrupar",
+          "diagnosticoPedagogico": "Nas unidades, não podemos trocar 0 - 6 por 6 - 0. É preciso reagrupar 1 dezena em 10 unidades para calcular 10 - 6 = 4.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "C",
+          "texto": "376 pães de queijo",
+          "ehGabarito": false,
+          "categoriaErro": "Troca da operação (adição em vez de subtração)",
+          "diagnosticoPedagogico": "Você somou 250 + 126 = 376. Quando os pães são vendidos, a quantidade na padaria diminui, então devemos subtrair.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "D",
+          "texto": "124 pães de queijo",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D19-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de campanha escolar",
+      "suporteMarkdown": "Leia o cartaz da campanha de doação de gibis afixado no mural da escola.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz da campanha Biblioteca Viva — Doação de Gibis, informando meta de 400 gibis e 275 gibis arrecadados até sexta-feira.",
+        "selo": "CAMPANHA ESCOLAR",
+        "titulo": "BIBLIOTECA VIVA — DOAÇÃO DE GIBIS",
+        "subtitulo": "Ajude a renovar a nossa sala de leitura!",
+        "destaques": [
+          "Meta da escola: 400 gibis",
+          "Arrecadados até sexta-feira: 275 gibis",
+          "Entregas na secretaria até 30 de maio"
+        ],
+        "rodape": "E.M. Prof. Carlos Drummond"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos gibis ainda faltam ser arrecadados para a escola atingir a meta da campanha?",
+      "resolucaoComentada": "Para descobrir quanto falta de 275 até completar 400, calculamos 400 - 275. Reagrupando 400 em 3 centenas, 9 dezenas e 10 unidades, temos: 10 - 5 = 5 unidades; 9 - 7 = 2 dezenas; 3 - 2 = 1 centena. Ainda faltam 125 gibis (conferência: 275 + 125 = 400).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 182,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D19", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "125 gibis",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "135 gibis",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no reagrupamento com zeros",
+          "diagnosticoPedagogico": "Ao reagrupar de 400 para as unidades, as dezenas ficam com 9 (e não 10). Assim, nas dezenas temos 9 - 7 = 2, e não 10 - 7 = 3.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "C",
+          "texto": "225 gibis",
+          "ehGabarito": false,
+          "categoriaErro": "Esquecimento do empréstimo nas centenas",
+          "diagnosticoPedagogico": "Você acertou as unidades e dezenas, mas esqueceu que 1 das 4 centenas foi emprestada, restando 3 - 2 = 1 centena.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "D",
+          "texto": "675 gibis",
+          "ehGabarito": false,
+          "categoriaErro": "Troca da operação (adição em vez de subtração)",
+          "diagnosticoPedagogico": "Você somou 400 + 275 = 675. Para descobrir quanto falta para alcançar uma meta, devemos subtrair o que já foi arrecadado da meta total.",
+          "habilidadeRevisarCodigo": "D19"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D19-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de comparação",
+      "suporteMarkdown": "Camila coleciona figurinhas de animais brasileiros e já colou **136** figurinhas em seu álbum. Ela tem **48** figurinhas **a menos** do que seu primo Rafael.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas figurinhas Rafael tem em seu álbum?",
+      "resolucaoComentada": "Se Camila tem 48 figurinhas a menos do que Rafael, isso significa que Rafael tem 48 figurinhas a mais do que Camila. Logo, somamos: 136 + 48. Nas unidades: 6 + 8 = 14 (fica 4 e sobe 1). Nas dezenas: 3 + 4 + 1 = 8. Nas centenas: 1. Portanto, Rafael tem 184 figurinhas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 196,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D19", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "88 figurinhas",
+          "ehGabarito": false,
+          "categoriaErro": "Armadilha da palavra-chave ('a menos')",
+          "diagnosticoPedagogico": "Você viu a expressão 'a menos' e fez 136 - 48 = 88. Releia com atenção: quem tem menos é Camila, portanto Rafael tem uma quantidade maior (136 + 48).",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "B",
+          "texto": "174 figurinhas",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da reserva na adição",
+          "diagnosticoPedagogico": "Você entendeu muito bem que precisava somar 136 + 48, mas esqueceu de adicionar a dezena que subiu de 6 + 8 = 14.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "C",
+          "texto": "184 figurinhas",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "194 figurinhas",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no cálculo das dezenas",
+          "diagnosticoPedagogico": "Você escolheu corretamente a adição 136 + 48, mas somou uma dezena a mais: 3 + 4 + 1 = 8 dezenas, resultando em 184.",
+          "habilidadeRevisarCodigo": "D19"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D19-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de transformações sucessivas",
+      "suporteMarkdown": "Um ônibus municipal saiu do terminal com **32** passageiros. Na primeira parada, subiram **15** passageiros e desceram **9** passageiros.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Com quantos passageiros o ônibus seguiu viagem após a primeira parada?",
+      "resolucaoComentada": "Resolvemos em duas etapas acompanhando o que acontece no ônibus: primeiro, somamos os passageiros que subiram: 32 + 15 = 47 passageiros. Depois, subtraímos os que desceram: 47 - 9 = 38 passageiros. O ônibus seguiu viagem com 38 passageiros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 208,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D19", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "26 passageiros",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão dos sinais das transformações",
+          "diagnosticoPedagogico": "Você subtraiu os 15 passageiros que subiram e somou os 9 que desceram (32 - 15 + 9 = 26). Quem sobe aumenta o total (+15) e quem desce diminui (-9).",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "B",
+          "texto": "38 passageiros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "47 passageiros",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da segunda transformação",
+          "diagnosticoPedagogico": "Você somou os 15 passageiros que subiram (32 + 15 = 47), mas esqueceu de descontar os 9 passageiros que desceram nessa mesma parada.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "D",
+          "texto": "56 passageiros",
+          "ehGabarito": false,
+          "categoriaErro": "Adição indiscriminada de todos os valores",
+          "diagnosticoPedagogico": "Você somou todos os números do enunciado (32 + 15 + 9 = 56). Lembre-se de que os 9 passageiros desceram do ônibus, portanto devem ser subtraídos.",
+          "habilidadeRevisarCodigo": "D19"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D19-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela de público",
+      "suporteMarkdown": "A tabela abaixo mostra a quantidade de pessoas que assistiram às sessões de cinema comunitário durante um fim de semana.\n\n| Dia | Quantidade de pessoas |\n| :--- | :---: |\n| Sexta-feira | 124 |\n| Sábado | 215 |\n| Domingo | 168 |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual foi o total de pessoas que assistiram às sessões nesse fim de semana?",
+      "resolucaoComentada": "Para achar o total do fim de semana, somamos os três dias: 124 + 215 + 168. Primeiro, 124 + 215 = 339. Depois, 339 + 168: nas unidades, 9 + 8 = 17 (fica 7 e sobe 1); nas dezenas, 3 + 6 + 1 = 10 (fica 0 e sobe 1); nas centenas, 3 + 1 + 1 = 5. O total foi de 507 pessoas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 180,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D19", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "507 pessoas",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "339 pessoas",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura parcial da tabela",
+          "diagnosticoPedagogico": "Você somou apenas sexta-feira e sábado (124 + 215 = 339), esquecendo de incluir as 168 pessoas de domingo.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "C",
+          "texto": "497 pessoas",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da reserva das unidades para as dezenas",
+          "diagnosticoPedagogico": "Você somou os três dias, mas esqueceu de adicionar a 1 dezena vinda de 4 + 5 + 8 = 17 na coluna das dezenas.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "D",
+          "texto": "407 pessoas",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da reserva das dezenas para as centenas",
+          "diagnosticoPedagogico": "Na coluna das dezenas, 2 + 1 + 6 + 1 = 10: fica o 0 e sobe 1 centena para somar com 1 + 2 + 1, formando 5 centenas (507).",
+          "habilidadeRevisarCodigo": "D19"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D19-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de viagem",
+      "suporteMarkdown": "Durante uma viagem de carro nas férias, a família de Pedro percorreu **425 quilômetros** no primeiro dia e **289 quilômetros** no segundo dia.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos quilômetros a família de Pedro percorreu a mais no primeiro dia do que no segundo dia?",
+      "resolucaoComentada": "Para comparar quanto foi percorrido a mais em um dia em relação ao outro, calculamos a diferença: 425 - 289. Reagrupando 1 dezena: 15 - 9 = 6 unidades (restam 1 dezena). Reagrupando 1 centena: 11 - 8 = 3 dezenas (restam 3 centenas). Nas centenas: 3 - 2 = 1. A família percorreu 136 quilômetros a mais no primeiro dia.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 188,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D19", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "146 quilômetros",
+          "ehGabarito": false,
+          "categoriaErro": "Esquecimento do empréstimo das unidades",
+          "diagnosticoPedagogico": "Você identificou a subtração 425 - 289, mas esqueceu de descontar 1 das 2 dezenas depois de emprestar para as unidades (11 - 8 = 3, e não 12 - 8 = 4).",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "B",
+          "texto": "264 quilômetros",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração do maior algarismo pelo menor por coluna",
+          "diagnosticoPedagogico": "Você subtraiu o maior dígito pelo menor em cada coluna sem reagrupar (9 - 5 = 4 e 8 - 2 = 6). Na subtração, quando o algarismo de cima é menor, precisamos fazer reagrupamento.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "C",
+          "texto": "136 quilômetros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "714 quilômetros",
+          "ehGabarito": false,
+          "categoriaErro": "Armadilha da palavra-chave ('a mais')",
+          "diagnosticoPedagogico": "Você leu 'a mais' e somou 425 + 289 = 714, encontrando a distância total dos dois dias. A pergunta pede a diferença entre o primeiro e o segundo dia.",
+          "habilidadeRevisarCodigo": "D19"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D19-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema com estado inicial desconhecido",
+      "suporteMarkdown": "Um viveiro municipal de plantas recebeu uma remessa de **165** novas mudas de árvores nativas e, com isso, passou a ter **412** mudas ao todo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas mudas de árvores nativas havia no viveiro antes de receber essa remessa?",
+      "resolucaoComentada": "Sabemos o total final (412) depois que 165 mudas chegaram. Para descobrir quantas mudas havia antes, desfazemos a chegada subtraindo: 412 - 165. Reagrupando: 12 - 5 = 7 unidades; 10 - 6 = 4 dezenas; 3 - 1 = 2 centenas. Havia 247 mudas no viveiro (conferência: 247 + 165 = 412).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 204,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D19", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "577 mudas",
+          "ehGabarito": false,
+          "categoriaErro": "Armadilha da palavra-chave ('recebeu')",
+          "diagnosticoPedagogico": "Você viu a palavra 'recebeu' e somou 412 + 165 = 577. Porém, 412 já é o total depois que as 165 mudas chegaram; para voltar ao valor inicial, é preciso subtrair.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "B",
+          "texto": "257 mudas",
+          "ehGabarito": false,
+          "categoriaErro": "Esquecimento do empréstimo nas dezenas",
+          "diagnosticoPedagogico": "Você acertou ao montar a subtração 412 - 165, mas esqueceu que a 1 dezena emprestou para as unidades, ficando 0 dezenas antes de pedir à centena (10 - 6 = 4).",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "C",
+          "texto": "353 mudas",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração do maior pelo menor em cada ordem",
+          "diagnosticoPedagogico": "Você subtraiu o maior algarismo pelo menor em cada coluna (5 - 2 = 3 e 6 - 1 = 5). Para subtrair 165 de 412 corretamente, é necessário reagrupar dezenas e centenas.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "D",
+          "texto": "247 mudas",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D19-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de placar parcial",
+      "suporteMarkdown": "Observe o quadro com o placar parcial do torneio escolar de jogos de tabuleiro.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Placar parcial do Torneio de Jogos de Tabuleiro: Equipe Azul com 345 pontos, Equipe Amarela com 286 pontos, e a informação de que a Equipe Amarela tem 79 pontos a menos que a Equipe Verde.",
+        "selo": "PLACAR PARCIAL",
+        "titulo": "TORNEIO DE JOGOS DE TABULEIRO",
+        "subtitulo": "Pontuação acumulada após a 2ª rodada",
+        "destaques": [
+          "Equipe Azul: 345 pontos",
+          "Equipe Amarela: 286 pontos",
+          "A Equipe Amarela tem 79 pontos a menos que a Equipe Verde"
+        ],
+        "rodape": "Semana Esportiva Escolar"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "De acordo com o placar, quantos pontos a **Equipe Verde** possui?",
+      "resolucaoComentada": "O cartaz informa que a Equipe Amarela tem 286 pontos e que ela está com 79 pontos a menos que a Equipe Verde. Logo, a Equipe Verde tem 79 pontos a mais que a Equipe Amarela: 286 + 79. Somando: 6 + 9 = 15 (fica 5 e sobe 1); 8 + 7 + 1 = 16 (fica 6 e sobe 1); 2 + 1 = 3. A Equipe Verde possui 365 pontos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 215,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D19", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "365 pontos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "207 pontos",
+          "ehGabarito": false,
+          "categoriaErro": "Armadilha da palavra-chave ('a menos')",
+          "diagnosticoPedagogico": "Você leu 'a menos' e subtraiu 286 - 79 = 207. Atenção: quem tem menos pontos é a Equipe Amarela, então a Equipe Verde tem mais pontos (286 + 79).",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "C",
+          "texto": "355 pontos",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da reserva na adição",
+          "diagnosticoPedagogico": "Você escolheu corretamente a adição 286 + 79, mas esqueceu de somar a 1 dezena reagrupada de 6 + 9 = 15.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "D",
+          "texto": "424 pontos",
+          "ehGabarito": false,
+          "categoriaErro": "Seleção do dado referente errado",
+          "diagnosticoPedagogico": "Você somou 79 aos 345 pontos da Equipe Azul (345 + 79 = 424). A comparação no cartaz é entre a Equipe Amarela (286 pontos) e a Equipe Verde.",
+          "habilidadeRevisarCodigo": "D19"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D19-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema com estado inicial desconhecido",
+      "suporteMarkdown": "Mariana estava juntando dinheiro em seu cofrinho. Ela retirou **R$ 135** para comprar um capacete de bicicleta e ainda ficaram **R$ 188** guardados no cofrinho.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos reais Mariana tinha no cofrinho antes de comprar o capacete?",
+      "resolucaoComentada": "Para saber quanto havia antes da compra, juntamos o valor que foi retirado (R$ 135) com o valor que ainda sobrou no cofrinho (R$ 188): 188 + 135. Nas unidades: 8 + 5 = 13 (fica 3 e sobe 1). Nas dezenas: 8 + 3 + 1 = 12 (fica 2 e sobe 1). Nas centenas: 1 + 1 + 1 = 3. Mariana tinha R$ 323 no cofrinho.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 222,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D19", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 53",
+          "ehGabarito": false,
+          "categoriaErro": "Armadilha da palavra-chave ('retirou')",
+          "diagnosticoPedagogico": "Você viu a palavra 'retirou' e subtraiu 188 - 135 = 53. Como queremos saber quanto havia antes de retirar o dinheiro, devemos somar o que saiu com o que sobrou.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 313",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da reserva nas dezenas",
+          "diagnosticoPedagogico": "Você acertou a operação 188 + 135, mas esqueceu de somar a 1 dezena vinda de 8 + 5 = 13 na coluna das dezenas.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 323",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 223",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da reserva nas centenas",
+          "diagnosticoPedagogico": "Na soma das dezenas, 8 + 3 + 1 = 12: deixa o 2 e sobe 1 centena para juntar com 1 + 1, formando 3 centenas (R$ 323).",
+          "habilidadeRevisarCodigo": "D19"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D19-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de transformações sucessivas",
+      "suporteMarkdown": "O reservatório de água de uma horta comunitária tinha **850 litros** de água no início da manhã. Para regar os canteiros, foram usados **265 litros** pela manhã e mais **190 litros** no final da tarde.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos litros de água restaram no reservatório ao final do dia?",
+      "resolucaoComentada": "Podemos resolver de duas formas. Somando primeiro toda a água usada: 265 + 190 = 455 litros. Em seguida, subtraindo do total inicial: 850 - 455 = 395 litros. (Ou em duas subtrações: 850 - 265 = 585; depois 585 - 190 = 395.) Restaram 395 litros de água.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 230,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D19", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "585 litros",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da segunda transformação",
+          "diagnosticoPedagogico": "Você descontou apenas os 265 litros usados pela manhã (850 - 265 = 585) e esqueceu de subtrair os 190 litros usados no final da tarde.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "B",
+          "texto": "395 litros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "455 litros",
+          "ehGabarito": false,
+          "categoriaErro": "Resposta intermediária (total gasto em vez do restante)",
+          "diagnosticoPedagogico": "455 litros é o total de água usada ao longo do dia (265 + 190). Falta subtrair esse gasto dos 850 litros iniciais para saber quanto restou.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "D",
+          "texto": "775 litros",
+          "ehGabarito": false,
+          "categoriaErro": "Sinal invertido na segunda transformação",
+          "diagnosticoPedagogico": "Você fez 850 - 265 = 585 e depois somou 190 (585 + 190 = 775). A palavra 'mais' refere-se a mais água usada na rega, logo esse volume também saiu do reservatório.",
+          "habilidadeRevisarCodigo": "D19"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D19-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de duas transformações com estado inicial desconhecido",
+      "suporteMarkdown": "Em um jogo de tabuleiro, Gustavo começou uma rodada com certa quantidade de pontos. Na 1ª jogada, ele ganhou **145** pontos e, na 2ª jogada, perdeu **68** pontos, terminando a rodada com **310** pontos.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos pontos Gustavo tinha no início dessa rodada?",
+      "resolucaoComentada": "Para descobrir a pontuação inicial, fazemos o caminho inverso a partir do final (310 pontos). Antes de perder 68 pontos na 2ª jogada, Gustavo tinha: 310 + 68 = 378 pontos. Antes de ganhar 145 pontos na 1ª jogada, ele tinha: 378 - 145 = 233 pontos. Conferindo: 233 + 145 = 378 e 378 - 68 = 310.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 242,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D19", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "387 pontos",
+          "ehGabarito": false,
+          "categoriaErro": "Aplicação direta das transformações no valor final",
+          "diagnosticoPedagogico": "Você somou 145 e subtraiu 68 a partir de 310 (310 + 145 - 68 = 387), como se 310 fosse a pontuação inicial. Como 310 é o total final, precisamos desfazer cada etapa ao contrário.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "B",
+          "texto": "97 pontos",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração de ambas as transformações",
+          "diagnosticoPedagogico": "Você subtraiu os dois números de 310 (310 - 145 - 68 = 97). Para desfazer uma perda de 68 pontos, é preciso somar 68, e não subtrair.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "C",
+          "texto": "165 pontos",
+          "ehGabarito": false,
+          "categoriaErro": "Desfez apenas uma transformação",
+          "diagnosticoPedagogico": "Você desfez apenas o ganho de 145 pontos (310 - 145 = 165) e esqueceu de devolver os 68 pontos perdidos na 2ª jogada.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "D",
+          "texto": "233 pontos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D19-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de comparações encadeadas",
+      "suporteMarkdown": "Durante o mês de abril, três colegas anotaram quantas páginas leram em seus livros:\n\n- Thiago leu **248** páginas.\n- Thiago leu **36** páginas **a mais** do que Sofia.\n- Lucas leu **54** páginas **a menos** do que Sofia.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas páginas **Lucas** leu durante o mês de abril?",
+      "resolucaoComentada": "Primeiro descobrimos quantas páginas Sofia leu: se Thiago leu 36 páginas a mais do que Sofia, então Sofia leu 36 páginas a menos do que Thiago: 248 - 36 = 212 páginas. Agora descobrimos quantas páginas Lucas leu: como ele leu 54 páginas a menos do que Sofia, fazemos 212 - 54 = 158 páginas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 254,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D19", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "158 páginas",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "230 páginas",
+          "ehGabarito": false,
+          "categoriaErro": "Armadilha da palavra-chave na primeira comparação",
+          "diagnosticoPedagogico": "Você leu 'a mais' na frase sobre Thiago e somou 248 + 36 = 284 para Sofia, subtraindo 54 depois (230). Como Thiago leu mais que Sofia, Sofia leu 248 - 36 = 212 páginas.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "C",
+          "texto": "266 páginas",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão na segunda comparação",
+          "diagnosticoPedagogico": "Você encontrou corretamente que Sofia leu 212 páginas, mas somou 54 (212 + 54 = 266) em vez de subtrair, já que Lucas leu menos páginas que Sofia.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "D",
+          "texto": "194 páginas",
+          "ehGabarito": false,
+          "categoriaErro": "Ignorou o referente intermediário (Sofia)",
+          "diagnosticoPedagogico": "Você subtraiu 54 diretamente das páginas de Thiago (248 - 54 = 194). Lucas foi comparado com Sofia, então precisamos descobrir primeiro quantas páginas Sofia leu.",
+          "habilidadeRevisarCodigo": "D19"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D19-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela de controle de estoque",
+      "suporteMarkdown": "A tabela abaixo mostra o controle de cadernos de uma papelaria em dois dias, mas um número ficou apagado:\n\n| Movimentação | Quantidade de cadernos |\n| :--- | :---: |\n| Estoque inicial na segunda-feira | 520 |\n| Vendidos na segunda-feira | 145 |\n| Recebidos da fábrica na terça-feira | ? |\n| Vendidos na terça-feira | 180 |\n| Estoque final na terça-feira | 435 |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos cadernos a papelaria recebeu da fábrica na terça-feira?",
+      "resolucaoComentada": "Calculamos primeiro quantos cadernos sobrariam considerando apenas as vendas dos dois dias: total vendido = 145 + 180 = 325 cadernos. Sem receber nenhuma entrega, o estoque cairia para 520 - 325 = 195 cadernos. Como o estoque final foi de 435 cadernos, a quantidade recebida da fábrica foi 435 - 195 = 240 cadernos. Conferindo na ordem: 520 - 145 = 375; 375 + 240 = 615; 615 - 180 = 435.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 264,
+      "aParam": 1.4,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D19", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "60 cadernos",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão das vendas de terça-feira",
+          "diagnosticoPedagogico": "Você calculou 520 - 145 = 375 e depois 435 - 375 = 60, esquecendo de considerar que outros 180 cadernos também foram vendidos na terça-feira.",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "B",
+          "texto": "195 cadernos",
+          "ehGabarito": false,
+          "categoriaErro": "Parada em etapa intermediária",
+          "diagnosticoPedagogico": "195 é a quantidade de cadernos que restaria sem a entrega da fábrica (520 - 145 - 180). Falta comparar 195 com o estoque final de 435 (435 - 195 = 240).",
+          "habilidadeRevisarCodigo": "D19"
+        },
+        {
+          "letra": "C",
+          "texto": "240 cadernos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "325 cadernos",
+          "ehGabarito": false,
+          "categoriaErro": "Cálculo apenas do total vendido",
+          "diagnosticoPedagogico": "Você somou apenas os cadernos vendidos nos dois dias (145 + 180 = 325), sem usar o estoque inicial de 520 nem o estoque final de 435.",
+          "habilidadeRevisarCodigo": "D19"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D20-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Planta em malha quadriculada",
+      "suporteMarkdown": "A figura abaixo representa a horta retangular de uma escola, organizada em **4 fileiras** (A a D) com **7 canteiros** de alface em cada fileira.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada retangular com 7 colunas numeradas de 1 a 7 e 4 linhas nomeadas de A a D, toda destacada em azul, onde cada quadrícula representa 1 canteiro de alface.",
+        "colunas": 7,
+        "linhas": 4,
+        "rotulosColunas": ["1", "2", "3", "4", "5", "6", "7"],
+        "rotulosLinhas": ["A", "B", "C", "D"],
+        "poligonos": [
+          {
+            "vertices": [[0, 0], [7, 0], [7, 4], [0, 4]],
+            "cor": "primaria"
+          }
+        ],
+        "escalaTexto": "Cada quadrícula = 1 canteiro de alface"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos canteiros de alface existem ao todo nessa horta?",
+      "resolucaoComentada": "Os canteiros estão organizados em configuração retangular: 4 fileiras com 7 canteiros em cada uma. Multiplicamos o número de fileiras pelo número de canteiros por fileira: 4 × 7 = 28 canteiros de alface.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 182,
+      "aParam": 1.05,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D20", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "11 canteiros",
+          "ehGabarito": false,
+          "categoriaErro": "Adição em vez de multiplicação na configuração retangular",
+          "diagnosticoPedagogico": "Você somou 4 + 7 = 11. Em uma organização em fileiras e colunas iguais, multiplicamos 4 × 7 para contar todos os canteiros.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "B",
+          "texto": "22 canteiros",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre contorno (perímetro) e total interno",
+          "diagnosticoPedagogico": "Você somou os quatro lados do retângulo (7 + 4 + 7 + 4 = 22). Para achar o total de canteiros dentro da horta, multiplicamos 4 × 7 = 28.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "C",
+          "texto": "28 canteiros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "32 canteiros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro na tabuada",
+          "diagnosticoPedagogico": "Você percebeu que precisava multiplicar, mas calculou 4 × 8 = 32 em vez de 4 × 7 = 28.",
+          "habilidadeRevisarCodigo": "D20"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D20-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de multiplicação comparativa",
+      "suporteMarkdown": "Durante o primeiro semestre, Bruna leu **9** livros da biblioteca escolar. Seu irmão mais velho, Mateus, leu o **triplo** dessa quantidade de livros.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos livros Mateus leu durante o primeiro semestre?",
+      "resolucaoComentada": "O triplo de uma quantidade significa 3 vezes essa quantidade. Assim, calculamos 3 × 9 = 27. Mateus leu 27 livros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 190,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D20", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "27 livros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "12 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre triplo (×3) e adição (+3)",
+          "diagnosticoPedagogico": "Você somou 9 + 3 = 12. Lembre-se de que 'o triplo' significa multiplicar por 3 (3 × 9 = 27), e não somar 3.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "C",
+          "texto": "18 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre triplo e dobro",
+          "diagnosticoPedagogico": "Você calculou o dobro (2 × 9 = 18). Como o enunciado fala em triplo, devemos multiplicar por 3: 3 × 9 = 27.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "D",
+          "texto": "3 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão da operação (divisão em vez de multiplicação)",
+          "diagnosticoPedagogico": "Você dividiu 9 por 3, encontrando a terça parte. O triplo corresponde a multiplicar por 3 (3 × 9 = 27).",
+          "habilidadeRevisarCodigo": "D20"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D20-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de proporcionalidade",
+      "suporteMarkdown": "Para uma oficina de desenho na sala de artes, a professora comprou **6** caixas iguais de lápis de cor. Cada caixa contém **12** lápis.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos lápis de cor a professora comprou ao todo?",
+      "resolucaoComentada": "Se 1 caixa tem 12 lápis, então 6 caixas iguais têm 6 × 12 lápis. Calculando: 6 × 10 = 60 e 6 × 2 = 12; somando, 60 + 12 = 72 lápis de cor.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 198,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D20", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "18 lápis",
+          "ehGabarito": false,
+          "categoriaErro": "Adição em vez de multiplicação",
+          "diagnosticoPedagogico": "Você somou 12 + 6 = 18. Como são 6 grupos iguais de 12 lápis cada um, devemos multiplicar 6 × 12.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "B",
+          "texto": "62 lápis",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da reserva na multiplicação",
+          "diagnosticoPedagogico": "Ao multiplicar 12 × 6, 6 × 2 = 12: deixa 2 nas unidades e sobe 1 dezena para somar com 6 × 1 = 6, formando 7 dezenas (72).",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "C",
+          "texto": "60 lápis",
+          "ehGabarito": false,
+          "categoriaErro": "Multiplicação apenas da dezena",
+          "diagnosticoPedagogico": "Você multiplicou 6 × 10 = 60 e esqueceu de incluir os 2 lápis extras de cada caixa (6 × 2 = 12), que completam 72 lápis.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "D",
+          "texto": "72 lápis",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D20-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de cardápio de cantina",
+      "suporteMarkdown": "Observe o cartaz da promoção de lanche na cantina escolar.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz da Cantina Escolar com o Combo Lanche da Tarde: escolha 1 salgado entre 5 opções (pão de queijo, esfirra, torta de frango, empada ou coxinha) e 1 suco natural entre 4 opções (laranja, uva, caju ou manga).",
+        "selo": "CANTINA ESCOLAR",
+        "titulo": "COMBO LANCHE DA TARDE",
+        "subtitulo": "Escolha 1 salgado e 1 suco natural",
+        "destaques": [
+          "Salgados (5 opções): pão de queijo, esfirra, torta de frango, empada ou coxinha",
+          "Sucos naturais (4 opções): laranja, uva, caju ou manga"
+        ],
+        "rodape": "Monte o seu combo do jeito que preferir!"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "De quantas maneiras diferentes um estudante pode montar esse combo escolhendo 1 salgado e 1 suco natural?",
+      "resolucaoComentada": "Para cada uma das 5 opções de salgado, existem 4 opções diferentes de suco natural. Pelo princípio multiplicativo da combinatória, multiplicamos as quantidades de escolhas: 5 × 4 = 20 maneiras diferentes.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 210,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D20", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "9 maneiras",
+          "ehGabarito": false,
+          "categoriaErro": "Adição em vez de multiplicação na combinatória",
+          "diagnosticoPedagogico": "Você somou 5 + 4 = 9. Em problemas de combinação de pares (salgado + suco), cada salgado pode ser combinado com todos os 4 sucos, por isso multiplicamos 5 × 4 = 20.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "B",
+          "texto": "20 maneiras",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "16 maneiras",
+          "ehGabarito": false,
+          "categoriaErro": "Repetição de um dos fatores na multiplicação",
+          "diagnosticoPedagogico": "Você multiplicou 4 × 4 = 16. Observe no cartaz que há 5 opções de salgado e 4 de suco, portanto fazemos 5 × 4 = 20.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "D",
+          "texto": "25 maneiras",
+          "ehGabarito": false,
+          "categoriaErro": "Repetição do maior fator na multiplicação",
+          "diagnosticoPedagogico": "Você multiplicou 5 × 5 = 25, repetindo a quantidade de salgados. Como são 4 opções de suco, o cálculo correto é 5 × 4 = 20.",
+          "habilidadeRevisarCodigo": "D20"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D20-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de divisão equitativa",
+      "suporteMarkdown": "A bibliotecária recebeu **144** livros novos de literatura infantil e vai distribuí-los igualmente em **8** prateleiras vazias de uma estante.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos livros ficarão em cada prateleira?",
+      "resolucaoComentada": "Para repartir igualmente 144 livros entre 8 prateleiras, dividimos 144 ÷ 8. Dividindo 14 dezenas por 8, dá 1 dezena e sobram 6 dezenas. Juntando com 4 unidades, temos 64 unidades; 64 ÷ 8 = 8. Logo, ficarão 18 livros em cada prateleira (conferência: 18 × 8 = 144).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 220,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D20", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "136 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Troca da divisão pela subtração",
+          "diagnosticoPedagogico": "Você subtraiu 144 - 8 = 136. Quando distribuímos uma quantidade em partes iguais, a operação adequada é a divisão (144 ÷ 8).",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "B",
+          "texto": "16 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no quociente das unidades",
+          "diagnosticoPedagogico": "Você iniciou bem a divisão 144 ÷ 8, mas 16 × 8 = 128, faltando ainda 16 livros para distribuir. Como 64 ÷ 8 = 8, o resultado exato é 18.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "C",
+          "texto": "19 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Estimativa excedente na divisão",
+          "diagnosticoPedagogico": "Se houvesse 19 livros em cada uma das 8 prateleiras, seriam necessários 19 × 8 = 152 livros, ultrapassando os 144 recebidos.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "D",
+          "texto": "18 livros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D20-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de configuração retangular",
+      "suporteMarkdown": "No auditório de um centro cultural, as poltronas para a plateia estão organizadas em **9** fileiras, com **14** poltronas em cada fileira.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o total de poltronas desse auditório?",
+      "resolucaoComentada": "Na configuração retangular de 9 fileiras com 14 poltronas em cada uma, multiplicamos 9 × 14. Fazendo 9 × 4 = 36 (fica 6 e sobem 3 dezenas) e 9 × 1 + 3 = 12 dezenas, obtemos 126 poltronas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 196,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D20", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "23 poltronas",
+          "ehGabarito": false,
+          "categoriaErro": "Adição em vez de multiplicação",
+          "diagnosticoPedagogico": "Você somou 9 + 14 = 23. Como cada uma das 9 fileiras possui 14 poltronas, devemos multiplicar 9 × 14.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "B",
+          "texto": "126 poltronas",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "96 poltronas",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da reserva na multiplicação",
+          "diagnosticoPedagogico": "Ao calcular 9 × 14, você fez 9 × 4 = 36 e deixou o 6, mas esqueceu de somar as 3 dezenas reagrupadas em 9 × 1 = 9 (9 + 3 = 12).",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "D",
+          "texto": "136 poltronas",
+          "ehGabarito": false,
+          "categoriaErro": "Soma incorreta da reserva",
+          "diagnosticoPedagogico": "Em 9 × 4 = 36, sobem 3 dezenas (e não 4). Somando 9 + 3 = 12 dezenas, encontramos 126 poltronas.",
+          "habilidadeRevisarCodigo": "D20"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D20-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de preços promocionais",
+      "suporteMarkdown": "Observe o cartaz de ofertas da feira do produtor rural. Dona Lúcia comprou **5** bandejas de morangos para preparar sobremesas.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz da Feira do Produtor com ofertas de frutas: pacote com 4 maçãs por R$ 9, bandeja com 12 morangos por R$ 11 e saco com 6 laranjas por R$ 7.",
+        "selo": "FEIRA DO PRODUTOR",
+        "titulo": "PROMOÇÃO DE FRUTAS FRESCAS",
+        "subtitulo": "Direto do sítio para sua mesa",
+        "destaques": [
+          "Pacote com 4 maçãs: R$ 9",
+          "Bandeja com 12 morangos: R$ 11",
+          "Saco com 6 laranjas: R$ 7"
+        ],
+        "rodape": "Ofertas válidas neste sábado"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quanto Dona Lúcia pagou pelas 5 bandejas de morangos?",
+      "resolucaoComentada": "No cartaz, 1 bandeja de morangos custa R$ 11. Pela ideia de proporcionalidade, 5 bandejas iguais custam 5 × 11 = 55 reais.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 205,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D20", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 16",
+          "ehGabarito": false,
+          "categoriaErro": "Adição em vez de multiplicação",
+          "diagnosticoPedagogico": "Você somou o preço de uma bandeja com a quantidade comprada (11 + 5 = 16). Como cada uma das 5 bandejas custa R$ 11, é preciso multiplicar 5 × 11.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 45",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura do produto errado no cartaz",
+          "diagnosticoPedagogico": "Você multiplicou 5 × 9 = 45, usando o preço do pacote de maçãs. A bandeja de morangos custa R$ 11, totalizando 5 × 11 = R$ 55.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 55",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 60",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre quantidade de frutas e preço",
+          "diagnosticoPedagogico": "Você multiplicou 5 × 12 = 60, que é o total de morangos comprados. Para descobrir o valor pago em reais, multiplicamos 5 × R$ 11 = R$ 55.",
+          "habilidadeRevisarCodigo": "D20"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D20-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de proporcionalidade",
+      "suporteMarkdown": "Em uma promoção de papelaria, um kit com **3** cadernetas de desenho custa **R$ 14**. A professora de artes precisa comprar **12** dessas cadernetas aproveitando a promoção.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quanto a professora vai pagar pelas 12 cadernetas?",
+      "resolucaoComentada": "Verificamos quantos kits de 3 cadernetas formam 12 cadernetas: 12 ÷ 3 = 4 kits. Como cada kit custa R$ 14, o valor total será 4 × 14 = 56 reais.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 222,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D20", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 56",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 42",
+          "ehGabarito": false,
+          "categoriaErro": "Multiplicação pelos dados do kit sem escalar para 12",
+          "diagnosticoPedagogico": "Você multiplicou 3 × 14 = 42. Para comprar 12 cadernetas em kits de 3, são necessários 4 kits (12 ÷ 3 = 4), e 4 × 14 = R$ 56.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 23",
+          "ehGabarito": false,
+          "categoriaErro": "Raciocínio aditivo em situação proporcional",
+          "diagnosticoPedagogico": "Você observou que de 3 para 12 aumentam 9 cadernetas e somou 14 + 9 = 23. Na proporcionalidade, como a quantidade de cadernetas multiplicou por 4, o preço também multiplica por 4.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 168",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação do preço do kit como preço unitário",
+          "diagnosticoPedagogico": "Você fez 12 × 14 = 168 como se cada caderneta custasse R$ 14. Porém, R$ 14 é o preço de um kit inteiro com 3 cadernetas.",
+          "habilidadeRevisarCodigo": "D20"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D20-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de comparação multiplicativa",
+      "suporteMarkdown": "Em uma oficina escolar de robótica, a equipe Falcão montou **48** peças de engrenagem. Essa quantidade corresponde ao **quádruplo** do que a equipe Coruja montou.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas peças de engrenagem a equipe Coruja montou?",
+      "resolucaoComentada": "Se 48 peças representam o quádruplo (4 vezes) do que a equipe Coruja montou, então a equipe Coruja montou 4 vezes menos peças: 48 ÷ 4 = 12 peças. Conferência: 4 × 12 = 48.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 232,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D20", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "192 peças",
+          "ehGabarito": false,
+          "categoriaErro": "Armadilha da palavra-chave ('quádruplo')",
+          "diagnosticoPedagogico": "Você viu a palavra 'quádruplo' e multiplicou 48 × 4 = 192. Observe que 48 já é o quádruplo da equipe Coruja; logo, a equipe Coruja montou menos peças (48 ÷ 4 = 12).",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "B",
+          "texto": "44 peças",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre comparação multiplicativa e subtrativa",
+          "diagnosticoPedagogico": "Você subtraiu 48 - 4 = 44. 'Quádruplo' indica uma relação de 4 vezes, então desfazemos dividindo por 4 (48 ÷ 4 = 12).",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "C",
+          "texto": "24 peças",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre quádruplo (4) e dobro (2)",
+          "diagnosticoPedagogico": "Você dividiu 48 por 2 (48 ÷ 2 = 24), como se o texto falasse em dobro. Como se trata do quádruplo, devemos dividir por 4.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "D",
+          "texto": "12 peças",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D20-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Planta em malha quadriculada",
+      "suporteMarkdown": "A figura abaixo representa a planta de **1 módulo** da arquibancada de um ginásio escolar, com 5 fileiras de 12 assentos cada uma. Esse ginásio possui **3 módulos iguais** ao representado.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 12 colunas (1 a 12) por 5 linhas (1 a 5), toda preenchida em laranja claro, representando 1 módulo de arquibancada em que cada quadrícula equivale a 1 assento.",
+        "colunas": 12,
+        "linhas": 5,
+        "rotulosColunas": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"],
+        "rotulosLinhas": ["1", "2", "3", "4", "5"],
+        "poligonos": [
+          {
+            "vertices": [[0, 0], [12, 0], [12, 5], [0, 5]],
+            "cor": "secundaria"
+          }
+        ],
+        "escalaTexto": "1 módulo da arquibancada (cada quadrícula = 1 assento)"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos assentos há ao todo nos 3 módulos da arquibancada?",
+      "resolucaoComentada": "Primeiro calculamos quantos assentos existem em 1 módulo usando configuração retangular: 5 × 12 = 60 assentos. Como o ginásio tem 3 módulos iguais, multiplicamos por 3: 60 × 3 = 180 assentos ao todo.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 240,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D20", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "60 assentos",
+          "ehGabarito": false,
+          "categoriaErro": "Cálculo de apenas 1 módulo",
+          "diagnosticoPedagogico": "Você encontrou corretamente os 60 assentos de 1 módulo (5 × 12), mas esqueceu de multiplicar por 3 para contar os 3 módulos iguais do ginásio.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "B",
+          "texto": "180 assentos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "51 assentos",
+          "ehGabarito": false,
+          "categoriaErro": "Adição na configuração retangular",
+          "diagnosticoPedagogico": "Você somou fileiras e colunas (5 + 12 = 17) e depois multiplicou por 3 (51). Em cada módulo, devemos multiplicar 5 × 12 = 60 antes de multiplicar pelos 3 módulos.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "D",
+          "texto": "63 assentos",
+          "ehGabarito": false,
+          "categoriaErro": "Adição do número de módulos em vez de multiplicação",
+          "diagnosticoPedagogico": "Você acertou os 60 assentos de 1 módulo, mas somou 3 (60 + 3 = 63) em vez de multiplicar por 3 módulos iguais (60 × 3 = 180).",
+          "habilidadeRevisarCodigo": "D20"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D20-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema com interpretação do resto",
+      "suporteMarkdown": "Uma escola vai levar **150** estudantes para uma visita ao museu de ciências. Cada ônibus contratado tem capacidade para transportar no máximo **40** estudantes sentados.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o número mínimo de ônibus necessários para transportar todos os estudantes ao mesmo tempo?",
+      "resolucaoComentada": "Dividimos o total de estudantes pela capacidade de cada ônibus: 150 ÷ 40. Em 3 ônibus cabem 3 × 40 = 120 estudantes, restando ainda 30 estudantes (150 - 120 = 30). Como ninguém pode ficar de fora, precisamos contratar mais 1 ônibus para levar esses 30 estudantes: 3 + 1 = 4 ônibus.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 248,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D20", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3 ônibus",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração do resto na divisão",
+          "diagnosticoPedagogico": "3 ônibus transportam apenas 120 estudantes (3 × 40), deixando 30 estudantes sem lugar. Quando há resto em problemas de transporte, é preciso acrescentar mais 1 veículo.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "B",
+          "texto": "5 ônibus",
+          "ehGabarito": false,
+          "categoriaErro": "Superestimativa da quantidade de veículos",
+          "diagnosticoPedagogico": "Com 4 ônibus já é possível transportar até 160 estudantes (4 × 40 = 160), o que atende todos os 150 estudantes sem precisar de um 5º ônibus.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "C",
+          "texto": "4 ônibus",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "30 ônibus",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre o resto e o quociente",
+          "diagnosticoPedagogico": "30 é a quantidade de estudantes que sobram depois de encher 3 ônibus, e não a quantidade de ônibus necessários.",
+          "habilidadeRevisarCodigo": "D20"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D20-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de sorveteria",
+      "suporteMarkdown": "Observe no cartaz as opções disponíveis para montar um pote de sorvete na Sorveteria do Parque.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz da Sorveteria do Parque: Monte seu Pote de Sorvete escolhendo 1 tamanho (3 opções: pequeno, médio ou grande), 1 sabor (4 opções: chocolate, morango, creme ou coco) e 1 cobertura (3 opções: caramelo, chocolate quente ou granola).",
+        "selo": "SORVETERIA DO PARQUE",
+        "titulo": "MONTE SEU POTE DE SORVETE",
+        "subtitulo": "Escolha 1 tamanho, 1 sabor e 1 cobertura",
+        "destaques": [
+          "Tamanhos (3 opções): pequeno, médio ou grande",
+          "Sabores (4 opções): chocolate, morango, creme ou coco",
+          "Coberturas (3 opções): caramelo, chocolate quente ou granola"
+        ],
+        "rodape": "Combine como quiser!"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "De quantas maneiras diferentes um cliente pode montar um pote escolhendo 1 tamanho, 1 sabor e 1 cobertura?",
+      "resolucaoComentada": "Aplicamos o princípio multiplicativo para as três escolhas independentes: são 3 opções de tamanho, 4 opções de sabor e 3 opções de cobertura. Multiplicando: 3 × 4 = 12 combinações de tamanho e sabor; depois, 12 × 3 = 36 maneiras diferentes no total.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 260,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D20", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "36 maneiras",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "10 maneiras",
+          "ehGabarito": false,
+          "categoriaErro": "Adição de todas as opções na combinatória",
+          "diagnosticoPedagogico": "Você somou as quantidades de opções (3 + 4 + 3 = 10). Para contar todas as combinações possíveis entre tamanho, sabor e cobertura, precisamos multiplicar: 3 × 4 × 3 = 36.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "C",
+          "texto": "15 maneiras",
+          "ehGabarito": false,
+          "categoriaErro": "Mistura de multiplicação e adição na combinatória",
+          "diagnosticoPedagogico": "Você multiplicou 3 × 4 = 12 e depois somou 3 (12 + 3 = 15). Cada uma das 12 combinações iniciais pode receber qualquer uma das 3 coberturas, então fazemos 12 × 3 = 36.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "D",
+          "texto": "24 maneiras",
+          "ehGabarito": false,
+          "categoriaErro": "Soma parcial antes de multiplicar",
+          "diagnosticoPedagogico": "Você somou tamanhos e coberturas (3 + 3 = 6) e multiplicou pelos sabores (6 × 4 = 24). Como as três escolhas se combinam entre si, devemos multiplicar 3 × 4 × 3 = 36.",
+          "habilidadeRevisarCodigo": "D20"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D20-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema de proporcionalidade em duas etapas",
+      "suporteMarkdown": "Em uma fábrica de alimentos, **4** caixas iguais contêm ao todo **96** pacotes de biscoito. Uma escola encomendou **7** dessas caixas para a merenda dos estudantes.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos pacotes de biscoito a escola vai receber?",
+      "resolucaoComentada": "Primeiro descobrimos quantos pacotes há em 1 caixa dividindo 96 por 4: 96 ÷ 4 = 24 pacotes por caixa. Depois, multiplicamos pela quantidade de caixas encomendadas pela escola: 24 × 7. Fazendo 20 × 7 = 140 e 4 × 7 = 28, somamos 140 + 28 = 168 pacotes de biscoito.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 270,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D20", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "24 pacotes",
+          "ehGabarito": false,
+          "categoriaErro": "Parada no valor unitário (1ª etapa)",
+          "diagnosticoPedagogico": "24 é a quantidade de pacotes em apenas 1 caixa (96 ÷ 4). Falta multiplicar 24 por 7 para encontrar o total das 7 caixas encomendadas.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "B",
+          "texto": "99 pacotes",
+          "ehGabarito": false,
+          "categoriaErro": "Raciocínio aditivo da diferença em proporcionalidade",
+          "diagnosticoPedagogico": "Você viu que 7 caixas são 3 caixas a mais que 4 e somou 96 + 3 = 99. Cada caixa extra traz 24 pacotes (3 × 24 = 72), totalizando 96 + 72 = 168 pacotes.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "C",
+          "texto": "103 pacotes",
+          "ehGabarito": false,
+          "categoriaErro": "Adição direta dos dados",
+          "diagnosticoPedagogico": "Você somou 96 + 7 = 103. Como 96 são pacotes e 7 são caixas, primeiro achamos quantos pacotes há em 1 caixa (96 ÷ 4 = 24) e depois multiplicamos por 7.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "D",
+          "texto": "168 pacotes",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D20-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema com análise do resto",
+      "suporteMarkdown": "Uma editora vai enviar **172** livros didáticos para uma escola usando caixas que comportam exatamente **15** livros cada uma. Depois de encher o maior número possível de caixas completas, os livros que sobrarem serão colocados em uma última caixa.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos livros ainda **faltam** para completar totalmente essa última caixa?",
+      "resolucaoComentada": "Dividimos 172 livros em grupos de 15: em 10 caixas cabem 10 × 15 = 150 livros; sobram 172 - 150 = 22 livros. Com esses 22 livros, enchemos mais 1 caixa completa (totalizando 11 caixas completas, com 11 × 15 = 165 livros) e restam 22 - 15 = 7 livros para a última caixa. Como cada caixa comporta 15 livros e já foram colocados 7, ainda faltam 15 - 7 = 8 livros para completá-la.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 278,
+      "aParam": 1.4,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D20", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "7 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Resposta igual ao resto da divisão",
+          "diagnosticoPedagogico": "7 é o resto da divisão 172 ÷ 15, ou seja, quantos livros já foram colocados na última caixa. A pergunta quer saber quantos livros faltam para completar os 15 (15 - 7 = 8).",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "B",
+          "texto": "8 livros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "11 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre quociente e complemento do resto",
+          "diagnosticoPedagogico": "11 é a quantidade de caixas completas formadas (11 × 15 = 165), e não o número de livros que faltam para encher a última caixa.",
+          "habilidadeRevisarCodigo": "D20"
+        },
+        {
+          "letra": "D",
+          "texto": "12 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre total de caixas e livros faltantes",
+          "diagnosticoPedagogico": "12 é o total de caixas usadas ao todo (11 completas mais 1 incompleta). Para saber quantos livros faltam na 12ª caixa, calculamos 15 - 7 = 8.",
+          "habilidadeRevisarCodigo": "D20"
+        }
+      ]
+    }
+  ]
+}

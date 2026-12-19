@@ -1,0 +1,1862 @@
+{
+  "versaoContrato": "1.0",
+  "itens": [
+    {
+      "codigoExterno": "SAEB-MT5-D21-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Representação visual de fração em círculo",
+      "suporteMarkdown": "Dona Marta cortou uma torta de morango em **2 partes iguais** e serviu aos netos a parte pintada na figura abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Círculo representando uma torta de morango dividido em 2 partes iguais, com 1 parte pintada.",
+        "formato": "PIZZA",
+        "figuras": [
+          {
+            "denominador": 2,
+            "numerador": 1,
+            "legenda": "Torta de morango"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual porcentagem representa a parte da torta que foi servida aos netos?",
+      "resolucaoComentada": "A torta inteira corresponde a 100%. Como ela foi dividida em 2 partes iguais e 1 parte foi servida, temos a fração 1/2 (metade). Dividindo 100% por 2, encontramos 50%. Portanto, 1/2 equivale a 50%.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 196,
+      "aParam": 1.05,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D21", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2%",
+          "ehGabarito": false,
+          "categoriaErro": "Uso direto do denominador como porcentagem",
+          "diagnosticoPedagogico": "Você usou o total de partes (2) como se fosse 2%, mas o inteiro representa 100% e metade de 100% é 50%.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "B",
+          "texto": "12%",
+          "ehGabarito": false,
+          "categoriaErro": "Justaposição de numerador e denominador",
+          "diagnosticoPedagogico": "Você juntou os algarismos da fração 1/2 formando 12%. Para achar a porcentagem de 1/2, divida 100% em 2 partes iguais.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "C",
+          "texto": "20%",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre 1/2 e 1/5 na forma percentual",
+          "diagnosticoPedagogico": "20% corresponde a 1/5 do inteiro (100% ÷ 5). Como a torta foi dividida ao meio (1/2), a porcentagem servida é 50%.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "D",
+          "texto": "50%",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D21-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Representação visual de fração em barra",
+      "suporteMarkdown": "Rafael dividiu uma barra de cereal em **10 pedaços iguais** e comeu a parte colorida representada abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Barra dividida em 10 partes iguais, com 3 partes pintadas representando o que Rafael comeu.",
+        "formato": "BARRA",
+        "figuras": [
+          {
+            "denominador": 10,
+            "numerador": 3,
+            "legenda": "Barra de cereal"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual número decimal representa a parte da barra de cereal que Rafael comeu?",
+      "resolucaoComentada": "A figura mostra 3 partes pintadas de um total de 10 partes iguais, o que corresponde à fração 3/10 (três décimos). Na escrita decimal, três décimos são representados por 0,3.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 204,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D21", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,03",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre décimos e centésimos",
+          "diagnosticoPedagogico": "0,03 representa 3 centésimos (3/100). Como a barra foi dividida em 10 partes iguais, 3 partes formam 3 décimos, escritos como 0,3.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "B",
+          "texto": "0,3",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "0,7",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura da parte complementar da figura",
+          "diagnosticoPedagogico": "0,7 corresponde às 7 partes em branco que sobraram da barra (7/10), mas a pergunta pede a parte colorida que Rafael comeu (3/10 = 0,3).",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "D",
+          "texto": "3,10",
+          "ehGabarito": false,
+          "categoriaErro": "Substituição do traço da fração por vírgula",
+          "diagnosticoPedagogico": "Você trocou o traço da fração 3/10 por uma vírgula. O número 3,10 é maior que 3 barras inteiras, enquanto Rafael comeu menos de 1 barra (0,3).",
+          "habilidadeRevisarCodigo": "D21"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D21-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Representação visual de fração em barra",
+      "suporteMarkdown": "Para fazer um laço em um presente, Camila usou a parte colorida de uma fita de cetim de **1 metro**, conforme mostra a figura.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Barra representando uma fita de cetim de 1 metro dividida em 2 partes iguais, com 1 parte pintada.",
+        "formato": "BARRA",
+        "figuras": [
+          {
+            "denominador": 2,
+            "numerador": 1,
+            "legenda": "Fita de cetim (1 metro)"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual número decimal indica a medida, em metro, da parte da fita que Camila usou?",
+      "resolucaoComentada": "A parte pintada corresponde a 1 de 2 partes iguais, ou seja, 1/2 (metade de 1 metro). Como 1/2 = 5/10, escrevemos essa medida na forma decimal como 0,5 metro.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 212,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D21", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,5",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "1,2",
+          "ehGabarito": false,
+          "categoriaErro": "Substituição do traço da fração por vírgula",
+          "diagnosticoPedagogico": "Você trocou o traço da fração 1/2 por uma vírgula. Lembre-se de que 1,2 é maior que 1 inteiro, enquanto metade de 1 é 0,5.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "C",
+          "texto": "2,1",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão dos termos da fração com vírgula",
+          "diagnosticoPedagogico": "Você inverteu o numerador e o denominador de 1/2 e colocou uma vírgula entre eles. Dividindo 1 por 2, o resultado é 0,5.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "D",
+          "texto": "5,0",
+          "ehGabarito": false,
+          "categoriaErro": "Troca da ordem dos décimos pela ordem das unidades",
+          "diagnosticoPedagogico": "Você lembrou que metade se relaciona ao 5 (5 décimos), mas escreveu 5 inteiros (5,0) em vez de 0,5.",
+          "habilidadeRevisarCodigo": "D21"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D21-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Representação visual de fração em círculo",
+      "suporteMarkdown": "Durante um lanche em família, a parte pintada da figura abaixo mostra as fatias de uma pizza de queijo que já foram comidas.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Pizza circular dividida em 4 fatias iguais, com 3 fatias pintadas e 1 em branco.",
+        "formato": "PIZZA",
+        "figuras": [
+          {
+            "denominador": 4,
+            "numerador": 3,
+            "legenda": "Pizza de queijo"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual porcentagem corresponde à parte da pizza que já foi comida?",
+      "resolucaoComentada": "A pizza inteira (100%) foi dividida em 4 fatias iguais, logo cada fatia representa 100% ÷ 4 = 25%. Como 3 fatias estão pintadas (3/4), temos 3 × 25% = 75%.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 224,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D21", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "25%",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura da parte complementar da figura",
+          "diagnosticoPedagogico": "25% corresponde à única fatia que sobrou sem pintar (1/4). As 3 fatias pintadas representam 3 × 25% = 75%.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "B",
+          "texto": "30%",
+          "ehGabarito": false,
+          "categoriaErro": "Associação indevida do numerador a dezenas percentuais",
+          "diagnosticoPedagogico": "30% equivale a 3 partes de 10 (3/10). Nesta figura, a pizza tem 4 partes iguais, então cada parte vale 25% e 3 partes valem 75%.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "C",
+          "texto": "34%",
+          "ehGabarito": false,
+          "categoriaErro": "Justaposição de numerador e denominador",
+          "diagnosticoPedagogico": "Você juntou os algarismos da fração 3/4 formando 34%. Para converter 3/4 em porcentagem, observe que cada quarto vale 25%, somando 75%.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "D",
+          "texto": "75%",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D21-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema com porcentagem",
+      "suporteMarkdown": "Na vitrine de uma loja de esportes, uma bola de vôlei estava em promoção com um cartaz anunciando **25%** de desconto no pagamento à vista.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual fração representa exatamente esse desconto de **25%**?",
+      "resolucaoComentada": "25% significa 25 partes de 100, ou seja, 25/100. Como 100 ÷ 25 = 4, dividindo o numerador e o denominador por 25 obtemos a fração equivalente 1/4.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 234,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D21", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1/25",
+          "ehGabarito": false,
+          "categoriaErro": "Colocação do valor percentual no denominador",
+          "diagnosticoPedagogico": "25% significa 25 em cada 100 (25/100), e não 1 dividido por 25. Simplificando 25/100, encontramos 1/4.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "B",
+          "texto": "1/4",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "2/5",
+          "ehGabarito": false,
+          "categoriaErro": "Separação dos algarismos da porcentagem em fração",
+          "diagnosticoPedagogico": "Você separou os algarismos de 25 para formar 2/5, mas 2/5 equivale a 40%. Já 25% é a quarta parte de 100%, ou seja, 1/4.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "D",
+          "texto": "1/2",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre 25% e 50%",
+          "diagnosticoPedagogico": "1/2 representa metade (50%). Como 25% é a metade de 50%, a fração correspondente é 1/4.",
+          "habilidadeRevisarCodigo": "D21"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D21-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Representação visual de fração em barra",
+      "suporteMarkdown": "O medidor de nível do reservatório de água da escola é dividido em **10 faixas iguais**. A parte colorida na barra abaixo indica quanto de água há no reservatório hoje.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Barra dividida em 10 partes iguais, com 7 partes pintadas representando o nível de água no reservatório.",
+        "formato": "BARRA",
+        "figuras": [
+          {
+            "denominador": 10,
+            "numerador": 7,
+            "legenda": "Nível do reservatório de água"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual porcentagem representa a parte do reservatório que está com água?",
+      "resolucaoComentada": "A barra tem 10 partes iguais e 7 estão pintadas, representando 7/10. Como o reservatório cheio corresponde a 100%, cada uma das 10 partes vale 10%. Logo, 7 × 10% = 70%.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 214,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D21", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "7%",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre décimos e centésimos na porcentagem",
+          "diagnosticoPedagogico": "7% corresponde a 7/100. Como o medidor tem 10 partes iguais, cada parte vale 10%, então 7 partes equivalem a 70%.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "B",
+          "texto": "30%",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura da parte complementar da figura",
+          "diagnosticoPedagogico": "30% representa as 3 faixas vazias do reservatório (3/10). A pergunta pede a parte com água, que tem 7 faixas (70%).",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "C",
+          "texto": "70%",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "71%",
+          "ehGabarito": false,
+          "categoriaErro": "Combinação indevida dos termos da fração",
+          "diagnosticoPedagogico": "Você combinou os algarismos de 7 e 10 formando 71%. Multiplique 7/10 por 10/10 para encontrar 70/100 = 70%.",
+          "habilidadeRevisarCodigo": "D21"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D21-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema com fração decimal",
+      "suporteMarkdown": "Durante uma gincana de reciclagem, a turma do 5º ano já arrecadou **1/10** da meta de garrafas plásticas logo na manhã do primeiro dia.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual número decimal representa essa fração da meta arrecadada?",
+      "resolucaoComentada": "A fração 1/10 lê-se \"um décimo\". Na representação decimal, a primeira casa depois da vírgula é a dos décimos, portanto 1/10 = 0,1.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 222,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D21", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,01",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre décimos e centésimos",
+          "diagnosticoPedagogico": "0,01 representa 1 centésimo (1/100). Para 1 décimo (1/10), o algarismo 1 fica logo na primeira casa após a vírgula: 0,1.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "B",
+          "texto": "0,1",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "1,10",
+          "ehGabarito": false,
+          "categoriaErro": "Substituição do traço da fração por vírgula",
+          "diagnosticoPedagogico": "Você substituiu o traço da fração 1/10 pela vírgula. O número 1,10 é maior que 1 inteiro, enquanto 1/10 é menor que 1 inteiro (0,1).",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "D",
+          "texto": "10,1",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão dos termos da fração com vírgula",
+          "diagnosticoPedagogico": "Você inverteu o numerador e o denominador e colocou uma vírgula. A fração 1/10 corresponde a 1 dividido por 10, que é 0,1.",
+          "habilidadeRevisarCodigo": "D21"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D21-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Representação visual de fração em círculo",
+      "suporteMarkdown": "A figura abaixo representa um canteiro circular da horta escolar dividido em **5 partes iguais**. A parte pintada foi reservada para plantar temperos.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Círculo dividido em 5 setores iguais, com 1 setor pintado representando a área de temperos do canteiro.",
+        "formato": "PIZZA",
+        "figuras": [
+          {
+            "denominador": 5,
+            "numerador": 1,
+            "legenda": "Canteiro da horta"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual número decimal representa a parte do canteiro reservada para plantar temperos?",
+      "resolucaoComentada": "A parte pintada corresponde à fração 1/5. Para escrever 1/5 em forma decimal, transformamos o denominador em 10 multiplicando numerador e denominador por 2: 1/5 = 2/10 = 0,2.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 238,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D21", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,2",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "0,5",
+          "ehGabarito": false,
+          "categoriaErro": "Uso do denominador na casa dos décimos",
+          "diagnosticoPedagogico": "Você colocou o denominador 5 na casa dos décimos, mas 0,5 equivale a 5/10 (metade). Já 1/5 equivale a 2/10, ou seja, 0,2.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "C",
+          "texto": "0,8",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura da parte complementar da figura",
+          "diagnosticoPedagogico": "0,8 corresponde às 4 partes sem pintar (4/5 = 8/10). A pergunta pede apenas a parte pintada reservada para temperos (1/5 = 0,2).",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "D",
+          "texto": "1,5",
+          "ehGabarito": false,
+          "categoriaErro": "Substituição do traço da fração por vírgula",
+          "diagnosticoPedagogico": "Você trocou o traço da fração 1/5 por uma vírgula. Como 1/5 é menor que 1 inteiro, divida 1 por 5 (ou faça 2/10) para encontrar 0,2.",
+          "habilidadeRevisarCodigo": "D21"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D21-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Representação visual de fração em barra",
+      "suporteMarkdown": "A barra abaixo mostra o progresso de Sofia na leitura de um livro de aventuras. A parte colorida indica o que ela já leu.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Barra dividida em 4 partes iguais, com 3 partes pintadas indicando o progresso da leitura de Sofia.",
+        "formato": "BARRA",
+        "figuras": [
+          {
+            "denominador": 4,
+            "numerador": 3,
+            "legenda": "Progresso da leitura"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual número decimal corresponde à parte do livro que Sofia já leu?",
+      "resolucaoComentada": "A barra está dividida em 4 partes iguais e 3 partes estão pintadas, formando a fração 3/4. Cada parte equivale a 1/4 = 0,25. Somando 3 partes iguais, temos 0,25 + 0,25 + 0,25 = 0,75 (ou 75/100 = 0,75).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 245,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D21", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,25",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura da parte complementar da figura",
+          "diagnosticoPedagogico": "0,25 representa a 1 parte que ainda falta Sofia ler (1/4). As 3 partes já lidas somam 3 × 0,25 = 0,75.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "B",
+          "texto": "0,34",
+          "ehGabarito": false,
+          "categoriaErro": "Justaposição dos termos da fração após a vírgula",
+          "diagnosticoPedagogico": "Você juntou o numerador 3 e o denominador 4 depois da vírgula. Lembre-se de que 3/4 equivale a 75/100, ou seja, 0,75.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "C",
+          "texto": "0,75",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "3,4",
+          "ehGabarito": false,
+          "categoriaErro": "Substituição do traço da fração por vírgula",
+          "diagnosticoPedagogico": "Você substituiu o traço da fração 3/4 pela vírgula. O número 3,4 representa mais de 3 livros inteiros, enquanto Sofia leu 0,75 de 1 livro.",
+          "habilidadeRevisarCodigo": "D21"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D21-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Situação-problema com fração centesimal",
+      "suporteMarkdown": "Para um experimento na aula de Ciências, Pedro separou **7/100** das sementes de girassol de um pacote.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Como a fração **7/100** é representada na forma de número decimal?",
+      "resolucaoComentada": "A fração 7/100 lê-se \"sete centésimos\". Como o denominador é 100, o número decimal precisa ter duas casas depois da vírgula: 0 na casa dos décimos e 7 na casa dos centésimos, resultando em 0,07.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 252,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D21", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,007",
+          "ehGabarito": false,
+          "categoriaErro": "Deslocamento excessivo de casas decimais",
+          "diagnosticoPedagogico": "0,007 tem três casas decimais e representa 7 milésimos (7/1000). Para 7 centésimos (7/100), usamos duas casas decimais: 0,07.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "B",
+          "texto": "0,07",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "0,7",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre centésimos e décimos",
+          "diagnosticoPedagogico": "0,7 equivale a 7/10 (ou 70/100). Como o denominador é 100, o 7 deve ficar na segunda casa após a vírgula (centésimos): 0,07.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "D",
+          "texto": "7,100",
+          "ehGabarito": false,
+          "categoriaErro": "Substituição do traço da fração por vírgula",
+          "diagnosticoPedagogico": "Você trocou o traço da fração por vírgula. Lembre-se de que 7/100 é menor que 1 inteiro e corresponde a 0,07.",
+          "habilidadeRevisarCodigo": "D21"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D21-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Representação visual de fração em círculo",
+      "suporteMarkdown": "Um bolo de cenoura foi dividido em **5 fatias iguais**. A parte pintada na figura abaixo mostra as fatias distribuídas no recreio.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "FRACAO_VISUAL",
+        "descricaoAlt": "Círculo representando um bolo de cenoura dividido em 5 fatias iguais, com 2 fatias pintadas.",
+        "formato": "PIZZA",
+        "figuras": [
+          {
+            "denominador": 5,
+            "numerador": 2,
+            "legenda": "Bolo de cenoura"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual porcentagem do bolo foi distribuída no recreio?",
+      "resolucaoComentada": "O bolo inteiro (100%) foi dividido em 5 fatias iguais, logo cada fatia representa 100% ÷ 5 = 20%. Como 2 fatias foram distribuídas (2/5), a porcentagem correspondente é 2 × 20% = 40%.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 258,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D21", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "20%",
+          "ehGabarito": false,
+          "categoriaErro": "Cálculo da fração unitária apenas",
+          "diagnosticoPedagogico": "20% corresponde a apenas 1 fatia (1/5). Como há 2 fatias pintadas (2/5), multiplique 20% por 2 para obter 40%.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "B",
+          "texto": "25%",
+          "ehGabarito": false,
+          "categoriaErro": "Justaposição de numerador e denominador",
+          "diagnosticoPedagogico": "Você juntou os algarismos da fração 2/5 formando 25%, mas 25% equivale a 1/4. Dividindo 100% por 5, cada fatia vale 20%, e 2 fatias valem 40%.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "C",
+          "texto": "40%",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "60%",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura da parte complementar da figura",
+          "diagnosticoPedagogico": "60% corresponde às 3 fatias que não foram pintadas (3/5). As 2 fatias pintadas representam 40%.",
+          "habilidadeRevisarCodigo": "D21"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D21-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Gráfico de setores com porcentagens",
+      "suporteMarkdown": "A professora fez uma pesquisa sobre o sabor de suco preferido pelos estudantes do 5º ano e apresentou o resultado no gráfico abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_SETORES",
+        "descricaoAlt": "Gráfico de setores intitulado Preferência de suco no 5º ano com Laranja 40%, Uva 25%, Morango 20% e Limão 15%.",
+        "titulo": "Preferência de suco no 5º ano",
+        "fatias": [
+          { "rotulo": "Laranja", "valor": 40, "exibirPct": true },
+          { "rotulo": "Uva", "valor": 25, "exibirPct": true },
+          { "rotulo": "Morango", "valor": 20, "exibirPct": true },
+          { "rotulo": "Limão", "valor": 15, "exibirPct": true }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual fração representa a parte dos estudantes que prefere suco de **Morango**?",
+      "resolucaoComentada": "No gráfico, o suco de Morango corresponde a 20%. Escrevendo em forma de fração, 20% = 20/100. Dividindo numerador e denominador por 20, encontramos 20/100 = 1/5.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 265,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D21", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1/5",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "1/4",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura de categoria incorreta ou confusão entre 20% e 25%",
+          "diagnosticoPedagogico": "1/4 equivale a 25% (suco de Uva). O suco de Morango tem 20%, que corresponde a 20/100 = 1/5.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "C",
+          "texto": "2/5",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura de categoria incorreta no gráfico",
+          "diagnosticoPedagogico": "2/5 equivale a 40% (suco de Laranja). Para Morango (20%), a fração equivalente é a metade de 2/5, ou seja, 1/5.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "D",
+          "texto": "1/2",
+          "ehGabarito": false,
+          "categoriaErro": "Associação incorreta de porcentagem com fração notável",
+          "diagnosticoPedagogico": "1/2 equivale a 50%. Como Morango representa 20% (20 em cada 100), cabe 5 vezes em 100%, sendo igual a 1/5.",
+          "habilidadeRevisarCodigo": "D21"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D21-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Quadro comparativo de frações e decimais",
+      "suporteMarkdown": "Quatro amigos mediram pedaços de barbante para construir pipas e anotaram os comprimentos no quadro abaixo:\n\n| Amigo | Comprimento do barbante |\n| :--- | :---: |\n| Bruno | 3/5 m |\n| Caio | 0,6 m |\n| Diego | 3,5 m |\n| Enzo | 0,35 m |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quais dois amigos anotaram exatamente o **mesmo comprimento** de barbante?",
+      "resolucaoComentada": "Vamos transformar a fração de Bruno (3/5) em número decimal: multiplicando numerador e denominador por 2, temos 3/5 = 6/10 = 0,6. Comparando com o quadro, Caio também anotou 0,6 m. Portanto, Bruno e Caio anotaram exatamente o mesmo comprimento.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 282,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D21", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Bruno e Diego",
+          "ehGabarito": false,
+          "categoriaErro": "Substituição do traço da fração por vírgula",
+          "diagnosticoPedagogico": "Você associou 3/5 a 3,5 trocando o traço por vírgula, mas 3/5 é menor que 1 inteiro (equivale a 6/10 = 0,6, a medida de Caio).",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "B",
+          "texto": "Bruno e Enzo",
+          "ehGabarito": false,
+          "categoriaErro": "Justaposição dos termos da fração após a vírgula",
+          "diagnosticoPedagogico": "Você juntou os algarismos 3 e 5 após a vírgula achando que 3/5 = 0,35. Convertendo para décimos, 3/5 = 6/10 = 0,6 (medida de Caio).",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "C",
+          "texto": "Caio e Enzo",
+          "ehGabarito": false,
+          "categoriaErro": "Comparação inadequada entre decimais",
+          "diagnosticoPedagogico": "0,6 m equivale a 0,60 m, que é diferente de 0,35 m. Quem tem medida igual à de Caio (0,6 m) é Bruno, pois 3/5 = 6/10 = 0,6.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "D",
+          "texto": "Bruno e Caio",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D21-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Quadro de cartões de jogo matemático",
+      "suporteMarkdown": "Em um jogo de Matemática na escola, cada cartão traz três formas de escrever um número racional: fração, decimal e porcentagem. Apenas um dos cartões abaixo está totalmente correto:\n\n| Cartão | Fração | Decimal | Porcentagem |\n| :--- | :---: | :---: | :---: |\n| **Cartão I** | 1/4 | 0,4 | 40% |\n| **Cartão II** | 3/10 | 0,03 | 3% |\n| **Cartão III** | 1/100 | 0,01 | 1% |\n| **Cartão IV** | 1/5 | 1,5 | 15% |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual cartão apresenta **três representações corretas** de um mesmo número racional?",
+      "resolucaoComentada": "Analisando cada cartão: no Cartão I, 1/4 = 0,25 = 25% (e não 0,4 = 40%); no Cartão II, 3/10 = 0,3 = 30% (e não 0,03 = 3%); no Cartão III, 1/100 significa 1 centésimo, que é exatamente 0,01 e 1%; no Cartão IV, 1/5 = 0,2 = 20% (e não 1,5 = 15%). Logo, o único correto é o Cartão III.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 294,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D21", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Cartão I",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre 1/4 e 0,4",
+          "diagnosticoPedagogico": "0,4 e 40% correspondem a 4/10 (ou 2/5), e não a 1/4. A fração 1/4 equivale a 0,25 e 25%.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "B",
+          "texto": "Cartão II",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre décimos e centésimos",
+          "diagnosticoPedagogico": "0,03 e 3% correspondem a 3/100. A fração 3/10 representa 3 décimos, que equivalem a 0,3 e 30%.",
+          "habilidadeRevisarCodigo": "D21"
+        },
+        {
+          "letra": "C",
+          "texto": "Cartão III",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "Cartão IV",
+          "ehGabarito": false,
+          "categoriaErro": "Substituição do traço da fração por vírgula e justaposição",
+          "diagnosticoPedagogico": "1/5 equivale a 2/10 = 0,2 = 20%. Trocar o traço por vírgula (1,5) ou juntar os algarismos (15%) não gera representações equivalentes.",
+          "habilidadeRevisarCodigo": "D21"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D22-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Reta numérica decimal",
+      "suporteMarkdown": "Observe a reta numérica abaixo, na qual o intervalo entre **0** e **1** foi dividido em **10 partes iguais**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "RETA_NUMERICA",
+        "descricaoAlt": "Reta numérica de 0 a 1 dividida em 10 partes iguais, com o ponto P destacado na quarta marca após o 0.",
+        "inicio": 0,
+        "fim": 1,
+        "passo": 1,
+        "subdivisoes": 10,
+        "pontos": [
+          { "valor": 0.4, "rotulo": "P", "destaque": true }
+        ],
+        "ocultarRotulosValores": []
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual número decimal corresponde à posição do ponto **P**?",
+      "resolucaoComentada": "Como o trecho de 0 até 1 foi dividido em 10 partes iguais, cada marcação corresponde a 1 décimo (0,1). Contando a partir do 0 até o ponto P, avançamos 4 décimos: 0,1; 0,2; 0,3; 0,4. Portanto, P está em 0,4.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 196,
+      "aParam": 1.05,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D22", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,04",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre décimos e centésimos",
+          "diagnosticoPedagogico": "0,04 representa 4 centésimos. Como o intervalo de 0 a 1 foi dividido em 10 partes iguais, cada parte vale 1 décimo (0,1), então a 4ª marca é 0,4.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "B",
+          "texto": "0,4",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "0,6",
+          "ehGabarito": false,
+          "categoriaErro": "Contagem invertida a partir da extremidade direita",
+          "diagnosticoPedagogico": "Você contou quantas partes faltam do ponto P até o 1 (6 partes). A localização na reta deve ser contada da esquerda para a direita a partir do 0, obtendo 0,4.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "D",
+          "texto": "4,0",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura de subdivisões como unidades inteiras",
+          "diagnosticoPedagogico": "O ponto P está entre 0 e 1, então é menor que 1 inteiro. As 4 partes após o 0 valem 0,4, e não 4 inteiros.",
+          "habilidadeRevisarCodigo": "D22"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D22-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Reta numérica decimal",
+      "suporteMarkdown": "A professora desenhou no quadro uma reta numérica de **0** a **2**, dividindo cada unidade em **10 partes iguais**, e destacou o ponto **A**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "RETA_NUMERICA",
+        "descricaoAlt": "Reta numérica de 0 a 2 com cada unidade dividida em 10 partes iguais e o ponto A marcado 3 subdivisões após o número 1.",
+        "inicio": 0,
+        "fim": 2,
+        "passo": 1,
+        "subdivisoes": 10,
+        "pontos": [
+          { "valor": 1.3, "rotulo": "A", "destaque": true }
+        ],
+        "ocultarRotulosValores": []
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual número decimal está representado pelo ponto **A**?",
+      "resolucaoComentada": "Cada unidade foi dividida em 10 partes iguais, logo cada tracinho menor representa 0,1. O ponto A está 3 tracinhos à direita do número 1, o que corresponde a 1 + 0,3 = 1,3.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 204,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D22", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,3",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão da parte inteira",
+          "diagnosticoPedagogico": "Você contou corretamente os 3 décimos, mas esqueceu que o ponto A está depois do 1 inteiro, portanto corresponde a 1,3.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "B",
+          "texto": "1,03",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre décimos e centésimos",
+          "diagnosticoPedagogico": "1,03 indica 1 inteiro e 3 centésimos. Como cada intervalo de 1 inteiro tem 10 subdivisões, 3 marcas após o 1 representam 3 décimos: 1,3.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "C",
+          "texto": "1,2",
+          "ehGabarito": false,
+          "categoriaErro": "Subcontagem de subdivisões",
+          "diagnosticoPedagogico": "Observe com calma a partir do 1: o ponto A está na terceira marca menor após o 1 (1,1; 1,2; 1,3), e não na segunda.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "D",
+          "texto": "1,3",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D22-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Reta numérica com múltiplos pontos",
+      "suporteMarkdown": "Na reta numérica abaixo, o trecho de **0** a **1** foi dividido em **10 partes iguais** e foram marcados os pontos **E**, **F**, **G** e **H**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "RETA_NUMERICA",
+        "descricaoAlt": "Reta numérica de 0 a 1 dividida em 10 partes iguais, com os pontos E em 0,2, F em 0,5, G em 0,7 e H em 0,9.",
+        "inicio": 0,
+        "fim": 1,
+        "passo": 1,
+        "subdivisoes": 10,
+        "pontos": [
+          { "valor": 0.2, "rotulo": "E", "destaque": false },
+          { "valor": 0.5, "rotulo": "F", "destaque": false },
+          { "valor": 0.7, "rotulo": "G", "destaque": false },
+          { "valor": 0.9, "rotulo": "H", "destaque": false }
+        ],
+        "ocultarRotulosValores": []
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual ponto indica a localização do número **0,5**?",
+      "resolucaoComentada": "Como há 10 partes iguais entre 0 e 1, cada marca equivale a 0,1. Contando 5 marcas a partir do 0 (exatamente a metade do intervalo), encontramos o ponto F em 0,5.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 212,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D22", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Ponto E",
+          "ehGabarito": false,
+          "categoriaErro": "Contagem incorreta de subdivisões",
+          "diagnosticoPedagogico": "O ponto E está na 2ª marca após o 0, representando 0,2. Para achar 0,5, conte 5 marcas a partir do 0 (ponto F).",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "B",
+          "texto": "Ponto F",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "Ponto G",
+          "ehGabarito": false,
+          "categoriaErro": "Contagem incorreta de subdivisões",
+          "diagnosticoPedagogico": "O ponto G está na 7ª marca após o 0, representando 0,7. O número 0,5 fica exatamente na metade entre 0 e 1, no ponto F.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "D",
+          "texto": "Ponto H",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura próxima ao extremo direito",
+          "diagnosticoPedagogico": "O ponto H está na 9ª marca após o 0 (0,9), muito próximo de 1. O número 0,5 está bem no meio do trecho, no ponto F.",
+          "habilidadeRevisarCodigo": "D22"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D22-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Reta numérica com subdivisão em 5 partes",
+      "suporteMarkdown": "Na reta numérica abaixo, cada intervalo de uma unidade foi dividido em **5 partes iguais**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "RETA_NUMERICA",
+        "descricaoAlt": "Reta numérica de 0 a 2 com cada unidade dividida em 5 partes iguais e o ponto K na terceira marca após o 0.",
+        "inicio": 0,
+        "fim": 2,
+        "passo": 1,
+        "subdivisoes": 5,
+        "pontos": [
+          { "valor": 0.6, "rotulo": "K", "destaque": true }
+        ],
+        "ocultarRotulosValores": []
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual número decimal corresponde ao ponto **K**?",
+      "resolucaoComentada": "Cada intervalo de 1 inteiro está dividido em 5 partes iguais. Dividindo 1 por 5, descobrimos que cada parte vale 0,2 (0,2; 0,4; 0,6; 0,8; 1,0). Como o ponto K está na 3ª marca após o 0, ele representa 3 × 0,2 = 0,6.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 224,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D22", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,3",
+          "ehGabarito": false,
+          "categoriaErro": "Suposição de passo fixo igual a 0,1",
+          "diagnosticoPedagogico": "Você contou 3 marcas pensando que cada uma valia 0,1. Como o inteiro foi dividido em 5 partes iguais, cada marca vale 0,2, logo 3 marcas equivalem a 0,6.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "B",
+          "texto": "0,5",
+          "ehGabarito": false,
+          "categoriaErro": "Associação do número de subdivisões ao valor do ponto",
+          "diagnosticoPedagogico": "5 é o total de divisões de cada unidade, mas o ponto K já passou da metade entre 0 e 1 (0,5). Somando de 0,2 em 0,2 até a 3ª marca, obtemos 0,6.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "C",
+          "texto": "0,6",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "1,6",
+          "ehGabarito": false,
+          "categoriaErro": "Acréscimo indevido de parte inteira",
+          "diagnosticoPedagogico": "Você calculou corretamente os 6 décimos, mas o ponto K está entre 0 e 1, antes de 1 inteiro; por isso é 0,6.",
+          "habilidadeRevisarCodigo": "D22"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D22-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Reta numérica com subdivisão em 4 partes",
+      "suporteMarkdown": "Na reta numérica a seguir, o espaço entre **1** e **2** foi repartido em **4 partes iguais**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "RETA_NUMERICA",
+        "descricaoAlt": "Reta numérica de 1 a 2 dividida em 4 partes iguais, com o ponto R na primeira marca após o 1.",
+        "inicio": 1,
+        "fim": 2,
+        "passo": 1,
+        "subdivisoes": 4,
+        "pontos": [
+          { "valor": 1.25, "rotulo": "R", "destaque": true }
+        ],
+        "ocultarRotulosValores": []
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual número decimal representa a localização do ponto **R**?",
+      "resolucaoComentada": "O intervalo de 1 inteiro (de 1 até 2) foi dividido em 4 partes iguais. Dividindo 1 por 4, cada parte vale 0,25. Como o ponto R está na 1ª marca após o 1, temos 1 + 0,25 = 1,25.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 234,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D22", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1,25",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "1,4",
+          "ehGabarito": false,
+          "categoriaErro": "Uso do número de subdivisões na casa dos décimos",
+          "diagnosticoPedagogico": "Você usou o número de subdivisões (4) como décimos, escrevendo 1,4. Quando dividimos 1 inteiro em 4 partes iguais, cada parte vale 0,25, logo R é 1,25.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "C",
+          "texto": "1,5",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre a primeira subdivisão e o ponto médio",
+          "diagnosticoPedagogico": "1,5 fica na marca central (2ª marca após o 1). O ponto R está na 1ª marca, na metade entre 1 e 1,5, ou seja, em 1,25.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "D",
+          "texto": "1,75",
+          "ehGabarito": false,
+          "categoriaErro": "Contagem invertida a partir do extremo direito",
+          "diagnosticoPedagogico": "1,75 fica na 3ª marca após o 1 (mais próxima do 2). O ponto R está na 1ª marca após o 1, correspondendo a 1,25.",
+          "habilidadeRevisarCodigo": "D22"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D22-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Reta numérica em situação de medida",
+      "suporteMarkdown": "Na aula de Educação Física, a reta numérica abaixo representa um trecho da pista de salto em distância, em metros, com cada metro dividido em **10 partes iguais**. O ponto **T** indica a marca alcançada por Beatriz.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "RETA_NUMERICA",
+        "descricaoAlt": "Reta numérica de 3 a 5 com cada unidade dividida em 10 partes iguais e o ponto T na segunda marca após o 4.",
+        "inicio": 3,
+        "fim": 5,
+        "passo": 1,
+        "subdivisoes": 10,
+        "pontos": [
+          { "valor": 4.2, "rotulo": "T", "destaque": true }
+        ],
+        "ocultarRotulosValores": []
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual distância, em metros, Beatriz alcançou nesse salto?",
+      "resolucaoComentada": "Cada metro (1 inteiro) está dividido em 10 partes iguais de 0,1 m. Como o ponto T está 2 marcas à direita do 4, Beatriz saltou 4 + 0,2 = 4,2 metros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 214,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D22", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3,2 m",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no inteiro de referência",
+          "diagnosticoPedagogico": "Você usou o número 3 (início da reta) como parte inteira, mas o ponto T está depois do 4, representando 4,2 m.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "B",
+          "texto": "4,02 m",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre décimos e centésimos",
+          "diagnosticoPedagogico": "4,02 m indica 4 metros e 2 centésimos. Como o metro está dividido em 10 partes iguais, 2 partes correspondem a 2 décimos: 4,2 m.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "C",
+          "texto": "4,2 m",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "4,8 m",
+          "ehGabarito": false,
+          "categoriaErro": "Contagem invertida a partir do extremo direito",
+          "diagnosticoPedagogico": "Você contou as 8 marcas que faltam até o 5. Contando a partir do 4 para a direita, temos 2 décimos: 4,2 m.",
+          "habilidadeRevisarCodigo": "D22"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D22-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Reta numérica com múltiplos pontos",
+      "suporteMarkdown": "Um passeio ciclístico tem pontos de hidratação marcados no trecho de **1 km** a **3 km** representado na reta numérica abaixo, onde cada quilômetro foi dividido em **10 partes iguais**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "RETA_NUMERICA",
+        "descricaoAlt": "Reta numérica de 1 a 3 com cada unidade dividida em 10 partes iguais e os pontos P em 1,2, Q em 1,8, R em 2,3 e S em 2,8.",
+        "inicio": 1,
+        "fim": 3,
+        "passo": 1,
+        "subdivisoes": 10,
+        "pontos": [
+          { "valor": 1.2, "rotulo": "P", "destaque": false },
+          { "valor": 1.8, "rotulo": "Q", "destaque": false },
+          { "valor": 2.3, "rotulo": "R", "destaque": false },
+          { "valor": 2.8, "rotulo": "S", "destaque": false }
+        ],
+        "ocultarRotulosValores": []
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual ponto indica o posto de hidratação localizado em **1,8 km**?",
+      "resolucaoComentada": "Cada divisão menor vale 0,1 km. O número 1,8 está entre 1 e 2, exatamente 8 marcas após o 1 (ou 2 marcas antes do 2). Observando a reta, esse local corresponde ao ponto Q.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 222,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D22", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Ponto P",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão do sentido de contagem",
+          "diagnosticoPedagogico": "O ponto P está a 2 marcas depois do 1 (1,2 km). O número 1,8 km fica a 8 marcas depois do 1, no ponto Q.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "B",
+          "texto": "Ponto Q",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "Ponto R",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura em intervalo inteiro incorreto",
+          "diagnosticoPedagogico": "O ponto R já passou do 2 (está em 2,3 km). Como 1,8 é menor que 2, o ponto certo fica antes do 2, em Q.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "D",
+          "texto": "Ponto S",
+          "ehGabarito": false,
+          "categoriaErro": "Troca da parte inteira mantendo a parte decimal",
+          "diagnosticoPedagogico": "O ponto S marca 8 décimos após o 2 (2,8 km). Como procuramos 1,8 km, devemos olhar 8 décimos após o 1, no ponto Q.",
+          "habilidadeRevisarCodigo": "D22"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D22-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Reta numérica com subdivisão em 4 partes",
+      "suporteMarkdown": "Um marceneiro representou o comprimento de uma tábua pelo ponto **X** na reta numérica abaixo, onde o trecho entre **2 m** e **3 m** está dividido em **4 partes iguais**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "RETA_NUMERICA",
+        "descricaoAlt": "Reta numérica de 2 a 3 dividida em 4 partes iguais, com o ponto X destacado na terceira marca após o 2.",
+        "inicio": 2,
+        "fim": 3,
+        "passo": 1,
+        "subdivisoes": 4,
+        "pontos": [
+          { "valor": 2.75, "rotulo": "X", "destaque": true }
+        ],
+        "ocultarRotulosValores": []
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o comprimento dessa tábua, em metros?",
+      "resolucaoComentada": "O intervalo de 1 metro (de 2 a 3) foi dividido em 4 partes iguais, portanto cada parte mede 1 ÷ 4 = 0,25 m. As marcas após o 2 são 2,25; 2,50 e 2,75. Como X está na 3ª marca após o 2, a tábua mede 2,75 m.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 236,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D22", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2,3 m",
+          "ehGabarito": false,
+          "categoriaErro": "Suposição de passo fixo igual a 0,1",
+          "diagnosticoPedagogico": "Você contou 3 marcas achando que cada uma valia 0,1 m. Como o metro foi dividido em 4 partes iguais, cada parte vale 0,25 m, e 3 partes após o 2 dão 2,75 m.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "B",
+          "texto": "2,4 m",
+          "ehGabarito": false,
+          "categoriaErro": "Uso do número de subdivisões como décimos",
+          "diagnosticoPedagogico": "4 é o número de divisões do intervalo, e não a casa decimal. Avançando de 0,25 em 0,25 a partir do 2, chegamos a 2,75 m na 3ª marca.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "C",
+          "texto": "2,5 m",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão com o ponto médio do intervalo",
+          "diagnosticoPedagogico": "2,5 m está na 2ª marca (bem no meio entre 2 e 3). O ponto X está uma marca adiante, em 2,50 + 0,25 = 2,75 m.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "D",
+          "texto": "2,75 m",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D22-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Reta numérica com subdivisão em 5 partes",
+      "suporteMarkdown": "Observe a reta numérica abaixo, na qual cada intervalo entre dois números inteiros consecutivos está dividido em **5 partes iguais**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "RETA_NUMERICA",
+        "descricaoAlt": "Reta numérica de 0 a 2 com cada unidade dividida em 5 partes iguais e o ponto B destacado na segunda marca após o 1.",
+        "inicio": 0,
+        "fim": 2,
+        "passo": 1,
+        "subdivisoes": 5,
+        "pontos": [
+          { "valor": 1.4, "rotulo": "B", "destaque": true }
+        ],
+        "ocultarRotulosValores": []
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual número decimal está representado pelo ponto **B**?",
+      "resolucaoComentada": "Cada unidade foi dividida em 5 partes iguais, logo cada subdivisão vale 1 ÷ 5 = 0,2. A partir do 1, as marcas correspondem a 1,2; 1,4; 1,6 e 1,8. Como o ponto B está na 2ª marca após o 1, ele representa 1,4.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 244,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D22", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1,2",
+          "ehGabarito": false,
+          "categoriaErro": "Suposição de passo fixo igual a 0,1",
+          "diagnosticoPedagogico": "Você contou 2 marcas após o 1 pensando que cada marca valia 0,1. Como a unidade tem 5 divisões, cada marca vale 0,2, então 2 marcas equivalem a 1,4.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "B",
+          "texto": "1,25",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre divisão por 5 e divisão por 4",
+          "diagnosticoPedagogico": "O passo de 0,25 ocorre quando o intervalo é dividido em 4 partes iguais. Aqui são 5 partes iguais de 0,2 cada, levando o ponto B a 1,4.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "C",
+          "texto": "1,4",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "1,6",
+          "ehGabarito": false,
+          "categoriaErro": "Supercontagem de subdivisões",
+          "diagnosticoPedagogico": "1,6 corresponde à 3ª marca após o 1. O ponto B está na 2ª marca após o 1, que vale 1 + 0,2 + 0,2 = 1,4.",
+          "habilidadeRevisarCodigo": "D22"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D22-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Reta numérica com rótulos ocultos",
+      "suporteMarkdown": "Na reta numérica abaixo, as marcas maiores aumentam sempre de **0,2 em 0,2**, mas alguns números foram apagados.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "RETA_NUMERICA",
+        "descricaoAlt": "Reta numérica de 3 a 4 com marcas maiores a cada 0,2 e subdivisão ao meio, exibindo os rótulos 3, 3,2, 3,8 e 4, e com o ponto N sobre a marca maior oculta de 3,6.",
+        "inicio": 3,
+        "fim": 4,
+        "passo": 0.2,
+        "subdivisoes": 2,
+        "pontos": [
+          { "valor": 3.6, "rotulo": "N", "destaque": true }
+        ],
+        "ocultarRotulosValores": [3.4, 3.6]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual número decimal foi apagado exatamente na posição do ponto **N**?",
+      "resolucaoComentada": "Seguindo a sequência das marcas maiores de 0,2 em 0,2 a partir de 3: temos 3; 3,2; a primeira marca apagada é 3,4; a segunda marca apagada, onde está o ponto N, é 3,6; em seguida vêm 3,8 e 4. Portanto, N representa 3,6.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 250,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D22", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3,3",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no valor do passo entre marcas maiores",
+          "diagnosticoPedagogico": "3,3 fica no pequeno traço logo após 3,2. Como as marcas maiores avançam de 0,2 em 0,2, a sequência é 3,2; 3,4; 3,6 (ponto N).",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "B",
+          "texto": "3,4",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura da marca anterior à destacada",
+          "diagnosticoPedagogico": "3,4 é a primeira marca maior apagada logo depois de 3,2. O ponto N está na marca maior seguinte, que vale 3,4 + 0,2 = 3,6.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "C",
+          "texto": "3,5",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre marca menor e marca maior",
+          "diagnosticoPedagogico": "3,5 fica no traço menor à esquerda do ponto N (meio caminho entre 3,4 e 3,6). O ponto N está exatamente sobre a marca maior 3,6.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "D",
+          "texto": "3,6",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D22-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Reta numérica com referência em 0,5",
+      "suporteMarkdown": "A reta numérica abaixo representa uma escala de **0** a **1**, com o número **0,5** em destaque e os dois trechos divididos em **5 partes iguais** cada um.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "RETA_NUMERICA",
+        "descricaoAlt": "Reta numérica de 0 a 1 com marcas maiores em 0, 0,5 e 1, 5 subdivisões em cada metade e o ponto Z na terceira marca após 0,5.",
+        "inicio": 0,
+        "fim": 1,
+        "passo": 0.5,
+        "subdivisoes": 5,
+        "pontos": [
+          { "valor": 0.8, "rotulo": "Z", "destaque": true }
+        ],
+        "ocultarRotulosValores": []
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual número decimal corresponde à posição do ponto **Z** nessa reta?",
+      "resolucaoComentada": "O trecho de 0,5 até 1 mede 0,5 e foi dividido em 5 partes iguais, portanto cada parte vale 0,5 ÷ 5 = 0,1. Avançando 3 partes a partir de 0,5, encontramos 0,6; 0,7; 0,8. Logo, o ponto Z representa 0,8.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 256,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D22", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,3",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão do valor inicial do subintervalo",
+          "diagnosticoPedagogico": "Você contou as 3 partes após 0,5, mas esqueceu de somar esses 3 décimos ao 0,5 inicial: 0,5 + 0,3 = 0,8.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "B",
+          "texto": "0,53",
+          "ehGabarito": false,
+          "categoriaErro": "Acréscimo de décimos na casa dos centésimos",
+          "diagnosticoPedagogico": "Você juntou o 3 na casa dos centésimos de 0,5, formando 0,53. Como cada marca vale 1 décimo (0,1), devemos somar 0,5 + 0,3 = 0,8.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "C",
+          "texto": "0,7",
+          "ehGabarito": false,
+          "categoriaErro": "Subcontagem de subdivisões",
+          "diagnosticoPedagogico": "0,7 está na 2ª marca após 0,5. Conte novamente a partir de 0,5: 0,6 (1ª), 0,7 (2ª) e 0,8 (3ª marca, ponto Z).",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "D",
+          "texto": "0,8",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D22-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Reta numérica ampliada em centésimos",
+      "suporteMarkdown": "A reta numérica abaixo amplia o trecho entre **1,2** e **1,4**, dividindo cada décimo em **10 partes iguais**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "RETA_NUMERICA",
+        "descricaoAlt": "Reta numérica de 1,2 a 1,4 com marcas maiores em 1,2, 1,3 e 1,4, cada décimo dividido em 10 partes iguais de 0,01, e o ponto W na sétima marca após 1,2.",
+        "inicio": 1.2,
+        "fim": 1.4,
+        "passo": 0.1,
+        "subdivisoes": 10,
+        "pontos": [
+          { "valor": 1.27, "rotulo": "W", "destaque": true }
+        ],
+        "ocultarRotulosValores": []
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual número decimal está localizado exatamente no ponto **W**?",
+      "resolucaoComentada": "O intervalo de 1,2 até 1,3 mede 0,1 (1 décimo) e foi dividido em 10 partes iguais; logo, cada subdivisão vale 0,01 (1 centésimo). Como o ponto W está 7 subdivisões à direita de 1,2 (= 1,20), temos 1,20 + 0,07 = 1,27.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 266,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D22", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1,27",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "1,33",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura invertida em torno de 1,3",
+          "diagnosticoPedagogico": "O ponto W está 3 centésimos antes de 1,3 (e não depois). Subtraindo 0,03 de 1,30, obtemos 1,27.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "C",
+          "texto": "1,37",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no extremo de referência",
+          "diagnosticoPedagogico": "1,37 fica entre 1,3 e 1,4. Como o ponto W está entre 1,2 e 1,3, a 7 centésimos de 1,2, ele representa 1,27.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "D",
+          "texto": "1,7",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre centésimos e décimos",
+          "diagnosticoPedagogico": "1,7 está fora desse trecho (é maior que 1,4). As 7 subdivisões entre 1,2 e 1,3 valem 7 centésimos, formando 1,27.",
+          "habilidadeRevisarCodigo": "D22"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D22-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Reta numérica para comparação de decimais",
+      "suporteMarkdown": "Na reta numérica abaixo, o intervalo de **2** a **3** tem o ponto médio **2,5** destacado, e cada metade foi dividida em **10 partes iguais** (cada subdivisão vale **0,05**).",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "RETA_NUMERICA",
+        "descricaoAlt": "Reta numérica de 2 a 3 com marcas maiores em 2, 2,5 e 3, cada metade dividida em 10 partes de 0,05, e os pontos P em 2,15, Q em 2,35, R em 2,65 e S em 2,85.",
+        "inicio": 2,
+        "fim": 3,
+        "passo": 0.5,
+        "subdivisoes": 10,
+        "pontos": [
+          { "valor": 2.15, "rotulo": "P", "destaque": false },
+          { "valor": 2.35, "rotulo": "Q", "destaque": false },
+          { "valor": 2.65, "rotulo": "R", "destaque": false },
+          { "valor": 2.85, "rotulo": "S", "destaque": false }
+        ],
+        "ocultarRotulosValores": []
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Em qual ponto está localizado o número **2,15**?",
+      "resolucaoComentada": "Primeiro comparamos 2,15 com 2,5 (= 2,50): como 15 centésimos é menor que 50 centésimos, 2,15 fica à esquerda de 2,5 (entre 2 e 2,5). Como cada marca vale 0,05, contamos a partir do 2: 2,05 (1ª), 2,10 (2ª) e 2,15 (3ª marca), que é exatamente o ponto P.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 274,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D22", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Ponto P",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "Ponto Q",
+          "ehGabarito": false,
+          "categoriaErro": "Contagem incorreta do passo de 0,05",
+          "diagnosticoPedagogico": "O ponto Q está na 7ª marca após o 2, que representa 2 + 7 × 0,05 = 2,35. Já 2,15 está na 3ª marca após o 2, no ponto P.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "C",
+          "texto": "Ponto R",
+          "ehGabarito": false,
+          "categoriaErro": "Erro clássico de comparar decimais pela quantidade de algarismos (achar 2,15 > 2,5)",
+          "diagnosticoPedagogico": "Atenção: 2,5 equivale a 2,50, que é maior que 2,15! O ponto R está depois de 2,5 (em 2,65), enquanto 2,15 fica antes de 2,5, no ponto P.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "D",
+          "texto": "Ponto S",
+          "ehGabarito": false,
+          "categoriaErro": "Comparação incorreta entre 2,15 e 2,5",
+          "diagnosticoPedagogico": "O ponto S está em 2,85, muito próximo de 3. Como 2,15 é menor que 2,50, ele fica próximo ao 2, no ponto P.",
+          "habilidadeRevisarCodigo": "D22"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D22-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Reta numérica com passo fracionário decimal",
+      "suporteMarkdown": "Na reta numérica abaixo, o trecho entre **4,2** e **4,4** e o trecho entre **4,4** e **4,6** foram divididos, cada um, em **4 partes iguais**.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "RETA_NUMERICA",
+        "descricaoAlt": "Reta numérica de 4,2 a 4,6 com marcas maiores em 4,2, 4,4 e 4,6, cada trecho dividido em 4 partes iguais de 0,05, e o ponto V destacado na terceira marca após 4,2.",
+        "inicio": 4.2,
+        "fim": 4.6,
+        "passo": 0.2,
+        "subdivisoes": 4,
+        "pontos": [
+          { "valor": 4.35, "rotulo": "V", "destaque": true }
+        ],
+        "ocultarRotulosValores": []
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual número decimal corresponde ao ponto **V**?",
+      "resolucaoComentada": "A distância entre 4,2 e 4,4 é 0,2 (= 0,20). Dividindo 0,20 em 4 partes iguais, descobrimos que cada subdivisão vale 0,05. Contando a partir de 4,20: 1ª marca = 4,25; 2ª marca = 4,30; 3ª marca = 4,35. Portanto, o ponto V representa 4,35.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 280,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D22", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4,23",
+          "ehGabarito": false,
+          "categoriaErro": "Suposição de passo fixo igual a 0,01",
+          "diagnosticoPedagogico": "Você somou 3 centésimos (0,03) a 4,2 achando que cada marca valia 0,01. Como 0,20 dividido em 4 partes dá 0,05 por parte, 3 marcas valem 0,15, chegando a 4,35.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "B",
+          "texto": "4,3",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão com o ponto médio do trecho",
+          "diagnosticoPedagogico": "4,3 (= 4,30) fica exatamente na 2ª marca, bem no meio entre 4,2 e 4,4. O ponto V está uma marca à direita de 4,30, em 4,35.",
+          "habilidadeRevisarCodigo": "D22"
+        },
+        {
+          "letra": "C",
+          "texto": "4,35",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "4,5",
+          "ehGabarito": false,
+          "categoriaErro": "Suposição de passo igual a 0,1 sem observar os limites do trecho",
+          "diagnosticoPedagogico": "4,5 fica entre 4,4 e 4,6. Como o ponto V está antes de 4,4, na 3ª subdivisão de 0,05 após 4,2, seu valor é 4,35.",
+          "habilidadeRevisarCodigo": "D22"
+        }
+      ]
+    }
+  ]
+}

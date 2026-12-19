@@ -1,0 +1,1806 @@
+{
+  "versaoContrato": "1.0",
+  "itens": [
+    {
+      "codigoExterno": "SAEB-MT5-D27-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela simples",
+      "suporteMarkdown": "A tabela abaixo mostra a quantidade de livros emprestados na biblioteca de uma escola durante quatro dias da semana:\n\n| Dia da semana | Livros emprestados |\n| :--- | :---: |\n| Segunda-feira | 18 |\n| Terça-feira | 34 |\n| Quarta-feira | 21 |\n| Quinta-feira | 27 |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Em qual dia da semana a biblioteca emprestou a **maior** quantidade de livros?",
+      "resolucaoComentada": "Comparando os valores da coluna 'Livros emprestados' (18, 34, 21 e 27), observamos que o maior número é 34, que corresponde à terça-feira.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 152,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D27", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Segunda-feira",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura do menor valor",
+          "diagnosticoPedagogico": "Na segunda-feira foram emprestados 18 livros, que foi a menor quantidade registrada na tabela, e não a maior.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "B",
+          "texto": "Terça-feira",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "Quarta-feira",
+          "ehGabarito": false,
+          "categoriaErro": "Comparação incorreta de valores na tabela",
+          "diagnosticoPedagogico": "Na quarta-feira foram emprestados 21 livros, mas a terça-feira teve um número maior (34 livros).",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "D",
+          "texto": "Quinta-feira",
+          "ehGabarito": false,
+          "categoriaErro": "Escolha do último item da tabela",
+          "diagnosticoPedagogico": "A quinta-feira aparece por último na tabela com 27 livros, porém 27 é menor do que os 34 livros da terça-feira.",
+          "habilidadeRevisarCodigo": "D27"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D27-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela de dupla entrada",
+      "suporteMarkdown": "A tabela mostra a quantidade de salgados vendidos na cantina de uma escola nos períodos da manhã e da tarde:\n\n| Salgado | Manhã | Tarde |\n| :--- | :---: | :---: |\n| Pão de queijo | 32 | 25 |\n| Pastel | 19 | 28 |\n| Esfirra | 24 | 16 |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos **pastéis** foram vendidos no período da **tarde**?",
+      "resolucaoComentada": "Cruzando a linha 'Pastel' com a coluna 'Tarde', encontramos exatamente o valor 28.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 160,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D27", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "19",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de coluna",
+          "diagnosticoPedagogico": "Você encontrou a linha do pastel, mas leu o número da coluna 'Manhã' (19) em vez da coluna 'Tarde' (28).",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "B",
+          "texto": "25",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de linha",
+          "diagnosticoPedagogico": "Você olhou na coluna certa ('Tarde'), mas leu o valor do pão de queijo (25) em vez da linha do pastel (28).",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "C",
+          "texto": "28",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "47",
+          "ehGabarito": false,
+          "categoriaErro": "Soma desnecessária da linha",
+          "diagnosticoPedagogico": "47 é o total de pastéis vendidos nos dois períodos (19 + 28), mas a pergunta pede apenas o período da tarde.",
+          "habilidadeRevisarCodigo": "D27"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D27-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela simples",
+      "suporteMarkdown": "Quatro amigos participaram de uma corrida de bicicleta no parque. A tabela registra o tempo que cada um levou para completar o percurso:\n\n| Participante | Tempo (minutos) |\n| :--- | :---: |\n| Ana | 14 |\n| Bruno | 19 |\n| Diego | 16 |\n| Elisa | 22 |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Sabendo que vence a corrida quem completa o percurso em **menos tempo**, quem venceu a corrida?",
+      "resolucaoComentada": "Como vence quem gastou menos tempo, buscamos o menor número da coluna 'Tempo (minutos)'. Entre 14, 19, 16 e 22, o menor é 14 minutos, que corresponde a Ana.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 168,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D27", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Ana",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "Bruno",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura equivocada da tabela",
+          "diagnosticoPedagogico": "Bruno levou 19 minutos, mas Ana completou o percurso mais rápido, em 14 minutos.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "C",
+          "texto": "Diego",
+          "ehGabarito": false,
+          "categoriaErro": "Escolha do segundo menor valor",
+          "diagnosticoPedagogico": "Diego fez um bom tempo (16 minutos), mas ainda levou 2 minutos a mais do que Ana (14 minutos).",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "D",
+          "texto": "Elisa",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre maior número e melhor tempo",
+          "diagnosticoPedagogico": "Você procurou o maior número da tabela (22), mas em uma corrida quem gasta mais tempo chega por último.",
+          "habilidadeRevisarCodigo": "D27"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D27-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela de dupla entrada",
+      "suporteMarkdown": "As turmas do 5º ano participaram de uma campanha de arrecadação de tampinhas plásticas em dois meses:\n\n| Turma | Abril | Maio |\n| :--- | :---: | :---: |\n| 5º A | 45 | 38 |\n| 5º B | 52 | 41 |\n| 5º C | 36 | 49 |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas tampinhas as três turmas arrecadaram ao todo no mês de **maio**?",
+      "resolucaoComentada": "Para achar o total de maio, somamos os três valores da coluna 'Maio': 38 + 41 + 49 = 79 + 49 = 128 tampinhas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 182,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D27", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "49 tampinhas",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura de célula isolada",
+          "diagnosticoPedagogico": "49 é apenas o maior valor da coluna de maio (5º C). Para o total, é preciso somar as três turmas.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "B",
+          "texto": "79 tampinhas",
+          "ehGabarito": false,
+          "categoriaErro": "Soma incompleta da coluna",
+          "diagnosticoPedagogico": "Você somou o 5º A e o 5º B (38 + 41 = 79), mas esqueceu de incluir as 49 tampinhas do 5º C.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "C",
+          "texto": "85 tampinhas",
+          "ehGabarito": false,
+          "categoriaErro": "Soma de linha em vez de coluna",
+          "diagnosticoPedagogico": "Você somou a linha do 5º C nos dois meses (36 + 49 = 85) em vez de somar a coluna de maio.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "D",
+          "texto": "128 tampinhas",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D27-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela de dupla entrada",
+      "suporteMarkdown": "A tabela abaixo apresenta a quantidade de materiais escolares disponíveis em duas papelarias do bairro:\n\n| Material | Papelaria Sol | Papelaria Lua |\n| :--- | :---: | :---: |\n| Cadernos | 73 | 48 |\n| Lápis | 85 | 72 |\n| Borrachas | 39 | 55 |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos **cadernos** a **Papelaria Sol** tem **a mais** do que a **Papelaria Lua**?",
+      "resolucaoComentada": "Na linha 'Cadernos', a Papelaria Sol tem 73 e a Papelaria Lua tem 48. Para descobrir quantos há a mais, calculamos a diferença: 73 − 48 = 25 cadernos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 192,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D27", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "13 cadernos",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura da linha incorreta",
+          "diagnosticoPedagogico": "Você calculou a diferença na linha de lápis (85 − 72 = 13) em vez de olhar a linha de cadernos.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "B",
+          "texto": "16 cadernos",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura da linha incorreta",
+          "diagnosticoPedagogico": "16 é a diferença na linha de borrachas (55 − 39 = 16). Confira novamente a primeira linha da tabela.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "C",
+          "texto": "25 cadernos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "121 cadernos",
+          "ehGabarito": false,
+          "categoriaErro": "Armadilha da expressão 'a mais'",
+          "diagnosticoPedagogico": "Você localizou os números certos (73 e 48), mas somou (73 + 48 = 121). Para comparar 'quantos a mais', fazemos subtração.",
+          "habilidadeRevisarCodigo": "D27"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D27-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela de dupla entrada",
+      "suporteMarkdown": "A tabela mostra os preços dos ingressos de um parque aquático conforme o dia da semana e o tipo de visitante:\n\n| Dia da semana | Ingresso Criança | Ingresso Adulto |\n| :--- | :---: | :---: |\n| Quarta-feira | R$ 25,00 | R$ 40,00 |\n| Sexta-feira | R$ 30,00 | R$ 50,00 |\n| Domingo | R$ 35,00 | R$ 60,00 |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quanto custa um **ingresso de criança** na **quarta-feira**?",
+      "resolucaoComentada": "Cruzando a linha 'Quarta-feira' com a coluna 'Ingresso Criança', lemos diretamente o valor de R$ 25,00.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 168,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D27", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 25,00",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 30,00",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de linha",
+          "diagnosticoPedagogico": "R$ 30,00 é o valor do ingresso de criança na sexta-feira, uma linha abaixo da quarta-feira.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 40,00",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de coluna",
+          "diagnosticoPedagogico": "Você olhou a linha da quarta-feira, mas leu a coluna de 'Ingresso Adulto' em vez de 'Ingresso Criança'.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 65,00",
+          "ehGabarito": false,
+          "categoriaErro": "Soma desnecessária da linha",
+          "diagnosticoPedagogico": "Você somou o ingresso de criança e o de adulto da quarta-feira (25 + 40 = 65), mas a questão pede apenas o de criança.",
+          "habilidadeRevisarCodigo": "D27"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D27-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela de dupla entrada com coluna Total",
+      "suporteMarkdown": "A tabela registra quantas caixas de frutas um feirante vendeu ao longo de um dia:\n\n| Fruta | Manhã | Tarde | Total |\n| :--- | :---: | :---: | :---: |\n| Laranja | 18 | 12 | 30 |\n| Maçã | 15 | 10 | 25 |\n| Banana | 22 | 13 | 35 |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas caixas de frutas, **ao todo**, esse feirante vendeu durante o dia inteiro?",
+      "resolucaoComentada": "A coluna 'Total' já soma as vendas da manhã e da tarde de cada fruta. Somando os valores dessa coluna: 30 + 25 + 35 = 90 caixas (ou somando Manhã = 55 e Tarde = 35: 55 + 35 = 90).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 188,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D27", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "55 caixas",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura parcial de coluna",
+          "diagnosticoPedagogico": "Você somou apenas a coluna da manhã (18 + 15 + 22 = 55), esquecendo as caixas vendidas à tarde.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "B",
+          "texto": "90 caixas",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "145 caixas",
+          "ehGabarito": false,
+          "categoriaErro": "Duplicação de parcelas com a coluna Total",
+          "diagnosticoPedagogico": "Você somou a coluna da manhã (55) junto com a coluna Total (90), contando as vendas da manhã duas vezes.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "D",
+          "texto": "180 caixas",
+          "ehGabarito": false,
+          "categoriaErro": "Soma da coluna Total junto com as parcelas",
+          "diagnosticoPedagogico": "Atenção: a coluna 'Total' já representa a soma de 'Manhã' + 'Tarde'. Ao somar todos os números da tabela (55 + 35 + 90), você contou cada caixa duas vezes.",
+          "habilidadeRevisarCodigo": "D27"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D27-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela de dupla entrada",
+      "suporteMarkdown": "A tabela mostra as medalhas conquistadas por quatro escolas municipais nos Jogos Estudantis:\n\n| Escola | Ouro | Prata | Bronze |\n| :--- | :---: | :---: | :---: |\n| Escola Ipê | 4 | 6 | 5 |\n| Escola Cedro | 5 | 4 | 7 |\n| Escola Jatobá | 3 | 8 | 7 |\n| Escola Aroeira | 6 | 3 | 4 |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual escola conquistou a **maior quantidade total** de medalhas?",
+      "resolucaoComentada": "Somando as medalhas de cada escola na respectiva linha: Escola Ipê = 4 + 6 + 5 = 15; Escola Cedro = 5 + 4 + 7 = 16; Escola Jatobá = 3 + 8 + 7 = 18; Escola Aroeira = 6 + 3 + 4 = 13. A maior quantidade total é 18, da Escola Jatobá.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 196,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D27", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Escola Ipê",
+          "ehGabarito": false,
+          "categoriaErro": "Comparação incorreta de somas",
+          "diagnosticoPedagogico": "A Escola Ipê somou 4 + 6 + 5 = 15 medalhas, ficando atrás da Escola Jatobá, que conquistou 18.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "B",
+          "texto": "Escola Cedro",
+          "ehGabarito": false,
+          "categoriaErro": "Comparação incorreta de somas",
+          "diagnosticoPedagogico": "A Escola Cedro obteve 5 + 4 + 7 = 16 medalhas, ficando em segundo lugar, atrás das 18 da Escola Jatobá.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "C",
+          "texto": "Escola Jatobá",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "Escola Aroeira",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura apenas da primeira coluna",
+          "diagnosticoPedagogico": "A Escola Aroeira teve mais medalhas de ouro (6), mas somou apenas 6 + 3 + 4 = 13 medalhas no total.",
+          "habilidadeRevisarCodigo": "D27"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D27-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela de dupla entrada",
+      "suporteMarkdown": "Duas equipes do 5º ano recolheram garrafas PET durante três semanas para uma oficina de reciclagem:\n\n| Semana | Equipe Azul | Equipe Verde |\n| :--- | :---: | :---: |\n| 1ª semana | 35 | 28 |\n| 2ª semana | 42 | 39 |\n| 3ª semana | 29 | 24 |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Considerando as **três semanas juntas**, quantas garrafas PET a **Equipe Azul** recolheu **a mais** do que a **Equipe Verde**?",
+      "resolucaoComentada": "Primeiro somamos o total de cada equipe: Equipe Azul = 35 + 42 + 29 = 106 garrafas; Equipe Verde = 28 + 39 + 24 = 91 garrafas. Depois calculamos a diferença: 106 − 91 = 15 garrafas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 202,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D27", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5 garrafas",
+          "ehGabarito": false,
+          "categoriaErro": "Comparação de uma única linha",
+          "diagnosticoPedagogico": "5 é a diferença apenas da 3ª semana (29 − 24 = 5). É necessário considerar as três semanas juntas.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "B",
+          "texto": "7 garrafas",
+          "ehGabarito": false,
+          "categoriaErro": "Comparação de uma única linha",
+          "diagnosticoPedagogico": "7 é a diferença apenas da 1ª semana (35 − 28 = 7), faltando incluir a 2ª e a 3ª semanas.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "C",
+          "texto": "10 garrafas",
+          "ehGabarito": false,
+          "categoriaErro": "Soma parcial das diferenças",
+          "diagnosticoPedagogico": "Você considerou apenas a 1ª e a 2ª semanas (7 + 3 = 10), esquecendo os 5 de diferença da 3ª semana.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "D",
+          "texto": "15 garrafas",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D27-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela com célula vazia",
+      "suporteMarkdown": "A professora organizou em uma tabela o sabor de sorvete preferido pelos alunos do 5º ano, mas um número acabou apagado (**?**):\n\n| Sabor | Meninas | Meninos | Total |\n| :--- | :---: | :---: | :---: |\n| Chocolate | 14 | 16 | 30 |\n| Morango | 18 | **?** | 31 |\n| Creme | 9 | 11 | 20 |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual número deve ser colocado no lugar do ponto de interrogação (**?**)?",
+      "resolucaoComentada": "Na linha 'Morango', o total de alunos é 31 e o número de meninas é 18. Para descobrir quantos meninos escolheram morango, subtraímos: 31 − 18 = 13.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 208,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D27", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "11",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura de célula vizinha",
+          "diagnosticoPedagogico": "11 é a quantidade de meninos que preferem creme. Para morango, subtraia 18 do total 31.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "B",
+          "texto": "13",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "23",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no reagrupamento da subtração",
+          "diagnosticoPedagogico": "Ao calcular 31 − 18, lembre-se de descontar a dezena emprestada: 2 − 1 = 1 dezena, resultando em 13 e não 23.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "D",
+          "texto": "49",
+          "ehGabarito": false,
+          "categoriaErro": "Adição em vez de subtração com o Total",
+          "diagnosticoPedagogico": "Você somou 18 + 31 = 49, mas 31 já é o total da linha! O número faltante precisa ser menor do que 31.",
+          "habilidadeRevisarCodigo": "D27"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D27-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela de preços",
+      "suporteMarkdown": "Observe a tabela de preços da barraca de comidas típicas da festa junina da escola:\n\n| Item | Preço unitário |\n| :--- | :---: |\n| Pipoca | R$ 4,00 |\n| Canjica | R$ 6,00 |\n| Milho cozido | R$ 5,00 |\n| Bolo de fubá | R$ 7,00 |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Pedro comprou **2 pipocas** e **1 canjica**. Quanto ele gastou ao todo?",
+      "resolucaoComentada": "Consultando a tabela: cada pipoca custa R$ 4,00, logo 2 pipocas custam 2 × R$ 4,00 = R$ 8,00. Uma canjica custa R$ 6,00. Somando os valores: R$ 8,00 + R$ 6,00 = R$ 14,00.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 214,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D27", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 14,00",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 16,00",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão das quantidades",
+          "diagnosticoPedagogico": "Você calculou 1 pipoca + 2 canjicas (4 + 12 = 16). Releia o pedido: foram 2 pipocas e 1 canjica.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 20,00",
+          "ehGabarito": false,
+          "categoriaErro": "Multiplicação indevida de ambos os itens",
+          "diagnosticoPedagogico": "Você dobrou os dois preços (2 × 4 + 2 × 6 = 20), mas Pedro comprou apenas 1 canjica.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 22,00",
+          "ehGabarito": false,
+          "categoriaErro": "Soma de todos os preços da tabela",
+          "diagnosticoPedagogico": "Você somou os preços de todos os quatro alimentos do cardápio (4 + 6 + 5 + 7 = 22) em vez de calcular apenas o pedido de Pedro.",
+          "habilidadeRevisarCodigo": "D27"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D27-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela de dupla entrada incompleta",
+      "suporteMarkdown": "A tabela registra a inscrição dos alunos de duas turmas para a Feira de Ciências, mas alguns dados ficaram em branco:\n\n| Turma | Robótica | Astronomia | Total |\n| :--- | :---: | :---: | :---: |\n| 5º A | 16 | 14 | 30 |\n| 5º B | 19 | **?** | *(em branco)* |\n| **Total** | **35** | *(em branco)* | **70** |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos alunos do **5º B** se inscreveram na oficina de **Astronomia** (valor indicado por **?**)?",
+      "resolucaoComentada": "Podemos resolver em duas etapas: 1) Como o total geral é 70 alunos e o 5º A tem 30 alunos, o total do 5º B é 70 − 30 = 40 alunos. 2) Como 19 alunos do 5º B escolheram Robótica, em Astronomia há 40 − 19 = 21 alunos. (Também podemos achar o total de Astronomia: 70 − 35 = 35, e depois 35 − 14 = 21.)",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 226,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D27", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "14 alunos",
+          "ehGabarito": false,
+          "categoriaErro": "Repetição de célula da mesma coluna",
+          "diagnosticoPedagogico": "14 é a quantidade de alunos do 5º A em Astronomia. Use o total geral (70) para descobrir primeiro o total do 5º B (40) ou o total de Astronomia (35).",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "B",
+          "texto": "16 alunos",
+          "ehGabarito": false,
+          "categoriaErro": "Subtração na coluna incorreta",
+          "diagnosticoPedagogico": "16 resulta de 35 − 19, que é o número de alunos do 5º A em Robótica, e não do 5º B em Astronomia.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "C",
+          "texto": "21 alunos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "35 alunos",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "Você descobriu corretamente o total de Astronomia das duas turmas juntas (70 − 35 = 35), mas faltou subtrair os 14 alunos do 5º A.",
+          "habilidadeRevisarCodigo": "D27"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D27-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela comparativa de dupla entrada",
+      "suporteMarkdown": "A tabela compara o consumo de energia elétrica, em quilowatt-hora (kWh), de uma residência nos quatro primeiros meses de 2024 e de 2025:\n\n| Mês | 2024 (kWh) | 2025 (kWh) |\n| :--- | :---: | :---: |\n| Janeiro | 180 | 165 |\n| Fevereiro | 170 | 150 |\n| Março | 155 | 160 |\n| Abril | 145 | 135 |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "De acordo com os dados da tabela, qual afirmação é **correta**?",
+      "resolucaoComentada": "Somando o consumo nos quatro meses de 2024: 180 + 170 + 155 + 145 = 650 kWh. Somando o consumo nos quatro meses de 2025: 165 + 150 + 160 + 135 = 610 kWh. A diferença é 650 − 610 = 40 kWh economizados em 2025. As demais afirmações são falsas: em março o consumo aumentou (de 155 para 160), a maior redução ocorreu em fevereiro (20 kWh contra 15 kWh em janeiro) e o total de 2025 foi menor que o de 2024.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 235,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D27", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Em todos os quatro meses, o consumo de 2025 foi menor do que o de 2024.",
+          "ehGabarito": false,
+          "categoriaErro": "Generalização sem conferir todas as linhas",
+          "diagnosticoPedagogico": "Olhe atentamente a linha de março: em 2025 o consumo foi 160 kWh, maior do que os 155 kWh de 2024.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "B",
+          "texto": "Nos quatro meses juntos, a residência economizou 40 kWh em 2025 em relação a 2024.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "O mês com a maior redução de consumo de 2024 para 2025 foi janeiro.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre maior valor e maior diferença",
+          "diagnosticoPedagogico": "Janeiro teve o maior consumo (180 kWh), mas reduziu 15 kWh (180 − 165), enquanto fevereiro reduziu 20 kWh (170 − 150).",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "D",
+          "texto": "O consumo total nos quatro meses de 2025 foi maior do que o de 2024.",
+          "ehGabarito": false,
+          "categoriaErro": "Erro na comparação dos totais das colunas",
+          "diagnosticoPedagogico": "Somando cada coluna, obtemos 650 kWh em 2024 e 610 kWh em 2025; portanto, o total de 2025 foi menor.",
+          "habilidadeRevisarCodigo": "D27"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D27-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tabela com pesos por coluna",
+      "suporteMarkdown": "Em uma olimpíada escolar de matemática, cada tipo de questão vale uma pontuação diferente, indicada no cabeçalho da tabela. Veja quantas questões cada estudante acertou:\n\n| Estudante | Fácil (2 pts) | Média (3 pts) | Desafio (5 pts) |\n| :--- | :---: | :---: | :---: |\n| Lucas | 9 | 3 | 1 |\n| Marina | 5 | 5 | 2 |\n| Rafael | 3 | 4 | 3 |\n| Sofia | 4 | 3 | 4 |",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quem obteve a **maior pontuação total** nessa olimpíada?",
+      "resolucaoComentada": "Multiplicamos cada quantidade de acertos pelos pontos do cabeçalho e somamos por linha:\n- Lucas: 9 × 2 + 3 × 3 + 1 × 5 = 18 + 9 + 5 = 32 pontos;\n- Marina: 5 × 2 + 5 × 3 + 2 × 5 = 10 + 15 + 10 = 35 pontos;\n- Rafael: 3 × 2 + 4 × 3 + 3 × 5 = 6 + 12 + 15 = 33 pontos;\n- Sofia: 4 × 2 + 3 × 3 + 4 × 5 = 8 + 9 + 20 = 37 pontos.\nLogo, Sofia obteve a maior pontuação total (37 pontos).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 242,
+      "aParam": 1.4,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D27", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Lucas",
+          "ehGabarito": false,
+          "categoriaErro": "Soma direta ignorando os pesos do cabeçalho",
+          "diagnosticoPedagogico": "Lucas acertou mais questões no total (9 + 3 + 1 = 13), mas a maioria valia 2 pontos, somando 32 pontos contra 37 de Sofia.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "B",
+          "texto": "Marina",
+          "ehGabarito": false,
+          "categoriaErro": "Comparação incorreta das pontuações",
+          "diagnosticoPedagogico": "Marina fez uma ótima pontuação (10 + 15 + 10 = 35 pontos), mas ficou 2 pontos atrás de Sofia (37 pontos).",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "C",
+          "texto": "Rafael",
+          "ehGabarito": false,
+          "categoriaErro": "Erro no cálculo ponderado",
+          "diagnosticoPedagogico": "Rafael somou 6 + 12 + 15 = 33 pontos. Conferindo os 4 desafios de Sofia (4 × 5 = 20), vemos que ela alcançou 37 pontos.",
+          "habilidadeRevisarCodigo": "D27"
+        },
+        {
+          "letra": "D",
+          "texto": "Sofia",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D28-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Gráfico de colunas simples",
+      "suporteMarkdown": "A turma do 5º ano votou na fruta preferida para o lanche da escola. Observe o gráfico de colunas abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_COLUNAS",
+        "descricaoAlt": "Gráfico de colunas intitulado Fruta preferida no lanche com quatro barras: Maçã 18, Banana 12, Uva 15 e Manga 9 alunos.",
+        "titulo": "Fruta preferida no lanche",
+        "eixoY": "Alunos",
+        "categorias": ["Maçã", "Banana", "Uva", "Manga"],
+        "series": [
+          { "nome": "Alunos", "valores": [18, 12, 15, 9] }
+        ],
+        "valorMax": 20
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual fruta foi a **mais votada** pelos alunos?",
+      "resolucaoComentada": "Observando a altura e o valor acima de cada coluna (Maçã = 18, Banana = 12, Uva = 15 e Manga = 9), a coluna mais alta é a da Maçã, com 18 votos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 155,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D28", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Maçã",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "Banana",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura equivocada da altura da coluna",
+          "diagnosticoPedagogico": "A coluna da Banana marca 12 votos, sendo mais baixa do que a da Maçã (18 votos).",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "C",
+          "texto": "Uva",
+          "ehGabarito": false,
+          "categoriaErro": "Escolha da segunda maior coluna",
+          "diagnosticoPedagogico": "A Uva foi a segunda fruta mais votada (15 votos), mas a Maçã teve 3 votos a mais (18 votos).",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "D",
+          "texto": "Manga",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre maior e menor coluna",
+          "diagnosticoPedagogico": "A Manga teve apenas 9 votos, sendo a fruta menos votada do gráfico, e não a mais votada.",
+          "habilidadeRevisarCodigo": "D28"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D28-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Gráfico pictórico",
+      "suporteMarkdown": "O gráfico pictórico abaixo mostra quantos livros foram lidos em um mês por quatro turmas do 5º ano. Observe atentamente a legenda.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_PICTORICO",
+        "descricaoAlt": "Gráfico pictórico intitulado Livros lidos no mês com ícones de livro onde cada símbolo vale 5 livros: 5º A com 4 ícones, 5º B com 6 ícones, 5º C com 5 ícones e 5º D com 3 ícones.",
+        "titulo": "Livros lidos no mês",
+        "icone": "LIVRO",
+        "valorPorIcone": 5,
+        "unidade": "livros",
+        "linhas": [
+          { "rotulo": "5º A", "icones": 4 },
+          { "rotulo": "5º B", "icones": 6 },
+          { "rotulo": "5º C", "icones": 5 },
+          { "rotulo": "5º D", "icones": 3 }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos livros a turma do **5º C** leu nesse mês?",
+      "resolucaoComentada": "Na linha do 5º C há 5 símbolos de livro. Pela legenda, cada símbolo vale 5 livros. Multiplicando: 5 × 5 = 25 livros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 164,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D28", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Ignorar a legenda do gráfico pictórico",
+          "diagnosticoPedagogico": "Você contou os 5 símbolos da linha do 5º C, mas esqueceu de multiplicar pela legenda (cada símbolo vale 5 livros).",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "B",
+          "texto": "20 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura da linha incorreta",
+          "diagnosticoPedagogico": "20 livros corresponde ao 5º A (4 × 5 = 20). Confira a linha do 5º C, que tem 5 símbolos.",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "C",
+          "texto": "25 livros",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "30 livros",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura da linha incorreta",
+          "diagnosticoPedagogico": "30 livros corresponde ao 5º B (6 × 5 = 30), uma linha acima do 5º C.",
+          "habilidadeRevisarCodigo": "D28"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D28-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Gráfico de linhas",
+      "suporteMarkdown": "O gráfico de linhas mostra a temperatura registrada em uma praça, medida de 3 em 3 horas ao longo de um dia.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_LINHAS",
+        "descricaoAlt": "Gráfico de linhas intitulado Temperatura ao longo do dia (°C) nos horários 6h (18), 9h (24), 12h (30), 15h (32) e 18h (26).",
+        "titulo": "Temperatura ao longo do dia (°C)",
+        "eixoY": "°C",
+        "categorias": ["6h", "9h", "12h", "15h", "18h"],
+        "series": [
+          { "nome": "Temperatura", "valores": [18, 24, 30, 32, 26] }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual foi a temperatura registrada às **9h**?",
+      "resolucaoComentada": "Localizando 9h no eixo horizontal e subindo até o ponto da linha, lemos exatamente 24 °C.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 172,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D28", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "18 °C",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura do ponto anterior",
+          "diagnosticoPedagogico": "18 °C foi a temperatura às 6h. Avance um ponto para a direita para encontrar o horário das 9h.",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "B",
+          "texto": "24 °C",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "30 °C",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura do ponto seguinte",
+          "diagnosticoPedagogico": "30 °C corresponde às 12h, e não às 9h.",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "D",
+          "texto": "32 °C",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura do valor máximo em vez do ponto pedido",
+          "diagnosticoPedagogico": "32 °C foi a maior temperatura do dia (às 15h), mas a pergunta pede o valor registrado às 9h.",
+          "habilidadeRevisarCodigo": "D28"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D28-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Gráfico de colunas agrupadas",
+      "suporteMarkdown": "O gráfico abaixo apresenta a quantidade de picolés vendidos por sabor em uma sorveteria no sábado e no domingo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_COLUNAS",
+        "descricaoAlt": "Gráfico de colunas duplas intitulado Picolés vendidos no fim de semana para Sábado e Domingo nos sabores Limão (20 e 25), Uva (18 e 26), Coco (30 e 22) e Manga (16 e 20).",
+        "titulo": "Picolés vendidos no fim de semana",
+        "eixoY": "Picolés",
+        "categorias": ["Limão", "Uva", "Coco", "Manga"],
+        "series": [
+          { "nome": "Sábado", "valores": [20, 18, 30, 16] },
+          { "nome": "Domingo", "valores": [25, 26, 22, 20] }
+        ],
+        "valorMax": 40
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos picolés de **coco** foram vendidos ao todo nos **dois dias**?",
+      "resolucaoComentada": "Na categoria 'Coco', foram vendidos 30 picolés no sábado e 22 picolés no domingo. Somando os dois dias: 30 + 22 = 52 picolés.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 186,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D28", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "22 picolés",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura de apenas uma série",
+          "diagnosticoPedagogico": "Você considerou apenas os picolés de coco vendidos no domingo (22), esquecendo de somar os 30 vendidos no sábado.",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "B",
+          "texto": "30 picolés",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura de apenas uma série",
+          "diagnosticoPedagogico": "30 é a venda de coco apenas no sábado. Para o total dos dois dias, some também os 22 do domingo.",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "C",
+          "texto": "44 picolés",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura da categoria vizinha",
+          "diagnosticoPedagogico": "Você somou as duas colunas da categoria 'Uva' (18 + 26 = 44) em vez da categoria 'Coco'.",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "D",
+          "texto": "52 picolés",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D28-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Gráfico de setores",
+      "suporteMarkdown": "Os estudantes do 5º ano votaram para escolher o tema da feira cultural da escola. O gráfico de setores mostra a quantidade de votos de cada tema.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_SETORES",
+        "descricaoAlt": "Gráfico de setores intitulado Tema escolhido para a feira com quatro fatias mostrando votos: Robótica 20, Música 14, Esportes 10 e Teatro 6.",
+        "titulo": "Tema escolhido para a feira",
+        "fatias": [
+          { "rotulo": "Robótica", "valor": 20, "exibirPct": false },
+          { "rotulo": "Música", "valor": 14, "exibirPct": false },
+          { "rotulo": "Esportes", "valor": 10, "exibirPct": false },
+          { "rotulo": "Teatro", "valor": 6, "exibirPct": false }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos votos o tema **Música** recebeu **a mais** do que o tema **Teatro**?",
+      "resolucaoComentada": "Pelo gráfico e pela legenda, o tema Música recebeu 14 votos e o tema Teatro recebeu 6 votos. A diferença é 14 − 6 = 8 votos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 198,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D28", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "8 votos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "14 votos",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura isolada de uma fatia",
+          "diagnosticoPedagogico": "14 é o total de votos de Música. Faltou subtrair os 6 votos de Teatro para descobrir a diferença.",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "C",
+          "texto": "20 votos",
+          "ehGabarito": false,
+          "categoriaErro": "Armadilha da expressão 'a mais'",
+          "diagnosticoPedagogico": "Você somou Música e Teatro (14 + 6 = 20) em vez de subtrair. Para saber 'quantos a mais', calculamos a diferença.",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "D",
+          "texto": "50 votos",
+          "ehGabarito": false,
+          "categoriaErro": "Soma de todas as fatias",
+          "diagnosticoPedagogico": "50 é o total de votos de todos os temas (20 + 14 + 10 + 6), mas a pergunta compara apenas Música e Teatro.",
+          "habilidadeRevisarCodigo": "D28"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D28-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Gráfico de colunas simples",
+      "suporteMarkdown": "O gráfico de colunas mostra o número de bicicletas estacionadas no bicicletário de um parque de segunda a sexta-feira.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_COLUNAS",
+        "descricaoAlt": "Gráfico de colunas intitulado Bicicletas no parque por dia com cinco colunas: Seg 26, Ter 18, Qua 32, Qui 22 e Sex 38.",
+        "titulo": "Bicicletas no parque por dia",
+        "eixoY": "Bicicletas",
+        "categorias": ["Seg", "Ter", "Qua", "Qui", "Sex"],
+        "series": [
+          { "nome": "Bicicletas", "valores": [26, 18, 32, 22, 38] }
+        ],
+        "valorMax": 40
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Em qual dia da semana houve a **menor** quantidade de bicicletas estacionadas no parque?",
+      "resolucaoComentada": "Comparando as cinco colunas (Seg = 26, Ter = 18, Qua = 32, Qui = 22 e Sex = 38), a coluna mais baixa é a de terça-feira (Ter), com 18 bicicletas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 170,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D28", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Segunda-feira",
+          "ehGabarito": false,
+          "categoriaErro": "Escolha do primeiro dado do gráfico",
+          "diagnosticoPedagogico": "Na segunda-feira havia 26 bicicletas, mas na terça-feira havia ainda menos (18 bicicletas).",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "B",
+          "texto": "Terça-feira",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "Quinta-feira",
+          "ehGabarito": false,
+          "categoriaErro": "Escolha da segunda menor coluna",
+          "diagnosticoPedagogico": "Na quinta-feira havia 22 bicicletas, porém a coluna da terça-feira (18) é ainda mais baixa.",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "D",
+          "texto": "Sexta-feira",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre maior e menor coluna",
+          "diagnosticoPedagogico": "Sexta-feira teve a maior quantidade (38 bicicletas), mas a questão pergunta qual dia teve a menor.",
+          "habilidadeRevisarCodigo": "D28"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D28-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Gráfico de colunas simples",
+      "suporteMarkdown": "O gráfico abaixo registra quantos pontos uma equipe escolar de basquete marcou em cada um dos quatro quartos de uma partida.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_COLUNAS",
+        "descricaoAlt": "Gráfico de colunas intitulado Pontos da equipe por quarto: 1º Q com 14, 2º Q com 18, 3º Q com 12 e 4º Q com 16 pontos.",
+        "titulo": "Pontos da equipe por quarto",
+        "eixoY": "Pontos",
+        "categorias": ["1º Q", "2º Q", "3º Q", "4º Q"],
+        "series": [
+          { "nome": "Pontos", "valores": [14, 18, 12, 16] }
+        ],
+        "valorMax": 20
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos pontos essa equipe marcou **ao todo** na partida?",
+      "resolucaoComentada": "Para achar o total de pontos da partida, somamos os valores das quatro colunas: 14 + 18 + 12 + 16 = 32 + 28 = 60 pontos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 178,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D28", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "18 pontos",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura da maior coluna em vez do total",
+          "diagnosticoPedagogico": "18 foi a pontuação apenas do 2º quarto. Para o total da partida, precisamos somar todos os quatro quartos.",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "B",
+          "texto": "44 pontos",
+          "ehGabarito": false,
+          "categoriaErro": "Soma incompleta das colunas",
+          "diagnosticoPedagogico": "Você somou os três primeiros quartos (14 + 18 + 12 = 44), mas esqueceu de incluir os 16 pontos do 4º quarto.",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "C",
+          "texto": "60 pontos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "64 pontos",
+          "ehGabarito": false,
+          "categoriaErro": "Erro de cálculo na adição das colunas",
+          "diagnosticoPedagogico": "Confira a soma passo a passo: 14 + 18 = 32; 32 + 12 = 44; 44 + 16 = 60 pontos.",
+          "habilidadeRevisarCodigo": "D28"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D28-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Gráfico pictórico",
+      "suporteMarkdown": "Quatro equipes participaram de uma gincana de reciclagem na escola. O gráfico pictórico mostra as estrelas conquistadas por cada equipe.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_PICTORICO",
+        "descricaoAlt": "Gráfico pictórico intitulado Pontos na gincana de reciclagem com estrelas onde cada estrela vale 10 pontos: Eq. Sol com 4 estrelas, Eq. Mar com 6 estrelas, Eq. Terra com 3 estrelas e Eq. Vento com 5 estrelas.",
+        "titulo": "Pontos na gincana de reciclagem",
+        "icone": "ESTRELA",
+        "valorPorIcone": 10,
+        "unidade": "pontos",
+        "linhas": [
+          { "rotulo": "Eq. Sol", "icones": 4 },
+          { "rotulo": "Eq. Mar", "icones": 6 },
+          { "rotulo": "Eq. Terra", "icones": 3 },
+          { "rotulo": "Eq. Vento", "icones": 5 }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos pontos as equipes **Mar** e **Vento** fizeram **juntas**?",
+      "resolucaoComentada": "Pela legenda, cada estrela equivale a 10 pontos. A Eq. Mar tem 6 estrelas (6 × 10 = 60 pontos) e a Eq. Vento tem 5 estrelas (5 × 10 = 50 pontos). Juntas, fizeram 60 + 50 = 110 pontos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 194,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D28", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "11 pontos",
+          "ehGabarito": false,
+          "categoriaErro": "Ignorar a escala da legenda",
+          "diagnosticoPedagogico": "Você somou 6 + 5 = 11 estrelas, mas esqueceu de multiplicar pela legenda: cada estrela vale 10 pontos!",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "B",
+          "texto": "60 pontos",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "60 pontos corresponde apenas à Equipe Mar (6 × 10). Faltou somar os 50 pontos da Equipe Vento.",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "C",
+          "texto": "90 pontos",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura de linha incorreta",
+          "diagnosticoPedagogico": "Você somou uma equipe diferente (como Sol + Vento = 40 + 50 ou Mar + Terra = 60 + 30). Confira as linhas Mar e Vento.",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "D",
+          "texto": "110 pontos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D28-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Gráfico de linhas",
+      "suporteMarkdown": "O gráfico de linhas mostra a quantidade de garrafas de água vendidas na cantina da escola entre janeiro e maio.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_LINHAS",
+        "descricaoAlt": "Gráfico de linhas intitulado Garrafas de água vendidas por mês com pontos: Jan 50, Fev 75, Mar 120, Abr 90 e Mai 65.",
+        "titulo": "Garrafas de água vendidas por mês",
+        "eixoY": "Garrafas",
+        "categorias": ["Jan", "Fev", "Mar", "Abr", "Mai"],
+        "series": [
+          { "nome": "Vendas", "valores": [50, 75, 120, 90, 65] }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "De **março** para **maio**, quantas garrafas de água foram vendidas **a menos**?",
+      "resolucaoComentada": "Em março (Mar) foram vendidas 120 garrafas e em maio (Mai) foram vendidas 65 garrafas. A redução foi de 120 − 65 = 55 garrafas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 202,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D28", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "55 garrafas",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "65 garrafas",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura direta sem calcular a diferença",
+          "diagnosticoPedagogico": "65 foi a quantidade vendida em maio. Para descobrir quantas foram vendidas a menos em relação a março (120), faça 120 − 65.",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "C",
+          "texto": "90 garrafas",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura do mês intermediário",
+          "diagnosticoPedagogico": "90 é o valor registrado em abril, entre março e maio. Compare diretamente os pontos de março (120) e maio (65).",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "D",
+          "texto": "185 garrafas",
+          "ehGabarito": false,
+          "categoriaErro": "Adição em vez de subtração",
+          "diagnosticoPedagogico": "Você somou as vendas de março e maio (120 + 65 = 185), mas a questão pede a diferença (quantas a menos).",
+          "habilidadeRevisarCodigo": "D28"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D28-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Gráfico de colunas agrupadas",
+      "suporteMarkdown": "A bibliotecária registrou no gráfico abaixo quantos alunos visitaram a biblioteca escolar durante quatro dias, separados por turno (Manhã e Tarde).",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_COLUNAS",
+        "descricaoAlt": "Gráfico de colunas duplas intitulado Visitas à biblioteca por turno comparando Manhã e Tarde em Seg (24 e 16), Ter (30 e 22), Qua (20 e 28) e Qui (26 e 18).",
+        "titulo": "Visitas à biblioteca por turno",
+        "eixoY": "Alunos",
+        "categorias": ["Seg", "Ter", "Qua", "Qui"],
+        "series": [
+          { "nome": "Manhã", "valores": [24, 30, 20, 26] },
+          { "nome": "Tarde", "valores": [16, 22, 28, 18] }
+        ],
+        "valorMax": 40
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos alunos visitaram a biblioteca no turno da **tarde** nesses quatro dias ao todo?",
+      "resolucaoComentada": "Observando na legenda a cor da série 'Tarde' (segunda coluna de cada dia), somamos os quatro valores: 16 + 22 + 28 + 18 = 38 + 46 = 84 alunos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 210,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D28", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "28 alunos",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura da maior coluna da série",
+          "diagnosticoPedagogico": "28 foi o número de visitas à tarde apenas na quarta-feira. Para o total dos quatro dias, é preciso somar 16 + 22 + 28 + 18.",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "B",
+          "texto": "84 alunos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "100 alunos",
+          "ehGabarito": false,
+          "categoriaErro": "Troca de séries na legenda",
+          "diagnosticoPedagogico": "Você somou as colunas do turno da manhã (24 + 30 + 20 + 26 = 100) em vez do turno da tarde. Confira a cor da legenda!",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "D",
+          "texto": "184 alunos",
+          "ehGabarito": false,
+          "categoriaErro": "Soma de ambas as séries",
+          "diagnosticoPedagogico": "184 é a soma da manhã e da tarde juntas (100 + 84), mas a pergunta pede apenas o turno da tarde.",
+          "habilidadeRevisarCodigo": "D28"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D28-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Gráfico de colunas agrupadas",
+      "suporteMarkdown": "O gráfico compara o total de gols marcados pelos times **A** e **B** em quatro edições anuais do campeonato escolar.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_COLUNAS",
+        "descricaoAlt": "Gráfico de colunas duplas intitulado Gols marcados por ano comparando Time A e Time B em 2022 (18 e 14), 2023 (26 e 20), 2024 (34 e 20) e 2025 (36 e 28).",
+        "titulo": "Gols marcados por ano",
+        "eixoY": "Gols",
+        "categorias": ["2022", "2023", "2024", "2025"],
+        "series": [
+          { "nome": "Time A", "valores": [18, 26, 34, 36] },
+          { "nome": "Time B", "valores": [14, 20, 20, 28] }
+        ],
+        "valorMax": 40
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Em qual ano a **diferença** de gols entre o Time A e o Time B foi **maior**?",
+      "resolucaoComentada": "Calculando a diferença entre as duas colunas em cada ano: 2022 → 18 − 14 = 4 gols; 2023 → 26 − 20 = 6 gols; 2024 → 34 − 20 = 14 gols; 2025 → 36 − 28 = 8 gols. A maior diferença ocorreu em 2024 (14 gols).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 218,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D28", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2022",
+          "ehGabarito": false,
+          "categoriaErro": "Escolha da menor diferença",
+          "diagnosticoPedagogico": "Em 2022 a diferença foi de apenas 4 gols (18 − 14), a menor entre os quatro anos.",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "B",
+          "texto": "2023",
+          "ehGabarito": false,
+          "categoriaErro": "Comparação incorreta das diferenças",
+          "diagnosticoPedagogico": "Em 2023 a diferença foi de 6 gols (26 − 20), bem menor do que os 14 gols de diferença em 2024.",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "C",
+          "texto": "2024",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "2025",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre maiores colunas e maior diferença",
+          "diagnosticoPedagogico": "Em 2025 as duas colunas são as mais altas (36 e 28), mas a diferença entre elas é 8 gols, menor do que os 14 gols de 2024.",
+          "habilidadeRevisarCodigo": "D28"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D28-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Gráfico pictórico com meio símbolo",
+      "suporteMarkdown": "O gráfico pictórico mostra o público presente em quatro sessões de teatro infantil no centro cultural. Cada símbolo inteiro representa 20 pessoas, e metade de um símbolo representa 10 pessoas.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_PICTORICO",
+        "descricaoAlt": "Gráfico pictórico intitulado Público nas sessões de teatro com ícones de pessoa valendo 20 pessoas cada: Sessão 1 com 3 ícones, Sessão 2 com 4,5 ícones, Sessão 3 com 2,5 ícones e Sessão 4 com 4 ícones.",
+        "titulo": "Público nas sessões de teatro",
+        "icone": "PESSOA",
+        "valorPorIcone": 20,
+        "unidade": "pessoas",
+        "linhas": [
+          { "rotulo": "Sessão 1", "icones": 3 },
+          { "rotulo": "Sessão 2", "icones": 4.5 },
+          { "rotulo": "Sessão 3", "icones": 2.5 },
+          { "rotulo": "Sessão 4", "icones": 4 }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas pessoas assistiram ao teatro nas **Sessões 2 e 3 juntas**?",
+      "resolucaoComentada": "Na Sessão 2 há 4 símbolos inteiros e meio símbolo: 4 × 20 + 10 = 90 pessoas. Na Sessão 3 há 2 símbolos inteiros e meio símbolo: 2 × 20 + 10 = 50 pessoas. Juntas, as duas sessões tiveram 90 + 50 = 140 pessoas (ou 4,5 + 2,5 = 7 símbolos × 20 = 140).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 234,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D28", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "7 pessoas",
+          "ehGabarito": false,
+          "categoriaErro": "Ignorar a escala da legenda",
+          "diagnosticoPedagogico": "Você somou os símbolos corretamente (4,5 + 2,5 = 7), mas esqueceu de multiplicar pela legenda (cada símbolo vale 20 pessoas).",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "B",
+          "texto": "90 pessoas",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "90 pessoas é apenas o público da Sessão 2 (4 × 20 + 10). Faltou somar as 50 pessoas da Sessão 3.",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "C",
+          "texto": "120 pessoas",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração dos meios símbolos",
+          "diagnosticoPedagogico": "Você contou apenas os símbolos inteiros (4 + 2 = 6 → 6 × 20 = 120), esquecendo os dois meios símbolos que somam mais 20 pessoas.",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "D",
+          "texto": "140 pessoas",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D28-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Gráfico de setores com porcentagens",
+      "suporteMarkdown": "Uma escola entrevistou **200 alunos** para saber qual meio de transporte eles usam para chegar às aulas. O resultado foi apresentado no gráfico de setores abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_SETORES",
+        "descricaoAlt": "Gráfico de setores intitulado Transporte usado para ir à escola: A pé 50%, Ônibus 25%, Carro 15% e Bicicleta 10%.",
+        "titulo": "Transporte usado para ir à escola",
+        "fatias": [
+          { "rotulo": "A pé", "valor": 50, "exibirPct": true },
+          { "rotulo": "Ônibus", "valor": 25, "exibirPct": true },
+          { "rotulo": "Carro", "valor": 15, "exibirPct": true },
+          { "rotulo": "Bicicleta", "valor": 10, "exibirPct": true }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos alunos vão **a pé** **a mais** do que de **ônibus** para a escola?",
+      "resolucaoComentada": "O total de entrevistados é 200 alunos. Os que vão a pé correspondem a 50% (metade): 50% de 200 = 100 alunos. Os que vão de ônibus correspondem a 25% (um quarto): 25% de 200 = 50 alunos. A diferença é 100 − 50 = 50 alunos (ou 50% − 25% = 25% de 200 = 50).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 246,
+      "aParam": 1.4,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D28", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "25 alunos",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre porcentagem e quantidade absoluta",
+          "diagnosticoPedagogico": "Você encontrou corretamente a diferença em porcentagem (50% − 25% = 25%), mas 25% de 200 alunos equivale a 50 alunos, e não 25.",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "B",
+          "texto": "50 alunos",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "100 alunos",
+          "ehGabarito": false,
+          "categoriaErro": "Parada intermediária",
+          "diagnosticoPedagogico": "100 é a quantidade de alunos que vão a pé (50% de 200). Faltou subtrair os 50 alunos que vão de ônibus.",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "D",
+          "texto": "150 alunos",
+          "ehGabarito": false,
+          "categoriaErro": "Armadilha da expressão 'a mais'",
+          "diagnosticoPedagogico": "Você somou os dois grupos (100 + 50 = 150) em vez de subtrair para descobrir quantos vão a pé a mais do que de ônibus.",
+          "habilidadeRevisarCodigo": "D28"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D28-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Gráfico de linhas",
+      "suporteMarkdown": "O gráfico de linhas mostra a evolução mensal dos empréstimos de livros em uma biblioteca municipal durante o primeiro semestre.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_LINHAS",
+        "descricaoAlt": "Gráfico de linhas intitulado Empréstimos de livros por mês de janeiro a junho: Jan 40, Fev 85, Mar 95, Abr 70, Mai 100 e Jun 120.",
+        "titulo": "Empréstimos de livros por mês",
+        "eixoY": "Livros",
+        "categorias": ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun"],
+        "series": [
+          { "nome": "Livros", "valores": [40, 85, 95, 70, 100, 120] }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Entre quais meses consecutivos ocorreu o **maior aumento** na quantidade de livros emprestados?",
+      "resolucaoComentada": "Calculando a variação entre cada par de meses consecutivos:\n- Jan para Fev: 85 − 40 = +45 livros;\n- Fev para Mar: 95 − 85 = +10 livros;\n- Mar para Abr: 70 − 95 = −25 livros (houve queda);\n- Abr para Mai: 100 − 70 = +30 livros;\n- Mai para Jun: 120 − 100 = +20 livros.\nPortanto, o maior aumento aconteceu de janeiro para fevereiro (+45 livros).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 256,
+      "aParam": 1.4,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D28", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "De janeiro para fevereiro",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "De fevereiro para março",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura equivocada da inclinação",
+          "diagnosticoPedagogico": "De fevereiro para março os empréstimos subiram apenas 10 livros (de 85 para 95), enquanto de janeiro para fevereiro subiram 45 livros.",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "C",
+          "texto": "De abril para maio",
+          "ehGabarito": false,
+          "categoriaErro": "Escolha do segundo maior aumento",
+          "diagnosticoPedagogico": "De abril para maio houve um bom aumento de 30 livros (de 70 para 100), mas o salto de janeiro para fevereiro foi maior (45 livros).",
+          "habilidadeRevisarCodigo": "D28"
+        },
+        {
+          "letra": "D",
+          "texto": "De maio para junho",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre ponto mais alto e maior aumento",
+          "diagnosticoPedagogico": "Junho teve o maior número total de empréstimos (120), mas o aumento em relação a maio foi de apenas 20 livros (120 − 100).",
+          "habilidadeRevisarCodigo": "D28"
+        }
+      ]
+    }
+  ]
+}

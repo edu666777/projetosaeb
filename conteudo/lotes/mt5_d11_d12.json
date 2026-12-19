@@ -1,0 +1,1960 @@
+{
+  "versaoContrato": "1.0",
+  "itens": [
+    {
+      "codigoExterno": "SAEB-MT5-D11-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Figura em malha quadriculada",
+      "suporteMarkdown": "Sofia recortou um cartão retangular de papel colorido e quer colar uma fita adesiva decorativa em toda a sua borda. A malha quadriculada abaixo representa esse cartão.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 8 colunas por 5 linhas contendo um retângulo azul de 5 quadradinhos de comprimento por 3 de largura. Legenda: Lado de cada quadradinho = 1 cm.",
+        "colunas": 8,
+        "linhas": 5,
+        "escalaTexto": "Lado de cada quadradinho = 1 cm",
+        "poligonos": [
+          {
+            "vertices": [[1, 1], [6, 1], [6, 4], [1, 4]],
+            "cor": "primaria"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos centímetros de fita adesiva Sofia precisará para contornar **toda a borda** do cartão?",
+      "resolucaoComentada": "Para descobrir o perímetro do cartão, somamos os lados do contorno na malha: 5 cm em cima + 3 cm à direita + 5 cm embaixo + 3 cm à esquerda = 16 cm.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 180,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "8 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Soma parcial do contorno",
+          "diagnosticoPedagogico": "Você somou apenas um lado horizontal e um vertical (5 + 3 = 8), faltando somar os outros dois lados do retângulo.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "B",
+          "texto": "15 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre área e perímetro",
+          "diagnosticoPedagogico": "15 é a quantidade de quadradinhos dentro do cartão (área: 5 × 3), mas a fita vai apenas em volta do contorno (perímetro).",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "C",
+          "texto": "16 cm",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "18 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Erro na contagem de segmentos",
+          "diagnosticoPedagogico": "Confira os segmentos de cada lado com calma: são 5 cm na parte superior, 3 cm na direita, 5 cm na inferior e 3 cm na esquerda, somando 16 cm.",
+          "habilidadeRevisarCodigo": "D11"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D11-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Planta em malha quadriculada",
+      "suporteMarkdown": "Uma costureira desenhou em uma malha quadriculada o molde de um tapete quadrado para saber quanto de fita de acabamento precisa comprar para costurar em volta de toda a beirada.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 7 colunas por 5 linhas contendo um quadrado laranja de 3 quadradinhos de lado. Legenda: Lado de cada quadradinho = 1 m.",
+        "colunas": 7,
+        "linhas": 5,
+        "escalaTexto": "Lado de cada quadradinho = 1 m",
+        "poligonos": [
+          {
+            "vertices": [[2, 1], [5, 1], [5, 4], [2, 4]],
+            "cor": "secundaria"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o **perímetro** desse tapete?",
+      "resolucaoComentada": "O tapete tem forma de quadrado com 3 lados de quadradinho em cada borda. Como cada lado mede 1 m, o perímetro é 3 + 3 + 3 + 3 = 12 metros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 188,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "12 m",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "9 m",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre área e perímetro",
+          "diagnosticoPedagogico": "Você contou os 9 quadradinhos internos do quadrado (área), mas o perímetro corresponde à soma dos segmentos da borda.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "C",
+          "texto": "6 m",
+          "ehGabarito": false,
+          "categoriaErro": "Soma parcial do contorno",
+          "diagnosticoPedagogico": "Você somou apenas dois lados do quadrado (3 + 3 = 6), esquecendo os outros dois lados.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "D",
+          "texto": "16 m",
+          "ehGabarito": false,
+          "categoriaErro": "Contagem de vértices em vez de segmentos",
+          "diagnosticoPedagogico": "Parece que você contou os 4 pontinhos de cruzamento em cada lado (4 × 4 = 16). Para medir o perímetro, conte os segmentos entre os pontinhos (3 por lado).",
+          "habilidadeRevisarCodigo": "D11"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D11-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Planta em malha quadriculada",
+      "suporteMarkdown": "A turma do 5º ano planejou uma horta escolar em formato de **L**, representada na malha quadriculada abaixo. Os estudantes vão cercar todo o contorno externo da horta com tijolinhos.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 8 colunas por 6 linhas com uma figura em formato de L azul ocupando 5 quadradinhos na base inferior e 4 na lateral esquerda. Legenda: Lado de cada quadradinho = 1 m.",
+        "colunas": 8,
+        "linhas": 6,
+        "escalaTexto": "Lado de cada quadradinho = 1 m",
+        "poligonos": [
+          {
+            "vertices": [[1, 1], [3, 1], [3, 3], [6, 3], [6, 5], [1, 5]],
+            "cor": "primaria"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos metros de contorno tem essa horta?",
+      "resolucaoComentada": "Percorrendo todo o contorno no sentido horário a partir do canto superior esquerdo: 2 m (topo) + 2 m (descida) + 3 m (direita) + 2 m (descida) + 5 m (base) + 4 m (subida à esquerda) = 18 m.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 196,
+      "aParam": 1.15,
+      "cParam": 0.24,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "14 m",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre área e perímetro",
+          "diagnosticoPedagogico": "14 é a quantidade de quadradinhos que formam o interior da horta (área). Para cercar com tijolinhos, some os lados da borda.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "B",
+          "texto": "15 m",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão de trecho do contorno",
+          "diagnosticoPedagogico": "Faltou incluir o trecho horizontal interno de 3 m no recorte do 'L'. Lembre-se de percorrer toda a linha sem pular nenhum pedaço.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "C",
+          "texto": "16 m",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão de trecho do contorno",
+          "diagnosticoPedagogico": "Faltou somar o trecho vertical de 2 m na curva do 'L'. Somando todos os seis segmentos, chegamos a 18 m.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "D",
+          "texto": "18 m",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D11-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Planta em malha quadriculada",
+      "suporteMarkdown": "Na aula de Educação Física, o professor pediu que os alunos caminhassem **uma volta completa** sobre a linha externa da quadra retangular representada na malha abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 8 colunas por 5 linhas com um retângulo amarelo de 5 quadradinhos de comprimento por 3 de largura. Legenda: Lado de cada quadradinho = 3 m.",
+        "colunas": 8,
+        "linhas": 5,
+        "escalaTexto": "Lado de cada quadradinho = 3 m",
+        "poligonos": [
+          {
+            "vertices": [[1, 1], [6, 1], [6, 4], [1, 4]],
+            "cor": "destaque"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos metros cada aluno caminhará ao dar **uma volta completa** na quadra?",
+      "resolucaoComentada": "O contorno do retângulo tem 5 + 3 + 5 + 3 = 16 lados de quadradinho. Como a legenda indica que cada lado vale 3 metros, a distância percorrida é 16 × 3 = 48 metros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 208,
+      "aParam": 1.2,
+      "cParam": 0.24,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "16 m",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração da escala da malha",
+          "diagnosticoPedagogico": "Você contou corretamente os 16 lados de quadradinho do contorno, mas esqueceu de multiplicar pela escala de 3 metros indicada na legenda.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "B",
+          "texto": "48 m",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "45 m",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre área e perímetro com escala",
+          "diagnosticoPedagogico": "Você contou os 15 quadradinhos internos (5 × 3) e multiplicou por 3. Para a volta na borda, devemos contar os 16 lados do contorno e multiplicar por 3.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "D",
+          "texto": "24 m",
+          "ehGabarito": false,
+          "categoriaErro": "Soma parcial do contorno com escala",
+          "diagnosticoPedagogico": "Você somou apenas um comprimento e uma largura (5 + 3 = 8) e multiplicou por 3, calculando somente meia volta da quadra.",
+          "habilidadeRevisarCodigo": "D11"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D11-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Figura em malha quadriculada",
+      "suporteMarkdown": "O pai de Pedro está construindo uma peça decorativa de madeira em formato de **T**, desenhada na malha quadriculada abaixo. Ele vai colar uma fita de acabamento em todo o contorno externo da peça.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 9 colunas por 6 linhas contendo uma figura laranja em formato de T com barra superior de 6 por 2 quadradinhos e haste central de 2 por 2 quadradinhos. Legenda: Lado de cada quadradinho = 1 cm.",
+        "colunas": 9,
+        "linhas": 6,
+        "escalaTexto": "Lado de cada quadradinho = 1 cm",
+        "poligonos": [
+          {
+            "vertices": [[1, 1], [7, 1], [7, 3], [5, 3], [5, 5], [3, 5], [3, 3], [1, 3]],
+            "cor": "secundaria"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o comprimento total de fita necessário para contornar essa peça?",
+      "resolucaoComentada": "Seguindo toda a borda externa da peça em sentido horário: 6 cm (topo) + 2 cm (direita) + 2 cm (para a esquerda) + 2 cm (descida) + 2 cm (base da haste) + 2 cm (subida) + 2 cm (para a esquerda) + 2 cm (subida final) = 20 cm.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 220,
+      "aParam": 1.25,
+      "cParam": 0.23,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "20 cm",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "16 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre área e perímetro",
+          "diagnosticoPedagogico": "16 é o número de quadradinhos que preenchem o interior do 'T' (12 + 4). O perímetro é medido apenas pelos lados da borda.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "C",
+          "texto": "18 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão de segmento do contorno",
+          "diagnosticoPedagogico": "Você deixou de contar um dos trechos de 2 cm abaixo dos braços do 'T'. Conferindo os 8 lados da figura, a soma dá 20 cm.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "D",
+          "texto": "24 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Inclusão de segmento interno na soma",
+          "diagnosticoPedagogico": "Você somou o perímetro da barra superior (16 cm) com o da haste inferior (8 cm), contando duas vezes a linha interna onde as duas partes se encostam.",
+          "habilidadeRevisarCodigo": "D11"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D11-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Figura em malha quadriculada",
+      "suporteMarkdown": "Em uma oficina de artes, Mariana desenhou na malha quadriculada o contorno de um porta-retratos retangular que vai decorar com barbante colorido ao redor de toda a moldura.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 9 colunas por 5 linhas contendo um retângulo azul de 7 quadradinhos de comprimento por 2 de altura. Legenda: Lado de cada quadradinho = 1 cm.",
+        "colunas": 9,
+        "linhas": 5,
+        "escalaTexto": "Lado de cada quadradinho = 1 cm",
+        "poligonos": [
+          {
+            "vertices": [[1, 1], [8, 1], [8, 3], [1, 3]],
+            "cor": "primaria"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "De quantos centímetros de barbante Mariana vai precisar para contornar todo o porta-retratos?",
+      "resolucaoComentada": "O retângulo possui 7 cm de comprimento e 2 cm de altura. Somando os quatro lados do contorno: 7 + 2 + 7 + 2 = 18 cm.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 195,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "9 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Soma parcial do contorno",
+          "diagnosticoPedagogico": "Você somou apenas o comprimento e a altura uma vez (7 + 2 = 9). Um retângulo tem quatro lados, então precisamos somar todos eles.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "B",
+          "texto": "14 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre área e perímetro",
+          "diagnosticoPedagogico": "14 corresponde ao total de quadradinhos dentro da moldura (7 × 2), que é a área, e não o contorno em volta dela.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "C",
+          "texto": "18 cm",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "22 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Contagem de vértices em vez de segmentos",
+          "diagnosticoPedagogico": "Você contou 8 pontos no comprimento e 3 na altura (8 + 3 + 8 + 3 = 22). Lembre-se de contar os segmentos de quadradinho (7 e 2), não os pontos de cruzamento.",
+          "habilidadeRevisarCodigo": "D11"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D11-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Planta em malha quadriculada",
+      "suporteMarkdown": "Lucas montou no pátio uma pista para carrinhos de controle remoto seguindo exatamente o contorno da figura em formato de degrau desenhada na malha quadriculada abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 8 colunas por 5 linhas contendo uma figura amarela em formato de degrau, com base inferior de 6 quadradinhos, lateral direita de 3 e degrau esquerdo de 1 de altura por 3 de largura. Legenda: Lado de cada quadradinho = 1 m.",
+        "colunas": 8,
+        "linhas": 5,
+        "escalaTexto": "Lado de cada quadradinho = 1 m",
+        "poligonos": [
+          {
+            "vertices": [[1, 3], [4, 3], [4, 1], [7, 1], [7, 4], [1, 4]],
+            "cor": "destaque"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o comprimento total dessa pista, em metros?",
+      "resolucaoComentada": "Somando cada trecho do contorno a partir do canto esquerdo do degrau: 3 m (horizontal) + 2 m (subida) + 3 m (topo) + 3 m (descida direita) + 6 m (base inferior) + 1 m (subida esquerda) = 18 metros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 202,
+      "aParam": 1.18,
+      "cParam": 0.24,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "12 m",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre área e perímetro",
+          "diagnosticoPedagogico": "12 é o número de quadradinhos dentro da figura (área). Como o carrinho anda pela linha de fora, some os segmentos do contorno.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "B",
+          "texto": "18 m",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "15 m",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão de trecho do contorno",
+          "diagnosticoPedagogico": "Faltou incluir o trecho horizontal de 3 m do degrau. Acompanhe o contorno com o dedo sem pular nenhum segmento.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "D",
+          "texto": "20 m",
+          "ehGabarito": false,
+          "categoriaErro": "Inclusão de segmento interno na soma",
+          "diagnosticoPedagogico": "Você somou separadamente os perímetros do bloco 3 × 1 (8 m) e do bloco 3 × 3 (12 m), incluindo o trecho interno de 1 m que não faz parte da borda.",
+          "habilidadeRevisarCodigo": "D11"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D11-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Planta em malha quadriculada",
+      "suporteMarkdown": "Na praça do bairro, será construído um canteiro em formato de **U**, conforme a planta na malha quadriculada abaixo. Os jardineiros colocarão meio-fio em todo o contorno desse canteiro.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 9 colunas por 7 linhas com uma figura azul em formato de U com base inferior de 7 quadradinhos, laterais externas de 5 quadradinhos e uma reentrância central superior de 3 quadradinhos de largura por 3 de profundidade. Legenda: Lado de cada quadradinho = 1 m.",
+        "colunas": 9,
+        "linhas": 7,
+        "escalaTexto": "Lado de cada quadradinho = 1 m",
+        "poligonos": [
+          {
+            "vertices": [[1, 1], [3, 1], [3, 4], [6, 4], [6, 1], [8, 1], [8, 6], [1, 6]],
+            "cor": "primaria"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos metros de meio-fio serão necessários para contornar todo o canteiro?",
+      "resolucaoComentada": "Percorrendo todos os 8 lados da figura no sentido horário a partir do topo esquerdo: 2 + 3 + 3 + 3 + 2 + 5 + 7 + 5 = 30 metros. Repare que as paredes internas da entrada do 'U' também recebem meio-fio.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 215,
+      "aParam": 1.25,
+      "cParam": 0.23,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "24 m",
+          "ehGabarito": false,
+          "categoriaErro": "Uso do retângulo envolvente",
+          "diagnosticoPedagogico": "Você calculou o contorno do retângulo externo 7 × 5 (24 m), esquecendo que o recorte em 'U' acrescenta duas paredes internas de 3 m cada.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "B",
+          "texto": "26 m",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre área e perímetro",
+          "diagnosticoPedagogico": "26 é a quantidade de quadradinhos dentro do canteiro (35 menos os 9 do vão central). O meio-fio acompanha a linha externa (perímetro).",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "C",
+          "texto": "27 m",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão de trecho interno do contorno",
+          "diagnosticoPedagogico": "Você contou quase todo o contorno, mas esqueceu de somar o trecho horizontal de 3 m no fundo da abertura do 'U'.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "D",
+          "texto": "30 m",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D11-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Planta em malha quadriculada",
+      "suporteMarkdown": "A família de Beatriz desenhou duas opções de cercadinho (**I** e **II**) para o seu cachorrinho na malha quadriculada abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 12 colunas por 6 linhas com dois retângulos: o retângulo azul I mede 3 por 4 quadradinhos e o retângulo laranja II mede 6 por 2 quadradinhos. Legenda: Lado de cada quadradinho = 1 m.",
+        "colunas": 12,
+        "linhas": 6,
+        "escalaTexto": "Lado de cada quadradinho = 1 m",
+        "poligonos": [
+          {
+            "vertices": [[1, 1], [4, 1], [4, 5], [1, 5]],
+            "cor": "primaria",
+            "rotulo": "I"
+          },
+          {
+            "vertices": [[5, 2], [11, 2], [11, 4], [5, 4]],
+            "cor": "secundaria",
+            "rotulo": "II"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Comparando o **perímetro** dos dois cercadinhos, qual afirmação é correta?",
+      "resolucaoComentada": "O cercadinho I mede 3 m por 4 m, logo seu perímetro é 3 + 4 + 3 + 4 = 14 m. O cercadinho II mede 6 m por 2 m, logo seu perímetro é 6 + 2 + 6 + 2 = 16 m. Assim, mesmo ocupando a mesma área (12 m²), o cercadinho II tem perímetro 2 m maior que o cercadinho I (16 − 14 = 2 m).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 224,
+      "aParam": 1.3,
+      "cParam": 0.22,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O cercadinho II tem perímetro 2 m maior que o cercadinho I.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "Os dois cercadinhos têm o mesmo perímetro, pois ambos ocupam 12 quadradinhos.",
+          "ehGabarito": false,
+          "categoriaErro": "Associação indevida entre mesma área e mesmo perímetro",
+          "diagnosticoPedagogico": "Figuras com a mesma quantidade de quadradinhos internos (mesma área) podem ter contornos de tamanhos diferentes: I tem 14 m e II tem 16 m.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "C",
+          "texto": "O cercadinho I tem perímetro 2 m maior que o cercadinho II.",
+          "ehGabarito": false,
+          "categoriaErro": "Comparação apenas da altura ou inversão dos resultados",
+          "diagnosticoPedagogico": "O cercadinho I é mais alto (4 m contra 2 m), mas o II é bem mais comprido (6 m contra 3 m). Somando os quatro lados de cada um, o II vence por 16 m contra 14 m.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "D",
+          "texto": "O cercadinho II tem perímetro 3 m maior que o cercadinho I.",
+          "ehGabarito": false,
+          "categoriaErro": "Comparação apenas de uma dimensão",
+          "diagnosticoPedagogico": "3 m é a diferença apenas entre os comprimentos horizontais (6 − 3 = 3), mas também precisamos considerar a diferença nas alturas ao calcular os quatro lados.",
+          "habilidadeRevisarCodigo": "D11"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D11-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Planta em malha quadriculada",
+      "suporteMarkdown": "A diretora de uma creche vai instalar rodapé em todo o contorno do pátio em formato de **L**, representado na malha quadriculada abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 9 colunas por 6 linhas com uma figura laranja em formato de L tendo base de 7 quadradinhos, lateral esquerda de 4 quadradinhos, topo de 3 quadradinhos e recorte superior direito de 4 por 2 quadradinhos. Legenda: Lado de cada quadradinho = 2 m.",
+        "colunas": 9,
+        "linhas": 6,
+        "escalaTexto": "Lado de cada quadradinho = 2 m",
+        "poligonos": [
+          {
+            "vertices": [[1, 1], [4, 1], [4, 3], [8, 3], [8, 5], [1, 5]],
+            "cor": "secundaria"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos metros de rodapé serão necessários para contornar todo o pátio?",
+      "resolucaoComentada": "Contando os lados de quadradinho em toda a borda no sentido horário: 3 + 2 + 4 + 2 + 7 + 4 = 22 lados. Como cada lado equivale a 2 metros, o perímetro real é 22 × 2 = 44 metros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 232,
+      "aParam": 1.28,
+      "cParam": 0.22,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "22 m",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração da escala da malha",
+          "diagnosticoPedagogico": "Você contou perfeitamente os 22 lados de quadradinho do contorno, mas esqueceu de multiplicar por 2 metros conforme a legenda.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "B",
+          "texto": "32 m",
+          "ehGabarito": false,
+          "categoriaErro": "Omissão dos segmentos internos do recorte",
+          "diagnosticoPedagogico": "Você deixou de contar os dois trechos internos do recorte em 'L' (4 + 2 = 6 lados), multiplicando apenas 16 × 2 = 32 m.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "C",
+          "texto": "44 m",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "40 m",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre área e perímetro com escala",
+          "diagnosticoPedagogico": "Você contou os 20 quadradinhos internos da figura (12 + 8) e multiplicou por 2. O rodapé segue o contorno, que tem 22 lados de 2 metros.",
+          "habilidadeRevisarCodigo": "D11"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D11-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Figura em malha quadriculada",
+      "suporteMarkdown": "Para a feira de ciências, um grupo recortou em EVA o símbolo de primeiros socorros em formato de cruz desenhado abaixo e vai colar uma fita branca em todo o seu contorno.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 5 colunas por 5 linhas contendo uma cruz azul simétrica formada por 5 quadradinhos (1 central e 4 braços de 1 quadradinho). Legenda: Lado de cada quadradinho = 5 cm.",
+        "colunas": 5,
+        "linhas": 5,
+        "escalaTexto": "Lado de cada quadradinho = 5 cm",
+        "poligonos": [
+          {
+            "vertices": [[2, 1], [3, 1], [3, 2], [4, 2], [4, 3], [3, 3], [3, 4], [2, 4], [2, 3], [1, 3], [1, 2], [2, 2]],
+            "cor": "primaria"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é o **perímetro** dessa cruz de EVA?",
+      "resolucaoComentada": "Cada um dos 4 braços da cruz contribui com 3 lados de quadradinho para a borda externa, totalizando 4 × 3 = 12 lados de quadradinho. Como cada lado mede 5 cm, o perímetro é 12 × 5 = 60 cm.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 240,
+      "aParam": 1.3,
+      "cParam": 0.21,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "25 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre área e perímetro com escala",
+          "diagnosticoPedagogico": "Você contou os 5 quadradinhos que formam a cruz e multiplicou por 5 cm. Precisamos contar os 12 segmentos do contorno e multiplicar por 5 cm.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "B",
+          "texto": "60 cm",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "12 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração da escala da malha",
+          "diagnosticoPedagogico": "Você contou corretamente os 12 lados do contorno, mas esqueceu que cada lado de quadradinho mede 5 cm na legenda.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "D",
+          "texto": "100 cm",
+          "ehGabarito": false,
+          "categoriaErro": "Inclusão de lados internos na soma",
+          "diagnosticoPedagogico": "Você multiplicou 5 quadradinhos por 4 lados (20 lados × 5 cm = 100 cm), mas os 4 lados internos onde os braços se juntam ao centro não fazem parte do contorno externo.",
+          "habilidadeRevisarCodigo": "D11"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D11-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Planta em malha quadriculada",
+      "suporteMarkdown": "A figura desenhada na malha quadriculada abaixo mostra o traçado de uma pista de caminhada no parque. No domingo pela manhã, Clara deu **2 voltas completas** exatamente sobre todo o contorno dessa pista.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 9 colunas por 6 linhas contendo uma figura amarela em formato de C virado para a direita, com altura externa de 4 quadradinhos, largura de 6 quadradinhos e reentrância horizontal à direita de 4 quadradinhos de profundidade por 2 de altura. Legenda: Lado de cada quadradinho = 5 m.",
+        "colunas": 9,
+        "linhas": 6,
+        "escalaTexto": "Lado de cada quadradinho = 5 m",
+        "poligonos": [
+          {
+            "vertices": [[1, 1], [7, 1], [7, 2], [3, 2], [3, 4], [7, 4], [7, 5], [1, 5]],
+            "cor": "destaque"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual foi a distância total, em metros, percorrida por Clara nas **2 voltas**?",
+      "resolucaoComentada": "Contando os segmentos de 1 volta completa no sentido horário: 6 + 1 + 4 + 2 + 4 + 1 + 6 + 4 = 28 lados de quadradinho. Com a escala de 5 m por lado, 1 volta mede 28 × 5 = 140 m. Em 2 voltas completas, Clara percorreu 140 × 2 = 280 metros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 248,
+      "aParam": 1.32,
+      "cParam": 0.2,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "56 m",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração da escala da malha",
+          "diagnosticoPedagogico": "Você somou corretamente os 28 lados e multiplicou por 2 voltas (56), mas esqueceu de multiplicar pela escala de 5 metros de cada quadradinho.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "B",
+          "texto": "140 m",
+          "ehGabarito": false,
+          "categoriaErro": "Resolução parcial (apenas 1 volta)",
+          "diagnosticoPedagogico": "Você calculou corretamente o comprimento de 1 volta (28 × 5 = 140 m), mas o enunciado pergunta a distância das 2 voltas completas.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "C",
+          "texto": "200 m",
+          "ehGabarito": false,
+          "categoriaErro": "Uso do retângulo envolvente",
+          "diagnosticoPedagogico": "Você calculou o retângulo externo 6 × 4 (20 lados × 5 m = 100 m por volta), ignorando os dois trechos horizontais internos de 4 lados que entram na figura.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "D",
+          "texto": "280 m",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D11-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Planta em malha quadriculada",
+      "suporteMarkdown": "A planta abaixo representa uma área de recreação escolar em formato de **H**. A escola vai instalar grade metálica em todo o perímetro, deixando apenas uma abertura de **3 metros** para o portão de entrada.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 10 colunas por 7 linhas contendo uma figura azul em formato de H formada por duas colunas verticais de 2 por 5 quadradinhos ligadas por uma faixa central de 4 por 1 quadradinhos. Legenda: Lado de cada quadradinho = 3 m.",
+        "colunas": 10,
+        "linhas": 7,
+        "escalaTexto": "Lado de cada quadradinho = 3 m",
+        "poligonos": [
+          {
+            "vertices": [[1, 1], [3, 1], [3, 3], [7, 3], [7, 1], [9, 1], [9, 6], [7, 6], [7, 4], [3, 4], [3, 6], [1, 6]],
+            "cor": "primaria"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos metros de grade metálica serão necessários, já descontando a abertura do portão?",
+      "resolucaoComentada": "Contando os 12 segmentos do contorno no sentido horário a partir do topo esquerdo: 2 + 2 + 4 + 2 + 2 + 5 + 2 + 2 + 4 + 2 + 2 + 5 = 34 lados de quadradinho. Com a escala de 3 m, o perímetro total é 34 × 3 = 102 m. Descontando os 3 m do portão: 102 − 3 = 99 metros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 256,
+      "aParam": 1.35,
+      "cParam": 0.2,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "99 m",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "102 m",
+          "ehGabarito": false,
+          "categoriaErro": "Esquecimento de descontar a abertura",
+          "diagnosticoPedagogico": "Você calculou corretamente o perímetro completo (34 × 3 = 102 m), mas esqueceu de subtrair os 3 metros do portão que não leva grade.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "C",
+          "texto": "75 m",
+          "ehGabarito": false,
+          "categoriaErro": "Uso do retângulo envolvente",
+          "diagnosticoPedagogico": "Você usou o perímetro do retângulo externo 8 × 5 (26 lados × 3 = 78 m) e tirou 3 m, mas deixou de contar as paredes internas das entradas superior e inferior do 'H'.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "D",
+          "texto": "69 m",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre área e perímetro com escala",
+          "diagnosticoPedagogico": "Você contou os 24 quadradinhos internos (área), multiplicou por 3 (72) e tirou 3 m. Para cercar o contorno, conte os 34 lados da borda.",
+          "habilidadeRevisarCodigo": "D11"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D11-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Planta em malha quadriculada",
+      "suporteMarkdown": "A planta desenhada na malha quadriculada mostra o espaço de uma feira de artesanato que será todo cercado por grades móveis. Cada grade móvel tem exatamente **4 metros** de comprimento.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 12 colunas por 6 linhas contendo uma figura laranja de largura total 10 quadradinhos e altura 4 quadradinhos, com duas reentrâncias superiores de 2 por 2 quadradinhos formando três torres no topo. Legenda: Lado de cada quadradinho = 2 m.",
+        "colunas": 12,
+        "linhas": 6,
+        "escalaTexto": "Lado de cada quadradinho = 2 m",
+        "poligonos": [
+          {
+            "vertices": [[1, 1], [3, 1], [3, 3], [5, 3], [5, 1], [7, 1], [7, 3], [9, 3], [9, 1], [11, 1], [11, 5], [1, 5]],
+            "cor": "secundaria"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas **grades móveis de 4 metros** serão necessárias para cercar todo o contorno dessa feira?",
+      "resolucaoComentada": "Contando todos os 12 trechos do contorno no sentido horário: 2 + 2 + 2 + 2 + 2 + 2 + 2 + 2 + 2 + 4 + 10 + 4 = 36 lados de quadradinho. Como cada lado mede 2 m, o perímetro real é 36 × 2 = 72 metros. Dividindo em grades de 4 metros: 72 ÷ 4 = 18 grades móveis.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 265,
+      "aParam": 1.38,
+      "cParam": 0.2,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "9 grades",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração da escala da malha",
+          "diagnosticoPedagogico": "Você contou corretamente os 36 lados e dividiu por 4 (36 ÷ 4 = 9), mas esqueceu que cada lado de quadradinho vale 2 metros.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "B",
+          "texto": "14 grades",
+          "ehGabarito": false,
+          "categoriaErro": "Uso do retângulo envolvente",
+          "diagnosticoPedagogico": "Você usou o perímetro do retângulo externo 10 × 4 (28 lados × 2 m = 56 m; 56 ÷ 4 = 14), deixando de fora as paredes internas das duas reentrâncias superiores.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "C",
+          "texto": "18 grades",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "16 grades",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre área e perímetro com escala",
+          "diagnosticoPedagogico": "Você contou os 32 quadradinhos internos da planta, multiplicou por 2 (64) e dividiu por 4. Para cercar o terreno, precisamos dos 36 lados do contorno.",
+          "habilidadeRevisarCodigo": "D11"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D12-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Figura em malha quadriculada",
+      "suporteMarkdown": "A figura pintada na malha quadriculada abaixo representa o piso retangular da cozinha de uma casa de bonecas.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 7 colunas por 5 linhas contendo um retângulo azul de 5 quadradinhos de comprimento por 3 de largura. Legenda: Cada quadradinho tem área de 1 cm² (lado = 1 cm).",
+        "colunas": 7,
+        "linhas": 5,
+        "escalaTexto": "Cada quadradinho tem área de 1 cm² (lado = 1 cm)",
+        "poligonos": [
+          {
+            "vertices": [[1, 1], [6, 1], [6, 4], [1, 4]],
+            "cor": "primaria"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a **área** desse piso, em centímetros quadrados?",
+      "resolucaoComentada": "O retângulo ocupa 5 colunas por 3 linhas, totalizando 5 × 3 = 15 quadradinhos inteiros. Como cada quadradinho tem área de 1 cm², a área total é 15 cm².",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 195,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "8 cm²",
+          "ehGabarito": false,
+          "categoriaErro": "Adição no lugar da multiplicação",
+          "diagnosticoPedagogico": "Você somou 5 + 3 = 8 em vez de contar todos os quadradinhos internos (3 fileiras de 5 quadradinhos = 15).",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "B",
+          "texto": "15 cm²",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "16 cm²",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre perímetro e área",
+          "diagnosticoPedagogico": "16 é a medida do contorno externo (perímetro: 5 + 3 + 5 + 3). A área corresponde à quantidade de quadradinhos que preenchem o interior.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "D",
+          "texto": "20 cm²",
+          "ehGabarito": false,
+          "categoriaErro": "Contagem excessiva de linhas ou colunas",
+          "diagnosticoPedagogico": "Observe com calma os limites da parte pintada: são 5 quadradinhos na horizontal e 3 na vertical (5 × 3 = 15).",
+          "habilidadeRevisarCodigo": "D12"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D12-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Planta em malha quadriculada",
+      "suporteMarkdown": "A planta desenhada na malha quadriculada abaixo representa um canteiro de flores em formato de **L** no quintal de Dona Lúcia.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 8 colunas por 6 linhas contendo uma figura laranja em formato de L composta por uma parte esquerda de 2 por 4 quadradinhos e uma parte direita inferior de 4 por 2 quadradinhos. Legenda: Cada quadradinho tem área de 1 m² (lado = 1 m).",
+        "colunas": 8,
+        "linhas": 6,
+        "escalaTexto": "Cada quadradinho tem área de 1 m² (lado = 1 m)",
+        "poligonos": [
+          {
+            "vertices": [[1, 1], [3, 1], [3, 3], [7, 3], [7, 5], [1, 5]],
+            "cor": "secundaria"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a **área** ocupada por esse canteiro de flores?",
+      "resolucaoComentada": "Podemos dividir o canteiro em dois retângulos: a parte esquerda tem 2 × 4 = 8 quadradinhos e a parte direita inferior tem 4 × 2 = 8 quadradinhos. Ao todo são 8 + 8 = 16 quadradinhos, ou seja, 16 m².",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 204,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "12 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Subcontagem de quadradinhos",
+          "diagnosticoPedagogico": "Você deixou de contar 4 quadradinhos da parte pintada. Dividindo a figura em dois blocos, temos 8 + 8 = 16 quadradinhos.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "B",
+          "texto": "20 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre perímetro e área",
+          "diagnosticoPedagogico": "20 é o perímetro do contorno externo (2 + 2 + 4 + 2 + 6 + 4). Para a área, conte os quadradinhos pintados por dentro.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "C",
+          "texto": "24 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Inclusão do recorte vazio na área",
+          "diagnosticoPedagogico": "Você multiplicou a largura máxima (6) pela altura máxima (4), incluindo os 8 quadradinhos brancos que não fazem parte do canteiro.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "D",
+          "texto": "16 m²",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D12-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Figura em malha quadriculada",
+      "suporteMarkdown": "Para enfeitar a festa junina da escola, Thiago desenhou na malha quadriculada o molde de uma bandeirinha triangular amarela.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 7 colunas por 6 linhas com um triângulo retângulo amarelo de base 4 quadradinhos e altura 4 quadradinhos. Legenda: Cada quadradinho tem área de 1 cm² (lado = 1 cm).",
+        "colunas": 7,
+        "linhas": 6,
+        "escalaTexto": "Cada quadradinho tem área de 1 cm² (lado = 1 cm)",
+        "poligonos": [
+          {
+            "vertices": [[1, 5], [5, 5], [1, 1]],
+            "cor": "destaque"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a **área** dessa bandeirinha triangular?",
+      "resolucaoComentada": "O triângulo tem 6 quadradinhos inteiros e 4 meios-quadradinhos ao longo da diagonal. Juntando 2 meios-quadradinhos formamos 1 inteiro, então 4 meios formam 2 inteiros. Logo, a área é 6 + 2 = 8 cm² (que também é a metade do quadrado 4 × 4 = 16 cm²).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 212,
+      "aParam": 1.18,
+      "cParam": 0.24,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "8 cm²",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "6 cm²",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração dos meios-quadradinhos",
+          "diagnosticoPedagogico": "Você contou apenas os 6 quadradinhos inteiros e deixou de somar os 4 meios-quadradinhos da borda inclinada, que juntos valem mais 2 cm².",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "C",
+          "texto": "10 cm²",
+          "ehGabarito": false,
+          "categoriaErro": "Contagem de meios-quadradinhos como inteiros",
+          "diagnosticoPedagogico": "Você contou cada meio-quadradinho da diagonal como se fosse 1 quadradinho inteiro (6 + 4 = 10). Cada par de metades vale 1 quadradinho completo.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "D",
+          "texto": "16 cm²",
+          "ehGabarito": false,
+          "categoriaErro": "Área do quadrado envolvente sem dividir por 2",
+          "diagnosticoPedagogico": "16 cm² seria a área do quadrado inteiro de 4 × 4 quadradinhos, mas a bandeirinha ocupa exatamente a metade dele.",
+          "habilidadeRevisarCodigo": "D12"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D12-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Figura em malha quadriculada",
+      "suporteMarkdown": "A figura azul desenhada na malha quadriculada abaixo representa um tapete feito sob medida para a entrada de uma biblioteca.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 8 colunas por 4 linhas contendo um trapézio retângulo azul com base superior de 4 quadradinhos, base inferior de 6 quadradinhos e altura de 2 quadradinhos. Legenda: Cada quadradinho tem área de 1 m² (lado = 1 m).",
+        "colunas": 8,
+        "linhas": 4,
+        "escalaTexto": "Cada quadradinho tem área de 1 m² (lado = 1 m)",
+        "poligonos": [
+          {
+            "vertices": [[1, 1], [5, 1], [7, 3], [1, 3]],
+            "cor": "primaria"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos metros quadrados tem a **área** desse tapete?",
+      "resolucaoComentada": "Contando dentro da figura, há 9 quadradinhos inteiros e 2 meios-quadradinhos na borda inclinada à direita. Como 2 meios-quadradinhos formam 1 quadradinho inteiro, a área total é 9 + 1 = 10 m².",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 224,
+      "aParam": 1.22,
+      "cParam": 0.23,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "9 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração dos meios-quadradinhos",
+          "diagnosticoPedagogico": "Você contou apenas os 9 quadradinhos inteiros e esqueceu os 2 meios-quadradinhos da parte inclinada, que juntos somam mais 1 m².",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "B",
+          "texto": "11 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Contagem de meios-quadradinhos como inteiros",
+          "diagnosticoPedagogico": "Você contou os 2 meios-quadradinhos como se fossem inteiros (9 + 2 = 11). Dois meios-quadradinhos juntos formam apenas 1 quadradinho completo.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "C",
+          "texto": "10 m²",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "12 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Uso do retângulo envolvente",
+          "diagnosticoPedagogico": "12 m² é a área do retângulo 6 × 2 inteiro, mas o tapete tem um recorte triangular à direita que retira 2 m².",
+          "habilidadeRevisarCodigo": "D12"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D12-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Planta em malha quadriculada",
+      "suporteMarkdown": "A figura desenhada na malha quadriculada representa uma piscina retangular de um clube. Observe atentamente a legenda da escala abaixo da malha.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 8 colunas por 5 linhas contendo um retângulo azul de 5 quadradinhos de comprimento por 2 de largura. Legenda: Lado de cada quadradinho = 2 m.",
+        "colunas": 8,
+        "linhas": 5,
+        "escalaTexto": "Lado de cada quadradinho = 2 m",
+        "poligonos": [
+          {
+            "vertices": [[1, 1], [6, 1], [6, 3], [1, 3]],
+            "cor": "primaria"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a **área real** dessa piscina, em metros quadrados?",
+      "resolucaoComentada": "A piscina ocupa 5 × 2 = 10 quadradinhos na malha. Como o lado de cada quadradinho mede 2 metros, cada quadradinho representa 2 m × 2 m = 4 m². Portanto, a área real é 10 × 4 = 40 m² (ou diretamente: 10 m de comprimento × 4 m de largura = 40 m²).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 235,
+      "aParam": 1.28,
+      "cParam": 0.22,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração da escala da malha",
+          "diagnosticoPedagogico": "10 é o número de quadradinhos na malha, mas como cada lado mede 2 m, cada quadradinho equivale a 4 m² na medida real.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "B",
+          "texto": "40 m²",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "20 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Multiplicação pela escala linear em vez da escala de área",
+          "diagnosticoPedagogico": "Você multiplicou os 10 quadradinhos por 2 (o lado), mas um quadrado de lado 2 m tem área de 2 × 2 = 4 m². Assim, 10 × 4 = 40 m².",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "D",
+          "texto": "28 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre perímetro e área",
+          "diagnosticoPedagogico": "Você calculou o perímetro real da piscina (14 lados × 2 m = 28 m) em vez da superfície interna (área).",
+          "habilidadeRevisarCodigo": "D12"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D12-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Figura em malha quadriculada",
+      "suporteMarkdown": "Na parede de uma padaria será montado um painel decorativo de cerâmica em formato de **T**, conforme o desenho na malha quadriculada abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 8 colunas por 6 linhas contendo uma figura laranja em formato de T com faixa superior de 6 por 1 quadradinhos e haste central de 2 por 3 quadradinhos. Legenda: Cada quadradinho tem área de 1 m² (lado = 1 m).",
+        "colunas": 8,
+        "linhas": 6,
+        "escalaTexto": "Cada quadradinho tem área de 1 m² (lado = 1 m)",
+        "poligonos": [
+          {
+            "vertices": [[1, 1], [7, 1], [7, 2], [5, 2], [5, 5], [3, 5], [3, 2], [1, 2]],
+            "cor": "secundaria"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantos metros quadrados de cerâmica serão necessários para cobrir todo esse painel?",
+      "resolucaoComentada": "A faixa horizontal superior tem 6 quadradinhos (6 × 1) e a haste vertical central tem 6 quadradinhos (2 × 3). Somando as duas partes: 6 + 6 = 12 quadradinhos, ou seja, 12 m².",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 210,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Subcontagem de quadradinhos",
+          "diagnosticoPedagogico": "Faltaram 2 quadradinhos na sua contagem. A parte de cima tem 6 quadradinhos e a haste abaixo tem 3 fileiras de 2 (6 quadradinhos), somando 12 m².",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "B",
+          "texto": "20 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre perímetro e área",
+          "diagnosticoPedagogico": "20 é o perímetro (contorno) da figura. Para revestir a superfície com cerâmica, contamos os quadradinhos internos (área).",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "C",
+          "texto": "24 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Uso do retângulo envolvente",
+          "diagnosticoPedagogico": "Você multiplicou a largura máxima (6) pela altura máxima (4), contando também os 12 quadradinhos brancos ao lado da haste.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "D",
+          "texto": "12 m²",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D12-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Figura em malha quadriculada",
+      "suporteMarkdown": "Na aula de Artes, Rafael recortou duas peças retangulares de cartolina (**1** e **2**), representadas na malha quadriculada abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 11 colunas por 5 linhas contendo dois retângulos: a peça 1 (azul) mede 4 por 3 quadradinhos e a peça 2 (amarela) mede 4 por 2 quadradinhos. Legenda: Cada quadradinho tem área de 1 cm² (lado = 1 cm).",
+        "colunas": 11,
+        "linhas": 5,
+        "escalaTexto": "Cada quadradinho tem área de 1 cm² (lado = 1 cm)",
+        "poligonos": [
+          {
+            "vertices": [[1, 1], [5, 1], [5, 4], [1, 4]],
+            "cor": "primaria",
+            "rotulo": "1"
+          },
+          {
+            "vertices": [[6, 1], [10, 1], [10, 3], [6, 3]],
+            "cor": "destaque",
+            "rotulo": "2"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a **área total** ocupada pelas duas peças juntas?",
+      "resolucaoComentada": "A peça 1 tem 4 × 3 = 12 quadradinhos (12 cm²) e a peça 2 tem 4 × 2 = 8 quadradinhos (8 cm²). Somando as áreas das duas peças: 12 + 8 = 20 cm².",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 218,
+      "aParam": 1.18,
+      "cParam": 0.24,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "20 cm²",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "12 cm²",
+          "ehGabarito": false,
+          "categoriaErro": "Cálculo de apenas uma das figuras",
+          "diagnosticoPedagogico": "12 cm² é apenas a área da peça 1. O enunciado pede a área das duas peças juntas (12 + 8 = 20 cm²).",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "C",
+          "texto": "26 cm²",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre perímetro e área",
+          "diagnosticoPedagogico": "Você somou os perímetros das duas figuras (14 + 12 = 26) em vez de somar a quantidade de quadradinhos internos (áreas).",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "D",
+          "texto": "13 cm²",
+          "ehGabarito": false,
+          "categoriaErro": "Adição de dimensões no lugar da multiplicação",
+          "diagnosticoPedagogico": "Você somou largura e altura de cada peça (4 + 3 + 4 + 2 = 13). Para encontrar a área de cada retângulo, multiplicamos suas medidas.",
+          "habilidadeRevisarCodigo": "D12"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D12-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Figura em malha quadriculada",
+      "suporteMarkdown": "A figura laranja desenhada na malha quadriculada abaixo representa o molde de uma pipa em formato de losango.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 8 colunas por 8 linhas contendo um losango laranja com vértices nos pontos (4,1), (7,4), (4,7) e (1,4), com diagonais de 6 quadradinhos cada. Legenda: Cada quadradinho tem área de 1 cm² (lado = 1 cm).",
+        "colunas": 8,
+        "linhas": 8,
+        "escalaTexto": "Cada quadradinho tem área de 1 cm² (lado = 1 cm)",
+        "poligonos": [
+          {
+            "vertices": [[4, 1], [7, 4], [4, 7], [1, 4]],
+            "cor": "secundaria"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a **área**, em centímetros quadrados, dessa pipa?",
+      "resolucaoComentada": "No interior da pipa há 12 quadradinhos inteiros (2 + 4 + 4 + 2 nas faixas horizontais) e 12 meios-quadradinhos ao longo das quatro bordas inclinadas (3 em cada borda). Como 12 meios-quadradinhos formam 6 inteiros, a área total é 12 + 6 = 18 cm².",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 228,
+      "aParam": 1.25,
+      "cParam": 0.23,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "12 cm²",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração dos meios-quadradinhos",
+          "diagnosticoPedagogico": "Você contou apenas os 12 quadradinhos inteiros do centro e esqueceu de juntar os 12 meios-quadradinhos das bordas inclinadas (mais 6 cm²).",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "B",
+          "texto": "24 cm²",
+          "ehGabarito": false,
+          "categoriaErro": "Contagem de meios-quadradinhos como inteiros",
+          "diagnosticoPedagogico": "Você somou os 12 inteiros com os 12 meios como se cada metade valesse 1 inteiro (12 + 12 = 24). Cada 2 metades formam apenas 1 cm².",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "C",
+          "texto": "18 cm²",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "36 cm²",
+          "ehGabarito": false,
+          "categoriaErro": "Uso do quadrado envolvente sem dividir pela metade",
+          "diagnosticoPedagogico": "36 cm² é a área de todo o quadrado 6 × 6 que envolve a pipa, mas o losango ocupa exatamente a metade desse quadrado.",
+          "habilidadeRevisarCodigo": "D12"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D12-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Figura em malha quadriculada",
+      "suporteMarkdown": "No estacionamento de um supermercado, um pintor desenhou a seta de sinalização azul mostrada na malha quadriculada abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 9 colunas por 6 linhas com uma seta azul apontando para a direita: haste retangular de 4 por 2 quadradinhos e ponta triangular de base vertical 4 e comprimento 2 quadradinhos. Legenda: Cada quadradinho tem área de 1 m² (lado = 1 m).",
+        "colunas": 9,
+        "linhas": 6,
+        "escalaTexto": "Cada quadradinho tem área de 1 m² (lado = 1 m)",
+        "poligonos": [
+          {
+            "vertices": [[1, 2], [5, 2], [5, 1], [7, 3], [5, 5], [5, 4], [1, 4]],
+            "cor": "primaria"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a **área** pintada dessa seta de sinalização?",
+      "resolucaoComentada": "A haste retangular tem 4 × 2 = 8 quadradinhos inteiros. Na ponta triangular há mais 2 quadradinhos inteiros e 4 meios-quadradinhos (que juntos formam 2 inteiros), dando 4 quadradinhos na ponta. Logo, a área total da seta é 8 + 4 = 12 m².",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 236,
+      "aParam": 1.28,
+      "cParam": 0.22,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "10 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração dos meios-quadradinhos",
+          "diagnosticoPedagogico": "Você contou os 10 quadradinhos inteiros (8 na haste e 2 na ponta), mas deixou de somar os 4 meios-quadradinhos da ponta triangular (+ 2 m²).",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "B",
+          "texto": "12 m²",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "14 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Contagem de meios-quadradinhos como inteiros",
+          "diagnosticoPedagogico": "Você contou cada um dos 4 meios-quadradinhos da ponta como 1 inteiro (10 + 4 = 14). Juntando de dois em dois, eles formam 2 m².",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "D",
+          "texto": "16 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Cálculo da ponta como retângulo inteiro",
+          "diagnosticoPedagogico": "Você considerou a ponta da seta como um retângulo completo de 2 × 4 = 8 m² (8 + 8 = 16), mas a ponta triangular ocupa apenas metade dessa região (4 m²).",
+          "habilidadeRevisarCodigo": "D12"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D12-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Figura em malha quadriculada",
+      "suporteMarkdown": "A figura amarela desenhada na malha quadriculada abaixo representa um adesivo em formato de paralelogramo que será colado na capa de um caderno.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 10 colunas por 5 linhas contendo um paralelogramo amarelo de base 5 quadradinhos e altura 3 quadradinhos, inclinado para a direita. Legenda: Cada quadradinho tem área de 1 cm² (lado = 1 cm).",
+        "colunas": 10,
+        "linhas": 5,
+        "escalaTexto": "Cada quadradinho tem área de 1 cm² (lado = 1 cm)",
+        "poligonos": [
+          {
+            "vertices": [[4, 1], [9, 1], [6, 4], [1, 4]],
+            "cor": "destaque"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a **área** desse adesivo?",
+      "resolucaoComentada": "Contando linha por linha na malha, cada uma das 3 faixas horizontais possui 4 quadradinhos inteiros e 2 meios-quadradinhos (4 + 1 = 5 cm² por faixa). Portanto, são 12 inteiros + 6 meios = 12 + 3 = 15 cm² (ou movendo a ponta triangular da esquerda para a direita, forma-se um retângulo 5 × 3 = 15 cm²).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 244,
+      "aParam": 1.3,
+      "cParam": 0.21,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "12 cm²",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração dos meios-quadradinhos",
+          "diagnosticoPedagogico": "Você contou apenas os 12 quadradinhos inteiros e esqueceu dos 6 meios-quadradinhos das bordas inclinadas, que juntos formam mais 3 cm².",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "B",
+          "texto": "18 cm²",
+          "ehGabarito": false,
+          "categoriaErro": "Contagem de meios-quadradinhos como inteiros",
+          "diagnosticoPedagogico": "Você contou cada um dos 6 meios-quadradinhos como se fosse 1 inteiro (12 + 6 = 18). Cada par de metades forma 1 quadradinho completo.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "C",
+          "texto": "24 cm²",
+          "ehGabarito": false,
+          "categoriaErro": "Uso do retângulo envolvente",
+          "diagnosticoPedagogico": "Você multiplicou toda a largura ocupada horizontalmente (8) pela altura (3), incluindo os dois triângulos brancos fora do adesivo.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "D",
+          "texto": "15 cm²",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D12-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Figura em malha quadriculada",
+      "suporteMarkdown": "Observe os três desenhos de canteiros (**I**, **II** e **III**) representados na malha quadriculada abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 15 colunas por 6 linhas com três figuras: figura I (retângulo azul 2 por 4), figura II (quadrado laranja 3 por 3) e figura III (trapézio amarelo de base superior 2, base inferior 6 e altura 2). Legenda: Cada quadradinho tem área de 1 m² (lado = 1 m).",
+        "colunas": 15,
+        "linhas": 6,
+        "escalaTexto": "Cada quadradinho tem área de 1 m² (lado = 1 m)",
+        "poligonos": [
+          {
+            "vertices": [[1, 1], [3, 1], [3, 5], [1, 5]],
+            "cor": "primaria",
+            "rotulo": "I"
+          },
+          {
+            "vertices": [[4, 1], [7, 1], [7, 4], [4, 4]],
+            "cor": "secundaria",
+            "rotulo": "II"
+          },
+          {
+            "vertices": [[10, 2], [12, 2], [14, 4], [8, 4]],
+            "cor": "destaque",
+            "rotulo": "III"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Sobre as **áreas** dessas três figuras, qual afirmação é verdadeira?",
+      "resolucaoComentada": "A figura I é um retângulo 2 × 4, logo tem área de 8 m². A figura II é um quadrado 3 × 3, logo tem área de 9 m². A figura III tem 6 quadradinhos inteiros e 4 meios-quadradinhos (que formam 2 inteiros), totalizando 6 + 2 = 8 m². Portanto, as figuras I e III têm a mesma área, igual a 8 m².",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 252,
+      "aParam": 1.32,
+      "cParam": 0.21,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "As figuras I e III têm a mesma área, igual a 8 m².",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "As figuras I e II têm a mesma área, pois ambas têm perímetro de 12 m.",
+          "ehGabarito": false,
+          "categoriaErro": "Associação indevida entre mesmo perímetro e mesma área",
+          "diagnosticoPedagogico": "Mesmo tendo perímetro igual a 12 m, o retângulo I ocupa 8 quadradinhos (8 m²) e o quadrado II ocupa 9 quadradinhos (9 m²).",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "C",
+          "texto": "A figura III tem a maior área de todas, pois sua base mede 6 m.",
+          "ehGabarito": false,
+          "categoriaErro": "Avaliação da área por apenas uma dimensão",
+          "diagnosticoPedagogico": "A figura III é mais larga na base, mas tem altura pequena (2 m) e lados inclinados: sua área é 8 m², menor que a da figura II (9 m²).",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "D",
+          "texto": "A figura III tem área de 6 m², menor que as áreas das figuras I e II.",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração dos meios-quadradinhos",
+          "diagnosticoPedagogico": "Você contou apenas os 6 quadradinhos inteiros da figura III e esqueceu os 4 meios-quadradinhos das rampas laterais (+ 2 m² = 8 m²).",
+          "habilidadeRevisarCodigo": "D12"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D12-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Planta em malha quadriculada",
+      "suporteMarkdown": "A planta baixa de uma cozinha em formato de **L** foi desenhada na malha quadriculada abaixo. Observe com atenção a medida do lado de cada quadradinho.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 8 colunas por 6 linhas contendo uma figura azul em formato de L com parte esquerda de 3 por 4 quadradinhos e parte direita inferior de 3 por 2 quadradinhos. Legenda: Lado de cada quadradinho = 2 m.",
+        "colunas": 8,
+        "linhas": 6,
+        "escalaTexto": "Lado de cada quadradinho = 2 m",
+        "poligonos": [
+          {
+            "vertices": [[1, 1], [4, 1], [4, 3], [7, 3], [7, 5], [1, 5]],
+            "cor": "primaria"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a **área real** dessa cozinha, em metros quadrados?",
+      "resolucaoComentada": "Contando os quadradinhos da figura: 3 × 4 = 12 na parte esquerda mais 3 × 2 = 6 na parte direita inferior, totalizando 18 quadradinhos. Como o lado de cada quadradinho mede 2 m, a área de cada quadradinho é 2 m × 2 m = 4 m². Assim, a área real é 18 × 4 = 72 m².",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 260,
+      "aParam": 1.34,
+      "cParam": 0.21,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "18 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração da escala da malha",
+          "diagnosticoPedagogico": "Você contou corretamente os 18 quadradinhos internos, mas esqueceu que cada quadradinho tem lado de 2 m (área de 4 m²).",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "B",
+          "texto": "72 m²",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "36 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Multiplicação pela escala linear em vez da escala de área",
+          "diagnosticoPedagogico": "Você multiplicou os 18 quadradinhos pelo lado (2 m), mas cada quadradinho de 2 m × 2 m equivale a 4 m². O correto é 18 × 4 = 72 m².",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "D",
+          "texto": "40 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre perímetro e área",
+          "diagnosticoPedagogico": "Você calculou o perímetro real da cozinha (20 lados × 2 m = 40 m) no lugar da área interna.",
+          "habilidadeRevisarCodigo": "D12"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D12-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Planta em malha quadriculada",
+      "suporteMarkdown": "A malha quadriculada abaixo mostra a planta de um terreno em formato de trapézio retângulo. Cada lado de quadradinho corresponde a **3 metros** na medida real.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 8 colunas por 6 linhas com um trapézio retângulo laranja de base superior 2 quadradinhos, base inferior 6 quadradinhos e altura 4 quadradinhos. Legenda: Lado de cada quadradinho = 3 m.",
+        "colunas": 8,
+        "linhas": 6,
+        "escalaTexto": "Lado de cada quadradinho = 3 m",
+        "poligonos": [
+          {
+            "vertices": [[1, 1], [3, 1], [7, 5], [1, 5]],
+            "cor": "secundaria"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a **área real** desse terreno, em metros quadrados?",
+      "resolucaoComentada": "Na malha, o trapézio tem 14 quadradinhos inteiros (8 no retângulo esquerdo 2 × 4 e 6 no triângulo direito) mais 4 meios-quadradinhos na diagonal (= 2 inteiros), totalizando 16 quadradinhos. Como cada lado mede 3 m, cada quadradinho vale 3 m × 3 m = 9 m². Logo, a área real é 16 × 9 = 144 m².",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 270,
+      "aParam": 1.38,
+      "cParam": 0.2,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "48 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Multiplicação pela escala linear em vez da escala de área",
+          "diagnosticoPedagogico": "Você encontrou corretamente os 16 quadradinhos, mas multiplicou pelo lado (3 m) em vez da área de cada quadradinho (3 × 3 = 9 m²).",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "B",
+          "texto": "126 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração dos meios-quadradinhos com escala",
+          "diagnosticoPedagogico": "Você aplicou bem a escala de 9 m² por quadradinho, mas contou apenas os 14 inteiros (14 × 9 = 126), esquecendo os 4 meios-quadradinhos da diagonal (+ 2 × 9 = 18 m²).",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "C",
+          "texto": "144 m²",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "162 m²",
+          "ehGabarito": false,
+          "categoriaErro": "Contagem de meios-quadradinhos como inteiros com escala",
+          "diagnosticoPedagogico": "Você contou cada um dos 4 meios-quadradinhos como 1 inteiro (18 × 9 = 162). Lembre-se de que 4 metades formam apenas 2 quadradinhos completos.",
+          "habilidadeRevisarCodigo": "D12"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-MT5-D12-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "MATEMATICA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Planta em malha quadriculada",
+      "suporteMarkdown": "A planta abaixo mostra o piso de um salão comunitário com os dois cantos superiores chanfrados. O salão será revestido com placas de piso vendidas em caixas que cobrem exatamente **8 m²** cada uma.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "MALHA_QUADRICULADA",
+        "descricaoAlt": "Malha quadriculada de 9 colunas por 6 linhas contendo um polígono azul de largura 7 quadradinhos na base inferior, altura total 4 quadradinhos e os dois cantos superiores cortados em diagonal de 2 por 2 quadradinhos, deixando o topo com 3 quadradinhos. Legenda: Lado de cada quadradinho = 2 m.",
+        "colunas": 9,
+        "linhas": 6,
+        "escalaTexto": "Lado de cada quadradinho = 2 m",
+        "poligonos": [
+          {
+            "vertices": [[3, 1], [6, 1], [8, 3], [8, 5], [1, 5], [1, 3]],
+            "cor": "primaria"
+          }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Quantas **caixas de piso** serão necessárias para revestir toda a área desse salão?",
+      "resolucaoComentada": "Na malha, a figura ocupa 22 quadradinhos inteiros e 4 meios-quadradinhos nos dois cantos inclinados (= 2 inteiros), totalizando 24 quadradinhos (também podemos calcular pelo retângulo 7 × 4 = 28 menos 2 quadradinhos de cada canto recortado = 24). Como cada lado mede 2 m, cada quadradinho vale 2 m × 2 m = 4 m², logo a área real é 24 × 4 = 96 m². Dividindo pela cobertura de cada caixa: 96 ÷ 8 = 12 caixas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 280,
+      "aParam": 1.4,
+      "cParam": 0.2,
+      "habilidades": [{ "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true }],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3 caixas",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração da escala da malha",
+          "diagnosticoPedagogico": "Você dividiu os 24 quadradinhos diretamente por 8 (24 ÷ 8 = 3), esquecendo que cada quadradinho de 2 m × 2 m equivale a 4 m² reais.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "B",
+          "texto": "6 caixas",
+          "ehGabarito": false,
+          "categoriaErro": "Multiplicação pela escala linear em vez da escala de área",
+          "diagnosticoPedagogico": "Você multiplicou os 24 quadradinhos por 2 (obtendo 48 m²) e dividiu por 8. Como o lado mede 2 m, cada quadradinho vale 4 m² (24 × 4 = 96 m²).",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "C",
+          "texto": "14 caixas",
+          "ehGabarito": false,
+          "categoriaErro": "Uso do retângulo envolvente sem descontar os recortes",
+          "diagnosticoPedagogico": "Você usou a área do retângulo inteiro 7 × 4 (28 × 4 = 112 m²; 112 ÷ 8 = 14), esquecendo de descontar os dois cantos triangulares cortados no topo.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "D",
+          "texto": "12 caixas",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    }
+  ]
+}

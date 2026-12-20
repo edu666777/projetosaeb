@@ -1,0 +1,1776 @@
+{
+  "versaoContrato": "1.0",
+  "itens": [
+    {
+      "codigoExterno": "SAEB-LP5-D15-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Verbete informativo e poema curto",
+      "suporteMarkdown": "**Texto 1**\nO jacaré-do-pantanal é um réptil que vive em rios, lagoas e áreas alagadas. Durante o dia, costuma tomar sol nas margens para aquecer o corpo. À noite, sai para caçar peixes e pequenos animais.\n\n**Texto 2**\nDe boca parada na beira do rio,\nespera o solzinho chegar sem ter frio.\nDe noite desliza na água bem calma,\nnadando ligeiro com jeito de palma.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "O que os Textos 1 e 2 têm em comum?",
+      "resolucaoComentada": "Tanto o verbete informativo (Texto 1) quanto o poema (Texto 2) falam sobre os hábitos do jacaré: tomar sol à beira do rio durante o dia e nadar/caçar à noite.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 190,
+      "aParam": 1.12,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Ambos descrevem os hábitos do jacaré durante o dia e a noite.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "Ambos explicam como proteger os rios contra a poluição urbana.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação temática",
+          "diagnosticoPedagogico": "Nenhum dos dois textos trata de poluição urbana; o assunto em comum é o comportamento do jacaré no ambiente onde vive.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "C",
+          "texto": "Ambos usam versos rimados para ensinar sobre animais do mar.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de gênero e detalhe",
+          "diagnosticoPedagogico": "Apenas o Texto 2 tem versos e rimas, e o jacaré citado vive em rios e lagoas, não no mar.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "D",
+          "texto": "Ambos foram escritos como notícia sobre um passeio ao Pantanal.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de gênero textual",
+          "diagnosticoPedagogico": "O Texto 1 é um verbete informativo e o Texto 2 é um poema; nenhum dos dois relata um passeio.",
+          "habilidadeRevisarCodigo": "D15"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D15-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Notícia escolar e bilhete",
+      "suporteMarkdown": "**Texto 1 — Chuva forte anima região**\nApós quatro meses sem chover, a cidade de Serra Branca registrou uma chuva constante na manhã de terça-feira. As ruas ficaram molhadas e os agricultores comemoraram o alívio para as plantações de milho e feijão.\n\n**Texto 2**\nOi, vó!\nAqui no sítio começou a chover cedinho! A gente correu pra fechar as janelas, mas o cheiro de terra molhada tá bom demais. O vô disse que agora o milho vai crescer forte. Um beijo!\nCaio",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Ao comparar o Texto 1 e o Texto 2, percebe-se que:",
+      "resolucaoComentada": "Os dois textos falam da chegada da chuva e dos seus benefícios para o milho, mas o Texto 1 usa linguagem formal de notícia para informar o público, enquanto o Texto 2 é um bilhete informal e afetivo de um neto para a avó.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 198,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o Texto 1 conta uma história inventada e o Texto 2 apresenta dados.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de gênero textual",
+          "diagnosticoPedagogico": "O Texto 1 é uma notícia que relata um fato real com tom objetivo, e o Texto 2 é um bilhete pessoal sobre a mesma chuva.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "B",
+          "texto": "os dois falam da chuva, mas o segundo usa linguagem mais informal.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "apenas o Texto 2 menciona que a chuva ajuda a plantação de milho.",
+          "ehGabarito": false,
+          "categoriaErro": "Restrição incorreta a um texto",
+          "diagnosticoPedagogico": "Releia o Texto 1: ele também diz que os agricultores comemoraram o alívio para as plantações de milho e feijão.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "D",
+          "texto": "os dois textos se contradizem sobre a chuva ter chegado de manhã.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre diferença de gênero e contradição",
+          "diagnosticoPedagogico": "Não há contradição: o Texto 1 cita 'manhã de terça-feira' e o Texto 2 diz 'cedinho'.",
+          "habilidadeRevisarCodigo": "D15"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D15-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Instrução escrita e cartaz de campanha",
+      "suporteMarkdown": "**Texto 1 — Pequenas atitudes em casa**\nFeche a torneira enquanto escova os dentes e tome banhos mais rápidos. Ao lavar a calçada, prefira usar a vassoura em vez da mangueira. Com esses hábitos simples, a família reduz o gasto de água todos os meses.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Texto 2: cartaz de campanha com o título Cada Gota Conta e três lembretes curtos sobre economizar água.",
+        "selo": "TEXTO 2 — CAMPANHA",
+        "titulo": "Cada Gota Conta!",
+        "subtitulo": "Economize água hoje para não faltar amanhã.",
+        "destaques": [
+          "Escovou? Feche a torneira!",
+          "Calçada limpa? Use a vassoura!",
+          "Banho rápido ajuda o planeta!"
+        ],
+        "rodape": "Comissão de Meio Ambiente da Escola"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Em relação ao Texto 1, o cartaz (Texto 2) apresenta o mesmo tema, mas se diferencia por:",
+      "resolucaoComentada": "Ambos os textos orientam sobre economia de água (fechar a torneira, usar vassoura e banho rápido). A diferença está na forma: o Texto 2 (cartaz) usa frases bem curtas, chamativas e em destaque para chamar a atenção rapidamente.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 205,
+      "aParam": 1.18,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ensinar como consertar vazamentos dentro das paredes da casa.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação temática",
+          "diagnosticoPedagogico": "O cartaz não fala sobre conserto de encanamento; ele reforça hábitos simples de economia de água.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "B",
+          "texto": "defender que lavar a calçada com mangueira gasta menos água.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de informação do texto",
+          "diagnosticoPedagogico": "Tanto o Texto 1 quanto o Texto 2 recomendam usar a vassoura em vez da mangueira para economizar.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "C",
+          "texto": "usar frases curtas e chamativas para convencer o leitor rápido.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "narrar um episódio divertido que aconteceu no banheiro da escola.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de gênero textual",
+          "diagnosticoPedagogico": "O Texto 2 é um cartaz de campanha com dicas diretas, não uma história narrativa.",
+          "habilidadeRevisarCodigo": "D15"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D15-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Curiosidade científica e fábula curta",
+      "suporteMarkdown": "**Texto 1**\nAntes de se tornar borboleta, o inseto passa por uma transformação chamada metamorfose. Primeiro é ovo, depois lagarta, forma um casulo e, por fim, surge com asas coloridas que ajudam a carregar pólen de uma flor para outra.\n\n**Texto 2**\nA pequena lagarta olhava para cima e suspirava: \"Como queria voar até a copa da mangueira!\". Um besouro riu e duvidou. Mas, dias depois, ela descansou em seu casulo e acordou com asas douradas. Voou alto e cumprimentou o amigo surpreso. *Moral: a paciência traz grandes mudanças.*",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a principal diferença entre a finalidade do Texto 1 e a do Texto 2?",
+      "resolucaoComentada": "O Texto 1 é uma curiosidade científica que explica as fases reais da metamorfose da borboleta. O Texto 2 é uma fábula que usa a transformação da lagarta em borboleta para transmitir uma lição de moral (paciência).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 220,
+      "aParam": 1.22,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Texto 1 ensina a cuidar de mangueiras e o Texto 2 vende casulos.",
+          "ehGabarito": false,
+          "categoriaErro": "Foco em detalhe irrelevante",
+          "diagnosticoPedagogico": "A mangueira aparece apenas como cenário no Texto 2, e nenhum texto tem intenção comercial.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "B",
+          "texto": "O Texto 1 usa animais falantes e o Texto 2 lista datas históricas.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de características dos gêneros",
+          "diagnosticoPedagogico": "Quem tem animais falantes é a fábula (Texto 2); o Texto 1 explica cientificamente a metamorfose.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "C",
+          "texto": "Ambos têm como única finalidade explicar como nasce o pólen.",
+          "ehGabarito": false,
+          "categoriaErro": "Restrição incorreta a um detalhe",
+          "diagnosticoPedagogico": "O pólen é citado de passagem no Texto 1; o foco dos dois textos está na transformação da lagarta em borboleta.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "D",
+          "texto": "O Texto 1 informa sobre um fenômeno e o Texto 2 ensina uma moral.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D15-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Aviso escolar e crônica breve",
+      "suporteMarkdown": "**Texto 1 — Aviso**\nA Festa Junina da Escola Sol Nascente acontecerá no sábado, dia 20 de junho, das 15h às 19h, na quadra coberta. Haverá quadrilha do 5º ano, barracas de jogos e comidas típicas. A entrada é gratuita para toda a família.\n\n**Texto 2**\nSábado de junho na escola tem cheiro de bolo de fubá saindo do forno e risada de gente correndo de chapéu de palha. Eu bem que tentei ficar sério na quadrilha, mas bastou o professor gritar \"Olha a chuva!\" para todo mundo rir e perder o passo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Sobre a forma de tratar a festa junina nos dois textos, é correto afirmar que:",
+      "resolucaoComentada": "O Texto 1 traz informações objetivas (data, horário, local, entrada) para convidar e organizar os leitores. O Texto 2 é uma crônica que narra sensações, cheiros e lembranças bem-humoradas vividas na festa.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 228,
+      "aParam": 1.24,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o primeiro dá dados práticos e o segundo conta lembranças da festa.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "o primeiro proíbe a entrada de famílias e o segundo cancela a dança.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura equivocada dos fatos",
+          "diagnosticoPedagogico": "O Texto 1 diz que a entrada é gratuita para toda a família, e o Texto 2 mostra a quadrilha acontecendo com diversão.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "C",
+          "texto": "ambos trazem o horário de início e o preço dos ingressos da quadrilha.",
+          "ehGabarito": false,
+          "categoriaErro": "Atribuição de característica de um texto ao outro",
+          "diagnosticoPedagogico": "Apenas o Texto 1 informa horário, e a entrada é gratuita — nenhum texto cobra ingressos.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "D",
+          "texto": "o Texto 2 é uma receita de bolo de fubá usada pela escola no sábado.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de gênero textual",
+          "diagnosticoPedagogico": "O bolo de fubá é citado apenas pelo cheiro agradável da festa; não há ingredientes nem modo de preparo.",
+          "habilidadeRevisarCodigo": "D15"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D15-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Verbete de enciclopédia infantil e poema curto",
+      "suporteMarkdown": "**Texto 1**\nO tucano é uma ave típica das florestas da América do Sul. Apesar de parecer pesado, seu bico grande e colorido é muito leve por dentro. Ele usa esse bico para alcançar frutas altas nos galhos finos.\n\n**Texto 2**\nNo alto da árvore verde,\ncom bico cor de laranja,\no tucano pesca frutas\ncomo quem canta e arranja\num jeito leve de ser.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual informação sobre o tucano aparece nos dois textos?",
+      "resolucaoComentada": "Tanto o verbete (Texto 1) quanto o poema (Texto 2) destacam que o tucano usa o bico para pegar frutas no alto das árvores e associam o bico/ave à leveza.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 208,
+      "aParam": 1.14,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O nome de todos os países da América do Sul onde a ave vive.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base nos textos",
+          "diagnosticoPedagogico": "Nenhum dos textos lista nomes de países; o Texto 1 menciona apenas 'América do Sul' de forma geral.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "B",
+          "texto": "O fato de o tucano pegar frutas no alto usando seu bico leve.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "O peso exato do bico do tucano medido em balanças de laboratório.",
+          "ehGabarito": false,
+          "categoriaErro": "Invenção de dado numérico",
+          "diagnosticoPedagogico": "Os textos dizem que o bico é leve, mas não apresentam nenhum número ou medida de peso.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "D",
+          "texto": "A cor exata das penas das asas quando o pássaro voa à noite.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de detalhe",
+          "diagnosticoPedagogico": "Nenhum texto cita voo noturno nem detalha a cor das penas das asas; ambos falam do bico e das frutas.",
+          "habilidadeRevisarCodigo": "D15"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D15-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Notícia comunitária e convite de mural",
+      "suporteMarkdown": "**Texto 1**\nA biblioteca do bairro Vila Verde foi reaberta na segunda-feira depois de ganhar prateleiras novas e mais de trezentos livros infantis. Segundo a coordenadora, o espaço já recebeu cerca de noventa estudantes na primeira semana.\n\n**Texto 2**\nEi, leitor! Já conhece a nova cara da nossa biblioteca? Venha escolher sua próxima aventura! Temos histórias de mistério, quadrinhos e ficção esperando por você de segunda a sexta, das 9h às 17h.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Comparando os dois textos, conclui-se que o Texto 2 foi escrito principalmente para:",
+      "resolucaoComentada": "Enquanto o Texto 1 noticia a reabertura e informa dados (300 livros, 90 estudantes), o Texto 2 fala diretamente com o leitor ('Ei, leitor!', 'Venha escolher') para convidá-lo a visitar a biblioteca.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 215,
+      "aParam": 1.16,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "informar quantos estudantes visitaram a biblioteca na segunda-feira.",
+          "ehGabarito": false,
+          "categoriaErro": "Atribuição de informação do Texto 1 ao Texto 2",
+          "diagnosticoPedagogico": "O número de estudantes aparece apenas na notícia (Texto 1), não no convite (Texto 2).",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "B",
+          "texto": "criticar a escolha dos livros novos comprados pela coordenadora.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação distorcida do tom",
+          "diagnosticoPedagogico": "O Texto 2 tem tom animado e positivo, chamando os livros de 'próxima aventura', sem nenhuma crítica.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "C",
+          "texto": "convidar os leitores a conhecer o espaço e escolher um livro.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "avisar que a biblioteca permanecerá fechada durante toda a semana.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura contrária ao texto",
+          "diagnosticoPedagogico": "O Texto 2 informa claramente o funcionamento de segunda a sexta, das 9h às 17h.",
+          "habilidadeRevisarCodigo": "D15"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D15-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Instrução de plantio e relato de diário",
+      "suporteMarkdown": "**Texto 1 — Como plantar cebolinha em vaso**\n1. Coloque pedrinhas no fundo do vaso para a água escorrer.\n2. Complete com terra fofa e misture um pouco de adubo.\n3. Plante as mudas e deixe o vaso em local com sol.\n4. Regue sem encharcar sempre que a terra estiver seca.\n\n**Texto 2 — Diário da turma (14/05)**\nHoje foi dia de horta! Eu e a Marina enchemos o vasinho de terra, colocamos as pedrinhas no fundo e rimos porque sujei meu tênis inteiro de barro. Agora a nossa cebolinha mora perto da janela ensolarada da sala.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "O que diferencia o modo como o Texto 1 e o Texto 2 apresentam o plantio da cebolinha?",
+      "resolucaoComentada": "O Texto 1 é um texto instrucional em passos numerados com verbos no imperativo ('Coloque', 'Complete', 'Plante', 'Regue') para ensinar a plantar. O Texto 2 é um relato pessoal em diário contando a experiência vivida com a colega.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 232,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Texto 1 conta uma história engraçada e o Texto 2 ensina a plantar.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão dos papéis dos textos",
+          "diagnosticoPedagogico": "É o inverso: o Texto 1 dá instruções passo a passo, e o Texto 2 conta o dia divertido em que a turma plantou.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "B",
+          "texto": "O Texto 2 mostra que a cebolinha não precisa de luz solar nenhuma.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura equivocada de informação",
+          "diagnosticoPedagogico": "O Texto 2 diz que o vaso ficou 'perto da janela ensolarada da sala', concordando com a dica de deixar ao sol.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "C",
+          "texto": "Ambos são listas numeradas criadas para vender vasos de barro.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de forma e finalidade",
+          "diagnosticoPedagogico": "Somente o Texto 1 tem lista numerada, e nenhum dos dois tem objetivo de venda.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "D",
+          "texto": "O Texto 1 ensina passo a passo e o Texto 2 relata uma experiência.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D15-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Reportagem infantil e carta de leitora",
+      "suporteMarkdown": "**Texto 1**\nDurante o verão, biólogos sinalizam ninhos de tartarugas marinhas em praias do litoral brasileiro. Quando os filhotes nascem, costumam seguir a claridade da Lua sobre o mar. Por isso, luzes fortes perto da areia podem confundir o caminho dos pequenos animais.\n\n**Texto 2**\nQuerido jornal,\nLi a matéria sobre as tartaruguinhas e fiquei muito tocada. Nas férias, minha família vai para a praia e já combinamos de não deixar lixo na areia e de apagar as lanternas perto dos ninhos. Cuidar do mar é tarefa de todos!\nUm abraço, Beatriz (10 anos).",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Ao ler os dois textos em conjunto, entende-se que o Texto 2:",
+      "resolucaoComentada": "O Texto 2 é uma carta de leitora escrita em reação direta à reportagem (Texto 1), expressando emoção e o compromisso pessoal de apagar as lanternas perto dos ninhos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 240,
+      "aParam": 1.28,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "reage ao Texto 1 expressando opinião e um compromisso pessoal.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "corrige um erro científico cometido pelos biólogos no Texto 1.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre complemento e contradição",
+          "diagnosticoPedagogico": "Beatriz não corrige os biólogos; ela concorda com o cuidado indicado e promete apagar as lanternas.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "C",
+          "texto": "apresenta uma nova pesquisa sobre a distância entre a Terra e a Lua.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base textual",
+          "diagnosticoPedagogico": "O Texto 2 nem sequer menciona a Lua; ele comenta atitudes de cuidado na praia.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "D",
+          "texto": "usa linguagem técnica para ensinar a construir cercas nos ninhos.",
+          "ehGabarito": false,
+          "categoriaErro": "Inadequação de registro linguístico",
+          "diagnosticoPedagogico": "A carta de Beatriz usa linguagem próxima e afetiva ('querido jornal', 'tartaruguinhas'), sem tom técnico.",
+          "habilidadeRevisarCodigo": "D15"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D15-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Guia de regras e crônica cotidiana",
+      "suporteMarkdown": "**Texto 1 — Regras para pedalar bem**\nUse capacete afivelado, verifique os freios antes de sair e respeite a faixa destinada aos ciclistas. Nunca pedale na contramão e dê sempre preferência ao pedestre.\n\n**Texto 2**\nAntes de girar o pedal, meu pai me faz o ritual de sempre: confere o freio, ajusta o capacete que deixa meu cabelo amassado e aponta para a ciclovia. Eu resmungo um pouquinho por causa do cabelo, mas no fundo adoro sentir o vento sabendo que estou seguro.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Que semelhança existe entre as ideias defendidas no Texto 1 e no Texto 2?",
+      "resolucaoComentada": "Os dois textos valorizam as mesmas medidas de segurança ao andar de bicicleta: usar capacete, verificar os freios e circular pela ciclovia/faixa própria.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 245,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Os dois acham que o capacete só serve para atrapalhar o penteado.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura literal isolada de detalhe humorístico",
+          "diagnosticoPedagogico": "No Texto 2 o cabelo amassado é uma brincadeira leve; o próprio narrador valoriza estar seguro.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "B",
+          "texto": "Os dois destacam que cuidados como freio e capacete trazem segurança.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "Os dois recomendam pedalar pela contramão quando há vento forte.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão de regra explícita",
+          "diagnosticoPedagogico": "O Texto 1 orienta claramente: 'Nunca pedale na contramão'.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "D",
+          "texto": "Os dois ensinam como trocar o pneu furado no meio do passeio.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação temática",
+          "diagnosticoPedagogico": "Nenhum dos textos fala sobre consertar pneu furado; ambos tratam de cuidados preventivos.",
+          "habilidadeRevisarCodigo": "D15"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D15-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Texto científico e narrativa imaginativa",
+      "suporteMarkdown": "**Texto 1**\nUm eclipse solar acontece quando a Lua se posiciona entre a Terra e o Sol, bloqueando parte ou toda a luz solar por alguns minutos. Esse fenômeno é observado com óculos especiais para proteger os olhos.\n\n**Texto 2**\nA Lua, curiosa como sempre, parou bem na frente do Sol só para brincar de esconde-esconde com a Terra. Por uns minutinhos o dia virou quase noite. Depois ela deu risada, andou para o lado e devolveu a claridade ao jardim.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Sobre a linguagem utilizada nos dois textos, pode-se afirmar que:",
+      "resolucaoComentada": "O Texto 1 usa linguagem científica e objetiva para explicar o alinhamento dos astros. O Texto 2 usa linguagem figurada/poética (personificação), atribuindo à Lua ações humanas como 'curiosa', 'brincar de esconde-esconde' e 'deu risada'.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 250,
+      "aParam": 1.28,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o Texto 1 faz uma piada sobre o Sol e o Texto 2 explica a órbita.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão das características linguísticas",
+          "diagnosticoPedagogico": "É o Texto 1 que explica cientificamente o eclipse; o Texto 2 brinca com a imagem da Lua jogando esconde-esconde.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "B",
+          "texto": "ambos alertam o leitor sobre o uso de óculos para observar o céu.",
+          "ehGabarito": false,
+          "categoriaErro": "Restrição incorreta a um texto",
+          "diagnosticoPedagogico": "A orientação sobre óculos especiais aparece somente no Texto 1.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "C",
+          "texto": "o Texto 1 é objetivo e o Texto 2 dá atitudes humanas à Lua.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "os dois usam termos técnicos difíceis para especialistas em física.",
+          "ehGabarito": false,
+          "categoriaErro": "Avaliação equivocada do registro",
+          "diagnosticoPedagogico": "Ambos são escritos de forma acessível ao público infantil, sendo o Texto 2 claramente lúdico e imaginativo.",
+          "habilidadeRevisarCodigo": "D15"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D15-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Anúncio e depoimento de entrevista",
+      "suporteMarkdown": "**Texto 1 — Feira de Troca de Livros**\nTraga até 3 livros infantis em bom estado e troque por títulos novos no pátio da associação do bairro. Dia 12 de setembro, das 10h às 14h. Participação gratuita!\n\n**Texto 2 — Entrevista com Helena (11 anos)**\n*Repórter:* O que você achou da feira de troca?\n*Helena:* Foi ótima! Trouxe duas histórias que eu já tinha lido várias vezes e voltei com três aventuras diferentes. O melhor é saber que outro leitor vai gostar dos meus livros antigos.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a diferença principal entre o Texto 1 e o Texto 2 sobre a feira de troca?",
+      "resolucaoComentada": "O Texto 1 é um anúncio feito antes do evento com regras práticas (limite de 3 livros, data, local, horário). O Texto 2 é a opinião de uma participante após viver a experiência na feira.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 255,
+      "aParam": 1.32,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Texto 1 cobra pela entrada e o Texto 2 diz que o evento é grátis.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura equivocada de informação explícita",
+          "diagnosticoPedagogico": "O Texto 1 afirma claramente: 'Participação gratuita!'.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "B",
+          "texto": "O Texto 2 informa a data e o endereço exato onde ocorrerá a troca.",
+          "ehGabarito": false,
+          "categoriaErro": "Atribuição incorreta de dado ao texto",
+          "diagnosticoPedagogico": "Data, horário e local aparecem somente no anúncio (Texto 1).",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "C",
+          "texto": "Ambos explicam como conservar páginas de livros antigos em casa.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação temática",
+          "diagnosticoPedagogico": "Nenhum dos textos dá dicas de conservação; o foco é divulgar a troca (Texto 1) e avaliá-la (Texto 2).",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "D",
+          "texto": "O Texto 1 divulga regras da feira e o Texto 2 relata uma opinião.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D15-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Texto expositivo e poema reflexivo",
+      "suporteMarkdown": "**Texto 1**\nO Cerrado abriga grande variedade de plantas e animais e funciona como caixa-d'água do Brasil, pois suas raízes profundas ajudam a manter as nascentes de importantes rios. Quando a vegetação nativa é retirada sem cuidado, o solo seca e a água diminui.\n\n**Texto 2**\nÁrvore torta de casca grossa,\nraiz que desce fundo no chão:\nsegura a chuva, guarda a nascente,\npulsa na terra qual coração.\nSe o mato cala, o rio encolhe\ne a sede avança pelo sertão.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nos dois textos, a ideia de que o Cerrado ajuda a proteger a água é apresentada:",
+      "resolucaoComentada": "Ambos relacionam as raízes profundas do Cerrado à manutenção das nascentes e rios. Porém, o Texto 1 explica isso com termos informativos ('caixa-d'água', 'vegetação nativa', 'solo seca'), enquanto o Texto 2 recorre a imagens poéticas ('pulsa na terra qual coração', 'o mato cala').",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 268,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "de forma explicativa no Texto 1 e por meio de imagens no Texto 2.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "como uma ideia falsa no Texto 1 e como um fato provado no Texto 2.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre gênero e veracidade",
+          "diagnosticoPedagogico": "Os dois textos concordam na mesma defesa: as plantas do Cerrado protegem as nascentes e os rios.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "C",
+          "texto": "com tabelas de quantidade de chuva nos dois textos apresentados.",
+          "ehGabarito": false,
+          "categoriaErro": "Invenção de elemento estrutural",
+          "diagnosticoPedagogico": "Não há nenhuma tabela ou dado numérico em nenhum dos dois textos.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "D",
+          "texto": "apenas no Texto 1, pois o Texto 2 fala somente sobre o sertão seco.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura parcial do poema",
+          "diagnosticoPedagogico": "O Texto 2 também destaca o papel da raiz que 'segura a chuva, guarda a nascente' e avisa que, sem ela, 'o rio encolhe'.",
+          "habilidadeRevisarCodigo": "D15"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D15-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Orientação veterinária e crônica afetiva",
+      "suporteMarkdown": "**Texto 1**\nCães idosos precisam de passeios mais curtos, camas macias para proteger as articulações e visitas regulares ao veterinário. A alimentação deve ser adaptada à idade, mantendo água fresca sempre disponível.\n\n**Texto 2**\nO Pipoca já não corre atrás da bola como antigamente, mas abana o rabo devagarzinho quando vê a guia. Agora a gente dá uma volta bem curta na praça, para ele cheirar cada árvore no tempo dele. Chegando em casa, ele se espicha no cobertor fofo e dorme feliz.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Que relação existe entre a orientação do Texto 1 e a cena descrita no Texto 2?",
+      "resolucaoComentada": "O Texto 2 mostra na prática duas recomendações feitas no Texto 1: passeios mais curtos (respeitando o ritmo do cachorro idoso) e um lugar macio para descansar (o cobertor fofo).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 274,
+      "aParam": 1.38,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D15", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O Texto 2 contraria o Texto 1 ao obrigar o cão a correr na praça.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura contrária à ação narrada",
+          "diagnosticoPedagogico": "No Texto 2, Pipoca já não corre; ele faz uma volta curta e no próprio tempo dele.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "B",
+          "texto": "O Texto 2 ilustra na prática cuidados recomendados pelo Texto 1.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "O Texto 1 foi escrito a partir da história médica do cão Pipoca.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base nos textos",
+          "diagnosticoPedagogico": "O Texto 1 é uma orientação geral sobre cães idosos e não cita o Pipoca nem qualquer caso particular.",
+          "habilidadeRevisarCodigo": "D15"
+        },
+        {
+          "letra": "D",
+          "texto": "Os dois textos afirmam que cães idosos devem ficar só dormindo.",
+          "ehGabarito": false,
+          "categoriaErro": "Generalização indevida",
+          "diagnosticoPedagogico": "Ambos mostram a importância de passeios curtos e suaves, e não apenas dormir o tempo todo.",
+          "habilidadeRevisarCodigo": "D15"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC1-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Postagem de rede social escolar",
+      "suporteMarkdown": "**@escola.horizonte** • *há 2h*\n\nA nossa Feira de Ciências começa amanhã! 🔬✨\nVenham conferir os projetos feitos pelo @quintoano_horizonte na quadra coberta, das 8h às 11h.\n\n#FeiraDeCiencias #AprenderFazendo\n\n❤️ 142 curtidas   💬 18 comentários",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nessa postagem, a marcação `@quintoano_horizonte` serve para:",
+      "resolucaoComentada": "Em redes sociais, o uso do símbolo `@` seguido de um nome de perfil menciona/marca a conta da turma responsável pelos projetos, permitindo que o leitor clique e acesse o perfil.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 172,
+      "aParam": 1.08,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "indicar o endereço de e-mail para enviar trabalhos em atraso.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre @menção e e-mail",
+          "diagnosticoPedagogico": "Um endereço de e-mail tem domínio como `.com` ou `.br`; ali `@quintoano_horizonte` marca o perfil da turma na rede social.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "B",
+          "texto": "mostrar a senha secreta necessária para entrar na quadra coberta.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base digital",
+          "diagnosticoPedagogico": "A postagem convida a comunidade abertamente; o `@` nunca serve para divulgar senha.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "C",
+          "texto": "mencionar o perfil da turma que preparou os projetos da feira.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "contar quantas pessoas curtiram a publicação nas últimas horas.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre elementos da interface",
+          "diagnosticoPedagogico": "Quem mostra o total de curtidas é o ícone de coração com o número `142`, não o `@`.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC1-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Card de campanha digital",
+      "suporteMarkdown": "*Card compartilhado no perfil @coletivo_verde_escola:*",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Card digital de campanha ambiental com orientações sobre descarte correto de pilhas usadas.",
+        "selo": "CAMPANHA DIGITAL",
+        "titulo": "Pilha no lixo comum? Não!",
+        "subtitulo": "Pilhas têm metais que poluem o solo e a água.",
+        "destaques": [
+          "Guarde as pilhas usadas em pote fechado",
+          "Leve ao ponto de coleta da escola",
+          "Compartilhe este card com a família!"
+        ],
+        "rodape": "@coletivo_verde_escola • #DescarteConsciente"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Por que o rodapé do card traz a frase \"Compartilhe este card com a família!\"?",
+      "resolucaoComentada": "Em campanhas digitais, pedir para compartilhar busca ampliar o alcance da mensagem educativa, fazendo com que mais pessoas saibam como descartar pilhas corretamente.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 178,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Para ensinar como recarregar pilhas antigas dentro de casa.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação temática",
+          "diagnosticoPedagogico": "O card trata do descarte seguro em pontos de coleta, não de recarregar pilhas.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "B",
+          "texto": "Para cobrar um valor das famílias que participarem da campanha.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre campanha educativa e cobrança",
+          "diagnosticoPedagogico": "Compartilhar um card é gratuito; não há venda nem cobrança na campanha.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "C",
+          "texto": "Para apagar a postagem depois que todos lerem a orientação.",
+          "ehGabarito": false,
+          "categoriaErro": "Sentido contrário ao ato de compartilhar",
+          "diagnosticoPedagogico": "Compartilhar faz a mensagem chegar a mais pessoas, o oposto de apagá-la.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "D",
+          "texto": "Para espalhar a orientação de descarte correto a mais pessoas.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC1-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Mensagem de grupo da turma",
+      "suporteMarkdown": "**Grupo: Turma 5º B — Avisos**\n\n**Prof. Marcelo:**\nBom dia, turma! ⚠️ Mudança importante para o passeio ao Parque Municipal amanhã: levem garrafinha de água e boné, pois a previsão é de sol forte. ☀️\n\nO horário de saída e a lista completa estão neste link:\n`escola.exemplo/passeio-5b`\n\nPor favor, confirmem com um 👍 quem já leu!",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual é a função do emoji `⚠️` antes da frase \"Mudança importante\"?",
+      "resolucaoComentada": "O emoji de triângulo de aviso (`⚠️`) destaca visualmente que a informação seguinte exige atenção especial do leitor no meio das mensagens do grupo.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 185,
+      "aParam": 1.12,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Chamar a atenção do leitor para um aviso que precisa ser notado.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "Indicar que o passeio foi cancelado por causa de uma tempestade.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura contrária ao texto",
+          "diagnosticoPedagogico": "A mensagem informa que a previsão é de sol forte e mantém o passeio, pedindo água e boné.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "C",
+          "texto": "Substituir o link que mostra o horário de saída dos estudantes.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de função dos elementos digitais",
+          "diagnosticoPedagogico": "O link continua lá para quem quiser ver os detalhes; o emoji apenas destaca o alerta.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "D",
+          "texto": "Decorar a mensagem sem acrescentar sentido nenhum à leitura.",
+          "ehGabarito": false,
+          "categoriaErro": "Tratamento do emoji como mero enfeite",
+          "diagnosticoPedagogico": "Em mensagens digitais, emojis ajudam a organizar o sentido; o símbolo de alerta sinaliza urgência ou atenção.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC1-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Infográfico digital de leitura",
+      "suporteMarkdown": "**Postagem de @clubedeleitura5ano:**\nFechamos o mês de abril com recorde na biblioteca! 📚 Confira no infográfico quantos livros cada turma leu. Cada ícone de livro vale **5 livros** lidos!",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_PICTORICO",
+        "descricaoAlt": "Gráfico pictórico mostrando livros lidos em abril por quatro turmas, sendo cada ícone igual a 5 livros.",
+        "titulo": "Livros lidos em abril (1 ícone = 5 livros)",
+        "icone": "LIVRO",
+        "valorPorIcone": 5,
+        "unidade": "livros",
+        "linhas": [
+          { "rotulo": "4º A", "icones": 4 },
+          { "rotulo": "4º B", "icones": 5 },
+          { "rotulo": "5º A", "icones": 6 },
+          { "rotulo": "5º B", "icones": 4 }
+        ]
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Combinando a legenda do post com o infográfico, quantos livros a turma 5º A leu em abril?",
+      "resolucaoComentada": "Na linha do 5º A há 6 ícones de livro. Como a legenda e o título informam que cada ícone representa 5 livros, o total é 6 × 5 = 30 livros.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 198,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "6 livros lidos durante todo o mês de abril.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura que ignora a legenda da escala",
+          "diagnosticoPedagogico": "Você contou os 6 desenhos, mas esqueceu que cada ícone vale 5 livros segundo a legenda.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "B",
+          "texto": "30 livros lidos durante todo o mês de abril.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "25 livros lidos durante todo o mês de abril.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura da linha de outra turma",
+          "diagnosticoPedagogico": "25 livros (5 × 5) é o total do 4º B; o 5º A aparece com 6 ícones.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "D",
+          "texto": "20 livros lidos durante todo o mês de abril.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura da linha de outra turma",
+          "diagnosticoPedagogico": "20 livros (4 × 5) corresponde às turmas 4º A e 5º B, não ao 5º A.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC1-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Comentários em vídeo educativo",
+      "suporteMarkdown": "**Vídeo: \"Vulcão de bicarbonato que funciona de verdade!\"**\n*Canal: Ciência no Recreio*\n\n**@lucas_5c:** Fiz ontem em casa com meu irmão e deu super certo! 🚀\n**@sofia_m:** O meu não espumou tanto... 😔 Alguém sabe se pode usar pouco vinagre?\n**@ciencianorecreio:** @sofia_m Tem que colocar vinagre aos poucos até reagir com o bicarbonato! Se quiser ver o passo a passo, clica em #ExperimentoCaseiro que tem mais dicas.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No comentário de `@ciencianorecreio`, a hashtag `#ExperimentoCaseiro` funciona para:",
+      "resolucaoComentada": "Hashtags (`#`) agrupam publicações sobre o mesmo assunto na plataforma. Ao clicar em `#ExperimentoCaseiro`, a leitora encontra outros conteúdos e dicas sobre experimentos feitos em casa.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 208,
+      "aParam": 1.22,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "impedir que outras crianças comentem no vídeo do canal.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão sobre a função da hashtag",
+          "diagnosticoPedagogico": "Hashtags não bloqueiam comentários; elas ajudam a encontrar conteúdos do mesmo tema.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "B",
+          "texto": "enviar uma mensagem privada que só o @lucas_5c consegue ler.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre comentário público e mensagem privada",
+          "diagnosticoPedagogico": "O comentário é público e está respondendo à @sofia_m, não ao @lucas_5c.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "C",
+          "texto": "reunir e levar o leitor a outros posts sobre o mesmo tema.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "avisar que o vídeo foi excluído por falta de ingredientes.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação sem base no texto",
+          "diagnosticoPedagogico": "O vídeo está disponível e o canal ajuda a seguidora a acertar a reação do experimento.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC1-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Postagem de clube escolar",
+      "suporteMarkdown": "**@clube.xadrez.escolar**\n\nPartida empatada hoje depois de 40 minutos de concentração! 🧠♟️\nToda quinta tem mesa livre na biblioteca para quem quiser aprender do zero.\n\n#XadrezNoRecreio #PensarAntesDeJogar",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual ideia é reforçada pela hashtag `#PensarAntesDeJogar` nessa postagem?",
+      "resolucaoComentada": "A hashtag `#PensarAntesDeJogar` retoma o tema da concentração citada no texto e do emoji de cérebro (`🧠`), valorizando o planejamento antes de fazer um movimento no xadrez.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 186,
+      "aParam": 1.12,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O xadrez deve ser jogado o mais rápido possível sem olhar as peças.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura contrária à hashtag",
+          "diagnosticoPedagogico": "Tanto '40 minutos de concentração' quanto `#PensarAntesDeJogar` defendem calma e atenção, não pressa.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "B",
+          "texto": "Somente estudantes que já venceram campeonatos podem participar.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com o texto da legenda",
+          "diagnosticoPedagogico": "A postagem convida 'quem quiser aprender do zero', ou seja, iniciantes também são bem-vindos.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "C",
+          "texto": "As partidas só acontecem quando chove e o pátio fica fechado.",
+          "ehGabarito": false,
+          "categoriaErro": "Invenção de condição inexistente",
+          "diagnosticoPedagogico": "O texto diz apenas que toda quinta há mesa livre na biblioteca, sem mencionar chuva.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "D",
+          "texto": "O jogo exige atenção e planejamento antes de fazer cada movimento.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC1-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Card de campanha digital de trânsito",
+      "suporteMarkdown": "*Card publicado nos stories da prefeitura da cidade:*",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Card digital sobre segurança no trânsito na entrada e saída das escolas.",
+        "selo": "STORIES • TRÂNSITO SEGURO",
+        "titulo": "Na porta da escola, reduza!",
+        "subtitulo": "Respeite a faixa de pedestres e proteja nossas crianças.",
+        "destaques": [
+          "Motorista: pare antes da faixa",
+          "Pedestre: olhe para os dois lados",
+          "Nada de celular ao atravessar!"
+        ],
+        "rodape": "Salve e reposte no grupo do bairro!"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "O card foi planejado para atingir principalmente:",
+      "resolucaoComentada": "O próprio card traz orientações diretas tanto para 'Motorista' quanto para 'Pedestre', além de pedir para repostar no grupo do bairro, envolvendo toda a comunidade escolar no cuidado no trânsito.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 192,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "motoristas e pedestres que circulam perto da escola.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "apenas quem está aprendendo a consertar bicicletas em casa.",
+          "ehGabarito": false,
+          "categoriaErro": "Público-alvo sem relação com o card",
+          "diagnosticoPedagogico": "O card não menciona bicicletas nem consertos; ele trata da travessia segura na faixa.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "C",
+          "texto": "somente crianças que ainda não frequentam nenhuma escola.",
+          "ehGabarito": false,
+          "categoriaErro": "Restrição incorreta do público-alvo",
+          "diagnosticoPedagogico": "O card fala diretamente da porta da escola, de motoristas e de pedestres em geral.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "D",
+          "texto": "turistas que buscam lojas de celular abertas perto do bairro.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação distorcida da palavra celular",
+          "diagnosticoPedagogico": "A palavra 'celular' aparece como alerta de segurança ('Nada de celular ao atravessar!'), não como anúncio comercial.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC1-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Infográfico digital comparativo",
+      "suporteMarkdown": "**Postagem no mural digital da escola:**\nPerguntamos aos alunos do 5º ano quanto tempo dedicam por dia a duas atividades fora da aula. Olha o resultado na média da turma! 👀📊",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "GRAFICO_COLUNAS",
+        "descricaoAlt": "Gráfico de colunas comparando horas por dia de tela e de leitura entre 4º ano, 5º ano e 6º ano.",
+        "titulo": "Média diária fora da aula (minutos)",
+        "eixoY": "Minutos por dia",
+        "categorias": ["4º ano", "5º ano", "6º ano"],
+        "series": [
+          { "nome": "Telas (jogos/vídeos)", "valores": [90, 110, 130] },
+          { "nome": "Leitura de livros", "valores": [40, 35, 30] }
+        ],
+        "valorMax": 150
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Ao analisar o infográfico completo, que tendência pode ser observada do 4º ao 6º ano?",
+      "resolucaoComentada": "Na série 'Telas (jogos/vídeos)', os valores sobem de 90 para 110 e 130 minutos. Na série 'Leitura de livros', os valores caem de 40 para 35 e 30 minutos. Logo, o tempo de tela aumenta enquanto o tempo de leitura diminui.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 212,
+      "aParam": 1.24,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O tempo de leitura é maior do que o tempo de telas em todas as séries.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão das séries da legenda",
+          "diagnosticoPedagogico": "Confira as cores/nomes das séries: em todos os anos, a coluna de 'Telas' é bem mais alta que a de 'Leitura de livros'.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "B",
+          "texto": "O tempo em telas aumenta, enquanto o tempo de leitura diminui.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "Os alunos do 6º ano são os que passam mais tempo lendo livros.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura equivocada da comparação",
+          "diagnosticoPedagogico": "O 6º ano tem a menor barra de leitura (30 minutos), abaixo do 4º ano (40 min) e do 5º ano (35 min).",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "D",
+          "texto": "As três séries dedicam exatamente o mesmo tempo diário às telas.",
+          "ehGabarito": false,
+          "categoriaErro": "Desatenção aos valores das colunas",
+          "diagnosticoPedagogico": "Os tempos são diferentes em cada série: 90, 110 e 130 minutos por dia.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC1-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Sequência de comentários em postagem",
+      "suporteMarkdown": "**@horta_do_bairro:**\nPlantamos 20 mudas de alface hoje! 🌱\n\n**@pedro.g:** Que trabalho lindo! 👏\n**@tati_s:** Parabéns, mas só lembrem de regar todo dia porque da última vez... 😅\n**@horta_do_bairro:** @tati_s Boa lembrança! Agora montamos uma escala entre os vizinhos para nenhuma planta passar sede. ✅",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No comentário de `@tati_s`, o uso das reticências seguidas de `😅` sugere que ela:",
+      "resolucaoComentada": "As reticências (`...`) deixam implícito que da última vez as plantas secaram por falta de rega, e o emoji de sorriso sem jeito (`😅`) suaviza o lembrete em tom amigável e bem-humorado.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 220,
+      "aParam": 1.26,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ficou com raiva e pediu para derrubarem toda a horta.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação agressiva do emoji",
+          "diagnosticoPedagogico": "Ela começa dizendo 'Parabéns' e usa `😅`, mostrando cuidado e leveza, não raiva.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "B",
+          "texto": "não sabe que plantas precisam de água para continuar vivas.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura ilógica da mensagem",
+          "diagnosticoPedagogico": "Justamente por saber que precisam de água, ela lembra o grupo de regar todo dia.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "C",
+          "texto": "lembra de um descuido passado de um jeito leve e bem-humorado.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "colocou os símbolos sem ligação com o que aconteceu na horta.",
+          "ehGabarito": false,
+          "categoriaErro": "Ignorar recursos multissemióticos",
+          "diagnosticoPedagogico": "As reticências e o emoji dão o tom exato da conversa e ajudam a entender o que ficou subentendido.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC1-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Aviso em canal digital da biblioteca",
+      "suporteMarkdown": "**Canal Oficial — Biblioteca Escolar Digital**\n\nOlá, leitores! 📣\nPrecisa renovar o livro que está com você? Não precisa enfrentar fila no recreio!\n\n1️⃣ Acesse: `biblioteca.escola/renovar`\n2️⃣ Digite o código da carteirinha\n3️⃣ Clique em **Confirmar renovação**\n\n*Atenção:* livros já reservados por outro colega não podem ser renovados online.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual informação é essencial para o leitor que tenta renovar um livro online, mas não consegue?",
+      "resolucaoComentada": "A nota final em destaque ('Atenção:') explica a exceção à regra: livros que já foram reservados por outro colega não permitem renovação online.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 226,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Os alunos precisam sempre entrar na fila do recreio para renovar.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura contrária à proposta",
+          "diagnosticoPedagogico": "O canal oferece justamente a opção online para evitar a fila no recreio.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "B",
+          "texto": "Os emojis numerados `1️⃣ 2️⃣ 3️⃣` mudam a senha da carteirinha.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação sem sentido dos emojis",
+          "diagnosticoPedagogico": "Os emojis numerados servem apenas para organizar visualmente a ordem dos passos.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "C",
+          "texto": "Nenhum livro infantil pode ser renovado usando o site da escola.",
+          "ehGabarito": false,
+          "categoriaErro": "Generalização indevida",
+          "diagnosticoPedagogico": "A restrição vale somente para livros já reservados por outro colega.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "D",
+          "texto": "Livros já reservados por outro colega não aceitam renovação online.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC1-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Publicação de podcast estudantil",
+      "suporteMarkdown": "**🎙️ Podcast Voz da Turma — Ep. 12**\n*\"Os segredos da biblioteca antiga\"*\n\nNesta semana, conversamos com o Seu Augusto, que cuida dos nossos livros há 20 anos!\n\n⏱️ **Pule direto ao assunto:**\n• `01:10` — Como chegou o primeiro livro\n• `04:35` — Qual história as crianças mais pedem\n• `08:20` — Dica para cuidar das páginas\n\nOuça grátis em: `vozdurma.escola/ep12`",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Para que servem os marcadores de tempo (`01:10`, `04:35`, `08:20`) na descrição do episódio?",
+      "resolucaoComentada": "Em podcasts e vídeos digitais, os marcadores de tempo (capítulos/minutagem) permitem que o ouvinte vá direto ao trecho do assunto que mais lhe interessa.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 234,
+      "aParam": 1.28,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Permitir que o ouvinte encontre e vá direto ao tema que quer ouvir.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "Mostrar a hora do dia em que o episódio sai do ar na internet.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre minutagem e horário",
+          "diagnosticoPedagogico": "Os números representam minutos e segundos dentro do áudio, não horários de funcionamento.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "C",
+          "texto": "Informar a idade exata das crianças que participaram da entrevista.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação absurda dos números",
+          "diagnosticoPedagogico": "A expressão 'Pule direto ao assunto' confirma que são marcas de tempo da gravação.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "D",
+          "texto": "Cobrar um valor diferente conforme o tamanho de cada capítulo.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com o texto",
+          "diagnosticoPedagogico": "O final da postagem deixa claro: 'Ouça grátis em: vozdurma.escola/ep12'.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC1-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Comentários em vídeo de culinária",
+      "suporteMarkdown": "**Vídeo: \"Bolo de cenoura fofinho de liquidificador\"**\n\n**@marcos_cozinha:** Gente, juro que esse bolo cresceu até encostar no teto do forno!! 😂😂😂\n**@lia.receitas:** Testei com 3 cenouras médias e assei por 40 minutos em forno médio. Ficou bem macio e assou por igual. 🍰\n**@duda_10:** Alguém já tentou fazer sem farinha de trigo?",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Ao comparar os comentários de `@marcos_cozinha` e `@lia.receitas`, percebe-se que:",
+      "resolucaoComentada": "O comentário de `@marcos_cozinha` usa exagero bem-humorado (hipérbole: 'encostar no teto do forno') sinalizado por `😂😂😂`. Já `@lia.receitas` compartilha uma avaliação prática e confiável com medidas e tempo de forno.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 240,
+      "aParam": 1.32,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "os dois comentários trazem medidas exatas para ajudar quem cozinha.",
+          "ehGabarito": false,
+          "categoriaErro": "Generalização entre comentários distintos",
+          "diagnosticoPedagogico": "Apenas `@lia.receitas` informa medidas e tempo (3 cenouras médias, 40 minutos).",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "B",
+          "texto": "o primeiro usa exagero divertido e o segundo dá uma dica confiável.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "o primeiro avisa sobre um defeito no forno e o segundo pede ajuda.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre os autores dos comentários",
+          "diagnosticoPedagogico": "Quem faz uma pergunta pedindo ajuda é `@duda_10`, não `@lia.receitas`.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "D",
+          "texto": "nenhum dos comentários confirma que a receita de bolo deu certo.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura que ignora o sentido figurado",
+          "diagnosticoPedagogico": "Tanto o exagero alegre de Marcos quanto o relato de Lia mostram que o bolo cresceu e ficou bom.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC1-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Postagem oficial de checagem de notícia",
+      "suporteMarkdown": "**@escola.oficial ✔️** • *Selo de conta verificada*\n\n🚫 **ATENÇÃO: É FALSO o áudio que circula dizendo que não haverá aula amanhã!**\n\nAmanhã o funcionamento é **normal** em todos os turnos.\nAntes de repassar mensagens alarmantes, confira sempre nos canais oficiais ou no site:\n`escolacidade.edu.br/avisos`\n\n#CombataAFakeNews #ConfiraAntesDeRepassar",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual elemento digital dessa postagem ajuda o leitor a confiar na informação apresentada?",
+      "resolucaoComentada": "O perfil oficial traz o selo de conta verificada (`✔️`) e indica o endereço oficial do site da escola (`escolacidade.edu.br/avisos`) para checagem, aumentando a confiabilidade em relação a um áudio anônimo.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 246,
+      "aParam": 1.34,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O selo de conta verificada e a indicação do site oficial da escola.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "O simples fato de ter sido compartilhada em um áudio desconhecido.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre fonte confiável e boato",
+          "diagnosticoPedagogico": "A postagem alerta justamente que o áudio circulando era falso.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "C",
+          "texto": "A presença de letras maiúsculas na palavra ATENÇÃO no início.",
+          "ehGabarito": false,
+          "categoriaErro": "Critério insuficiente de confiabilidade",
+          "diagnosticoPedagogico": "Boato também pode usar letras maiúsculas; o que garante confiabilidade é a fonte oficial verificada.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "D",
+          "texto": "O uso do emoji `🚫`, que comprova sozinho que um texto é verdadeiro.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre destaque visual e verificação",
+          "diagnosticoPedagogico": "Qualquer pessoa pode colocar um emoji em uma mensagem; a garantia está no perfil verificado e no site oficial.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC1-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Postagem interativa de campanha ambiental",
+      "suporteMarkdown": "**@gremio.planeta**\n\nSó nesta semana, a escola economizou **300 copos plásticos** porque vocês trouxeram garrafinha! 💧🌍\n\nE aí: qual é a cor da sua garrafinha? Responde aqui nos comentários com um emoji! 👇\n\n#ZeroCopoDescartavel #MissaoCumprida",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Por que a postagem termina com uma pergunta pedindo resposta em emoji nos comentários?",
+      "resolucaoComentada": "Nas redes sociais, perguntas fáceis de responder (como postar um emoji com a cor da garrafinha) incentivam a participação/engajamento dos seguidores e reforçam o hábito positivo da campanha `#ZeroCopoDescartavel`.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 250,
+      "aParam": 1.36,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Para anotar quem esqueceu a garrafinha em casa e dar advertência.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação punitiva sem base",
+          "diagnosticoPedagogico": "O tom do post é celebrativo ('economizou 300 copos', `#MissaoCumprida`), não de punição.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "B",
+          "texto": "Para vender garrafinhas coloridas na secretaria da escola amanhã.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação comercial",
+          "diagnosticoPedagogico": "O post não anuncia nenhuma venda de garrafinhas.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "C",
+          "texto": "Para provar que os copos plásticos são mais baratos que os de vidro.",
+          "ehGabarito": false,
+          "categoriaErro": "Fuga total do tema",
+          "diagnosticoPedagogico": "O objetivo da campanha é reduzir o uso de descartáveis, não comparar preços.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "D",
+          "texto": "Para incentivar a interação e manter o apoio à campanha ambiental.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC1-IMG-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "EM_REVISAO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Print de postagem com meme/foto (aguardando arte)",
+      "suporteMarkdown": null,
+      "suporteImagemUrl": null,
+      "suporteFonte": "Material original Rumo ao SAEB (arte pendente)",
+      "ilustracaoSpec": null,
+      "imagemPendente": true,
+      "briefingImagem": "Print simulado de uma postagem de rede social escolar estilizada (perfil '@diario.de.estudos', sem logotipos de marcas reais). Na foto central, um gato fofo e peludo está deitado esparramado exatamente em cima de um caderno aberto e de um livro escolar, com uma caneta caída ao lado, impedindo totalmente a leitura das páginas. Acima da foto, a legenda escrita diz: 'Eu prometi que hoje ia estudar firme sem nenhuma distração... #FocoNosEstudos'. Embaixo, ícones de curtida e risada.",
+      "comando": "O efeito de humor dessa postagem acontece porque:",
+      "resolucaoComentada": "O humor nasce do contraste (ironia) entre a legenda séria — que promete 'estudar firme sem nenhuma distração' junto da hashtag `#FocoNosEstudos` — e a imagem do gato deitado bem em cima do caderno, impedindo o estudo.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 215,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-1", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o gato aparece resolvendo os exercícios de matemática no caderno.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura que distorce a imagem",
+          "diagnosticoPedagogico": "Na foto, o gato está apenas deitado sobre o caderno aberto, impedindo o uso das páginas.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "B",
+          "texto": "a foto do gato sobre o caderno contradiz a legenda sobre ter foco.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "a hashtag `#FocoNosEstudos` mostra que a pessoa vende cadernos.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação equivocada da hashtag",
+          "diagnosticoPedagogico": "A hashtag reforça em tom irônico a promessa de estudar, não um anúncio de venda.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        },
+        {
+          "letra": "D",
+          "texto": "o texto proíbe estudantes de terem animais de estimação em casa.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base na postagem",
+          "diagnosticoPedagogico": "A postagem é apenas uma brincadeira com uma cena comum do cotidiano, sem nenhuma regra ou proibição.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-1"
+        }
+      ]
+    }
+  ]
+}

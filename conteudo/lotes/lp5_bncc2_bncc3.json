@@ -1,0 +1,1740 @@
+{
+  "versaoContrato": "1.0",
+  "itens": [
+    {
+      "codigoExterno": "SAEB-LP5-BNCC2-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Crônica do cotidiano",
+      "suporteMarkdown": "**O guardanapo do recreio**\n\nTodo dia, antes de fechar a lancheira de Cauã, a mãe dobrava um guardanapo de papel em triângulo. Na hora do recreio, quando ele abria o estojo de comida, encontrava sempre um bilhetinho escrito à mão com caneta azul: \"Bom lanche, meu filho! Torcendo por você na prova.\" Mesmo quando a letra saía apressada, o papel nunca deixava de alegrar a manhã do menino.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No texto, o uso da palavra \"bilhetinho\" ajuda a expressar principalmente uma ideia de:",
+      "resolucaoComentada": "O diminutivo \"bilhetinho\", junto com a frase afetuosa \"Bom lanche, meu filho!\" e o efeito de \"alegrar a manhã do menino\", expressa carinho e ternura entre mãe e filho.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 192,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "reclamação pela pressa da mãe ao escrever o recado.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão do efeito de sentido do diminutivo",
+          "diagnosticoPedagogico": "A frase \"Bom lanche, meu filho! Torcendo por você\" mostra apoio e não reclamação.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "B",
+          "texto": "carinho e afeto da mãe no gesto diário com o filho.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "crítica ao tamanho pequeno do guardanapo da lancheira.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura literal isolada do diminutivo",
+          "diagnosticoPedagogico": "O diminutivo \"bilhetinho\" não critica o tamanho do papel; ele reforça o valor afetivo do recado.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "D",
+          "texto": "dúvida sobre o horário exato do recreio na escola.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base textual",
+          "diagnosticoPedagogico": "O texto não fala de dúvida de horário; o foco está no gesto afetuoso do recado na lancheira.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC2-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de campanha educativa",
+      "suporteMarkdown": "Observe o cartaz afixado próximo ao bebedouro da escola.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz de campanha escolar sobre economia de água com três orientações diretas em destaque.",
+        "selo": "Campanha da Escola",
+        "titulo": "Cada gota conta!",
+        "subtitulo": "Cuide da água todos os dias:",
+        "destaques": [
+          "Feche bem a torneira ao escovar os dentes.",
+          "Use garrafinha reutilizável no bebedouro.",
+          "Avise a secretaria se encontrar vazamento."
+        ],
+        "rodape": "Turma do 5º ano • Clube do Meio Ambiente"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No cartaz, os verbos \"Feche\", \"Use\" e \"Avise\" foram empregados para:",
+      "resolucaoComentada": "Esses verbos estão no modo imperativo afirmativo e servem para orientar e incentivar diretamente o leitor a adotar atitudes de economia de água.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 198,
+      "aParam": 1.12,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "orientar os leitores a praticar ações de economia de água.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "contar o que os alunos fizeram no recreio do dia anterior.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre ação futura/orientação e relato no passado",
+          "diagnosticoPedagogico": "Os verbos \"Feche\", \"Use\" e \"Avise\" dão orientações para o leitor agir, não narram fatos passados.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "C",
+          "texto": "expressar dúvida sobre o funcionamento do bebedouro.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação inadequada do modo imperativo",
+          "diagnosticoPedagogico": "Não há pergunta nem dúvida no cartaz; os verbos indicam instruções diretas.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "D",
+          "texto": "descrever as cores e o formato da torneira da escola.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre instrução e descrição",
+          "diagnosticoPedagogico": "O cartaz não descreve características físicas da torneira; ele orienta como usá-la sem desperdício.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC2-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Receita culinária infantil",
+      "suporteMarkdown": "**Salada de frutas colorida**\n\n**Ingredientes:** 1 banana, 1 maçã, 1 fatia de mamão e suco de 1 laranja.\n\n**Modo de preparo:**\n1. Lave bem as frutas com ajuda de um adulto.\n2. Corte a banana, a maçã e o mamão em cubinhos.\n3. Misture tudo em uma tigela e despeje o suco de laranja.\n4. Sirva gelada logo em seguida.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No modo de preparo, as palavras \"Lave\", \"Corte\", \"Misture\" e \"Sirva\" têm a função de:",
+      "resolucaoComentada": "No gênero receita, os verbos no modo imperativo (\"Lave\", \"Corte\", \"Misture\", \"Sirva\") indicam passo a passo as ações que quem prepara o prato deve realizar.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 204,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "comparar o sabor das frutas usadas na receita.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre instrução e comparação",
+          "diagnosticoPedagogico": "O texto não diz qual fruta é mais doce ou mais saborosa; esses verbos dizem o que fazer em cada etapa.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "B",
+          "texto": "avisar onde as frutas podem ser compradas.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base textual",
+          "diagnosticoPedagogico": "Não há informação sobre locais de compra; os verbos organizam as ações de preparo.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "C",
+          "texto": "relatar uma história divertida sobre um piquenique.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de gênero textual",
+          "diagnosticoPedagogico": "O texto é uma receita, e não uma narrativa; os verbos no imperativo servem para instruir.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "D",
+          "texto": "indicar as instruções de preparo passo a passo.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC2-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Notícia escolar",
+      "suporteMarkdown": "**Final do interclasse agita a quadra na sexta-feira**\n\nO jogo entre o 5º A e o 5º B manteve a torcida de pé até o apito final. Nos últimos segundos, Beatriz recebeu o passe na linha lateral e acertou um golaço no ângulo superior. Antes disso, o goleiro do 5º B já havia garantido um defesão ao espalmar um chute forte para escanteio. Ao final da partida, os dois times se cumprimentaram no centro da quadra.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Ao usar os aumentativos \"golaço\" e \"defesão\", o autor da notícia transmite principalmente uma ideia de:",
+      "resolucaoComentada": "No contexto de um jogo disputado que deixou a torcida de pé, \"golaço\" e \"defesão\" não falam apenas de tamanho físico, mas de admiração pela beleza e qualidade das jogadas.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 218,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "reclamação sobre a demora da partida na quadra.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão da atitude expressa pelo aumentativo",
+          "diagnosticoPedagogico": "Tanto \"golaço\" quanto \"defesão\" destacam jogadas elogiadas pelo narrador da notícia.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "B",
+          "texto": "tamanho gigante da bola utilizada no campeonato.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura literal do aumentativo",
+          "diagnosticoPedagogico": "Essas palavras qualificam a beleza da jogada e da defesa, não as medidas da bola.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "C",
+          "texto": "admiração pela qualidade das jogadas realizadas.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "desânimo da torcida durante o último minuto.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com pista textual explícita",
+          "diagnosticoPedagogico": "O texto afirma que a partida \"manteve a torcida de pé\", mostrando empolgação e não desânimo.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC2-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Fábula curta",
+      "suporteMarkdown": "**O tatu e a raiz de mandioca**\n\nDebaixo de um ipê amarelo, um tatu-bola encontrou uma raiz bem funda de mandioca. Decidido a levá-la para a toca antes do anoitecer, ele começou a trabalhar sem descanso: cava, cava, cava, empurra a terra para trás, respira fundo e cava mais um pouco. Um preá que passava riu e disse que ele deveria desistir. Mas o tatu não parou até soltar a raiz inteira e voltar feliz para casa.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "A repetição da palavra \"cava, cava, cava\" reforça principalmente a ideia de que o tatu:",
+      "resolucaoComentada": "Repetir o verbo \"cava\" três vezes seguidas imita o ritmo do trabalho e enfatiza que o tatu persistiu com esforço contínuo até conseguir soltar a raiz.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 226,
+      "aParam": 1.22,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "trabalhou com esforço contínuo e sem desistir.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "esqueceu onde ficava a entrada da própria toca.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base textual",
+          "diagnosticoPedagogico": "A repetição destaca o ato de cavar insistentemente, não esquecimento do caminho.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "C",
+          "texto": "parou de cavar assim que o preá começou a rir.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com pista textual",
+          "diagnosticoPedagogico": "O texto diz exatamente o oposto: \"o tatu não parou até soltar a raiz inteira\".",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "D",
+          "texto": "ficou com medo da sombra do ipê amarelo.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação sem relação com o recurso expressivo",
+          "diagnosticoPedagogico": "O ipê apenas marca o cenário da fábula; a repetição \"cava, cava, cava\" mostra persistência.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC2-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de campanha escolar",
+      "suporteMarkdown": "Leia o cartaz da campanha de coleta seletiva no pátio da escola.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz de coleta seletiva escolar com três comandos de orientação no imperativo.",
+        "selo": "Escola Limpa",
+        "titulo": "Reciclar é um ato de cuidado!",
+        "subtitulo": "Faça sua parte no pátio:",
+        "destaques": [
+          "Não jogue papel no chão da quadra.",
+          "Separe plástico, vidro e papel limpos.",
+          "Não deixe restos de lanche nas mesas."
+        ],
+        "rodape": "Lixeiras coloridas perto da cantina"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "O uso da palavra \"Não\" antes de \"jogue\" e \"deixe\" no cartaz serve para:",
+      "resolucaoComentada": "As expressões \"Não jogue\" e \"Não deixe\" estão no imperativo negativo e têm a função de proibir ou evitar comportamentos que prejudicam a limpeza da escola.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 208,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "mostrar que a escola não possui lixeiras disponíveis.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com o rodapé do cartaz",
+          "diagnosticoPedagogico": "O rodapé informa que há \"lixeiras coloridas perto da cantina\".",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "B",
+          "texto": "pedir que os estudantes parem de lanchar na cantina.",
+          "ehGabarito": false,
+          "categoriaErro": "Generalização indevida da ordem",
+          "diagnosticoPedagogico": "O cartaz não proíbe lanchar; ele pede para não deixar restos sobre as mesas.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "C",
+          "texto": "orientar os alunos a evitar atitudes que sujam o espaço.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "explicar como são fabricados os copos de plástico.",
+          "ehGabarito": false,
+          "categoriaErro": "Fuga ao conteúdo e propósito do cartaz",
+          "diagnosticoPedagogico": "O cartaz não explica fabricação de materiais; ele dá regras de cuidado com o pátio.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC2-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Bilhete familiar",
+      "suporteMarkdown": "Filha,\n\nVolto da farmácia rapidinho, em cerca de dez minutos. Se você estiver cansada do treino de natação, pode tirar uma dormidinha no sofá com o seu cobertorzinho verde. Deixei um copo de suco na geladeira.\n\nUm beijo grande,\nTia Marta",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Os diminutivos \"rapidinho\", \"dormidinha\" e \"cobertorzinho\" ajudam a criar no bilhete um tom de:",
+      "resolucaoComentada": "No bilhete de Tia Marta, os diminutivos aproximam o texto da fala cotidiana e transmitem cuidado, aconchego e tranquilidade para a sobrinha.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 214,
+      "aParam": 1.14,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "rigidez e distância, típico de um documento oficial.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de registro formal e informal",
+          "diagnosticoPedagogico": "Diminutivos afetivos como \"cobertorzinho\" tornam o texto acolhedor e informal, não oficial.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "B",
+          "texto": "acolhimento e cuidado, típico da conversa em família.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "impaciência porque a sobrinha perdeu o horário.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura equivocada do tom do bilhete",
+          "diagnosticoPedagogico": "Tia Marta oferece descanso e suco e termina com \"Um beijo grande\", sem demonstrar impaciência.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "D",
+          "texto": "ironia para caçoar do cansaço depois da natação.",
+          "ehGabarito": false,
+          "categoriaErro": "Atribuição de ironia sem pista contextual",
+          "diagnosticoPedagogico": "Não há sinal de zombaria no bilhete; os diminutivos reforçam o zelo pela menina.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC2-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Poema curto",
+      "suporteMarkdown": "**Tarde de janela**\n\nNa vidraça da cozinha,\no pingo da chuva ensina:\nbate, bate, bate sem parar,\ncomo quem quer conversar.\n\nNo telhado de barro,\na gota escorre devagarinho,\ne o som vira cantiga\npara embalar o passarinho.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No poema, a repetição \"bate, bate, bate\" foi usada principalmente para:",
+      "resolucaoComentada": "A repetição sonora do verbo \"bate\" imita a cadência contínua das gotas de chuva caindo repetidamente na vidraça da cozinha.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 228,
+      "aParam": 1.22,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "mostrar que a chuva já tinha ido embora da cozinha.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com a pista \"sem parar\"",
+          "diagnosticoPedagogico": "Logo depois da repetição aparece \"sem parar\", provando que a chuva continua caindo.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "B",
+          "texto": "indicar que o passarinho quebrou o vidro com o bico.",
+          "ehGabarito": false,
+          "categoriaErro": "Atribuição errada de sujeito à ação",
+          "diagnosticoPedagogico": "Quem \"bate, bate, bate\" na vidraça é \"o pingo da chuva\", e não o passarinho.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "C",
+          "texto": "explicar como consertar um telhado de barro antigo.",
+          "ehGabarito": false,
+          "categoriaErro": "Fuga ao sentido poético",
+          "diagnosticoPedagogico": "O poema cria uma imagem musical da chuva; não traz instruções de conserto.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "D",
+          "texto": "sugerir o ritmo constante das gotas de chuva no vidro.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC2-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Conto breve escolar",
+      "suporteMarkdown": "**O tabuleiro de xadrez**\n\nDurante o recreio, Diego desafiou a irmã mais velha para uma partida de xadrez. Em dez minutos, Mariana capturou a rainha dele com uma jogada planejada e sorriu de canto de olho. Inconformado, Diego fechou o tabuleiro e resmungou:\n— Ah, também, esse joguinho sem graça eu nem queria ganhar!\nMariana riu e respondeu:\n— Então vamos ver se amanhã você pede revanche.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Ao chamar o xadrez de \"joguinho sem graça\", Diego usa o diminutivo para expressar:",
+      "resolucaoComentada": "Diego estava \"inconformado\" por ter perdido a rainha e resmungou logo após a derrota. Nesse contexto, \"joguinho\" expressa desdém e mágoa, não tamanho pequeno.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 234,
+      "aParam": 1.24,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "desdém e irritação por estar perdendo a partida.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "carinho pelo presente que ganhou da irmã mais velha.",
+          "ehGabarito": false,
+          "categoriaErro": "Atribuição automática de afeto ao diminutivo",
+          "diagnosticoPedagogico": "Nem todo diminutivo é carinhoso. A expressão \"sem graça\" e o verbo \"resmungou\" indicam irritação.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "C",
+          "texto": "descrição do tamanho minúsculo das peças de madeira.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura literal do diminutivo",
+          "diagnosticoPedagogico": "O texto não descreve o tamanho das peças; o diminutivo mostra o despeito de Diego após a derrota.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "D",
+          "texto": "alegria por aprender uma nova regra com Mariana.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com o comportamento do personagem",
+          "diagnosticoPedagogico": "Diego fechou o tabuleiro \"inconformado\", o que contradiz qualquer sentimento de alegria.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC2-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Notícia infantil",
+      "suporteMarkdown": "**Biblioteca comunitária reabre em antigo casarão azul**\n\nDepois de quatro meses de reforma, os moradores do bairro comemoraram a reabertura da Biblioteca Sol Nascente. O acervo agora funciona em um casarão azul na praça principal, com janelas largas que iluminam as mesas de leitura. Na entrada, os voluntários pintaram um muralzão colorido com personagens de contos brasileiros.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No texto, as palavras \"casarão\" e \"muralzão\" foram usadas para destacar:",
+      "resolucaoComentada": "Tanto \"casarão\" (casa ampla) quanto \"muralzão\" (mural de grandes proporções) usam o aumentativo para realçar o tamanho amplo e marcante desses elementos na notícia.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 240,
+      "aParam": 1.26,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a tristeza dos moradores com a demora da reforma.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão do sentimento da notícia",
+          "diagnosticoPedagogico": "A notícia diz que os moradores \"comemoraram\" a reabertura; não há tristeza.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "B",
+          "texto": "as grandes dimensões da casa e do mural pintado.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "uma crítica à falta de cor na fachada da biblioteca.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com pista textual explícita",
+          "diagnosticoPedagogico": "O texto descreve o casarão como \"azul\" e o mural como \"colorido\", sem crítica.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "D",
+          "texto": "a proibição de entrar com livros na praça principal.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base no texto",
+          "diagnosticoPedagogico": "Não existe qualquer menção a proibições; o aumentativo ressalta o tamanho do imóvel e da pintura.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC2-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Postagem digital",
+      "suporteMarkdown": "**Clube de Leitura — 5º Ano** (postagem no mural da turma)\n\nOi, pessoal! Amanhã é dia de troca de gibis no jardim da escola.\n- Traga um gibi em bom estado.\n- Confirme sua presença nos comentários até às 18h.\n\nVamos juntar os amiguinhos e passar uma tarde bem divertida! 📖✨",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Ao misturar \"Traga\" e \"Confirme\" com a palavra \"amiguinhos\", a autora da postagem consegue ao mesmo tempo:",
+      "resolucaoComentada": "Os verbos \"Traga\" e \"Confirme\" (imperativo) orientam os colegas sobre o que fazer para participar, enquanto o diminutivo \"amiguinhos\" mantém um tom afetuoso e próximo entre estudantes.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 246,
+      "aParam": 1.28,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dar uma bronca e avisar que o clube vai fechar.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão do tom comunicativo",
+          "diagnosticoPedagogico": "A postagem convida para uma \"tarde bem divertida\", sem bronca nem encerramento.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "B",
+          "texto": "narrar um episódio antigo e descrever o jardim.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre convite/instrução e narrativa",
+          "diagnosticoPedagogico": "O texto convida para um evento que ainda vai acontecer (\"Amanhã\"), usando comandos diretos.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "C",
+          "texto": "orientar a participação e manter um tom amigável.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "vender gibis novos e cobrar taxa de inscrição.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base textual",
+          "diagnosticoPedagogico": "O aviso fala em \"troca de gibis\", sem qualquer menção a venda ou pagamento.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC2-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Crônica do cotidiano",
+      "suporteMarkdown": "**O canto de estudar**\n\nQuando a família mudou para o apartamento novo, Davi ganhou um quartinho onde cabiam apenas a cama e uma escrivaninha estreita. No primeiro dia, achou o espaço apertado. Mas o avô, com aquele jeitinho calmo de resolver problemas, pregou duas prateleiras na parede e pendurou uma luminária amarela. Em poucas horas, o lugar virou o preferido da casa.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Comparando os diminutivos \"quartinho\" e \"jeitinho\" no texto, conclui-se que:",
+      "resolucaoComentada": "\"Quartinho\" indica tamanho reduzido (cabiam apenas a cama e uma escrivaninha estreita), enquanto \"jeitinho\" expressa carinho e admiração pelo modo calmo e habilidoso do avô.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 258,
+      "aParam": 1.32,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ambos indicam apenas que os objetos eram muito pequenos.",
+          "ehGabarito": false,
+          "categoriaErro": "Generalização do valor de tamanho para todo diminutivo",
+          "diagnosticoPedagogico": "\"Jeitinho\" não se refere a um objeto pequeno, mas à maneira cuidadosa e carinhosa do avô.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "B",
+          "texto": "ambos foram usados para criticar o apartamento novo.",
+          "ehGabarito": false,
+          "categoriaErro": "Atribuição de tom negativo sem base textual",
+          "diagnosticoPedagogico": "O final afirma que o lugar \"virou o preferido da casa\", e o avô é elogiado por seu modo calmo.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "C",
+          "texto": "o primeiro indica carinho e o segundo indica desprezo.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão dos sentidos dos dois diminutivos",
+          "diagnosticoPedagogico": "O texto associa \"quartinho\" ao espaço apertado (tamanho) e \"jeitinho\" à qualidade afetuosa do avô.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "D",
+          "texto": "o primeiro indica tamanho reduzido e o segundo indica afeto.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC2-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Relato de entrevista infantil",
+      "suporteMarkdown": "**Bastidores do teatro da escola**\n\nEm entrevista ao jornal do 5º ano, o aluno Arthur contou como se preparou para viver o gigante da peça:\n— No começo eu ficava nervoso, porque a máscara tinha um narigão torto que fazia todo mundo rir antes mesmo de eu falar. Depois aprendi a usar um vozão bem firme para assustar o dragão de papelão. A plateia aplaudiu muito no final!",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Na fala de Arthur, os aumentativos \"narigão\" e \"vozão\" cumprem papéis diferentes porque o primeiro sugere:",
+      "resolucaoComentada": "O \"narigão torto\" que fazia \"todo mundo rir\" tem efeito cômico/exagerado e um pouco zombeteiro, enquanto o \"vozão bem firme\" destaca força e imponência para interpretar o gigante.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 266,
+      "aParam": 1.35,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "exagero engraçado na aparência, e o segundo destaca força na voz.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "medo intenso da plateia, e o segundo indica timidez do personagem.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão dos efeitos dos aumentativos",
+          "diagnosticoPedagogico": "A máscara fazia rir, e o \"vozão bem firme\" servia para assustar o dragão, mostrando segurança.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "C",
+          "texto": "elogio à beleza da máscara, e o segundo critica o som da peça.",
+          "ehGabarito": false,
+          "categoriaErro": "Troca entre efeito cômico e elogio/crítica",
+          "diagnosticoPedagogico": "O texto não diz que o nariz torto era bonito nem que o som da peça foi ruim; a plateia aplaudiu muito.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "D",
+          "texto": "defeito que cancelou o teatro, e o segundo mostra falta de ensaio.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com o desfecho do relato",
+          "diagnosticoPedagogico": "A peça aconteceu com sucesso e \"a plateia aplaudiu muito no final\".",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC2-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Regras de jogo de tabuleiro",
+      "suporteMarkdown": "**Regra especial — Trilha dos Ventos**\n\n1. Role o dado e avance o número indicado.\n2. Não pule a casa amarela sem responder à carta de desafio.\n3. Preste muita, muita atenção na seta azul: ela pode fazer você voltar três casas.\n4. Aguarde sua vez em silêncio enquanto o colega lê a carta.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Ao combinar os verbos \"Avance\", \"Não pule\" e \"Aguarde\" com a repetição \"muita, muita atenção\", o texto busca:",
+      "resolucaoComentada": "Os verbos no imperativo (afirmativo e negativo) estabelecem as ações obrigatórias do jogo, e a repetição \"muita, muita\" intensifica o alerta para uma regra decisiva que pode atrasar o jogador.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 272,
+      "aParam": 1.38,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-2", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "contar quem venceu a última partida na sala de aula.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre regra instrucional e relato",
+          "diagnosticoPedagogico": "O texto não narra uma partida já terminada; ele ensina como jogar corretamente.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "B",
+          "texto": "orientar as jogadas e destacar um alerta importante.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "mostrar que a seta azul nunca muda a posição do jogador.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com pista textual explícita",
+          "diagnosticoPedagogico": "O item 3 diz justamente que a seta azul \"pode fazer você voltar três casas\".",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        },
+        {
+          "letra": "D",
+          "texto": "fazer uma brincadeira sem relação com as regras do jogo.",
+          "ehGabarito": false,
+          "categoriaErro": "Desconsideração da função enfática da repetição",
+          "diagnosticoPedagogico": "Repetir \"muita, muita\" não é brincadeira aleatória; serve para reforçar um cuidado decisivo.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-2"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC3-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Rascunho escolar",
+      "suporteMarkdown": "Leia o rascunho escrito por Júlia para o caderno de histórias da turma.\n\n**Título:** *(ainda sem título)*\n\nNa segunda-feira de manhã, percebi que minha mochila estava mais pesada do que o normal. Quando cheguei à escola e abri o zíper devagarinho, levei um susto engraçado: meu gato Fumaça tinha entrado lá dentro para tirar uma soneca entre os cadernos. A professora riu, fechou a porta da sala e deixou o Fumaça dormir na almofada da biblioteca até minha mãe ir buscá-lo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual título combina melhor com o rascunho escrito por Júlia?",
+      "resolucaoComentada": "Todo o rascunho gira em torno do fato de o gato Fumaça ter ido parar na escola escondido dentro da mochila de Júlia. Por isso, \"Um passageiro peludo na mochila\" resume bem o enredo.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 178,
+      "aParam": 1.08,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Um passageiro peludo na mochila",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "Como construir um carrinho de papelão",
+          "ehGabarito": false,
+          "categoriaErro": "Título fora do tema do texto",
+          "diagnosticoPedagogico": "O rascunho não ensina a montar brinquedos; o acontecimento central é o gato escondido na mochila.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "C",
+          "texto": "A grande tempestade de domingo à noite",
+          "ehGabarito": false,
+          "categoriaErro": "Título contraditório com o tempo e o assunto",
+          "diagnosticoPedagogico": "A história acontece na segunda-feira de manhã e não fala sobre tempestade.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "D",
+          "texto": "Receita de biscoito de aveia com mel",
+          "ehGabarito": false,
+          "categoriaErro": "Inadequação ao gênero narrativo",
+          "diagnosticoPedagogico": "O texto de Júlia é um relato engraçado, não uma receita culinária.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC3-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Rascunho escolar",
+      "suporteMarkdown": "Leia o rascunho da história de Pedro, que ainda precisa de um final.\n\nNo sábado à tarde, Pedro foi ao campo perto de casa para empinar sua pipa amarela. O vento soprou bem forte e a linha escapou por um instante. A pipa acabou enroscada no galho mais alto da mangueira. Pedro tentou alcançá-la pulando, mas não conseguiu sozinho. Por sorte, o vizinho Seu Carlos apareceu com uma vara comprida e...",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual frase encerra o rascunho de Pedro de forma mais coerente?",
+      "resolucaoComentada": "O rascunho prepara a solução com a chegada de Seu Carlos trazendo uma vara comprida. O desfecho coerente mostra o vizinho ajudando a soltar a pipa para Pedro voltar a brincar.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 186,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ensinou o menino a preparar uma sopa de legumes na cozinha.",
+          "ehGabarito": false,
+          "categoriaErro": "Desfecho sem relação com o conflito",
+          "diagnosticoPedagogico": "O problema era a pipa enroscada na árvore; uma sopa não resolve o conflito narrado.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "B",
+          "texto": "guardou a pipa debaixo do colchão antes mesmo de sair de casa.",
+          "ehGabarito": false,
+          "categoriaErro": "Quebra da progressão temporal",
+          "diagnosticoPedagogico": "A pipa já estava no galho alto da mangueira, então ela não poderia ter ficado em casa.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "C",
+          "texto": "ajudou a desenroscar a pipa com cuidado para Pedro brincar de novo.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "perguntou se Pedro havia terminado a lição de matemática da sexta.",
+          "ehGabarito": false,
+          "categoriaErro": "Fuga ao tema da narrativa",
+          "diagnosticoPedagogico": "O texto não fala de lição de casa; o final deve concluir o resgate da pipa com a vara.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC3-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Rascunho escolar",
+      "suporteMarkdown": "Leia o rascunho de Marina sobre uma aventura na praça.\n\n**O mapa misterioso**\n\nNa manhã de férias, eu e meu primo encontramos um papel dobrado debaixo do banco da praça. Ele mostrava três desenhos: uma fonte, um escorregador azul e um pequeno X perto de uma palmeira. Seguimos todas as pistas com bastante cuidado e chegamos até a palmeira indicada no papel.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Ao revisar o texto de Marina, percebe-se que ainda falta escrever:",
+      "resolucaoComentada": "O rascunho já apresenta o título (\"O mapa misterioso\"), o local (a praça) e as pistas seguidas, mas termina justo antes de revelar o que havia na palmeira — ou seja, falta o desfecho.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 192,
+      "aParam": 1.12,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o título da história antes do primeiro parágrafo.",
+          "ehGabarito": false,
+          "categoriaErro": "Não identificação de elemento já presente",
+          "diagnosticoPedagogico": "O texto já tem título: \"O mapa misterioso\". O que falta é o final da descoberta.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "B",
+          "texto": "o desfecho, contando o que os primos encontraram perto da palmeira.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "o lugar onde o papel dobrado foi encontrado pelos dois.",
+          "ehGabarito": false,
+          "categoriaErro": "Não identificação de elemento já presente",
+          "diagnosticoPedagogico": "O texto já informa que o papel foi achado \"debaixo do banco da praça\".",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "D",
+          "texto": "uma lista com os preços dos brinquedos do escorregador.",
+          "ehGabarito": false,
+          "categoriaErro": "Inclusão de elemento inadequado ao gênero",
+          "diagnosticoPedagogico": "Essa história não precisa de lista de preços; ela precisa encerrar a busca pelo X do mapa.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC3-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Rascunho escolar",
+      "suporteMarkdown": "Leia um trecho do rascunho de Tiago sobre sua visita à feira.\n\n\"Chegamos cedo à feira, **aí** compramos bananas bem maduras. **Aí** fomos até a barraca de pastel, **aí** sentamos no banco para comer.\"",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual reescrita melhora o trecho de Tiago eliminando a repetição de \"aí\" sem mudar o sentido?",
+      "resolucaoComentada": "A alternativa D substitui as repetições de \"aí\" por expressões variadas que indicam ordem temporal de maneira clara: \"Logo depois\" e \"por fim\".",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 204,
+      "aParam": 1.18,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Chegamos cedo à feira e compramos bananas. Mas fomos ao pastel e porém sentamos.",
+          "ehGabarito": false,
+          "categoriaErro": "Uso de conectivo inadequado ao sentido",
+          "diagnosticoPedagogico": "\"Mas\" e \"porém\" indicam oposição, e no relato as ações acontecem uma depois da outra.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "B",
+          "texto": "Chegamos cedo à feira, aí compramos bananas e aí fomos à barraca e aí sentamos.",
+          "ehGabarito": false,
+          "categoriaErro": "Manutenção da repetição de \"aí\"",
+          "diagnosticoPedagogico": "Essa opção continua repetindo \"aí\" três vezes, sem resolver o problema do rascunho.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "C",
+          "texto": "Sentamos no banco antes de sair de casa, depois compramos bananas e não fomos à feira.",
+          "ehGabarito": false,
+          "categoriaErro": "Alteração da ordem e do sentido original",
+          "diagnosticoPedagogico": "Essa frase muda completamente o que Tiago contou no rascunho original.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "D",
+          "texto": "Chegamos cedo à feira e compramos bananas maduras. Logo depois, fomos à barraca de pastel e, por fim, sentamos no banco.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC3-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Rascunho escolar",
+      "suporteMarkdown": "Clara escreveu uma conversa rápida no rascunho de seu conto, mas esqueceu a pontuação do diálogo:\n\n`A bibliotecária sorriu e perguntou qual livro você escolheu hoje`",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual opção apresenta o diálogo de Clara pontuado corretamente?",
+      "resolucaoComentada": "Para marcar a fala da personagem no discurso direto, usam-se dois-pontos após \"perguntou\", mudança de linha com travessão (—) iniciando a fala com letra maiúscula e ponto de interrogação no final da pergunta.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 212,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A bibliotecária sorriu e perguntou:\n— Qual livro você escolheu hoje?",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "A bibliotecária sorriu e perguntou?\n— Qual livro você escolheu hoje.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão dos sinais de pontuação no diálogo",
+          "diagnosticoPedagogico": "O ponto de interrogação deve ficar no fim da fala da bibliotecária, e não depois de \"perguntou\".",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "C",
+          "texto": "A bibliotecária sorriu e perguntou, qual livro você escolheu hoje!",
+          "ehGabarito": false,
+          "categoriaErro": "Ausência de dois-pontos, travessão e interrogação",
+          "diagnosticoPedagogico": "Falta separar a fala da personagem com dois-pontos e travessão e encerrar a pergunta com \"?\".",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "D",
+          "texto": "— A bibliotecária sorriu e perguntou:\nQual livro você escolheu hoje!",
+          "ehGabarito": false,
+          "categoriaErro": "Travessão colocado na fala do narrador",
+          "diagnosticoPedagogico": "O travessão indica a fala da personagem, não a parte contada pelo narrador.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC3-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Rascunho escolar",
+      "suporteMarkdown": "A professora pediu um relato sobre a visita da turma à biblioteca municipal. Leia o rascunho de Lucas:\n\n(1) Na terça-feira, nossa turma visitou a biblioteca municipal do centro.\n(2) Conhecemos o salão de leitura cheio de estantes altas e mesas bem iluminadas.\n(3) Meu cachorro gosta muito de correr atrás de bolinhas verdes no quintal.\n(4) Antes de voltar para a escola, escolhemos um livro emprestado para a semana.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual frase deve ser retirada do rascunho de Lucas porque foge do tema?",
+      "resolucaoComentada": "As frases (1), (2) e (4) contam etapas da visita à biblioteca municipal. A frase (3) fala sobre o cachorro do aluno no quintal, quebrando a unidade temática do relato.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 194,
+      "aParam": 1.14,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A frase (1), porque diz em que dia ocorreu a visita.",
+          "ehGabarito": false,
+          "categoriaErro": "Remoção de informação essencial da abertura",
+          "diagnosticoPedagogico": "A frase (1) apresenta o tema, o tempo e o lugar do relato, sendo muito importante para o início.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "B",
+          "texto": "A frase (2), porque descreve o salão de leitura.",
+          "ehGabarito": false,
+          "categoriaErro": "Remoção de detalhe coerente com o tema",
+          "diagnosticoPedagogico": "Descrever as estantes e mesas ajuda o leitor a imaginar a biblioteca visitada.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "C",
+          "texto": "A frase (3), porque fala do cachorro e não da visita.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "A frase (4), porque encerra o passeio da turma.",
+          "ehGabarito": false,
+          "categoriaErro": "Remoção do desfecho do relato",
+          "diagnosticoPedagogico": "A frase (4) faz um fechamento coerente ao contar que a turma levou livros emprestados.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC3-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Proposta de produção textual",
+      "suporteMarkdown": "**Proposta da turma:** Escreva a primeira frase de um relato pessoal, em **1ª pessoa** e no **tempo passado**, contando uma experiência vivida em um dia de chuva.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual aluna começou o texto atendendo exatamente à proposta da turma?",
+      "resolucaoComentada": "Na alternativa D, a forma verbal \"esqueci\" e o pronome \"meu\" marcam a 1ª pessoa do singular (\"eu\") e o tempo passado, além de mencionar o dia de chuva.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 200,
+      "aParam": 1.16,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Sofia: \"Na próxima terça-feira, eu levarei meu guarda-chuva azul.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Tempo verbal inadequado (futuro em vez de passado)",
+          "diagnosticoPedagogico": "\"Levarei\" está no futuro; a proposta pede um relato de algo que já aconteceu no passado.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "B",
+          "texto": "Lívia: \"Ele atravessou a rua correndo durante a garoa da tarde.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Pessoa gramatical inadequada (3ª pessoa)",
+          "diagnosticoPedagogico": "\"Ele atravessou\" está em 3ª pessoa, e a proposta pede um relato pessoal em 1ª pessoa.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "C",
+          "texto": "Bruna: \"Para se proteger da chuva, leve sempre uma capa na mochila.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre relato e instrução",
+          "diagnosticoPedagogico": "A frase dá um conselho geral ao leitor em vez de relatar uma experiência passada.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "D",
+          "texto": "Carla: \"Na sexta passada, eu esqueci meu guarda-chuva na sala de aula.\"",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC3-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Rascunho escolar",
+      "suporteMarkdown": "Leia o início do rascunho de Rafael sobre uma noite no quintal.\n\n\"Durante as férias, eu e meu irmão armamos uma barraca no quintal para observar as estrelas. Levamos lanterna, cobertor e uma garrafa de água. Assim que escureceu, ouvimos um barulho baixinho vindo de perto da cerca de madeira e ficamos bem quietos para descobrir o que era.\"",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual continuação mantém melhor a coerência e o suspense do rascunho de Rafael?",
+      "resolucaoComentada": "O trecho termina com os irmãos quietos ouvindo um barulho perto da cerca à noite, com lanterna na mão. Acender a lanterna e descobrir um animal pequeno continua a cena de forma lógica e natural.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 218,
+      "aParam": 1.22,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Na mesma hora, entramos no ônibus escolar e fomos assistir à aula de ciências.",
+          "ehGabarito": false,
+          "categoriaErro": "Quebra abrupta de tempo e cenário",
+          "diagnosticoPedagogico": "Eles estavam de férias no quintal à noite; ir para o ônibus escolar não combina com a cena.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "B",
+          "texto": "Apontei a lanterna devagar para a cerca e vimos um ouriço pequeno caminhando pela grama.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "O sol do meio-dia já estava bem forte e a barraca nem tinha sido montada ainda.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com dados já estabelecidos",
+          "diagnosticoPedagogico": "O texto já havia dito que a barraca estava armada e que tinha escurecido.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "D",
+          "texto": "Por isso, esqueci de levar o cobertor e a garrafa de água quando saímos da cozinha.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com a sequência narrativa",
+          "diagnosticoPedagogico": "Rafael já escreveu que eles levaram lanterna, cobertor e água antes de ouvir o barulho.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC3-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Rascunho escolar",
+      "suporteMarkdown": "Leia um trecho escrito por Beatriz sobre o plantio na horta da escola:\n\n\"A gente cavou a terra, **daí** plantou as sementes de alface. **E então** começou a ventar muito, **daí** a professora pediu para regar com cuidado.\"",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual opção reescreve o trecho de Beatriz com mais coesão e sem repetir \"daí\"?",
+      "resolucaoComentada": "A alternativa A organiza bem as ações usando \"Em seguida\" (ordem no tempo), \"Como começou a ventar\" (causa) e \"para\" (finalidade), além de evitar a repetição de \"daí\" e \"e então\".",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 226,
+      "aParam": 1.24,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Cavamos a terra e, em seguida, plantamos as sementes de alface. Como começou a ventar bastante, a professora pediu que regássemos com cuidado.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "Cavamos a terra, daí plantamos as sementes de alface e daí ventou muito e daí regamos com cuidado.",
+          "ehGabarito": false,
+          "categoriaErro": "Aumento da repetição de \"daí\"",
+          "diagnosticoPedagogico": "Essa versão repete \"daí\" três vezes, piorando a repetição do rascunho original.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "C",
+          "texto": "Cavamos a terra, porém não plantamos as sementes, porque a professora proibiu regar a horta.",
+          "ehGabarito": false,
+          "categoriaErro": "Alteração completa dos fatos relatados",
+          "diagnosticoPedagogico": "No rascunho, os alunos plantaram e regaram as sementes; essa opção inventa o oposto.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "D",
+          "texto": "A professora pediu que regássemos a terra antes de cavar, e então plantamos o vento na horta.",
+          "ehGabarito": false,
+          "categoriaErro": "Inversão temporal e falta de sentido lógico",
+          "diagnosticoPedagogico": "A frase troca a ordem das etapas e cria a expressão sem sentido \"plantamos o vento\".",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC3-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Rascunho escolar",
+      "suporteMarkdown": "Enzo escreveu uma pequena narrativa em um único bloco, sem dividir os parágrafos:\n\n`Na manhã de domingo, Bia encontrou uma carteira caída perto da padaria. Ela ficou pensativa, mas decidiu ler o cartão com o telefone do dono e ligou para ele imediatamente. Pouco tempo depois, o senhor apareceu aliviado, agradeceu muito à menina e ofereceu um pão de queijo quentinho como agradecimento.`",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Para organizar o texto de Enzo em 3 parágrafos bem divididos (início, desenvolvimento e desfecho), onde devem ocorrer as quebras de parágrafo?",
+      "resolucaoComentada": "O 1º parágrafo apresenta a situação inicial (\"Na manhã de domingo...\"). O 2º começa na ação/decisão da personagem (\"Ela ficou pensativa...\"). O 3º inicia o desfecho (\"Pouco tempo depois...\").",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 232,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Depois de \"manhã de domingo,\" e antes de \"como agradecimento.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Quebra no meio de frases incompletas",
+          "diagnosticoPedagogico": "Separar \"Na manhã de domingo,\" do restante da frase quebra a ideia inicial pela metade.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "B",
+          "texto": "Antes de \"mas decidiu\" e depois de \"agradeceu muito\".",
+          "ehGabarito": false,
+          "categoriaErro": "Separação que rompe a coesão da frase",
+          "diagnosticoPedagogico": "Conjunções como \"mas\" continuam a ideia anterior e não devem abrir um novo parágrafo isolado.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "C",
+          "texto": "Antes de \"Ela ficou pensativa,\" e antes de \"Pouco tempo depois,\".",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "Logo após \"perto da padaria.\" e logo após \"ofereceu um pão\".",
+          "ehGabarito": false,
+          "categoriaErro": "Corte inadequado na segunda quebra",
+          "diagnosticoPedagogico": "A primeira quebra até funciona, mas cortar depois de \"ofereceu um pão\" separa o nome \"pão de queijo\".",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC3-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Rascunho escolar",
+      "suporteMarkdown": "Leia o rascunho de Helena:\n\n\"No domingo de manhã, acordei bem cedo para ir ao parque de bicicleta com o meu tio. No final da tarde, voltamos para casa muito felizes e guardamos as bicicletas na garagem.\"",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Para que esse rascunho vire um relato mais completo e interessante, o que falta acrescentar no meio do texto?",
+      "resolucaoComentada": "O rascunho salta direto da saída de manhã para o retorno no fim da tarde. Falta o desenvolvimento narrativo: contar os acontecimentos, passeios ou algum imprevisto vivido no parque.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 238,
+      "aParam": 1.26,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Outra frase repetindo que as bicicletas ficaram na garagem.",
+          "ehGabarito": false,
+          "categoriaErro": "Sugestão de repetição sem progressão",
+          "diagnosticoPedagogico": "Repetir o final não desenvolve a história; falta contar o que aconteceu durante o dia no parque.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "B",
+          "texto": "O desenvolvimento, contando o que aconteceu ou que desafio surgiu no parque.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "A data de fabricação das duas bicicletas da família.",
+          "ehGabarito": false,
+          "categoriaErro": "Informação irrelevante para o enredo",
+          "diagnosticoPedagogico": "O ano de fabricação não ajuda a explicar o passeio de domingo nem cria progressão narrativa.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "D",
+          "texto": "Uma lista com os horários de ônibus de outro bairro.",
+          "ehGabarito": false,
+          "categoriaErro": "Inclusão de elemento fora do tema",
+          "diagnosticoPedagogico": "Eles foram de bicicleta ao parque; horários de ônibus de outro bairro não combinam com o relato.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC3-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Rascunho escolar",
+      "suporteMarkdown": "Gustavo escreveu um diálogo no final de seu conto, mas juntou tudo numa linha só:\n\n`Quando abriu a caixa de lápis Leo exclamou que cores incríveis vamos desenhar o mapa agora`",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual alternativa revisa corretamente a pontuação e a separação entre narrador e personagem?",
+      "resolucaoComentada": "Na alternativa D, a fala do narrador termina com dois-pontos (\":\"), a fala empolgada de Leo começa na linha seguinte com travessão (\"—\"), a exclamação marca a emoção (\"!\") e a pergunta termina com interrogação (\"?\").",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 244,
+      "aParam": 1.28,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Quando abriu a caixa de lápis, Leo exclamou.\n— Que cores incríveis, vamos desenhar o mapa agora.",
+          "ehGabarito": false,
+          "categoriaErro": "Uso de ponto final antes da fala e falta de entonação",
+          "diagnosticoPedagogico": "Antes da fala anunciada por \"exclamou\" usam-se dois-pontos, além de \"!\" e \"?\" na fala de Leo.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "B",
+          "texto": "— Quando abriu a caixa de lápis, Leo exclamou:\nQue cores incríveis! Vamos desenhar o mapa agora?",
+          "ehGabarito": false,
+          "categoriaErro": "Travessão posicionado na linha errada",
+          "diagnosticoPedagogico": "O travessão deve ficar antes da fala de Leo (\"Que cores incríveis!\"), não antes da frase do narrador.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "C",
+          "texto": "Quando abriu a caixa de lápis Leo exclamou: que cores incríveis? Vamos desenhar o mapa agora.",
+          "ehGabarito": false,
+          "categoriaErro": "Ausência de travessão e inversão de sinais",
+          "diagnosticoPedagogico": "\"Que cores incríveis\" é exclamação (\"!\"), e \"Vamos desenhar o mapa agora\" é um convite/pergunta (\"?\").",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "D",
+          "texto": "Quando abriu a caixa de lápis, Leo exclamou:\n— Que cores incríveis! Vamos desenhar o mapa agora?",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC3-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Rascunho escolar",
+      "suporteMarkdown": "Leia um trecho do rascunho de Camila sobre a apresentação de música:\n\n\"Eu ensaiei bastante a flauta **e aí** chegou o dia da apresentação **e aí** meu coração bateu forte **e aí** eu respirei fundo **e aí** toquei a música inteira sem errar.\"",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual reescrita garante melhor coesão, pontuação e clareza para o texto de Camila?",
+      "resolucaoComentada": "A alternativa A divide a ideia em duas frases bem pontuadas e usa conectivos exatos: \"Quando\" (tempo), \"Por isso\" (causa/consequência) e \"consegui\", eliminando todas as repetições de \"e aí\".",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 254,
+      "aParam": 1.32,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Ensaiei bastante a flauta antes da apresentação. Quando o grande dia chegou, meu coração bateu forte; por isso, respirei fundo e consegui tocar a música inteira sem errar.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "Ensaiei bastante a flauta, porém chegou o dia da apresentação e meu coração bateu forte porque toquei sem errar.",
+          "ehGabarito": false,
+          "categoriaErro": "Relações de sentido incorretas com \"porém\" e \"porque\"",
+          "diagnosticoPedagogico": "Ela não ficou nervosa \"porque\" tocou sem errar; ela respirou fundo para conseguir tocar bem.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "C",
+          "texto": "Ensaiei bastante a flauta e aí no dia da apresentação respirei fundo e aí acertei a música toda sem errar.",
+          "ehGabarito": false,
+          "categoriaErro": "Permanência de repetição e perda de detalhe",
+          "diagnosticoPedagogico": "A frase ainda repete \"e aí\" duas vezes e apaga o detalhe do nervosismo inicial.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "D",
+          "texto": "Quando o grande dia chegou, eu ainda não tinha ensaiado nada, então parei de tocar na metade da música.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição com os fatos narrados",
+          "diagnosticoPedagogico": "O rascunho afirma que Camila ensaiou bastante e tocou a música inteira sem errar.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC3-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Proposta de produção textual",
+      "suporteMarkdown": "**Proposta para o mural da escola:** Escreva um breve **relato pessoal** (em 1ª pessoa, no passado) contando algo que você aprendeu com um colega ou familiar e encerrando com uma conclusão sobre o que sentiu.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual texto cumpre completamente todos os itens pedidos na proposta?",
+      "resolucaoComentada": "O texto de Matheus está em 1ª pessoa (\"eu nunca\", \"aprendi\", \"fiquei\"), no passado, relata um aprendizado com a irmã mais nova e termina com o sentimento vivido (\"fiquei orgulhoso\").",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 262,
+      "aParam": 1.34,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "\"Dobrar um barquinho de papel é muito fácil: dobre a folha ao meio, faça um triângulo na ponta e abra as laterais.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Gênero instrucional em vez de relato pessoal",
+          "diagnosticoPedagogico": "Esse texto ensina a fazer uma dobradura, sem contar experiência vivida em 1ª pessoa nem sentimento.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "B",
+          "texto": "\"Amanhã vou pedir ao meu primo que me ensine a fazer embaixadinhas com a bola de futebol no quintal.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Tempo verbal no futuro e ausência de conclusão",
+          "diagnosticoPedagogico": "A frase conta um plano futuro (\"Amanhã vou pedir\"), não um aprendizado já vivido no passado.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "C",
+          "texto": "\"No feriado passado, minha irmã mais nova me ensinou a dobrar um tsuru de papel. Errei duas vezes, mas tentei de novo até conseguir e fiquei muito orgulhoso.\"",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "\"Na semana passada, meu vizinho aprendeu a andar de patins com o irmão dele perto da praça da igreja.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Narrativa em 3ª pessoa e sem sentimento final",
+          "diagnosticoPedagogico": "O trecho fala sobre \"meu vizinho\" (3ª pessoa) e não traz a conclusão sobre o sentimento.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-BNCC3-PRO-10",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Rascunho escolar",
+      "suporteMarkdown": "Vitória precisa passar a limpo o final de sua história, juntando paragrafação, pontuação de diálogo e um desfecho coerente. Veja o rascunho:\n\n`depois de procurar o caderno em toda a casa pedro encontrou o objeto embaixo da mesa da sala a irmã olhou sorrindo e disse ainda bem que você achou antes de ir para a escola pedro respirou aliviado guardou o caderno na mochila e agradeceu a ajuda dela`",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual versão revisada apresenta paragrafação, pontuação de diálogo e letras maiúsculas corretas?",
+      "resolucaoComentada": "A alternativa B separa corretamente os três momentos em parágrafos (busca/achado, fala da irmã e desfecho de Pedro), usa maiúsculas nos nomes próprios e inícios de frase e pontua o diálogo com dois-pontos, travessão e exclamação.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 272,
+      "aParam": 1.36,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "BNCC-LP5-3", "ehPrincipal": true }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Depois de procurar o caderno em toda a casa, Pedro encontrou o objeto embaixo da mesa da sala. A irmã olhou sorrindo e disse ainda bem que você achou antes de ir para a escola, Pedro respirou aliviado e agradeceu.",
+          "ehGabarito": false,
+          "categoriaErro": "Falta de paragrafação e de marcas do diálogo",
+          "diagnosticoPedagogico": "A fala da irmã ficou misturada no mesmo parágrafo, sem dois-pontos, travessão nem ponto final antes de \"Pedro respirou\".",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "B",
+          "texto": "Depois de procurar o caderno em toda a casa, Pedro encontrou o objeto embaixo da mesa da sala. A irmã olhou sorrindo e disse:\n— Ainda bem que você achou antes de ir para a escola!\nPedro respirou aliviado, guardou o caderno na mochila e agradeceu a ajuda dela.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "— Depois de procurar o caderno em toda a casa, pedro encontrou o objeto embaixo da mesa da sala. A irmã olhou sorrindo e disse:\nainda bem que você achou antes de ir para a escola? Pedro respirou aliviado.",
+          "ehGabarito": false,
+          "categoriaErro": "Erros de travessão, maiúscula e pontuação final",
+          "diagnosticoPedagogico": "O travessão não vai na fala do narrador, \"Pedro\" exige letra maiúscula e a fala da irmã não é uma pergunta.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        },
+        {
+          "letra": "D",
+          "texto": "Depois de procurar o caderno em toda a casa, Pedro encontrou o objeto embaixo da mesa da sala!\n— A irmã olhou sorrindo e disse: Ainda bem que você achou.\nPedro guardou o caderno e saiu.",
+          "ehGabarito": false,
+          "categoriaErro": "Separação incorreta entre narrador e fala",
+          "diagnosticoPedagogico": "O travessão ficou antes da parte do narrador (\"A irmã olhou sorrindo e disse:\"), em vez de ficar apenas antes da fala dela.",
+          "habilidadeRevisarCodigo": "BNCC-LP5-3"
+        }
+      ]
+    }
+  ]
+}

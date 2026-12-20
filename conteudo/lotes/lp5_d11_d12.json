@@ -1,0 +1,1709 @@
+{
+  "versaoContrato": "1.0",
+  "itens": [
+    {
+      "codigoExterno": "SAEB-LP5-D11-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Notícia escolar",
+      "suporteMarkdown": "**Feira de ciências reúne estudantes no pátio da escola**\n\nNa última sexta-feira, as turmas do 5º ano apresentaram doze maquetes sobre energia solar na quadra coberta da Escola Municipal Sol Nascente. O evento começou às 8h da manhã e contou com a presença de cerca de 180 visitantes entre familiares e professores.\n\nSegundo a diretora Márcia, a feira cumpriu o calendário previsto para o segundo semestre. Para muitos convidados, aquela foi a exposição mais divertida de todos os tempos.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse texto, o trecho que expressa uma **opinião** é:",
+      "resolucaoComentada": "A frase \"Para muitos convidados, aquela foi a exposição mais divertida de todos os tempos\" expressa uma opinião, pois usa o julgamento pessoal \"mais divertida\" em vez de apenas informar um dado verificável.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 192,
+      "aParam": 1.12,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "\"Para muitos convidados, aquela foi a exposição mais divertida de todos os tempos.\"",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "\"Na última sexta-feira, as turmas do 5º ano apresentaram doze maquetes sobre energia solar...\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre fato verificável e opinião",
+          "diagnosticoPedagogico": "Essa frase registra uma data, um grupo e uma quantidade que podem ser comprovados. Procure o trecho que traz uma avaliação pessoal.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "C",
+          "texto": "\"O evento começou às 8h da manhã e contou com a presença de cerca de 180 visitantes...\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre fato verificável e opinião",
+          "diagnosticoPedagogico": "O horário de início e o número de visitantes são dados objetivos da feira. A opinião aparece quando alguém avalia o evento.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "D",
+          "texto": "\"Segundo a diretora Márcia, a feira cumpriu o calendário previsto para o segundo semestre.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre fala informativa e opinião",
+          "diagnosticoPedagogico": "Mesmo sendo uma fala citada, cumprir o calendário é um fato que pode ser conferido no plano escolar. Observe a expressão \"mais divertida\".",
+          "habilidadeRevisarCodigo": "D11"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D11-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Resenha de livro infantil",
+      "suporteMarkdown": "**Dica de leitura: *O caderno das nuvens***\n\nEscrito pela autora brasileira Clara Duarte, o livro *O caderno das nuvens* tem 64 páginas ilustradas em aquarela. A história acompanha um menino que registra o formato das nuvens durante as férias no interior.\n\nA narrativa é simplesmente maravilhosa e prende a atenção de qualquer leitor. Acredito que toda criança deveria ler essa obra antes do fim do ano, pois o final é o mais emocionante que já vi.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual trecho dessa resenha apresenta um **fato**?",
+      "resolucaoComentada": "O número de páginas e o nome da autora (\"o livro *O caderno das nuvens* tem 64 páginas ilustradas em aquarela\") são informações objetivas que podem ser verificadas diretamente na obra.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 198,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "\"A narrativa é simplesmente maravilhosa e prende a atenção de qualquer leitor.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre opinião positiva e fato",
+          "diagnosticoPedagogico": "Palavras como \"maravilhosa\" mostram a impressão pessoal de quem resenhou o livro. O fato pode ser conferido por qualquer pessoa.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "B",
+          "texto": "\"Escrito pela autora brasileira Clara Duarte, o livro *O caderno das nuvens* tem 64 páginas ilustradas em aquarela.\"",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "\"Acredito que toda criança deveria ler essa obra antes do fim do ano...\"",
+          "ehGabarito": false,
+          "categoriaErro": "Não reconhecimento de verbo de opinião",
+          "diagnosticoPedagogico": "O verbo \"acredito\" deixa claro que a autora da resenha está dando uma recomendação pessoal, não relatando um fato comprovável.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "D",
+          "texto": "\"...pois o final é o mais emocionante que já vi.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre avaliação subjetiva e fato",
+          "diagnosticoPedagogico": "Dizer que algo é \"o mais emocionante que já vi\" depende do sentimento de cada leitor. Busque a frase com dados reais da obra.",
+          "habilidadeRevisarCodigo": "D11"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D11-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de propaganda",
+      "suporteMarkdown": "Observe o cartaz de divulgação da livraria abaixo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz de propaganda da Livraria Girassol anunciando promoção de volta às aulas.",
+        "selo": "PROMOÇÃO ESPECIAL",
+        "titulo": "Livraria Girassol",
+        "subtitulo": "Os livros mais incríveis da cidade!",
+        "destaques": [
+          "Desconto de 20% em cadernos e agendas",
+          "Aberta de segunda a sábado, das 9h às 18h",
+          "Rua das Palmeiras, nº 45"
+        ],
+        "rodape": "Venha nos visitar nesta semana!"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse cartaz, a frase que apresenta uma **opinião** é:",
+      "resolucaoComentada": "\"Os livros mais incríveis da cidade!\" é uma opinião, porque utiliza o adjetivo avaliativo \"incríveis\" para elogiar os produtos da loja.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 205,
+      "aParam": 1.18,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "\"Desconto de 20% em cadernos e agendas.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre fato promocional e opinião",
+          "diagnosticoPedagogico": "O percentual de desconto é uma condição real que pode ser conferida no caixa da loja. A opinião faz um elogio subjetivo.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "B",
+          "texto": "\"Aberta de segunda a sábado, das 9h às 18h.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre informação prática e opinião",
+          "diagnosticoPedagogico": "Os dias e horários de funcionamento são dados objetivos e verificáveis. Procure a frase que elogia os livros.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "C",
+          "texto": "\"Os livros mais incríveis da cidade!\"",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "\"Rua das Palmeiras, nº 45.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre endereço e opinião",
+          "diagnosticoPedagogico": "O endereço indica a localização exata da livraria, portanto é um fato. A opinião está no subtítulo com a palavra \"incríveis\".",
+          "habilidadeRevisarCodigo": "D11"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D11-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Carta de leitor",
+      "suporteMarkdown": "**Carta ao jornal do bairro**\n\nOlá, equipe do jornal!\n\nGostaria de elogiar a nova pintura da ciclovia da Avenida Central, concluída na terça-feira passada. A prefeitura instalou quinze placas de sinalização ao longo de todo o percurso.\n\nAcho que andar de bicicleta agora ficou muito mais seguro e bonito. Infelizmente, ainda existem alguns motoristas que estacionam de maneira desrespeitosa perto da faixa. Espero que todos respeitem mais esse espaço.\n\nUm abraço,\nRenato Oliveira, 5º ano.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse texto, o trecho que relata um **fato** é:",
+      "resolucaoComentada": "\"A prefeitura instalou quinze placas de sinalização ao longo de todo o percurso\" informa uma ação concreta e quantificada, que pode ser comprovada no local.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 218,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "\"Acho que andar de bicicleta agora ficou muito mais seguro e bonito.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Não reconhecimento de verbo e adjetivo de opinião",
+          "diagnosticoPedagogico": "O verbo \"acho\" e os adjetivos \"seguro\" e \"bonito\" mostram a impressão pessoal de Renato, não um fato mensurável.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "B",
+          "texto": "\"Infelizmente, ainda existem alguns motoristas que estacionam de maneira desrespeitosa...\"",
+          "ehGabarito": false,
+          "categoriaErro": "Desatenção ao advérbio avaliativo",
+          "diagnosticoPedagogico": "O advérbio \"infelizmente\" e a palavra \"desrespeitosa\" carregam julgamento de valor do leitor. Procure o trecho neutro com uma ação verificável.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "C",
+          "texto": "\"Espero que todos respeitem mais esse espaço.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre desejo pessoal e fato",
+          "diagnosticoPedagogico": "Expressar um desejo com \"espero que\" indica uma expectativa do autor da carta, e não um acontecimento já ocorrido.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "D",
+          "texto": "\"A prefeitura instalou quinze placas de sinalização ao longo de todo o percurso.\"",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D11-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Comentário em blog",
+      "suporteMarkdown": "**Blog Turma Verde — Postagem: Horta no terraço**\n\n**Comentário de Sofia M.:**\nNa semana passada, nossa turma colheu três quilos de tomate-cereja e doze pés de alface na horta da escola. A professora dividiu tudo em saquinhos para levarmos para casa. Comer o que nós mesmos plantamos é uma experiência inesquecível! Os tomates saíram bem vermelhos e foram lavados na pia do refeitório antes da entrega.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No comentário de Sofia, qual frase expressa uma **opinião**?",
+      "resolucaoComentada": "\"Comer o que nós mesmos plantamos é uma experiência inesquecível!\" traz o adjetivo avaliativo \"inesquecível\", revelando o sentimento pessoal de Sofia sobre a atividade.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 228,
+      "aParam": 1.24,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "\"Comer o que nós mesmos plantamos é uma experiência inesquecível!\"",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "\"Na semana passada, nossa turma colheu três quilos de tomate-cereja e doze pés de alface...\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre dado quantitativo e opinião",
+          "diagnosticoPedagogico": "As quantidades colhidas e o período da colheita são fatos verificáveis. A opinião expressa como a autora se sentiu.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "C",
+          "texto": "\"A professora dividiu tudo em saquinhos para levarmos para casa.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre ação ocorrida e opinião",
+          "diagnosticoPedagogico": "Essa frase apenas conta uma ação concreta realizada pela professora, sem fazer elogios ou julgamentos.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "D",
+          "texto": "\"Os tomates saíram bem vermelhos e foram lavados na pia do refeitório antes da entrega.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre descrição física e opinião",
+          "diagnosticoPedagogico": "A cor dos tomates e o local onde foram lavados podem ser observados por todos. Observe a frase que avalia a experiência como \"inesquecível\".",
+          "habilidadeRevisarCodigo": "D11"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D11-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Notícia infantil",
+      "suporteMarkdown": "**Biblioteca ambulante visita praças da cidade**\n\nUm ônibus adaptado com estantes de madeira começou a circular pelos bairros do município nesta segunda-feira. O veículo transporta mais de 800 livros infantis e juvenis para empréstimo gratuito.\n\nMoradores elogiaram a iniciativa nas redes sociais. \"É o projeto cultural mais lindo que já apareceu por aqui\", escreveu uma leitora. Outros visitantes afirmaram que ler ao ar livre é sempre melhor do que ficar em casa.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse texto, o trecho que apresenta um **fato** é:",
+      "resolucaoComentada": "\"O veículo transporta mais de 800 livros infantis e juvenis para empréstimo gratuito\" apresenta uma informação concreta e verificável sobre o funcionamento do ônibus-biblioteca.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 206,
+      "aParam": 1.16,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "\"É o projeto cultural mais lindo que já apareceu por aqui.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre opinião positiva e fato",
+          "diagnosticoPedagogico": "O adjetivo \"mais lindo\" mostra o ponto de vista da leitora entrevistada. Procure o trecho que informa uma característica verificável do ônibus.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "B",
+          "texto": "\"O veículo transporta mais de 800 livros infantis e juvenis para empréstimo gratuito.\"",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "\"Ler ao ar livre é sempre melhor do que ficar em casa.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Concordância pessoal tomada como fato",
+          "diagnosticoPedagogico": "Mesmo que você concorde com essa ideia, dizer que algo é \"sempre melhor\" é uma preferência pessoal, não um fato.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "D",
+          "texto": "\"Moradores elogiaram a iniciativa como a melhor ideia do ano.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre avaliação coletiva e fato",
+          "diagnosticoPedagogico": "Além de não aparecer exatamente assim no texto, chamar algo de \"melhor ideia do ano\" expressa um julgamento de valor.",
+          "habilidadeRevisarCodigo": "D11"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D11-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de propaganda",
+      "suporteMarkdown": "Leia atentamente o cartaz de divulgação de um curso esportivo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz da Escolinha de Futebol Pé de Moleque divulgando aulas gratuitas.",
+        "selo": "INSCRIÇÕES ABERTAS",
+        "titulo": "Escolinha Pé de Moleque",
+        "subtitulo": "O treino mais divertido do bairro!",
+        "destaques": [
+          "Aulas às terças e quintas, às 16h",
+          "Faixa etária: 8 a 12 anos",
+          "Quadra do Parque das Águas"
+        ],
+        "rodape": "Traga seu tênis e participe!"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual informação do cartaz expressa uma **opinião** sobre a escolinha?",
+      "resolucaoComentada": "A frase \"O treino mais divertido do bairro!\" é uma opinião, pois utiliza uma avaliação subjetiva (\"mais divertido\") para atrair novos alunos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 212,
+      "aParam": 1.19,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "\"Aulas às terças e quintas, às 16h.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre agenda verificável e opinião",
+          "diagnosticoPedagogico": "Os dias e o horário das aulas são informações objetivas que organizam a rotina. Busque a frase que faz um elogio.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "B",
+          "texto": "\"Faixa etária: 8 a 12 anos.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre critério numérico e opinião",
+          "diagnosticoPedagogico": "A idade permitida para inscrição é um dado concreto do regulamento da escolinha, não um julgamento pessoal.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "C",
+          "texto": "\"O treino mais divertido do bairro!\"",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "\"Quadra do Parque das Águas.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre local e opinião",
+          "diagnosticoPedagogico": "O nome da quadra indica o local real onde as aulas acontecem. A opinião aparece no subtítulo com \"mais divertido\".",
+          "habilidadeRevisarCodigo": "D11"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D11-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Resenha de filme infantil",
+      "suporteMarkdown": "**Cinema na tarde de sábado: *Viagem ao farol antigo***\n\nA animação brasileira *Viagem ao farol antigo* estreou em março nos cinemas e tem duração de 88 minutos. A trama mostra dois irmãos que encontram um mapa dentro de uma garrafa na praia.\n\nOs desenhos feitos à mão são muito caprichados, mas o ritmo da metade do filme parece um pouco lento para crianças menores. Ainda assim, a trilha sonora foi gravada por uma orquestra jovem do Recife.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse texto, o trecho que revela uma **opinião** do autor é:",
+      "resolucaoComentada": "\"...mas o ritmo da metade do filme parece um pouco lento para crianças menores\" expressa uma avaliação subjetiva, marcada pelo verbo \"parece\" e pela expressão \"um pouco lento\".",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 225,
+      "aParam": 1.22,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "\"A animação brasileira *Viagem ao farol antigo* estreou em março nos cinemas e tem duração de 88 minutos.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre ficha técnica e opinião",
+          "diagnosticoPedagogico": "A data de estreia e a duração exata do filme são fatos verificáveis. A opinião traz uma impressão sobre como o filme é.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "B",
+          "texto": "\"A trama mostra dois irmãos que encontram um mapa dentro de uma garrafa na praia.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre sinopse e opinião",
+          "diagnosticoPedagogico": "Essa frase apenas resume o que acontece na história, sem julgar se a cena é boa ou ruim.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "C",
+          "texto": "\"Ainda assim, a trilha sonora foi gravada por uma orquestra jovem do Recife.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre informação de produção e opinião",
+          "diagnosticoPedagogico": "Saber quem gravou a música do filme é um fato da produção, não uma avaliação pessoal.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "D",
+          "texto": "\"...mas o ritmo da metade do filme parece um pouco lento para crianças menores.\"",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D11-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Reportagem de curiosidade científica",
+      "suporteMarkdown": "**O voo surpreendente do beija-flor**\n\nO beija-flor é realmente a ave mais impressionante da natureza. Suas asas batem até 80 vezes por segundo, o que permite que ele pare no ar diante das flores e até voe para trás.\n\nNão existe criatura mais delicada do que esse pequeno pássaro colorido. Na minha opinião, observar um beija-flor no jardim alegra o dia de qualquer pessoa.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual trecho desse texto expressa um **fato** científico?",
+      "resolucaoComentada": "\"Suas asas batem até 80 vezes por segundo, o que permite que ele pare no ar...\" é um fato comprovável por observação e pesquisa científica.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 232,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "\"Suas asas batem até 80 vezes por segundo, o que permite que ele pare no ar diante das flores...\"",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "\"O beija-flor é realmente a ave mais impressionante da natureza.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre opinião enfática e fato",
+          "diagnosticoPedagogico": "Palavras como \"realmente\" e \"mais impressionante\" dão força à opinião do autor, mas outra pessoa pode achar outra ave mais impressionante.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "C",
+          "texto": "\"Não existe criatura mais delicada do que esse pequeno pássaro colorido.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre comparação subjetiva e fato",
+          "diagnosticoPedagogico": "Definir qual animal é o \"mais delicado\" depende do gosto e do olhar de quem observa, portanto é uma opinião.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "D",
+          "texto": "\"Observar um beija-flor no jardim alegra o dia de qualquer pessoa.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Generalização afetiva tomada como fato",
+          "diagnosticoPedagogico": "O próprio texto introduz essa frase com \"Na minha opinião\", mostrando que se trata de um sentimento pessoal.",
+          "habilidadeRevisarCodigo": "D11"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D11-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Postagem digital",
+      "suporteMarkdown": "**@clube_do_xadrez • 14h20**\n\nHoje realizamos a final do torneio escolar de xadrez no laboratório de informática. Dezesseis alunos participaram das partidas eliminatórias desde as 9h da manhã. A vencedora do 5º ano foi Helena Souza, que venceu quatro partidas seguidas. O campeonato foi inesquecível e provou que o xadrez é o esporte mais inteligente que existe!",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nessa postagem, qual trecho apresenta uma **opinião**?",
+      "resolucaoComentada": "\"O campeonato foi inesquecível e provou que o xadrez é o esporte mais inteligente que existe!\" expressa um julgamento de valor subjetivo por meio dos termos \"inesquecível\" e \"mais inteligente\".",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 238,
+      "aParam": 1.26,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "\"Hoje realizamos a final do torneio escolar de xadrez no laboratório de informática.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre relato de evento e opinião",
+          "diagnosticoPedagogico": "A realização do torneio e o local onde ocorreu são fatos registráveis em foto ou ata escolar.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "B",
+          "texto": "\"O campeonato foi inesquecível e provou que o xadrez é o esporte mais inteligente que existe!\"",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "\"Dezesseis alunos participaram das partidas eliminatórias desde as 9h da manhã.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre quantidade/horário e opinião",
+          "diagnosticoPedagogico": "O total de participantes e o horário de início são dados objetivos e verificáveis.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "D",
+          "texto": "\"A vencedora do 5º ano foi Helena Souza, que venceu quatro partidas seguidas.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre resultado oficial e opinião",
+          "diagnosticoPedagogico": "Quem venceu o torneio e quantas vitórias obteve constam na tabela oficial da competição; são fatos.",
+          "habilidadeRevisarCodigo": "D11"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D11-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Entrevista curta",
+      "suporteMarkdown": "**Bate-papo com o padeiro Seu Joaquim**\n\n**Repórter:** Há quanto tempo o senhor trabalha nesta padaria?\n**Seu Joaquim:** Abri as portas em 1998, então são quase três décadas fazendo pão aqui na esquina. É, sem dúvida, a profissão mais gratificante do mundo.\n**Repórter:** O que o senhor mais gosta de preparar?\n**Seu Joaquim:** Acho que o pão de milho fica sensacional quando sai do forno quentinho. Ninguém resiste ao cheiro pela manhã!",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Na fala de Seu Joaquim, o trecho que apresenta um **fato** é:",
+      "resolucaoComentada": "\"Abri as portas em 1998, então são quase três décadas fazendo pão aqui na esquina\" apresenta um dado temporal verificável sobre o início do trabalho na padaria.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 244,
+      "aParam": 1.28,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "\"É, sem dúvida, a profissão mais gratificante do mundo.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre expressão de certeza e fato",
+          "diagnosticoPedagogico": "A expressão \"sem dúvida\" reforça a opinião de Seu Joaquim, mas o que é \"mais gratificante\" varia de pessoa para pessoa.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "B",
+          "texto": "\"Acho que o pão de milho fica sensacional quando sai do forno quentinho.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Não reconhecimento de verbo de opinião",
+          "diagnosticoPedagogico": "Tanto \"acho que\" quanto \"sensacional\" revelam o gosto pessoal do padeiro.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "C",
+          "texto": "\"Abri as portas em 1998, então são quase três décadas fazendo pão aqui na esquina.\"",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "\"Ninguém resiste ao cheiro pela manhã!\"",
+          "ehGabarito": false,
+          "categoriaErro": "Exagero avaliativo tomado como fato",
+          "diagnosticoPedagogico": "Essa frase é uma forma exagerada e bem-humorada de elogiar o cheiro do pão, mas nem todas as pessoas sentem o mesmo.",
+          "habilidadeRevisarCodigo": "D11"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D11-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Crônica do cotidiano",
+      "suporteMarkdown": "**Chuva de fim de tarde**\n\nÀs cinco e meia, o céu escureceu rapidamente sobre a praça e a chuva começou a cair forte. Os vendedores recolheram as barracas de frutas e se abrigaram sob a marquise da farmácia.\n\nO ônibus da linha 104 atrasou vinte minutos por causa do trânsito lento na avenida principal. Mesmo assim, não há música mais relaxante do que o barulho das gotas batendo na janela.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse texto, o trecho que apresenta uma **opinião** é:",
+      "resolucaoComentada": "\"...não há música mais relaxante do que o barulho das gotas batendo na janela\" expressa uma percepção pessoal e afetiva do cronista, não um dado objetivo.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 250,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "\"Às cinco e meia, o céu escureceu rapidamente sobre a praça e a chuva começou a cair forte.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre acontecimento observado e opinião",
+          "diagnosticoPedagogico": "O horário e a chegada da chuva descrevem o que realmente aconteceu naquele fim de tarde.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "B",
+          "texto": "\"Os vendedores recolheram as barracas de frutas e se abrigaram sob a marquise da farmácia.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre ação narrada e opinião",
+          "diagnosticoPedagogico": "Recolher barracas e procurar abrigo são ações concretas, sem julgamento de valor.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "C",
+          "texto": "\"O ônibus da linha 104 atrasou vinte minutos por causa do trânsito lento...\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre fato negativo e opinião",
+          "diagnosticoPedagogico": "Um atraso de vinte minutos é algo ruim, mas continua sendo um fato que pode ser medido no relógio.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "D",
+          "texto": "\"...não há música mais relaxante do que o barulho das gotas batendo na janela.\"",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D11-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Carta de leitor",
+      "suporteMarkdown": "**Opinião do leitor: Menos telas, mais quintal**\n\nNos últimos dois anos, o parque municipal recebeu três novas quadras e uma pista de caminhada de 1.200 metros. Ainda assim, parece um absurdo ver tantas crianças passando 4 horas por dia em frente ao celular.\n\nAcredito que apenas 10% dos adultos percebem como isso prejudica a criatividade infantil. Com certeza, brincar ao ar livre é 100% mais saudável do que qualquer jogo eletrônico.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Mesmo com números em várias frases, o ÚNICO trecho que apresenta um **fato** verificável é:",
+      "resolucaoComentada": "Apenas a frase sobre as reformas do parque (\"recebeu três novas quadras e uma pista de caminhada de 1.200 metros\") traz dados reais e verificáveis. As demais frases usam números misturados a opiniões como \"absurdo\", \"acredito que\" e \"com certeza\".",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 262,
+      "aParam": 1.34,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "\"Nos últimos dois anos, o parque municipal recebeu três novas quadras e uma pista de caminhada de 1.200 metros.\"",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "\"Ainda assim, parece um absurdo ver tantas crianças passando 4 horas por dia em frente ao celular.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Achar que presença de número transforma opinião em fato",
+          "diagnosticoPedagogico": "Mesmo citando \"4 horas por dia\", a expressão \"parece um absurdo\" transforma a frase em um julgamento pessoal do autor.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "C",
+          "texto": "\"Acredito que apenas 10% dos adultos percebem como isso prejudica a criatividade infantil.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Achar que porcentagem sem fonte é fato",
+          "diagnosticoPedagogico": "O verbo \"acredito\" mostra que o autor está apenas supondo esse percentual, sem citar nenhuma pesquisa real.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "D",
+          "texto": "\"Com certeza, brincar ao ar livre é 100% mais saudável do que qualquer jogo eletrônico.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre expressão enfática e dado científico",
+          "diagnosticoPedagogico": "Aqui \"100%\" e \"com certeza\" servem apenas para reforçar a opinião do leitor, não representando uma medição real.",
+          "habilidadeRevisarCodigo": "D11"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D11-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Notícia cultural",
+      "suporteMarkdown": "**Museu da Música reabre com sala interativa**\n\nApós seis meses de reforma, o Museu da Música reabriu suas portas no centro histórico neste domingo. A nova ala reúne 45 instrumentos originais que o público pode ouvir por meio de fones individuais.\n\nNo primeiro dia, o museu registrou a entrada de 620 visitantes e distribuiu guias em braile gratuitamente. Todos os cidadãos concordam que investir em cultura é sempre o melhor caminho para construir uma cidade feliz.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse texto, o trecho que expressa uma **opinião** é:",
+      "resolucaoComentada": "A frase final (\"Todos os cidadãos concordam que investir em cultura é sempre o melhor caminho para construir uma cidade feliz\") generaliza uma avaliação pessoal usando \"melhor caminho\" e \"cidade feliz\".",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 272,
+      "aParam": 1.36,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D11", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "\"Após seis meses de reforma, o Museu da Música reabriu suas portas no centro histórico neste domingo.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre acontecimento noticiado e opinião",
+          "diagnosticoPedagogico": "O tempo de reforma e a data de reabertura são fatos comprováveis no noticiário. Procure o trecho que apresenta um julgamento de valor.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "B",
+          "texto": "\"Todos os cidadãos concordam que investir em cultura é sempre o melhor caminho para construir uma cidade feliz.\"",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "\"A nova ala reúne 45 instrumentos originais que o público pode ouvir por meio de fones individuais.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre descrição do acervo e opinião",
+          "diagnosticoPedagogico": "A quantidade de instrumentos e a forma como podem ser ouvidos são informações objetivas sobre a exposição.",
+          "habilidadeRevisarCodigo": "D11"
+        },
+        {
+          "letra": "D",
+          "texto": "\"No primeiro dia, o museu registrou a entrada de 620 visitantes e distribuiu guias em braile gratuitamente.\"",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre registro estatístico e opinião",
+          "diagnosticoPedagogico": "O número de visitantes e a distribuição gratuita de guias são ações concretas e verificáveis, não opiniões.",
+          "habilidadeRevisarCodigo": "D11"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D12-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Conto cotidiano",
+      "suporteMarkdown": "**O sinal do recreio**\n\nLucas estava concentrado tentando montar uma ponte de palitos de picolé na mesa do fundo. **Quando** o sinal do recreio tocou, ele guardou rapidamente a cola e saiu correndo para encontrar os amigos na quadra.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse texto, a palavra destacada **Quando** estabelece uma relação de:",
+      "resolucaoComentada": "A conjunção \"quando\" indica o momento exato em que Lucas guardou a cola e saiu para o recreio, estabelecendo uma relação de tempo.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 190,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "oposição.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre tempo e oposição",
+          "diagnosticoPedagogico": "O sinal do recreio não contraria uma ideia anterior; ele marca o momento em que a ação aconteceu.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "B",
+          "texto": "finalidade.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre tempo e finalidade",
+          "diagnosticoPedagogico": "Finalidade indicaria um objetivo (como \"para encontrar os amigos\"). Já \"quando\" indica o momento do fato.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "C",
+          "texto": "tempo.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "causa.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre tempo e causa",
+          "diagnosticoPedagogico": "Embora o recreio dê início à saída, a palavra \"quando\" destaca especificamente o instante em que o sinal tocou.",
+          "habilidadeRevisarCodigo": "D12"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D12-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Bilhete",
+      "suporteMarkdown": "Mariana,\n\nNão pude esperar você na saída da aula de violão **porque** precisei levar meu cachorro ao veterinário. Amanhã levo seu caderno de matemática.\n\nBeijos,\nCamila.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No bilhete, a palavra **porque** foi usada para indicar uma ideia de:",
+      "resolucaoComentada": "O conectivo \"porque\" introduz o motivo (a causa) pelo qual Camila não pôde esperar Mariana na saída da aula.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 196,
+      "aParam": 1.14,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "causa.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "tempo.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre causa e tempo",
+          "diagnosticoPedagogico": "Quem indica tempo no bilhete é a palavra \"amanhã\". A palavra \"porque\" explica o motivo do atraso/ausência.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "C",
+          "texto": "comparação.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre causa e comparação",
+          "diagnosticoPedagogico": "O bilhete não compara duas coisas; ele explica por que Camila precisou ir embora mais cedo.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "D",
+          "texto": "condição.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre causa e condição",
+          "diagnosticoPedagogico": "Não há nenhuma hipótese (\"se acontecer isso\"). Levar o cachorro ao veterinário foi o motivo real.",
+          "habilidadeRevisarCodigo": "D12"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D12-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Fábula curta",
+      "suporteMarkdown": "**O jabuti e o rio cheio**\n\nO pequeno jabuti queria atravessar o ribeirão para alcançar o pé de goiaba na outra margem, **mas** a correnteza estava muito forte depois da chuva. Então, ele resolveu esperar a água baixar pacientemente sob uma pedra.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse trecho, a palavra destacada **mas** estabelece uma relação de:",
+      "resolucaoComentada": "A conjunção \"mas\" contrapõe a vontade do jabuti de atravessar o ribeirão ao obstáculo da correnteza forte, marcando oposição.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 204,
+      "aParam": 1.16,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "adição.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre oposição e adição",
+          "diagnosticoPedagogico": "A frase seguinte não apenas soma uma informação; ela apresenta um problema que impede a vontade do jabuti.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "B",
+          "texto": "finalidade.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre oposição e finalidade",
+          "diagnosticoPedagogico": "A finalidade está em \"para alcançar o pé de goiaba\". A palavra \"mas\" indica uma ideia contrária ou obstáculo.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "C",
+          "texto": "tempo.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre oposição e tempo",
+          "diagnosticoPedagogico": "A ideia de tempo aparece em \"depois da chuva\", não na palavra \"mas\". Observe o contraste entre querer atravessar e a correnteza forte.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "D",
+          "texto": "oposição.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D12-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Receita/instrução",
+      "suporteMarkdown": "**Suco refrescante de abacaxi com hortelã**\n\n1. Descasque o abacaxi e corte em pedaços pequenos.\n2. Bata no liquidificador com água gelada e folhas de hortelã.\n3. Passe o líquido por uma peneira fina **para** retirar os fiapos da fruta antes de servir.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No passo 3 da receita, a palavra **para** indica:",
+      "resolucaoComentada": "O conectivo \"para\" introduz o objetivo (a finalidade) de passar o suco pela peneira: retirar os fiapos da fruta.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 216,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "condição.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre finalidade e condição",
+          "diagnosticoPedagogico": "O trecho não traz uma hipótese; ele explica com qual objetivo devemos usar a peneira.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "B",
+          "texto": "finalidade.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "comparação.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre finalidade e comparação",
+          "diagnosticoPedagogico": "Não há comparação entre ingredientes ou objetos. \"Para retirar os fiapos\" mostra a meta da ação.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "D",
+          "texto": "oposição.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre finalidade e oposição",
+          "diagnosticoPedagogico": "Usar a peneira ajuda no preparo; não há contraste ou ideia contrária ligada pela palavra \"para\".",
+          "habilidadeRevisarCodigo": "D12"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D12-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Notícia escolar",
+      "suporteMarkdown": "**Campanha do agasalho supera meta**\n\nA previsão do tempo indicou queda brusca nas temperaturas para o próximo fim de semana. **Por isso**, os alunos do grêmio estudantil anteciparam a entrega das caixas de roupas e cobertores ao abrigo do bairro.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse texto, a expressão destacada **Por isso** estabelece uma relação de:",
+      "resolucaoComentada": "A expressão \"por isso\" retoma o fato anterior (a chegada do frio) e apresenta a consequência ou conclusão prática tomada pelos alunos: antecipar a entrega das doações.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 226,
+      "aParam": 1.24,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "tempo.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre conclusão e tempo",
+          "diagnosticoPedagogico": "A expressão \"para o próximo fim de semana\" indica tempo. Já \"por isso\" liga o frio à decisão de antecipar a entrega.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "B",
+          "texto": "oposição.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre conclusão e oposição",
+          "diagnosticoPedagogico": "Não há contradição entre fazer frio e entregar agasalhos; uma ideia é consequência lógica da outra.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "C",
+          "texto": "conclusão.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "comparação.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre conclusão e comparação",
+          "diagnosticoPedagogico": "O texto não compara dois elementos diferentes; ele mostra o resultado prático causado pela previsão de frio.",
+          "habilidadeRevisarCodigo": "D12"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D12-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Aviso de piscina",
+      "suporteMarkdown": "**Regras da piscina do clube**\n\n**Se** começar a relampejar ou chover forte durante o banho, todos os visitantes devem sair da água imediatamente e procurar o salão coberto. A segurança depende da colaboração de todos.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No aviso, a palavra destacada **Se** expressa ideia de:",
+      "resolucaoComentada": "A conjunção \"se\" introduz uma hipótese ou situação necessária (começar a relampejar ou chover forte) para que a regra seja cumprida, indicando condição.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 206,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "conclusão.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre condição e conclusão",
+          "diagnosticoPedagogico": "A frase não apresenta o resultado final de um argumento, mas uma situação que pode acontecer durante o banho.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "B",
+          "texto": "adição.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre condição e adição",
+          "diagnosticoPedagogico": "A palavra \"se\" não serve para somar itens; ela apresenta uma regra que vale caso a chuva comece.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "C",
+          "texto": "oposição.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre condição e oposição",
+          "diagnosticoPedagogico": "Não existe contraste entre duas ideias; sair da água é uma orientação condicionada ao início da tempestade.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "D",
+          "texto": "condição.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D12-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Narrativa breve",
+      "suporteMarkdown": "**O ensaio da banda escolar**\n\nOs estudantes afinaram os instrumentos e testaram o volume do microfone no auditório. **Depois**, o professor deu o sinal inicial e o grupo tocou a música inteira sem nenhum erro.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse trecho, a palavra destacada **Depois** indica uma relação de:",
+      "resolucaoComentada": "O advérbio \"depois\" organiza a sequência cronológica dos acontecimentos, mostrando o que ocorreu em seguida à afinação dos instrumentos.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 214,
+      "aParam": 1.18,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "tempo.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "finalidade.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre tempo e finalidade",
+          "diagnosticoPedagogico": "A palavra \"depois\" não apresenta um objetivo, mas a ordem temporal em que as ações ocorreram.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "C",
+          "texto": "causa.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre tempo e causa",
+          "diagnosticoPedagogico": "Afinar os instrumentos não foi o motivo que explicou uma consequência; \"depois\" apenas mostra o passo seguinte no tempo.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "D",
+          "texto": "oposição.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre tempo e oposição",
+          "diagnosticoPedagogico": "Tocar a música sem erro não se opõe a afinar os instrumentos; apenas acontece em seguida.",
+          "habilidadeRevisarCodigo": "D12"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D12-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Verbete de curiosidade científica",
+      "suporteMarkdown": "**Por que as árvores são importantes nas cidades?**\n\nAs árvores oferecem sombra agradável nas calçadas e ajudam a refrescar o ar durante os dias quentes. **Além disso**, suas raízes facilitam a absorção da água da chuva pelo solo, diminuindo o risco de alagamentos.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No verbete, a expressão destacada **Além disso** estabelece uma ideia de:",
+      "resolucaoComentada": "A expressão \"além disso\" acrescenta um novo benefício das árvores aos que já foram mencionados na frase anterior, estabelecendo uma relação de adição.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 224,
+      "aParam": 1.22,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "oposição.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre adição e oposição",
+          "diagnosticoPedagogico": "Ajudar a absorver a água da chuva não contraria oferecer sombra; é mais uma vantagem somada à anterior.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "B",
+          "texto": "adição.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "condição.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre adição e condição",
+          "diagnosticoPedagogico": "O texto não faz uma suposição com \"se\"; ele soma outro benefício real das árvores.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "D",
+          "texto": "comparação.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre adição e comparação",
+          "diagnosticoPedagogico": "O trecho não compara as árvores a outro ser; apenas acrescenta uma nova informação positiva.",
+          "habilidadeRevisarCodigo": "D12"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D12-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Verbete informativo",
+      "suporteMarkdown": "**O cuidado das abelhas**\n\nAs formigas trabalham em grupo para carregar alimentos e proteger o formigueiro. **Assim como** elas, as abelhas também se organizam em colônias onde cada indivíduo cumpre uma tarefa essencial para a sobrevivência de todos.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse texto, a expressão destacada **Assim como** estabelece uma relação de:",
+      "resolucaoComentada": "A locução \"assim como\" aproxima o comportamento das abelhas ao comportamento das formigas, evidenciando uma semelhança (comparação).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 234,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "causa.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre comparação e causa",
+          "diagnosticoPedagogico": "O trabalho das formigas não provoca o comportamento das abelhas; os dois insetos apenas são aproximados por terem hábitos parecidos.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "B",
+          "texto": "finalidade.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre comparação e finalidade",
+          "diagnosticoPedagogico": "A finalidade aparece em \"para carregar alimentos\". Já \"assim como\" aproxima dois grupos semelhantes.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "C",
+          "texto": "comparação.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "condição.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre comparação e condição",
+          "diagnosticoPedagogico": "Não há nenhuma hipótese imposta; o texto mostra uma semelhança entre formigas e abelhas.",
+          "habilidadeRevisarCodigo": "D12"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D12-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Crônica do cotidiano",
+      "suporteMarkdown": "**O bolo de aniversário**\n\nBeatriz passou a tarde inteira seguindo a receita da avó com atenção e enfeitou o bolo de cenoura com confeitos coloridos. **No entanto**, quando foi acender as velas, descobriu que ninguém tinha lembrado de comprar os fósforos.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse trecho, a expressão destacada **No entanto** estabelece uma ideia de:",
+      "resolucaoComentada": "A locução \"no entanto\" marca uma quebra de expectativa entre todo o preparo caprichoso do bolo e o imprevisto da falta de fósforos, expressando oposição.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 240,
+      "aParam": 1.26,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "oposição.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "tempo.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre oposição e tempo",
+          "diagnosticoPedagogico": "Quem marca o tempo é \"quando foi acender as velas\". A expressão \"no entanto\" funciona como \"mas\", indicando um contratempo.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "C",
+          "texto": "adição.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre oposição e adição",
+          "diagnosticoPedagogico": "Esquecer os fósforos quebra a expectativa criada pelo preparo cuidadoso, não sendo apenas uma soma de ações.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "D",
+          "texto": "finalidade.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre oposição e finalidade",
+          "diagnosticoPedagogico": "Não se trata de um objetivo desejado por Beatriz, mas de um problema inesperado na hora do parabéns.",
+          "habilidadeRevisarCodigo": "D12"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D12-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Postagem digital",
+      "suporteMarkdown": "**@museudaciencia • 10h15**\n\nA visita guiada de sábado será realizada na sala coberta de astronomia, **já que** os meteorologistas anunciaram ventos fortes no observatório externo. Chegue 15 minutos antes para retirar seu ingresso.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nessa postagem, a expressão **já que** foi usada com o sentido de:",
+      "resolucaoComentada": "A locução \"já que\" apresenta o motivo (a causa) da mudança da visita para a sala coberta: o anúncio de ventos fortes.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 248,
+      "aParam": 1.28,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "comparação.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre causa e comparação",
+          "diagnosticoPedagogico": "O texto não compara dois espaços diferentes; ele justifica por que a visita acontecerá na sala coberta.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "B",
+          "texto": "finalidade.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre causa e finalidade",
+          "diagnosticoPedagogico": "A finalidade está na frase final (\"para retirar seu ingresso\"). Já \"já que\" pode ser substituído por \"porque\", indicando causa.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "C",
+          "texto": "oposição.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre causa e oposição",
+          "diagnosticoPedagogico": "Usar a sala coberta por causa do vento não é uma contradição, mas uma explicação lógica.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "D",
+          "texto": "causa.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D12-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Notícia infantil",
+      "suporteMarkdown": "**Estudantes criam mapa sonoro do bairro**\n\nCom celulares emprestados pelos professores, a turma gravou o canto dos passarinhos, o sino da igreja e o barulho da feira livre **a fim de** montar uma exposição acessível para visitantes com deficiência visual.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse texto, a expressão destacada **a fim de** indica:",
+      "resolucaoComentada": "A locução \"a fim de\" equivale a \"para\" e apresenta o objetivo (a finalidade) das gravações feitas pelos estudantes.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 254,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "tempo.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre finalidade e tempo",
+          "diagnosticoPedagogico": "A expressão \"a fim de\" não mostra quando as gravações aconteceram, mas com que objetivo elas foram feitas.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "B",
+          "texto": "finalidade.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "condição.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre finalidade e condição",
+          "diagnosticoPedagogico": "Não há nenhuma hipótese imposta; montar a exposição é o propósito real do trabalho da turma.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "D",
+          "texto": "conclusão.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre finalidade e conclusão",
+          "diagnosticoPedagogico": "Em vez de resumir um resultado final, \"a fim de\" explica o objetivo que motivou os estudantes a gravar os sons.",
+          "habilidadeRevisarCodigo": "D12"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D12-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Entrevista curta",
+      "suporteMarkdown": "**Conversa com a bióloga Dra. Clara**\n\n— Muitas pessoas imaginam que os cactos precisam de solo úmido para crescer. **Entretanto**, essas plantas são adaptadas a ambientes secos e armazenam água dentro do próprio caule para sobreviver à estiagem.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Na fala da bióloga, a palavra destacada **Entretanto** estabelece uma relação de:",
+      "resolucaoComentada": "A conjunção \"entretanto\" (equivalente a \"porém\" e \"mas\") contrapõe a crença comum de que cactos precisam de solo úmido à informação científica de que eles vivem em ambientes secos, marcando oposição.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 264,
+      "aParam": 1.34,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "conclusão.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre oposição e conclusão",
+          "diagnosticoPedagogico": "A segunda frase corrige a ideia anterior em vez de confirmá-la como resultado. \"Entretanto\" tem o mesmo sentido de \"mas\".",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "B",
+          "texto": "adição.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre oposição e adição",
+          "diagnosticoPedagogico": "A fala da bióloga não soma informações iguais; ela apresenta um contraste entre o que muitos pensam e como o cacto realmente funciona.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "C",
+          "texto": "oposição.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "causa.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre oposição e causa",
+          "diagnosticoPedagogico": "Viver em ambientes secos não é causado pela crença das pessoas; a palavra \"entretanto\" introduz uma ideia contrária.",
+          "habilidadeRevisarCodigo": "D12"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D12-PRO-09",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Carta de leitor",
+      "suporteMarkdown": "**Cuidar do parque é dever de todos**\n\nNos últimos domingos, os funcionários da limpeza recolheram dezenas de garrafas plásticas deixadas fora das lixeiras do parque. Isso prejudica o meio ambiente e estraga o passeio das famílias. **Portanto**, precisamos levar uma sacolinha na mochila e descartar nosso lixo no local correto.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse texto, a palavra destacada **Portanto** estabelece uma ideia de:",
+      "resolucaoComentada": "A conjunção \"portanto\" fecha o raciocínio apresentando a conclusão lógica diante do problema do lixo deixado fora das lixeiras.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 274,
+      "aParam": 1.38,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D12", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "comparação.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre conclusão e comparação",
+          "diagnosticoPedagogico": "Não há comparação entre dois parques ou dois objetos; \"portanto\" apresenta o desfecho do argumento.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "B",
+          "texto": "oposição.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre conclusão e oposição",
+          "diagnosticoPedagogico": "Descartar o lixo no local correto não contraria a crítica anterior; é a atitude lógica recomendada a partir do problema apresentado.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "C",
+          "texto": "condição.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre conclusão e condição",
+          "diagnosticoPedagogico": "A frase não impõe uma hipótese com \"se\"; ela conclui qual atitude todos devem adotar.",
+          "habilidadeRevisarCodigo": "D12"
+        },
+        {
+          "letra": "D",
+          "texto": "conclusão.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    }
+  ]
+}

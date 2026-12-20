@@ -1,0 +1,1576 @@
+{
+  "versaoContrato": "1.0",
+  "itens": [
+    {
+      "codigoExterno": "SAEB-LP5-D13-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tirinha descrita em texto",
+      "suporteMarkdown": "**Chuva de planos**\n\n**Quadrinho 1:** [No quintal, Felipe abre o guarda-chuva sob um sol forte e olha para o céu azul.]\nFelipe: — Pai, o senhor disse que era para eu tirar o cavalinho da chuva porque não vai dar para acampar hoje.\n\n**Quadrinho 2:** [O pai aparece na varanda segurando um balde.]\nPai: — Isso mesmo, filho. O pneu do carro furou e vamos ter que adiar o passeio.\n\n**Quadrinho 3:** [Felipe puxa um cavalinho de madeira para dentro da sala, com cara aliviada.]\nFelipe: — Pronto, já tirei ele de lá antes que fique molhado!",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "O humor dessa tirinha acontece porque Felipe:",
+      "resolucaoComentada": "O humor surge da literalidade ingênua: a expressão popular 'tirar o cavalinho da chuva' significa desistir de uma expectativa, mas Felipe a entendeu ao pé da letra e recolheu um cavalinho de brinquedo.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 192,
+      "aParam": 1.12,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D13", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "entendeu uma expressão popular ao pé da letra e guardou o brinquedo.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "ficou triste porque o pneu do carro furou antes da viagem.",
+          "ehGabarito": false,
+          "categoriaErro": "Foco no resumo do fato sem identificar a graça",
+          "diagnosticoPedagogico": "O pneu furado explica o cancelamento do passeio, mas o humor está no último quadrinho, quando Felipe leva um cavalinho de madeira para dentro de casa.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "C",
+          "texto": "conseguiu convencer o pai a fazer o acampamento dentro da sala.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem apoio no texto",
+          "diagnosticoPedagogico": "Felipe não sugere acampar na sala; observe o que ele faz com o brinquedo após ouvir a expressão usada pelo pai.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "D",
+          "texto": "esqueceu o guarda-chuva aberto no quintal durante a tempestade.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura equivocada da cena",
+          "diagnosticoPedagogico": "O texto informa que fazia sol forte e o céu estava azul. A graça vem da confusão com o sentido da frase 'tirar o cavalinho da chuva'.",
+          "habilidadeRevisarCodigo": "D13"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D13-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Anedota escolar",
+      "suporteMarkdown": "**O mistério da manga**\n\nNa volta do recreio, a professora olhou para a blusa amarela de Caio e reparou em uma enorme mancha alaranjada perto do punho.\n— Caio, o que aconteceu com a sua manga?\nO menino baixou a cabeça, suspirou bem fundo e respondeu:\n— Ah, professora, ela estava tão madura e doce que eu não resisti... já comi tudo!",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "O efeito de humor nessa anedota é criado pelo:",
+      "resolucaoComentada": "A palavra 'manga' tem duplo sentido: pode ser a parte da roupa (como a professora quis dizer) ou a fruta (como Caio respondeu). É esse trocadilho que provoca o humor.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 196,
+      "aParam": 1.15,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D13", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "medo de Caio perder a camisa amarela favorita.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura que não identifica o recurso de humor",
+          "diagnosticoPedagogico": "Caio não demonstra medo de perder a roupa; o texto brinca com os dois significados da palavra 'manga'.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "B",
+          "texto": "duplo sentido da palavra 'manga' na conversa dos dois.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "fato de o recreio ter durado menos tempo que o normal.",
+          "ehGabarito": false,
+          "categoriaErro": "Informação inexistente no texto",
+          "diagnosticoPedagogico": "A duração do recreio nem é mencionada. Releia a pergunta da professora e a resposta de Caio sobre a 'manga'.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "D",
+          "texto": "costume da professora de oferecer frutas após a aula.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base textual",
+          "diagnosticoPedagogico": "Não há indicação de que a professora distribuiu frutas. A graça nasce da confusão entre manga da blusa e manga fruta.",
+          "habilidadeRevisarCodigo": "D13"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D13-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Diálogo cotidiano",
+      "suporteMarkdown": "**Promessa é dívida**\n\nNa véspera do aniversário de Rafaela, a tia deixou um pacote embrulhado em papel brilhante em cima da mesa e avisou:\n— Rafaela, você pode prometer que não vai abrir este presente antes de amanhã?\n— Claro, tia! Palavra de honra que não abro!\nUma hora depois, a tia voltou à sala e encontrou Rafaela com o ouvido colado na caixa, sacudindo o pacote bem devagar.\n— Eu não abri, tia — disse ela, toda séria. — Só estou conversando com o embrulho para saber se ele faz barulho de patins ou de livro!",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "O que torna o final desse diálogo engraçado?",
+      "resolucaoComentada": "Rafaela cumpre a promessa ao pé da letra (não abre o pacote), mas quebra a expectativa de tranquilidade da tia ao inventar uma desculpa criativa para tentar adivinhar o presente sacudindo a caixa.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 200,
+      "aParam": 1.18,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D13", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O embrulho ter rasgado quando a tia saiu da sala.",
+          "ehGabarito": false,
+          "categoriaErro": "Fato inventado que contraria o texto",
+          "diagnosticoPedagogico": "O texto afirma que Rafaela não abriu o pacote. O humor aparece na explicação dela ao sacudir a caixa.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "B",
+          "texto": "A tia ter esquecido de comprar um presente para a sobrinha.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura equivocada da narrativa",
+          "diagnosticoPedagogico": "O pacote já estava em cima da mesa com papel brilhante. A cena engraçada acontece quando Rafaela tenta descobrir o conteúdo.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "C",
+          "texto": "A menina obedecer à regra, mas dar uma desculpa esperta para bisbilhotar.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "Os patins terem começado a fazer barulho sozinhos dentro da caixa.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre hipótese da personagem e fato",
+          "diagnosticoPedagogico": "Não sabemos o que há no pacote; Rafaela apenas chacoalha a caixa para tentar adivinhar e brinca dizendo que está 'conversando' com o embrulho.",
+          "habilidadeRevisarCodigo": "D13"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D13-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Crônica curta",
+      "suporteMarkdown": "**Peso de pena?**\n\nToda segunda-feira, a mochila de Gustavo acorda de mau humor. Basta ele colocar os três cadernos, o estojo e a garrafa d'água para ela ficar mais pesada que um elefante dormindo em cima de uma pilha de tijolos. Na semana passada, quando o amigo pediu para segurá-la por um minuto, quase encostou o joelho no chão.\n— Gustavo, o que você leva aí? Uma biblioteca municipal inteira?\nGustavo abriu o zíper, pensou um segundo e respondeu:\n— Só o básico... e uma pedra redonda que achei muito bonita no caminho.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual recurso é usado no primeiro parágrafo para causar humor?",
+      "resolucaoComentada": "O narrador utiliza um forte exagero ao comparar o peso da mochila escolar a 'um elefante dormindo em cima de uma pilha de tijolos', criando uma imagem cômica para algo comum do dia a dia.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 218,
+      "aParam": 1.22,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D13", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A descrição exata de quantos quilos pesavam os cadernos.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura literal sem perceber o efeito expressivo",
+          "diagnosticoPedagogico": "O texto não informa nenhum peso exato em quilos. A graça está na comparação exagerada com o elefante e os tijolos.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "B",
+          "texto": "O aviso sério da escola proibindo levar garrafas d'água.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem apoio textual",
+          "diagnosticoPedagogico": "Não existe proibição no texto. Observe como o autor descreve o peso da mochila logo nas primeiras frases.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "C",
+          "texto": "A listagem científica dos materiais usados para fazer o estojo.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de gênero e recurso expressivo",
+          "diagnosticoPedagogico": "O texto é uma crônica bem-humorada, não um texto técnico. O humor vem do exagero na comparação.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "D",
+          "texto": "O exagero ao comparar a mochila a um elefante sobre tijolos.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D13-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Fábula humorística",
+      "suporteMarkdown": "**O grande salto do sapo**\n\nO sapo Geraldo passava as tardes anunciando para o brejo inteiro que era o maior atleta da região. Dizia que atravessava a lagoa em dois pulos e que nem o vento conseguia alcançá-lo.\nNo dia do desafio, a garça, a libélula e três patinhos fizeram fila na margem para assistir ao espetáculo. Geraldo se preparou, estufou o peito, deu um impulso enorme... e parou em cima da primeira folha de vitória-régia, a meio palmo da beirada.\nO brejo ficou em silêncio até Geraldo erguer o queixo e declarar:\n— Eu só parei aqui para cumprimentar a plateia de perto!",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "O humor dessa fábula está no contraste entre:",
+      "resolucaoComentada": "Geraldo se gaba de ser o maior atleta e atravessar a lagoa em dois pulos, mas na hora da prova salta apenas meio palmo e ainda tenta disfarçar o fracasso dizendo que queria cumprimentar a plateia.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 226,
+      "aParam": 1.24,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D13", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o salto gigante que o sapo prometeu e o pulinho curto que ele deu.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "a calma da garça na margem e a pressa da libélula durante o dia.",
+          "ehGabarito": false,
+          "categoriaErro": "Foco em personagens secundários sem humor",
+          "diagnosticoPedagogico": "A garça e a libélula apenas assistem ao desafio; o contraste cômico envolve o que Geraldo disse e o que realmente conseguiu fazer.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "C",
+          "texto": "o tamanho da lagoa no inverno e o tamanho da lagoa no verão.",
+          "ehGabarito": false,
+          "categoriaErro": "Informação ausente no texto",
+          "diagnosticoPedagogico": "O texto não compara estações do ano. Compare a promessa do primeiro parágrafo com o resultado no segundo e terceiro.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "D",
+          "texto": "a cor das folhas de vitória-régia e a voz dos três patinhos.",
+          "ehGabarito": false,
+          "categoriaErro": "Detalhe irrelevante para o efeito de humor",
+          "diagnosticoPedagogico": "A cor da folha nem é citada. O ponto engraçado é a diferença entre a propaganda de atleta e o salto curtíssimo.",
+          "habilidadeRevisarCodigo": "D13"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D13-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Tirinha descrita em texto",
+      "suporteMarkdown": "**Missão na cozinha**\n\n**Quadrinho 1:** [Na cozinha, a mãe mexe uma panela e aponta para a leiteira sobre o fogão desligado.]\nMãe: — Bianca, vou atender o telefone rapidinho. Fique de olho no leite para mim!\n\n**Quadrinho 2:** [Bianca puxa uma cadeira, apoia o queixo nas duas mãos e encara a leiteira bem de perto, sem piscar.]\nBianca: — Pode deixar, mãe. Não vou desviar o olhar um segundo!\n\n**Quadrinho 3:** [A mãe volta e ri ao ver Bianca ainda paralisada olhando para a panela fria, sem ter ligado o fogo.]\nBianca: — Ele está se comportando muito bem. Não mexeu nem um pouquinho!",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Por que a resposta de Bianca no terceiro quadrinho é engraçada?",
+      "resolucaoComentada": "Bianca entende a expressão 'ficar de olho' literalmente como encarar a leiteira sem piscar, como se o leite precisasse ser vigiado para não se mexer.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 206,
+      "aParam": 1.16,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D13", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Porque a mãe desligou o telefone rápido demais antes de acabar a conversa.",
+          "ehGabarito": false,
+          "categoriaErro": "Foco em detalhe sem relação com o humor",
+          "diagnosticoPedagogico": "A duração da ligação não é o ponto engraçado; repare em como Bianca trata a leiteira no segundo e terceiro quadrinhos.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "B",
+          "texto": "Porque ela vigiou a leiteira literalmente, como se o leite fosse fugir dali.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "Porque o leite transbordou no fogão enquanto a mãe estava no quarto.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura que contraria o texto",
+          "diagnosticoPedagogico": "O fogão estava desligado e o leite nem se mexeu. O humor nasce da literalidade da expressão 'fique de olho'.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "D",
+          "texto": "Porque Bianca conseguiu preparar o jantar inteiro sozinha em poucos minutos.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base na tirinha",
+          "diagnosticoPedagogico": "Bianca não cozinhou nada; ela apenas ficou parada encarando a panela fria.",
+          "habilidadeRevisarCodigo": "D13"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D13-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Anedota curta",
+      "suporteMarkdown": "**O dentista apressado**\n\nUm cliente entrou no consultório com um embrulho de pano e parecia muito preocupado.\n— Doutor, eu trouxe um caso urgente de dor de dente!\nO dentista colocou as luvas, ajustou a cadeira e falou:\n— Pode sentar e abrir bem a boca.\nO cliente desfez o nó do pano e colocou sobre a mesa um dente de alho enorme.\n— Não é comigo, doutor. É que esse aqui está com uma cara péssima!",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse texto, o humor surge principalmente por causa do(a):",
+      "resolucaoComentada": "O humor se constrói na quebra de expectativa e no duplo sentido da palavra 'dente': o dentista espera atender um dente humano, mas o cliente tira um 'dente de alho' do pano.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 212,
+      "aParam": 1.19,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D13", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "atraso do dentista para colocar as luvas na consulta.",
+          "ehGabarito": false,
+          "categoriaErro": "Foco em ação comum sem humor",
+          "diagnosticoPedagogico": "Colocar as luvas faz parte da rotina de um dentista; a surpresa cômica acontece quando o cliente abre o embrulho.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "B",
+          "texto": "medo que o cliente sentia de sentar na cadeira azul.",
+          "ehGabarito": false,
+          "categoriaErro": "Detalhe inventado sem base no texto",
+          "diagnosticoPedagogico": "A cor da cadeira nem é mencionada, e o cliente nem queria atendimento para si mesmo.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "C",
+          "texto": "duplo sentido da palavra 'dente' ao revelar um alho no pano.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "vontade do médico de ensinar uma receita temperada ao paciente.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem apoio textual",
+          "diagnosticoPedagogico": "O dentista não fala de receitas; o trocadilho acontece entre dente humano e dente de alho.",
+          "habilidadeRevisarCodigo": "D13"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D13-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Crônica escolar",
+      "suporteMarkdown": "**O cobrador oficial**\n\nNa aula de Educação Física, Pedro insistiu tanto para bater o pênalti que o time inteiro deixou. Ele deu dez passos para trás, respirou fundo, correu com toda a força... e acertou em cheio a rede do gol... quer dizer, o galho da mangueira que ficava atrás da quadra, derrubando duas folhas secas.\nCom os braços cruzados e um sorriso de lado, o goleiro adversário bateu duas palmas e comentou:\n— Parabéns, grande artilheiro! A árvore ficou assustada com esse chute!",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Ao chamar Pedro de 'grande artilheiro', o goleiro quis:",
+      "resolucaoComentada": "Trata-se de uma ironia leve: o goleiro elogia Pedro dizendo 'grande artilheiro' logo depois de um chute muito ruim que acertou uma árvore, expressando justamente o contrário do elogio literal.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 230,
+      "aParam": 1.26,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D13", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "elogiar com sinceridade a força usada para derrubar mangas.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura literal da ironia",
+          "diagnosticoPedagogico": "Pedro nem acertou o gol, derrubou folhas secas. O elogio 'grande artilheiro' tem sentido oposto, funcionando como ironia.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "B",
+          "texto": "pedir que o professor trocasse imediatamente as redes da quadra.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base na cena",
+          "diagnosticoPedagogico": "O goleiro não menciona troca de redes; releia o chute errado de Pedro e o tom brincalhão do comentário.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "C",
+          "texto": "reconhecer que o pênalti foi o mais difícil de todo o campeonato.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação oposta aos fatos",
+          "diagnosticoPedagogico": "A bola nem chegou perto do gol para exigir defesa. A fala é irônica exatamente porque o chute foi muito torto.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "D",
+          "texto": "fazer uma brincadeira irônica porque o chute errou o gol por muito.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D13-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Notícia de jornalzinho escolar",
+      "suporteMarkdown": "**Recorde histórico no pátio da escola**\n\nNa tarde de sexta-feira, a turma do 5º ano organizou um concurso inédito: o Campeonato Oficial do Silêncio. As regras eram claras — quem soltasse um pio, uma risadinha ou mesmo um espirro estaria eliminado.\nAssim que todos os alunos fecharam a boca e cruzaram os braços em concentração total, o juiz do campeonato levantou o apito, deu um berro de 'VALENDO!' tão alto que ecoou até a cantina e assustou a si mesmo.\nA turma caiu na gargalhada na mesma hora e a partida acabou em dois segundos, com o juiz sendo o primeiro eliminado.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual situação produz a quebra de expectativa engraçada dessa notícia?",
+      "resolucaoComentada": "Espera-se que o campeonato do silêncio seja calmo e que o juiz conduza a regra, mas quem quebra o silêncio e acaba sendo eliminado primeiro é o próprio juiz com seu berro de 'VALENDO!'.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 238,
+      "aParam": 1.28,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D13", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O próprio juiz quebrar o silêncio primeiro e ser eliminado.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "A cantina fechar as portas mais cedo na sexta-feira.",
+          "ehGabarito": false,
+          "categoriaErro": "Informação inventada sem apoio no texto",
+          "diagnosticoPedagogico": "A cantina aparece apenas para mostrar como o grito foi alto. O momento inesperado envolve o próprio juiz.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "C",
+          "texto": "Os alunos cruzarem os braços antes do início da prova.",
+          "ehGabarito": false,
+          "categoriaErro": "Ação comum sem efeito de humor",
+          "diagnosticoPedagogico": "Cruzar os braços apenas mostra concentração dos participantes; a graça acontece logo em seguida com o berro do juiz.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "D",
+          "texto": "O concurso durar o dia inteiro sem nenhum vencedor definido.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura que contradiz o desfecho",
+          "diagnosticoPedagogico": "O texto diz que a partida acabou em dois segundos. Releia o que fez todos rirem logo no começo.",
+          "habilidadeRevisarCodigo": "D13"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D13-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Bilhete",
+      "suporteMarkdown": "Querido irmão mais velho,\n\nVocê é a pessoa mais generosa desta casa. Como eu sei que adora ver os outros felizes, deixei o controle remoto da televisão bem no alto da estante só para você não se cansar apertando os botões durante o meu desenho.\nE, falando em carinho, guardei o último pedaço do bolo de cenoura... na minha barriga, porque fiquei com medo de ele estragar!\n\nCom todo respeito,\nLuísa.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "O efeito de humor no bilhete de Luísa nasce do contraste entre:",
+      "resolucaoComentada": "Luísa começa com frases muito educadas e elogiosas ('pessoa mais generosa', 'com todo respeito'), mas revela ações totalmente travessas em benefício próprio (esconder o controle e comer o último pedaço de bolo).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 244,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D13", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o horário do desenho infantil e a altura da mesa da cozinha.",
+          "ehGabarito": false,
+          "categoriaErro": "Elementos secundários ou ausentes",
+          "diagnosticoPedagogico": "O bilhete nem cita o horário do desenho ou a altura da mesa. Observe a diferença entre o tom educado e o que Luísa fez.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "B",
+          "texto": "as palavras bem educadas e as travessuras que ela fez sozinha.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "o sabor do bolo de cenoura e a falta de pilha no controle.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura que inventa detalhes",
+          "diagnosticoPedagogico": "Não há informação sobre pilha fraca. A graça está em Luísa fingir cuidado enquanto esconde o controle e come o bolo.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "D",
+          "texto": "a tristeza do irmão e o pedido sério de desculpas da irmã.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação equivocada do tom",
+          "diagnosticoPedagogico": "Luísa não pede desculpas sérias; ela brinca com elogios e desculpas espertas para justificar o que aprontou.",
+          "habilidadeRevisarCodigo": "D13"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D13-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Poema curto",
+      "suporteMarkdown": "**Coisas que me confundem**\n\nO relógio da parede\npassa o dia inteiro andando,\nmas nunca sai do lugar\ne nem vive reclamando.\n\nA boca do meu fogão\nnão mastiga nem dá risada,\ne o pé da velha cadeira\nnunca pôde calçar nada.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Para criar humor, o poeta brinca com palavras que nomeiam:",
+      "resolucaoComentada": "O poema explora com bom humor palavras e expressões do corpo humano/ações humanas ('andando', 'boca', 'pé') aplicadas a objetos que não fazem nada disso de verdade.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 250,
+      "aParam": 1.32,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D13", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "datas importantes do calendário e jogos antigos de salão.",
+          "ehGabarito": false,
+          "categoriaErro": "Tema incompatível com o poema",
+          "diagnosticoPedagogico": "O poema não trata de datas nem de jogos; releia 'andando', 'boca' e 'pé' ligados ao relógio, fogão e cadeira.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "B",
+          "texto": "sons produzidos pela chuva e cores que mudam na noite.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base nos versos",
+          "diagnosticoPedagogico": "Não há menção à chuva ou às cores da noite. A graça vem de comparar partes/ações humanas com objetos da casa.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "C",
+          "texto": "partes e ações do corpo usadas para descrever objetos da casa.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "regras de segurança para consertar móveis muito antigos.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de gênero textual",
+          "diagnosticoPedagogico": "O texto não traz instruções de conserto; ele faz trocadilhos divertidos com o duplo sentido das palavras.",
+          "habilidadeRevisarCodigo": "D13"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D13-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Entrevista fictícia humorística",
+      "suporteMarkdown": "**Papo com o morador do 402**\n\n**Repórter mirim:** — Seu Carlos, como foi o seu descanso no último domingo?\n**Seu Carlos:** — Simplesmente maravilhoso! Nada como ser acordado às seis da manhã pela doce melodia da furadeira do vizinho. Fiquei tão animado que passei o dia inteiro com as mãos nos ouvidos para guardar toda aquela música só para mim.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Ao dizer que ouviu a 'doce melodia da furadeira', Seu Carlos demonstra:",
+      "resolucaoComentada": "O morador usa ironia: o barulho estridente de uma furadeira às seis da manhã de domingo é o oposto de uma 'doce melodia', e tampar os ouvidos confirma que ele ficou muito incomodado.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 264,
+      "aParam": 1.36,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D13", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "vontade de aprender a tocar instrumentos musicais no fim de semana.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura literal da ironia",
+          "diagnosticoPedagogico": "A palavra 'melodia' não fala de música real; é usada de forma irônica para reclamar do barulho da furadeira.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "B",
+          "texto": "gratidão ao vizinho por ter ajudado a consertar a janela dele.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base no texto",
+          "diagnosticoPedagogico": "A obra era do vizinho, não na casa de Seu Carlos. Além disso, tampar os ouvidos indica incômodo.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "C",
+          "texto": "alegria verdadeira por conseguir dormir até depois do meio-dia.",
+          "ehGabarito": false,
+          "categoriaErro": "Contradição direta com o texto",
+          "diagnosticoPedagogico": "O texto informa que ele foi acordado às seis da manhã; observe o sentido contrário do adjetivo 'maravilhoso'.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "D",
+          "texto": "irritação disfarçada em elogio por causa do barulho muito cedo.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D13-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Postagem digital",
+      "suporteMarkdown": "**@clara.cozinha** — *há 10 minutos*\n\nTestei minha primeira receita de pão caseiro sem ajuda de ninguém! O resultado ficou simplesmente incrível: tão macio que, quando deixei um pedaço cair no piso da cozinha, fez um barulho de tijolo e deixou o gato assustado. Já estou pensando em doar a forma inteira para ajudar a segurar a porta da varanda nos dias de vento.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Qual trecho deixa clara a ironia sobre o resultado do pão caseiro?",
+      "resolucaoComentada": "Clara escreve que o pão ficou 'macio', mas comprova exatamente o oposto ao contar que ele fez barulho de tijolo ao cair e serve para segurar a porta contra o vento — evidenciando que o pão ficou duríssimo.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 272,
+      "aParam": 1.38,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D13", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Ela afirmar que testou a receita sem pedir ajuda de ninguém.",
+          "ehGabarito": false,
+          "categoriaErro": "Fato inicial sem traço de ironia",
+          "diagnosticoPedagogico": "Essa frase apenas conta quem fez o pão. A ironia aparece na comparação entre chamar de 'macio' e descrevê-lo como um tijolo.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "B",
+          "texto": "O aviso de que a postagem foi publicada há dez minutos.",
+          "ehGabarito": false,
+          "categoriaErro": "Foco em metadado fora da piada",
+          "diagnosticoPedagogico": "O horário da postagem não constrói humor. Observe o que Clara diz sobre o barulho do pão no chão.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "C",
+          "texto": "A menção de que existe uma varanda bem ventilada na casa.",
+          "ehGabarito": false,
+          "categoriaErro": "Detalhe lido sem perceber o duplo sentido",
+          "diagnosticoPedagogico": "A varanda só entra na frase para mostrar que o pão é pesado e duro o bastante para segurar a porta.",
+          "habilidadeRevisarCodigo": "D13"
+        },
+        {
+          "letra": "D",
+          "texto": "Chamar o pão de 'macio', mas contar que ele fez barulho de tijolo.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D14-FIX-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Conto infantil breve",
+      "suporteMarkdown": "**O bilhete do sorteio**\n\nNa hora do anúncio final da feira de ciências, a turma do 5º ano segurava as mãos em silêncio no auditório. A coordenadora abriu o envelope dourado e anunciou o nome do projeto vencedor: a horta vertical de garrafas recicladas.\n— Ganhamos o primeiro lugar!\nToda a turma pulou das cadeiras batendo palmas ao mesmo tempo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No trecho 'Ganhamos o primeiro lugar!', o ponto de exclamação reforça:",
+      "resolucaoComentada": "O ponto de exclamação combina com a reação da turma ('pulou das cadeiras batendo palmas') para expressar alegria e entusiasmo pela vitória.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 172,
+      "aParam": 1.1,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D14", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "uma dúvida dos alunos sobre quem deveria recolher o envelope.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre exclamação e interrogação",
+          "diagnosticoPedagogico": "Quem marca dúvida é o ponto de interrogação (?). Aqui, o ponto de exclamação mostra a comemoração da turma.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "B",
+          "texto": "o pedido educado para todos fazerem silêncio no auditório.",
+          "ehGabarito": false,
+          "categoriaErro": "Sentido incompatível com o desfecho",
+          "diagnosticoPedagogico": "Logo após a frase, os alunos pulam e batem palmas. A exclamação expressa empolgação e alegria pela vitória.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "C",
+          "texto": "a alegria e o entusiasmo dos alunos com a conquista do prêmio.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "a necessidade simples de encerrar uma frase bem curta.",
+          "ehGabarito": false,
+          "categoriaErro": "Resposta genérica sobre função escolar",
+          "diagnosticoPedagogico": "Apenas terminar a frase é função do ponto final. A exclamação acrescenta emoção — neste caso, alegria pela vitória.",
+          "habilidadeRevisarCodigo": "D14"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D14-FIX-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Diálogo cotidiano",
+      "suporteMarkdown": "**A caixa misteriosa**\n\nAo voltar da biblioteca, Helena encontrou uma caixa de papelão amarrada com fita verde sobre a sua carteira. Como não havia nenhum nome escrito na etiqueta, ela olhou para os colegas da fila do lado e falou:\n— Alguém sabe quem deixou este pacote aqui?",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "O ponto de interrogação ao final da fala de Helena expressa:",
+      "resolucaoComentada": "Helena não sabe quem colocou a caixa sem etiqueta em sua carteira e faz uma pergunta aos colegas; o ponto de interrogação marca exatamente essa dúvida.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 176,
+      "aParam": 1.12,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D14", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "uma dúvida de Helena sobre o dono da caixa encontrada.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "um susto enorme causado por um barulho vindo da caixa.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura equivocada da cena",
+          "diagnosticoPedagogico": "Não há barulho nem susto no texto. Helena apenas quer descobrir quem deixou o pacote sem nome.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "C",
+          "texto": "uma ordem firme para que todos abrissem o presente logo.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre pergunta e ordem",
+          "diagnosticoPedagogico": "Uma ordem costuma usar ponto de exclamação. O sinal (?) indica que Helena está perguntando por não saber a resposta.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "D",
+          "texto": "uma pausa longa para indicar que Helena esqueceu a frase.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre interrogação e reticências",
+          "diagnosticoPedagogico": "Quem sugere pausa ou esquecimento são as reticências (...). Aqui, o sinal (?) marca uma pergunta direta.",
+          "habilidadeRevisarCodigo": "D14"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D14-FIX-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Narrativa breve",
+      "suporteMarkdown": "**O ensaio da peça**\n\nO palco do teatro já estava iluminado quando o professor entregou o chapéu de pirata ao aluno responsável pelo papel principal. Diego ajeitou o adereço na cabeça e disse:\n— Prometo que não vou esquecer nenhuma fala hoje.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse trecho, o travessão antes da frase 'Prometo que não vou esquecer nenhuma fala hoje.' foi usado para:",
+      "resolucaoComentada": "Na escrita de diálogos em narrativas, o travessão (—) sinaliza ao leitor o início exato da fala de um personagem — neste caso, a fala de Diego.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 180,
+      "aParam": 1.14,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D14", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "mostrar que a palavra seguinte está escrita em língua estrangeira.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre travessão e itálico/aspas",
+          "diagnosticoPedagogico": "Palavras estrangeiras costumam aparecer em itálico ou entre aspas. O travessão anuncia a voz do personagem no diálogo.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "B",
+          "texto": "indicar que o texto foi interrompido por falta de espaço na linha.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre travessão e hífen",
+          "diagnosticoPedagogico": "O hífen separa sílabas no fim da linha; o travessão maior no começo do parágrafo marca a fala direta do personagem.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "C",
+          "texto": "marcar uma pergunta rápida feita pelo professor ao ator.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de pontuação e interlocutor",
+          "diagnosticoPedagogico": "A frase é uma promessa de Diego, não uma pergunta do professor. O travessão introduz a fala do personagem.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "D",
+          "texto": "indicar o início da fala direta do personagem Diego.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D14-FIX-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Receita infantil",
+      "suporteMarkdown": "**Vitamina refrescante de manga**\n\n1. Lave bem uma manga madura e corte em pedaços com ajuda de um adulto.\n2. Coloque a fruta, um copo de leite gelado e duas colheres de aveia no liquidificador.\n3. **ATENÇÃO:** **NÃO** ligue o aparelho antes de travar bem a tampa.\n4. Bata por dois minutos e sirva imediatamente.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "O uso de letras maiúsculas e negrito em 'ATENÇÃO' e 'NÃO' tem o objetivo de:",
+      "resolucaoComentada": "Na receita, destacar 'ATENÇÃO' e 'NÃO' em caixa alta e negrito chama imediatamente o olhar do leitor para uma orientação de segurança essencial antes de ligar o liquidificador.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 196,
+      "aParam": 1.2,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D14", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "mostrar que a receita precisa ser lida em voz muito baixa.",
+          "ehGabarito": false,
+          "categoriaErro": "Efeito oposto ao recurso gráfico",
+          "diagnosticoPedagogico": "Maiúsculas e negrito aumentam a ênfase e o alerta, não pedem leitura baixa.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "B",
+          "texto": "destacar um alerta de segurança importante para quem faz a receita.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "indicar que esses dois ingredientes podem ser trocados por mel.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem apoio no texto",
+          "diagnosticoPedagogico": "Essas palavras não são ingredientes; elas destacam um cuidado para evitar acidentes ao usar o aparelho.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "D",
+          "texto": "enfeitar o passo a passo porque a lista ficou muito comprida.",
+          "ehGabarito": false,
+          "categoriaErro": "Visão puramente decorativa da notação",
+          "diagnosticoPedagogico": "Os destaques gráficos em receitas têm função prática de aviso, chamando atenção para evitar erros ou acidentes.",
+          "habilidadeRevisarCodigo": "D14"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D14-FIX-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "FIXACAO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Conto infantil",
+      "suporteMarkdown": "**A pipa fujona**\n\nO vento soprou mais forte no campo e a linha escorregou dos dedos de Thiago. Quando viu sua pipa azul disparar em direção às árvores altas, ele correu agitando os braços e gritou:\n— Nãããão! Volta aqui!",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "A repetição da vogal na palavra 'Nãããão!' sugere que Thiago:",
+      "resolucaoComentada": "Na escrita expressiva, repetir a letra ('Nãããão') representa o som alongado de um grito forte, reforçando o desespero e a surpresa do menino ao ver a pipa escapar.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 204,
+      "aParam": 1.24,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D14", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "sussurrou calmamente porque já queria encerrar a brincadeira.",
+          "ehGabarito": false,
+          "categoriaErro": "Efeito oposto à cena descrita",
+          "diagnosticoPedagogico": "O texto informa que ele correu agitando os braços e gritou; a repetição de letras reforça esse grito alongado.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "B",
+          "texto": "cometeu um erro sem querer ao tentar escrever a palavra.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura que ignora o recurso estilístico",
+          "diagnosticoPedagogico": "Na literatura e nos quadrinhos, repetir vogais é um recurso intencional para representar grito ou som prolongado.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "C",
+          "texto": "deu um grito forte e alongado tentando impedir que a pipa fugisse.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "estava com medo de subir no morro para encontrar o vento forte.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base textual",
+          "diagnosticoPedagogico": "Não há menção a morro ou medo do vento. Thiago grita porque perdeu a linha da pipa.",
+          "habilidadeRevisarCodigo": "D14"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D14-PRO-01",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Cartaz de campanha escolar",
+      "suporteMarkdown": "Observe o cartaz afixado ao lado dos bebedouros da escola.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": {
+        "tipo": "CARTAZ_GRAFICO",
+        "descricaoAlt": "Cartaz de campanha escolar sobre economia de água com título em letras maiúsculas e ponto de exclamação: ECONOMIZE ÁGUA JÁ!",
+        "selo": "Campanha da Escola",
+        "titulo": "ECONOMIZE ÁGUA JÁ!",
+        "subtitulo": "Cada gota faz diferença para o planeta.",
+        "destaques": [
+          "Feche a torneira ao ensaboar as mãos.",
+          "Avise a secretaria se notar vazamento."
+        ],
+        "rodape": "Equipe Verde do 5º Ano"
+      },
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No título 'ECONOMIZE ÁGUA JÁ!', o uso de letras maiúsculas junto ao ponto de exclamação cria efeito de:",
+      "resolucaoComentada": "Em cartazes de campanha, juntar CAIXA ALTA com exclamação dá força visual e sonora ao chamado, transmitindo urgência e incentivo para que todos economizem água.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "FACIL",
+      "bSaeb": 184,
+      "aParam": 1.16,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D14", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "urgência e incentivo forte para convencer os leitores a agir.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "dúvida da equipe sobre se existe água suficiente no bebedouro.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre exclamação e interrogação",
+          "diagnosticoPedagogico": "O cartaz não pergunta nada; ele convoca os estudantes a fechar a torneira e evitar desperdício.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "C",
+          "texto": "tristeza profunda por causa do encerramento da campanha escolar.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação emocional inadequada",
+          "diagnosticoPedagogico": "Não se trata de despedida nem de tristeza. A caixa alta com exclamação dá força ao apelo de cuidado com a água.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "D",
+          "texto": "falta de espaço para escrever o título em letras menores.",
+          "ehGabarito": false,
+          "categoriaErro": "Visão mecânica do recurso gráfico",
+          "diagnosticoPedagogico": "Letras maiúsculas cabem ainda menos espaço; elas são escolhidas para destacar o chamado principal do cartaz.",
+          "habilidadeRevisarCodigo": "D14"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D14-PRO-02",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Crônica escolar",
+      "suporteMarkdown": "**O trabalho em grupo**\n\nNa hora de apresentar o painel sobre os biomas brasileiros, todos olharam para Rafael, que havia ficado encarregado de trazer a cartolina verde. Ele abaixou os olhos, mexeu na alça da mochila e começou devagar:\n— Gente, eu juro que deixei tudo pronto na mesa... mas... é que... o cachorro da minha tia achou que era um brinquedo novo.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse diálogo, as reticências (...) indicam que Rafael:",
+      "resolucaoComentada": "As reticências quebram a fala de Rafael justamente antes da confissão, mostrando hesitação, constrangimento e dificuldade para contar ao grupo o que aconteceu com a cartolina.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 202,
+      "aParam": 1.22,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D14", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "estava muito empolgado e falou tudo bem depressa.",
+          "ehGabarito": false,
+          "categoriaErro": "Efeito oposto às pausas da fala",
+          "diagnosticoPedagogico": "As reticências criam pausas no discurso; além disso, o texto diz que ele começou 'devagar' e abaixou os olhos.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "B",
+          "texto": "estava lendo em voz alta um trecho copiado da internet.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base na cena",
+          "diagnosticoPedagogico": "Rafael não lê nenhum texto; ele explica pessoalmente o acidente com a cartolina do grupo.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "C",
+          "texto": "não conseguiu ouvir a pergunta feita pela professora.",
+          "ehGabarito": false,
+          "categoriaErro": "Informação inexistente no texto",
+          "diagnosticoPedagogico": "Não há pergunta da professora citada. Releia as pausas '... mas... é que...' antes da explicação final.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "D",
+          "texto": "estava hesitando e sem graça na hora de contar o problema.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D14-PRO-03",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Notícia escolar",
+      "suporteMarkdown": "**Biblioteca recebe novos livros de aventura**\n\nNa última quarta-feira, a Escola Municipal Horizonte inaugurou uma estante com 60 obras de aventura e ficção escolhidas pelos estudantes. Segundo a diretora Marta Campos, \"a leitura ganha muito mais força quando os alunos participam da escolha das histórias\". O espaço funciona durante todos os intervalos.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse texto jornalístico, as aspas foram utilizadas para:",
+      "resolucaoComentada": "Na notícia, as aspas delimitam exatamente a fala original da diretora Marta Campos, separando o que ela disse da voz do repórter.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 208,
+      "aParam": 1.25,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D14", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "corrigir uma palavra escrita de modo errado na reportagem.",
+          "ehGabarito": false,
+          "categoriaErro": "Função inexistente para as aspas",
+          "diagnosticoPedagogico": "Não há erro ortográfico no trecho. Repare na expressão anterior 'Segundo a diretora Marta Campos'.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "B",
+          "texto": "reproduzir exatamente a fala citada da diretora da escola.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "fazer uma brincadeira irônica sobre o tamanho da biblioteca.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre citação e ironia",
+          "diagnosticoPedagogico": "A notícia é séria e informativa; nesse contexto, as aspas servem para citar fielmente uma entrevista.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "D",
+          "texto": "mostrar que a diretora interrompeu o anúncio no meio da frase.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão entre aspas e reticências",
+          "diagnosticoPedagogico": "A frase está completa e bem clara. Interrupção de fala costuma ser indicada por reticências (...).",
+          "habilidadeRevisarCodigo": "D14"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D14-PRO-04",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Verbete de curiosidade científica",
+      "suporteMarkdown": "**Você sabe como as aves migram?**\n\nMuitas aves viajam milhares de quilômetros entre estações sem se perder no céu. Pesquisadores explicam que elas conseguem perceber o campo magnético da Terra e observam a posição do sol e das estrelas, funcionando como uma verdadeira *bússola natural*.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "O destaque em itálico na expressão *bússola natural* serve para:",
+      "resolucaoComentada": "O itálico chama a atenção do leitor para uma expressão especial usada de forma figurada (comparando o sentido de direção das aves a uma bússola).",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 215,
+      "aParam": 1.26,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D14", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "indicar que a informação foi retirada de um poema antigo.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de gênero textual",
+          "diagnosticoPedagogico": "O texto é de curiosidade científica, não um poema. O itálico destaca uma expressão figurada importante.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "B",
+          "texto": "avisar que as aves realmente carregam um aparelho de metal.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação literal de metáfora",
+          "diagnosticoPedagogico": "Não existe aparelho real; o itálico justamente destaca a comparação figurada com uma bússola.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "C",
+          "texto": "realçar uma expressão especial usada para comparar a orientação das aves.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "D",
+          "texto": "esconder o significado principal da frase para confundir o leitor.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura equivocada do recurso gráfico",
+          "diagnosticoPedagogico": "O itálico faz o contrário: ele dá visibilidade ao termo para ajudar na compreensão da ideia.",
+          "habilidadeRevisarCodigo": "D14"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D14-PRO-05",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Poema curto",
+      "suporteMarkdown": "**O barquinho de papel**\n\nColoquei meu barco no riacho\nfeita a vela com carinho,\nvi a correnteza levá-lo\npelo seu novo caminho.\n\nPassou a curva da pedra,\nfoi longe, sem dizer nada...\nquem sabe chega à cidade\nantes de cair a madrugada.",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "No verso 'foi longe, sem dizer nada...', as reticências ajudam a criar a ideia de:",
+      "resolucaoComentada": "As reticências sugerem continuidade e distância: o barquinho continua navegando além do olhar da criança, deixando o pensamento seguir imaginando até onde ele vai.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 222,
+      "aParam": 1.28,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D14", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "continuidade do passeio do barco e imaginação do que vem depois.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "B",
+          "texto": "sustos provocados por um acidente do barco na primeira pedra.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura incompatível com o tom do poema",
+          "diagnosticoPedagogico": "O poema é calmo e imaginativo; ele diz que o barquinho passou a curva e seguiu viagem.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "C",
+          "texto": "uma ordem dada para que o riacho parasse de correr rápido.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de efeito de pontuação",
+          "diagnosticoPedagogico": "Não há ordem nem ponto de exclamação. As reticências abrem espaço para imaginar a continuação da viagem.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "D",
+          "texto": "esquecimento total do autor sobre a cor da vela do barquinho.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base nos versos",
+          "diagnosticoPedagogico": "A cor da vela não é assunto do verso. Observe como a frase seguinte imagina o barco chegando à cidade.",
+          "habilidadeRevisarCodigo": "D14"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D14-PRO-06",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Mensagem digital",
+      "suporteMarkdown": "**Grupo do Time do 5º Ano**\n\n**Lucas:** Pessoal, o treinador acabou de avisar que o jogo de hoje foi mudado das 15h para as 10h da manhã.\n**Mateus:** Como assim mudaram o horário sem avisar ontem?! Agora eu já estou no ônibus indo para a casa da minha avó!",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "O uso conjunto de '? !' na mensagem de Mateus transmite ao mesmo tempo:",
+      "resolucaoComentada": "Combinar o ponto de interrogação (?) com o de exclamação (!) une uma pergunta à emoção intensa, mostrando que Mateus ficou espantado e indignado com a mudança em cima da hora.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "MEDIO",
+      "bSaeb": 228,
+      "aParam": 1.3,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D14", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "indiferença total e vontade de desistir do campeonato.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura oposta ao tom expressivo",
+          "diagnosticoPedagogico": "Se Mateus fosse indiferente, não combinaria '? !'. A pontuação revela grande surpresa e inconformidade.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "B",
+          "texto": "dúvida e espanto diante da mudança inesperada do horário.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "alegria por poder visitar a avó durante o horário do jogo.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação emocional inadequada",
+          "diagnosticoPedagogico": "Mateus reclama de já estar no ônibus longe da quadra. A dupla pontuação reforça seu susto e indignação.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "D",
+          "texto": "calma para anotar o novo horário na agenda escolar.",
+          "ehGabarito": false,
+          "categoriaErro": "Sentido contrário à pontuação",
+          "diagnosticoPedagogico": "O tom calmo seria marcado por ponto final. Os dois pontos juntos (?!) expressam forte reação emocional.",
+          "habilidadeRevisarCodigo": "D14"
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D14-PRO-07",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Crônica humorística",
+      "suporteMarkdown": "**O quarto exemplar**\n\nDepois de passar a manhã inteira jogando tabuleiro na sala, a mãe abriu a porta do quarto de Bruno e deu de cara com três camisetas na cadeira, uma pilha de gibis na cama e meias espalhadas até debaixo do tapete.\nCom as mãos na cintura, ela respirou fundo e comentou:\n— Que quarto mais \"arrumado\" você tem, meu filho!",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "Nesse texto, as aspas na palavra \"arrumado\" têm o efeito de:",
+      "resolucaoComentada": "O cenário descrito (roupas, gibis e meias espalhadas) contradiz a palavra 'arrumado'. Assim, as aspas marcam ironia, indicando exatamente o contrário do sentido comum do adjetivo.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 240,
+      "aParam": 1.34,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D14", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "mostrar que a mãe copiou a palavra de um dicionário antigo.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura que ignora o contexto da fala",
+          "diagnosticoPedagogico": "As aspas não remetem a dicionário; compare a palavra com a bagunça descrita no primeiro parágrafo.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "B",
+          "texto": "elogiar o esforço verdadeiro de Bruno para limpar o quarto.",
+          "ehGabarito": false,
+          "categoriaErro": "Interpretação literal da ironia",
+          "diagnosticoPedagogico": "O quarto estava cheio de meias, camisetas e gibis espalhados. A mãe usa aspas justamente para dar sentido oposto.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "C",
+          "texto": "destacar o nome de uma loja onde Bruno comprou as camisetas.",
+          "ehGabarito": false,
+          "categoriaErro": "Extrapolação sem base no texto",
+          "diagnosticoPedagogico": "Não existe loja citada. 'Arrumado' entre aspas indica de modo irônico que o quarto estava muito bagunçado.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "D",
+          "texto": "indicar ironia, pois o quarto estava exatamente o oposto de arrumado.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        }
+      ]
+    },
+    {
+      "codigoExterno": "SAEB-LP5-D14-PRO-08",
+      "etapa": "EF_5_ANO",
+      "disciplina": "LINGUA_PORTUGUESA",
+      "papelPedagogico": "PROPOSTO",
+      "status": "APROVADO",
+      "faixaEtariaSuporte": "10-11 anos",
+      "tipoSuporte": "Narrativa breve",
+      "suporteMarkdown": "**O presente esquecido**\n\nAo entrar na sala de aula, Júlia parou de repente perto da porta e bateu a mão na testa.\n— Onde será que eu coloquei o desenho da minha mãe?... Acho que deixei na cozinha... ou na mochila do meu pai... **ACHEI!** Estava dentro do livro de história!",
+      "suporteImagemUrl": null,
+      "suporteFonte": null,
+      "ilustracaoSpec": null,
+      "imagemPendente": false,
+      "briefingImagem": null,
+      "comando": "A mudança das reticências (...) para a palavra **ACHEI!** em negrito e maiúsculas marca:",
+      "resolucaoComentada": "As reticências acompanham a dúvida e a tentativa de lembrar onde o desenho estava; já a passagem brusca para **ACHEI!** em negrito, maiúsculas e exclamação traduz o alívio e a súbita descoberta.",
+      "ehItemAncora": false,
+      "nivelDificuldade": "DIFICIL",
+      "bSaeb": 248,
+      "aParam": 1.38,
+      "cParam": 0.25,
+      "habilidades": [
+        { "tipoMatriz": "SAEB_2001", "codigo": "D14", "ehPrincipal": true },
+        { "tipoMatriz": "SAEB_BNCC", "codigo": "PROC_B_ANALISAR_INFERIR", "ehPrincipal": false }
+      ],
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o momento em que Júlia desiste de procurar e vai embora triste.",
+          "ehGabarito": false,
+          "categoriaErro": "Leitura que contradiz o desfecho",
+          "diagnosticoPedagogico": "Júlia não desiste; a palavra **ACHEI!** em destaque mostra que ela encontrou o desenho logo em seguida.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "B",
+          "texto": "a passagem de um momento de dúvida para a descoberta aliviada.",
+          "ehGabarito": true,
+          "categoriaErro": null,
+          "diagnosticoPedagogico": null,
+          "habilidadeRevisarCodigo": null
+        },
+        {
+          "letra": "C",
+          "texto": "uma conversa longa entre Júlia e o pai dentro da cozinha.",
+          "ehGabarito": false,
+          "categoriaErro": "Confusão de personagem e cenário",
+          "diagnosticoPedagogico": "Júlia está na sala de aula pensando sozinha. A mudança de pontuação marca a passagem da dúvida para o alívio.",
+          "habilidadeRevisarCodigo": "D14"
+        },
+        {
+          "letra": "D",
+          "texto": "apenas a regra gramatical de escrever verbos sempre em negrito.",
+          "ehGabarito": false,
+          "categoriaErro": "Regra inexistente",
+          "diagnosticoPedagogico": "Não existe regra que obrigue verbos a ficarem em negrito. O destaque reforça o grito alegre de quem lembrou onde estava o desenho.",
+          "habilidadeRevisarCodigo": "D14"
+        }
+      ]
+    }
+  ]
+}
